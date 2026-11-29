@@ -30,4 +30,11 @@ describe('ExampleSentence', () => {
     fireEvent.click(screen.getByRole('button', { name: 'gave up' }))
     expect(await screen.findByRole('tooltip')).toHaveTextContent('give up')
   })
+
+  it('代名詞を含む熟語も繋げて意味を出す', async () => {
+    render(<ExampleSentence sentence="I'll pick you up at seven." />)
+    expect(screen.queryByRole('button', { name: 'pick' })).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: 'pick you up' }))
+    expect(await screen.findByRole('tooltip')).toHaveTextContent('pick someone up')
+  })
 })

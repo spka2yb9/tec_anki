@@ -109,6 +109,54 @@ const IRREGULAR_FORMS: Record<string, string> = {
   teeth: 'tooth',
   mice: 'mouse',
   lives: 'life',
+  // 句動詞・熟語の先頭による不規則形。
+  grew: 'grow',
+  grown: 'grow',
+  blew: 'blow',
+  blown: 'blow',
+  drew: 'draw',
+  drawn: 'draw',
+  froze: 'freeze',
+  frozen: 'freeze',
+  rose: 'rise',
+  risen: 'rise',
+  shook: 'shake',
+  shaken: 'shake',
+  stole: 'steal',
+  stolen: 'steal',
+  swore: 'swear',
+  sworn: 'swear',
+  woke: 'wake',
+  woken: 'wake',
+  tore: 'tear',
+  torn: 'tear',
+  hid: 'hide',
+  hidden: 'hide',
+  bit: 'bite',
+  bitten: 'bite',
+  dug: 'dig',
+  hung: 'hang',
+  laid: 'lay',
+  lent: 'lend',
+  bent: 'bend',
+  dealt: 'deal',
+  meant: 'mean',
+  sought: 'seek',
+  fought: 'fight',
+  fled: 'flee',
+  stuck: 'stick',
+  struck: 'strike',
+  swept: 'sweep',
+  wept: 'weep',
+  slid: 'slide',
+  wound: 'wind',
+  bound: 'bind',
+  ground: 'grind',
+  bore: 'bear',
+  borne: 'bear',
+  beat: 'beat',
+  beaten: 'beat',
+  sped: 'speed',
 }
 
 const wordIndex = new Map<string, VocabularyEntry>()
@@ -128,6 +176,102 @@ function normalizePhrase(phrase: string): string {
   return phrase.toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim()
 }
 
+/**
+ * 所有格として扱う語。見出し語側の「枠」と、例文側で枠に入れる語の両方に使う。
+ * 「pull your weight」を「pull his weight」でも引けるようにするため。
+ */
+const POSSESSIVE_WORDS = new Set([
+  'my',
+  'your',
+  'his',
+  'her',
+  'its',
+  'our',
+  'their',
+  "someone's",
+  "somebody's",
+  "one's",
+])
+
+/** 見出し語側で「人を表す語なら何でも入る」枠として扱う語。 */
+const PERSON_SLOTS = new Set([
+  'someone',
+  'somebody',
+  'anyone',
+  'anybody',
+  'everyone',
+  'everybody',
+])
+
+/**
+ * 例文側で「人」の枠に入れてよい語。
+ * 物を指す it は含めない(「pick it up」を「pick someone up」にしない)。
+ * 所有格(my など)も含めない。後ろに名詞が続く場合、枠全体ではなく
+ * 名詞句の一部なので、「bumped into my teacher」を「bump into someone」にしない。
+ */
+const PERSON_SURFACE = new Set([
+  ...PERSON_SLOTS,
+  'me',
+  'you',
+  'him',
+  'her',
+  'us',
+  'them',
+  'myself',
+  'yourself',
+  'himself',
+  'herself',
+  'ourselves',
+  'yourselves',
+  'themselves',
+  'oneself',
+])
+
+const POSSESSIVE_SLOT = '$poss'
+const PERSON_SLOT = '$pers'
+
+/**
+ * 見出し語の並びを照合キーにする。先頭以外の代名詞・所有格は記号にまとめる。
+ * 2語の熟語は代名詞の取り違えが起きやすいので、そのまま照合する。
+ */
+function phraseKey(parts: readonly string[]): string {
+  if (parts.length < 3) return parts.join(' ')
+  return parts
+    .map((part, index) => {
+      if (index === 0) return part
+      if (POSSESSIVE_WORDS.has(part)) return POSSESSIVE_SLOT
+      if (PERSON_SLOTS.has(part)) return PERSON_SLOT
+      return part
+    })
+    .join(' ')
+}
+
+/**
+ * 例文側の並びから、代名詞を枠に置き換えた照合キーの候補を作る。
+ * her は所有格にも目的格にもなるので、両方の候補を返す。
+ */
+function surfacePhraseKeys(parts: readonly string[]): string[] {
+  if (parts.length < 3) return []
+  let variants: string[][] = [[]]
+  for (let index = 0; index < parts.length; index += 1) {
+    const part = parts[index]
+    let choices: string[]
+    if (index === 0) choices = [part]
+    else if (POSSESSIVE_WORDS.has(part) && PERSON_SURFACE.has(part))
+      choices = [POSSESSIVE_SLOT, PERSON_SLOT]
+    else if (POSSESSIVE_WORDS.has(part)) choices = [POSSESSIVE_SLOT]
+    else if (PERSON_SURFACE.has(part)) choices = [PERSON_SLOT]
+    else choices = [part]
+
+    const next: string[][] = []
+    for (const prefix of variants) {
+      for (const choice of choices) next.push([...prefix, choice])
+    }
+    variants = next
+  }
+  return variants.map((variant) => variant.join(' '))
+}
+
 /** 熟語として1つにまとめる品詞。汎用的なコロケーション(表現)は対象外。 */
 const PHRASE_PARTS_OF_SPEECH = new Set(['句動詞', '慣用句', '慣用表現', '接続表現', '連語'])
 
@@ -137,10 +281,10 @@ let maxPhraseWords = 1
 for (const entry of allVocabulary) {
   if (!entry.word.includes(' ')) continue
   if (!PHRASE_PARTS_OF_SPEECH.has(entry.partOfSpeech)) continue
-  const key = normalizePhrase(entry.word)
-  const parts = key.split(' ')
+  const parts = normalizePhrase(entry.word).split(' ')
   if (parts.length < 2) continue
   if (parts.some((part) => !/^[a-z]+(?:['-][a-z]+)*$/.test(part))) continue
+  const key = phraseKey(parts)
   if (!phraseIndex.has(key)) phraseIndex.set(key, entry)
   if (parts.length > maxPhraseWords) maxPhraseWords = parts.length
 }
@@ -172,6 +316,7 @@ function baseCandidates(word: string): string[] {
     } else {
       push(word.slice(0, word.indexOf("'")))
     }
+    if (word === "can't") push('cannot')
   }
 
   if (word.endsWith('ies')) push(word.slice(0, -3) + 'y')
@@ -256,7 +401,12 @@ export type PhraseMatch = {
 /**
  * 例文中の連続する語を熟語に照合し、先頭から最長一致を優先して返す。
  * words は句読点を挾まない、空白区切りの連続した語の配列。
- * 先頭の語(多くは動詞)と末尾の語(多くは名詞)は活用形を原型に戻して照合する。
+ * 熟語で活用するのは先頭の語(多くは動詞)だけなので、そこだけを原型に戻して照合する。
+ * 末尾の名詞を活用させると「has a seating」を「have a seat」に誤照合するため行わない。
+ *
+ * 照合は「文字どおりの形」を最優先し、次に代名詞を枠にまとめた形を試す。
+ * たとえば「see you later」は文字どおりの熟語として引き、
+ * 「pick you up」は「pick someone up」の枠として引く。
  */
 export function lookupPhrase(words: readonly string[]): PhraseMatch | undefined {
   if (words.length < 2) return undefined
@@ -267,19 +417,31 @@ export function lookupPhrase(words: readonly string[]): PhraseMatch | undefined 
   const max = Math.min(normalized.length, MAX_PHRASE_WORDS)
   for (let length = max; length >= 2; length -= 1) {
     const window = normalized.slice(0, length)
-    const direct = phraseIndex.get(window.join(' '))
-    if (direct) return { entry: direct, length }
+    const literalKey = window.join(' ')
 
-    const heads = lemmaForms(window[0])
-    const tails = lemmaForms(window[length - 1])
-    for (const head of heads) {
-      for (const tail of tails) {
-        const candidate =
-          length === 2
-            ? `${head} ${tail}`
-            : `${head} ${window.slice(1, -1).join(' ')} ${tail}`
-        const entry = phraseIndex.get(candidate)
-        if (entry) return { entry, length }
+    // まず文字どおりの形。熟語そのものはこちらで引きたい
+    // (「see you later」「help yourself」などを代名詞枠に吸わせない)。
+    const literal = phraseIndex.get(literalKey)
+    if (literal) return { entry: literal, length }
+
+    // 次に代名詞を枠にまとめた形。「pull his weight」→「pull $poss weight」。
+    const shapedRests: { rest: string }[] = []
+    for (const key of surfacePhraseKeys(window)) {
+      if (key === literalKey) continue
+      shapedRests.push({ rest: key.split(' ').slice(1).join(' ') })
+      const slotted = phraseIndex.get(key)
+      if (slotted) return { entry: slotted, length }
+    }
+
+    // 最後に先頭語だけを原型に戻して再照合する。
+    const literalRest = window.slice(1).join(' ')
+    for (const head of lemmaForms(window[0])) {
+      const exact = phraseIndex.get(`${head} ${literalRest}`)
+      if (exact) return { entry: exact, length }
+      for (const { rest } of shapedRests) {
+        if (rest === literalRest) continue
+        const shaped = phraseIndex.get(`${head} ${rest}`)
+        if (shaped) return { entry: shaped, length }
       }
     }
   }

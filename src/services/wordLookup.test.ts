@@ -52,4 +52,45 @@ describe('lookupPhrase', () => {
     expect(lookupPhrase(['reads', 'a', 'book'])).toBeUndefined()
     expect(lookupPhrase(['reads'])).toBeUndefined()
   })
+
+  it('不規則変化した先頭語を原型に戻して引ける', () => {
+    expect(lookupPhrase(['froze', 'over'])?.entry.word).toBe('freeze over')
+    expect(lookupPhrase(['dealt', 'with'])?.entry.word).toBe('deal with')
+    expect(lookupPhrase(['grew', 'up'])?.entry.word).toBe('grow up')
+  })
+
+  it('末尾の語は原型に戻さない(「has a seating」→「have a seat」を防ぐ)', () => {
+    expect(lookupPhrase(['has', 'a', 'seating'])).toBeUndefined()
+    expect(lookupPhrase(['grows', 'only'])).toBeUndefined()
+  })
+
+  it('代名詞の枠を埋めて熟語を引ける', () => {
+    expect(lookupPhrase(['pick', 'you', 'up'])?.entry.word).toBe('pick someone up')
+    expect(lookupPhrase(['cheered', 'her', 'up'])?.entry.word).toBe('cheer someone up')
+    expect(lookupPhrase(['pull', 'his', 'weight'])?.entry.word).toBe('pull your weight')
+    expect(lookupPhrase(['lift', 'my', 'spirits'])?.entry.word).toBe("lift someone's spirits")
+    expect(lookupPhrase(['stand', 'my', 'ground'])?.entry.word).toBe('stand your ground')
+  })
+
+  it('文字どおりの熟語を代名詞の枠に吸わせない', () => {
+    expect(lookupPhrase(['see', 'him', 'later'])).toBeUndefined()
+    expect(lookupPhrase(['how', 'are', 'your'])).toBeUndefined()
+    expect(lookupPhrase(['if', 'your'])).toBeUndefined()
+    expect(lookupPhrase(['help', 'you'])).toBeUndefined()
+    expect(lookupPhrase(['after', 'his'])).toBeUndefined()
+  })
+
+  it('物を指す it は「人」の枠に当てない', () => {
+    expect(lookupPhrase(['pick', 'it', 'up'])).toBeUndefined()
+    expect(lookupPhrase(['take', 'it', 'out'])).toBeUndefined()
+  })
+
+  it('所有格の後ろに名詞が続くときは枠として切り出さない', () => {
+    expect(lookupPhrase(['bumped', 'into', 'my'])?.entry.word).toBe('bump into')
+  })
+
+  it('it を含む決まった熟語は文字どおり引ける', () => {
+    expect(lookupPhrase(['call', 'it', 'a', 'day'])?.entry.word).toBe('call it a day')
+    expect(lookupPhrase(['to', 'put', 'it', 'simply'])?.entry.word).toBe('to put it simply')
+  })
 })
