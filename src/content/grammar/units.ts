@@ -1,0 +1,348 @@
+import { grammarTopics } from './index'
+import type { GrammarLevel, GrammarTopic } from './types'
+
+type UnitDefinition = { id: string; title: string; topicIds: readonly string[] }
+type GrammarUnit = { id: string; title: string; topics: GrammarTopic[] }
+
+// 教材レビューの単元区分。各単元内の文法事項は既存の学習順で表示する。
+const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
+  A1: [
+    {
+      id: 'sentence',
+      title: '英文の基本構造・語順・品詞',
+      topicIds: [
+        'a1-word-order', 'a1-coordination', 'a1-noun-groups',
+        'a1-objects-or-no-object', 'a1-place-time-order', 'a1-explicit-subjects',
+        'a1-sentence-transfer',
+      ],
+    },
+    {
+      id: 'be',
+      title: 'be動詞・補語',
+      topicIds: [
+        'a1-be', 'a1-be-sentences', 'a1-be-or-action',
+        'a1-time-weather-it', 'a1-be-information-exchange',
+      ],
+    },
+    {
+      id: 'present',
+      title: '一般動詞・現在形・三人称単数',
+      topicIds: [
+        'a1-present', 'a1-third-person', 'a1-have-got',
+        'a1-like-ing', 'a1-present-habits-and-facts', 'a1-agreement-transfer',
+      ],
+    },
+    {
+      id: 'noun',
+      title: '名詞・代名詞・冠詞・所有表現',
+      topicIds: [
+        'a1-subject-pronouns', 'a1-nouns', 'a1-articles',
+        'a1-possessives', 'a1-demonstratives', 'a1-objects',
+        'a1-determiner-choices',
+      ],
+    },
+    {
+      id: 'question',
+      title: '否定文・疑問文・疑問詞',
+      topicIds: [
+        'a1-be-questions', 'a1-do-questions', 'a1-wh-questions',
+        'a1-past-questions', 'a1-quantity-questions',
+      ],
+    },
+    {
+      id: 'time-forms',
+      title: '現在進行形・過去形の基礎',
+      topicIds: [
+        'a1-progressive', 'a1-present-contrast', 'a1-past-be',
+        'a1-past', 'a1-time-reference-review',
+      ],
+    },
+    {
+      id: 'modifiers',
+      title: '形容詞・副詞・前置詞',
+      topicIds: [
+        'a1-adjectives', 'a1-place', 'a1-time',
+        'a1-frequency', 'a1-intensity', 'a1-prepositions-around-us',
+      ],
+    },
+    {
+      id: 'basic-expressions',
+      title: '基本的な助動詞・命令文・there構文',
+      topicIds: [
+        'a1-can', 'a1-imperative', 'a1-there',
+        'a1-would-like', 'a1-let-us', 'a1-can-requests',
+      ],
+    },
+  ],
+  A2: [
+    {
+      id: 'past',
+      title: '過去形・過去進行形・時制の使い分け',
+      topicIds: [
+        'a2-past-progressive', 'a2-habit-past', 'a2-past-time-anchors',
+        'a2-past-verb-forms', 'a2-past-be-or-did', 'a2-past-events-in-order',
+        'a2-past-progressive-overlap', 'a2-past-progressive-interruption', 'a2-past-habit-questions',
+        'a2-past-there-was', 'a2-past-followup-conversation', 'a2-past-spoken-endings',
+      ],
+    },
+    {
+      id: 'future',
+      title: '未来表現・予定・予測',
+      topicIds: [
+        'a2-going-to', 'a2-will', 'a2-arrangements',
+        'a2-future-going-to-form', 'a2-future-will-commitment', 'a2-future-timetable',
+        'a2-future-meeting-questions', 'a2-future-prediction-clues', 'a2-future-time-distance',
+        'a2-future-calendar-time', 'a2-future-following-plan',
+      ],
+    },
+    {
+      id: 'perfect',
+      title: '現在完了形・過去分詞の基礎',
+      topicIds: [
+        'a2-present-perfect', 'a2-perfect-experience', 'a2-perfect-result',
+        'a2-perfect-auxiliary', 'a2-perfect-participle-choices', 'a2-perfect-duration-practice',
+        'a2-perfect-experience-followup', 'a2-perfect-recent-events', 'a2-perfect-finished-period',
+        'a2-perfect-present-checklist', 'a2-perfect-how-long-context', 'a2-perfect-move-between-times',
+      ],
+    },
+    {
+      id: 'comparison',
+      title: '比較級・最上級・数量表現',
+      topicIds: [
+        'a2-quantities', 'a2-too-enough', 'a2-comparative',
+        'a2-superlative', 'a2-determiners', 'a2-compare-amount-practice',
+        'a2-compare-quantity-sufficiency', 'a2-compare-form-practice', 'a2-compare-same-level',
+        'a2-superlative-range', 'a2-compare-group-scope', 'a2-superlative-form-and-choice',
+      ],
+    },
+    {
+      id: 'modals',
+      title: '助動詞・義務・許可・依頼・提案',
+      topicIds: [
+        'a2-obligation', 'a2-advice', 'a2-requests',
+        'a2-ability', 'a2-modal-ability-practice', 'a2-modal-permission',
+        'a2-modal-may-might-possibility', 'a2-modal-obligation-practice', 'a2-modal-prohibition-or-choice',
+        'a2-modal-advice-practice', 'a2-modal-suggestions', 'a2-modal-offers',
+        'a2-modal-permission-alternatives', 'a2-modal-ask-and-reply', 'a2-modal-notes-and-rules',
+      ],
+    },
+    {
+      id: 'verb-patterns',
+      title: '不定詞・動名詞・基本的な動詞の語法',
+      topicIds: [
+        'a2-infinitive', 'a2-gerund', 'a2-infinitive-purpose',
+        'a2-basic-phrasal', 'a2-double-objects', 'a2-verb-infinitive-choices',
+        'a2-verb-gerund-choices', 'a2-verb-ing-after-preposition', 'a2-verb-purpose-or-use',
+        'a2-verb-infinitive-after-noun', 'a2-verb-recipient-benefit', 'a2-verb-say-and-tell',
+        'a2-verb-look-and-listen', 'a2-verb-be-ready',
+      ],
+    },
+    {
+      id: 'noun-adverb',
+      title: '名詞・冠詞・前置詞・副詞の応用',
+      topicIds: [
+        'a2-countability', 'a2-articles-general', 'a2-some-any',
+        'a2-adverbs', 'a2-indefinite', 'a2-one-ones',
+        'a2-reflexives', 'a2-noun-articles-context', 'a2-noun-units-and-pairs',
+        'a2-noun-other-choices', 'a2-noun-adjective-and-adverb', 'a2-noun-place-path',
+        'a2-noun-duration-and-deadline', 'a2-noun-possessive-context', 'a2-noun-noun-compounds',
+      ],
+    },
+    {
+      id: 'clauses',
+      title: '基本的な受動態・関係詞・条件文・接続詞',
+      topicIds: [
+        'a2-clauses', 'a2-zero-conditional', 'a2-first-conditional',
+        'a2-passive', 'a2-relative', 'a2-content-that',
+        'a2-subject-questions', 'a2-passive-present-how', 'a2-passive-past-focus',
+        'a2-relative-clauses-scope', 'a2-conditional-everyday', 'a2-conditional-pattern-or-prediction',
+        'a2-linking-ideas-practice', 'a2-clauses-before-after-time', 'a2-clause-that-basic-reports',
+      ],
+    },
+  ],
+  B1: [
+    {
+      id: 'perfect',
+      title: '現在完了形・現在完了進行形・過去完了形',
+      topicIds: [
+        'b1-perfect-or-past', 'b1-unfinished-period', 'b1-since-clauses',
+        'b1-perfect-occasion', 'b1-present-perfect-response', 'b1-perfect-continuous',
+        'b1-perfect-process', 'b1-past-perfect', 'b1-past-perfect-details',
+        'b1-past-deadline', 'b1-perfect-short-answers', 'b1-time-distance',
+        'b1-prior-deadline-then-now',
+      ],
+    },
+    {
+      id: 'tenses',
+      title: '時制・未来表現の使い分け',
+      topicIds: [
+        'b1-state-or-action', 'b1-narrative-tenses', 'b1-past-story-sequence',
+        'b1-past-habits', 'b1-get-used-to', 'b1-future-time-clauses',
+        'b1-future-choices', 'b1-time-clause-order', 'b1-imminent-and-scheduled',
+        'b1-future-possibility', 'b1-scheduled-vs-expected', 'b1-prior-temporary-habit',
+      ],
+    },
+    {
+      id: 'voice',
+      title: '受動態・使役表現',
+      topicIds: [
+        'b1-passive-aspect', 'b1-passive-agent', 'b1-passive-two-objects',
+        'b1-make-let-help', 'b1-causative-request', 'b1-passive-questions',
+        'b1-passive-and-states', 'b1-passive-instructions', 'b1-passive-report-recipient',
+        'b1-causative-permission-forms',
+      ],
+    },
+    {
+      id: 'relatives',
+      title: '関係代名詞・関係副詞・分詞による修飾',
+      topicIds: [
+        'b1-relative-object', 'b1-relative-where', 'b1-relative-place-time',
+        'b1-nondefining-relative', 'b1-relative-combining', 'b1-whose-basic',
+        'b1-relative-ending-preposition', 'b1-participial-adjectives', 'b1-participial-modifiers',
+        'b1-participial-choices', 'b1-relative-adverb-alternatives', 'b1-noun-with-side-information',
+      ],
+    },
+    {
+      id: 'verb-patterns',
+      title: '不定詞・動名詞・動詞の語法',
+      topicIds: [
+        'b1-verb-pattern-meaning', 'b1-verb-forms-of-perception', 'b1-remember-and-forget',
+        'b1-ing-after-prepositions', 'b1-verb-object-to', 'b1-verb-actions-not-done',
+        'b1-infinitive-not-to', 'b1-infinitive-after-nouns', 'b1-need-means',
+        'b1-seem-and-appear', 'b1-verb-infinitive-decisions', 'b1-evaluation-with-it',
+      ],
+    },
+    {
+      id: 'reported-speech',
+      title: '間接疑問文・間接話法・付加疑問文',
+      topicIds: [
+        'b1-embedded-questions', 'b1-embedded-choice', 'b1-reported-statements',
+        'b1-reported-requests', 'b1-reported-viewpoint', 'b1-whether-to',
+        'b1-question-tags', 'b1-answer-tags', 'b1-asking-without-question-mark',
+        'b1-report-request-or-statement', 'b1-softening-questions', 'b1-reporting-modals',
+      ],
+    },
+    {
+      id: 'conditions',
+      title: '条件文・仮定法・助動詞による推量',
+      topicIds: [
+        'b1-past-ability', 'b1-ability-in-situations', 'b1-ability-across-time',
+        'b1-present-deduction', 'b1-modal-guess-evidence', 'b1-obligation-contrast',
+        'b1-advice-and-warning', 'b1-second-conditional', 'b1-condition-forms',
+        'b1-wish-present', 'b1-wish-current-ability', 'b1-negative-condition-result',
+        'b1-not-allowed-or-uncertain',
+      ],
+    },
+    {
+      id: 'links',
+      title: '句動詞・従属節・接続表現・その他の応用',
+      topicIds: [
+        'b1-reflexives', 'b1-phrasal-objects', 'b1-phrasal-object-types',
+        'b1-contrasting-connectors', 'b1-result-connectors', 'b1-linking-contrast',
+        'b1-purposes', 'b1-paired-choices', 'b1-since-reason-or-time',
+        'b1-punctuating-links', 'b1-degree-comparatives', 'b1-comparison-noun-amount',
+        'b1-become-comparison', 'b1-adverb-fine-differences', 'b1-so-such',
+        'b1-degree-and-result', 'b1-short-agreement', 'b1-also-too-either',
+        'b1-degree-adverb-position', 'b1-verbs-and-prepositions',
+      ],
+    },
+  ],
+  B2: [
+    {
+      id: 'advanced-time',
+      title: '時制・完了形・進行形の高度な使い分け',
+      topicIds: [
+        'b2-future-continuous', 'b2-future-perfect', 'b2-past-perfect-continuous',
+        'b2-future-perfect-continuous', 'b2-future-from-past', 'b2-past-perfect-process',
+        'b2-perfect-states', 'b2-by-until', 'b2-completion-in-time-clauses',
+        'b2-immediate-future', 'b2-retrospective-future', 'b2-perfect-from-a-viewpoint',
+        'b2-progressive-perspective', 'b2-perfect-repetition-and-duration', 'b2-temporal-shifts-in-a-story',
+      ],
+    },
+    {
+      id: 'conditionals',
+      title: '仮定法過去完了・混合仮定法',
+      topicIds: [
+        'b2-third-conditional', 'b2-mixed-conditionals', 'b2-wishes-past',
+        'b2-preferences', 'b2-third-modal-results', 'b2-third-conditional-negatives',
+        'b2-mixed-present-to-past', 'b2-mixed-past-to-present', 'b2-unreal-conditions-without-if',
+        'b2-implied-condition-results', 'b2-remoteness-and-conditions', 'b2-conditional-inversion',
+        'b2-past-wish-or-result', 'b2-only-if-and-if', 'b2-preferences-in-hindsight',
+      ],
+    },
+    {
+      id: 'modal-perfect',
+      title: '助動詞と完了形・推量・後悔・義務',
+      topicIds: [
+        'b2-modal-perfect-deduction', 'b2-modal-perfect-advice', 'b2-past-necessity',
+        'b2-might-have-negative', 'b2-past-deduction-progress', 'b2-could-have-ability',
+        'b2-should-have-expectation', 'b2-should-not-have', 'b2-obligation-and-certainty-past',
+        'b2-will-have-inference', 'b2-modal-perfect-missing-evidence', 'b2-needed-action-and-expectation',
+        'b2-modal-perfect-reproach',
+      ],
+    },
+    {
+      id: 'nonfinite',
+      title: '分詞構文・不定詞・動名詞の応用',
+      topicIds: [
+        'b2-participle-clauses', 'b2-perfect-participle', 'b2-passive-infinitive',
+        'b2-perfect-infinitive-inference', 'b2-passive-gerund', 'b2-perfect-gerund',
+        'b2-regret-and-go-on', 'b2-ing-subjects', 'b2-infinitive-result',
+        'b2-participle-reasons-results', 'b2-participle-short-clauses', 'b2-perfect-passive-participle',
+      ],
+    },
+    {
+      id: 'noun-clauses',
+      title: '複雑な関係詞・名詞句・名詞節',
+      topicIds: [
+        'b2-relative-prepositions', 'b2-relative-extended', 'b2-noun-phrases',
+        'b2-noun-clauses', 'b2-content-versus-relative', 'b2-fused-what',
+        'b2-free-choice-relative', 'b2-whether-options', 'b2-number-and-agreement',
+        'b2-inanimate-whose', 'b2-relative-reference', 'b2-noun-modifier-attachment',
+      ],
+    },
+    {
+      id: 'reporting',
+      title: '受動態・使役・報告表現の応用',
+      topicIds: [
+        'b2-passive-reporting', 'b2-causative', 'b2-reporting-verbs',
+        'b2-modal-passive', 'b2-passive-perfect-other-times', 'b2-particle-passive',
+        'b2-arranging-and-doing', 'b2-reporting-evidence', 'b2-report-motives',
+        'b2-insist-assertion-or-demand', 'b2-report-remind-and-persuade',
+      ],
+    },
+    {
+      id: 'emphasis',
+      title: '強調・倒置・省略・代用表現',
+      topicIds: [
+        'b2-ellipsis', 'b2-emphasis-auxiliaries', 'b2-cleft',
+        'b2-negative-inversion', 'b2-substitution', 'b2-ellipsis-in-dialogue',
+        'b2-ellipsis-linked-sentences', 'b2-so-do-i-so-i-do', 'b2-focus-adverbs',
+        'b2-cleft-focus-contrast', 'b2-inversion-only-and-until', 'b2-inversion-closely-following',
+      ],
+    },
+    {
+      id: 'discourse',
+      title: '複雑な従属節・接続表現・文体・ニュアンス',
+      topicIds: [
+        'b2-conditional-connectors', 'b2-subordinate-nuance', 'b2-formal-register',
+        'b2-hedging', 'b2-comparative-changes', 'b2-adjective-degree',
+        'b2-as-if', 'b2-reason-context', 'b2-even-so-and-nevertheless',
+        'b2-while-and-whereas', 'b2-regardless-of-outcome', 'b2-result-or-purpose-links',
+        'b2-softening-in-requests', 'b2-not-necessarily', 'b2-whatever-the-condition',
+        'b2-recommendation-with-evidence',
+      ],
+    },
+  ],
+}
+
+export function grammarUnitsFor(level: GrammarLevel): GrammarUnit[] {
+  const topics = grammarTopics.filter((topic) => topic.level === level)
+  const assigned = new Set(definitions[level].flatMap(({ topicIds }) => topicIds))
+  const units = definitions[level].map(({ id, title, topicIds }) => ({
+    id, title, topics: topics.filter((topic) => topicIds.includes(topic.id)),
+  }))
+  const other = topics.filter(({ id }) => !assigned.has(id))
+  if (other.length) units.push({ id: 'other', title: 'その他の文法', topics: other })
+  return units.filter((unit) => unit.topics.length > 0)
+}

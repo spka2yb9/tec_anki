@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'react'
+import { Suspense, useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { LearningIcon } from './LearningIcon'
 
 const NAV_ITEMS = [
-  { to: '/study', label: 'Anki', icon: 'study' },
+  { to: '/study', label: 'Words Anki', icon: 'study' },
   { to: '/words', label: '単語一覧', icon: 'reading' },
+  { to: '/grammar/list', label: '文法一覧', icon: 'reading' },
   { to: '/stats', label: '統計', icon: 'stats' },
   { to: '/settings', label: '設定', icon: 'settings' },
 ] as const
@@ -12,9 +13,13 @@ const NAV_ITEMS = [
 /** レスポンシブレイアウト。デスクトップ: 固定サイドバー / モバイル: トップバー + ドロワー */
 export function Layout() {
   const [drawerOpen, setDrawerOpen] = useState(false)
-  const { pathname } = useLocation()
+  const { pathname, hash } = useLocation()
 
   useEffect(() => {
+    const title = pathname === '/grammar/list' ? '文法一覧'
+      : pathname.startsWith('/grammar') ? 'Grammar Anki'
+      : pathname === '/study' ? 'Words Anki' : ''
+    document.title = title ? `${title} | Anki Card` : 'Anki Card'
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
   }, [pathname])
 
@@ -37,20 +42,26 @@ export function Layout() {
       <a className="skip-link" href="#main-content">
         本文へ移動
       </a>
-      <header className="topbar">
-        <button
-          type="button"
-          className="menu-btn"
-          onClick={() => setDrawerOpen(!drawerOpen)}
-          aria-label={drawerOpen ? 'メニューを閉じる' : 'メニューを開く'}
-          aria-expanded={drawerOpen}
-        >
-          <span aria-hidden="true">☰</span>
-        </button>
-        <Link className="topbar-title" to="/study" onClick={() => setDrawerOpen(false)}>
-          TecAnki
-        </Link>
-      </header>
+      <div className="app-header">
+        <header className="topbar">
+          <button
+            type="button"
+            className="menu-btn"
+            onClick={() => setDrawerOpen(!drawerOpen)}
+            aria-label={drawerOpen ? 'メニューを閉じる' : 'メニューを開く'}
+            aria-expanded={drawerOpen}
+          >
+            <span aria-hidden="true">☰</span>
+          </button>
+          <Link className="topbar-title" to="/study" onClick={() => setDrawerOpen(false)}>
+            Anki Card
+          </Link>
+        </header>
+        <nav className="deck-navigation" aria-label="学習ページ">
+          <NavLink to="/study">Words Anki</NavLink>
+          <NavLink to="/grammar">Grammar Anki</NavLink>
+        </nav>
+      </div>
 
       {drawerOpen && <div className="drawer-backdrop" onClick={() => setDrawerOpen(false)} aria-hidden="true" />}
 
@@ -60,9 +71,9 @@ export function Layout() {
             <LearningIcon kind="study" size={25} />
           </span>
           <span>
-            TecAnki
+            Anki Card
             <br />
-            <small>英単語</small>
+            <small>英単語・英文法</small>
           </span>
         </Link>
         <ul>
@@ -84,8 +95,21 @@ export function Layout() {
       </nav>
 
       <main className="main" id="main-content" tabIndex={-1}>
-        <Outlet />
+        <Suspense fallback={
+          <div className="page page-loading" role="status">
+            <span className="loading-dot" aria-hidden="true" />
+            学習データを読み込んでいます…
+          </div>
+        }>
+          <Outlet />
+          {hash === '#study-limits' && <ScrollToLimits />}
+        </Suspense>
       </main>
     </div>
   )
+}
+
+function ScrollToLimits() {
+  useEffect(() => document.getElementById('study-limits')?.scrollIntoView?.(), [])
+  return null
 }

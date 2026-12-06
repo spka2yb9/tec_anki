@@ -1,0 +1,142 @@
+import { a2Card as c, a2Topic as t, a2Write as w } from './a2-builder'
+
+export const a2ModalTopics = [
+  t('a2-modal-ability-practice', 'できることとできなかったことを尋ねる', 20, ['a2-ability', 'a1-do-questions'], [
+    c('past-ability-question', 'example', '次の質問は「今運転できるか」と「18歳のとき運転できたか」のどちらですか？', '18歳のとき運転できたかを尋ねています。', 'when you were eighteen が「18歳のとき」を示すので、could は昔の能力を尋ねる形です。', 'Could you drive when you were eighteen?', '18歳のとき運転できましたか？', ['Could you drive when you were eighteen?']),
+    w('does-not-take-do', 'correction', '「彼女は上手に泳げますか？」。can を使った質問の語順に直してください。', 'Can she swim well?', '彼女は上手に泳げますか？', 'can を使う疑問文では can を主語より前に置きます。ここで does は使いません。', ['Does she can swim well?']),
+    c('past-no-short-answer', 'situation', '子どものころに自転車に乗れたか聞かれました。乗れなかったと短く答えてください。', 'No, I couldn’t.', '過去の能力を問う Could you に対し、否定なら couldn’t を使えます。', 'Could you ride a bike as a child? No, I couldn’t.', '子どものころ自転車に乗れましたか？　いいえ、乗れませんでした。', ['Could you ride a bike as a child?']),
+    w('direct-object-after-can', 'translation', '「レオはフランス語を話せます」。can を使ってください。', 'Leo can speak French.', 'レオはフランス語を話せます。', 'can の後ろは主語にかかわらず speak のままです。'),
+    c('limited-ability', 'example', '次の文で、話し手は今何ができませんか？', '相手の声を聞き取れません。', 'can’t はここではその場で音が聞こえないことを伝えています。', 'I can’t hear you.', 'あなたの声が聞こえません。', ['I can’t hear you.']),
+  ]),
+  t('a2-modal-permission', '許可を求め、許可や禁止を伝える', 18, ['a1-can', 'a2-requests'], [
+    c('can-i-or-you', 'comparison', 'Can I open the window? と Can you open the window? のうち、自分が開けていいか尋ねるのはどちらですか？', 'Can I open the window? です。', '主語が I なら話し手がする許可を求め、you なら相手にするよう頼めます。', 'Can I open the window?', '窓を開けてもいいですか？', ['Can I open the window?', 'Can you open the window?']),
+    w('may-in-quiet-place', 'translation', '図書館の係の人に「入ってもよろしいですか？」と May I を使って聞いてください。', 'May I come in?', '入ってもよろしいですか？', 'May I は改まった場面で自分がしてよいか尋ねるのに使えます。'),
+    c('could-permission-reply', 'situation', 'このいすを使ってよいか尋ねられました。can を使って短く許可してください。', 'Yes, you can.', '頼むときに Could I を使っても、許可を出す返事には can を使えます。', 'Could I use this chair? Yes, you can.', 'このいすを使ってもいいですか？　はい、どうぞ。', ['Could I use this chair?']),
+    c('cant-sign', 'example', '駐車場の係の人がこう言いました。ここに駐車してもよいですか？', 'いいえ、駐車してはいけません。', 'この場面で係の人が使う can’t は、許可されていないことを伝えます。', 'You can’t park here.', 'ここに駐車してはいけません。', ['You can’t park here.']),
+    w('ask-before-taking', 'ordering', '「ここで写真を撮ってもいいですか？」と、相手の許可を得るための文に並べ替えてください。', 'Can I take a photo here?', 'ここで写真を撮ってもいいですか？', '自分がしてよいか聞くので Can I で始め、したいことをそのあとに置きます。', ['here / a photo / Can / I / take']),
+  ]),
+  t('a2-modal-may-might-possibility', 'may・might で起こるか分からないことを伝える', 19, ['a2-modal-permission', 'a2-future-prediction-clues'], [
+    c('possible-rain', 'concept', '「明日は雨が降るかもしれません」。might を使ってどう言えますか？', 'It might rain tomorrow. です。', 'あることが起こるか分からないときは、might や may を使えます。後ろに続く動詞は辞書に載る形にします。', 'It might rain tomorrow.', '明日は雨が降るかもしれません。'),
+    c('might-not-come', 'example', '次の文で、話し手はパーティーに来ないと決めましたか？', 'まだ分かりません。来ない可能性があるという意味です。', 'might に not を続けると、その行動をしない可能性を表せます。', 'I might not come to the party.', 'パーティーに行かないかもしれません。', ['I might not come to the party.']),
+    c('may-permission-or-possibility', 'comparison', '次の2文で、許可を求めているのはどちらですか？', 'May I sit here? です。', 'May I で始まる質問は、ここでは座ってよいかを尋ねています。もう一方の may は、窓のそばに席がある可能性を表します。', 'There may be a seat by the window.', '窓のそばに席があるかもしれません。', ['May I sit here?', 'There may be a seat by the window.']),
+    w('may-close-early', 'translation', '「店は今日早く閉まるかもしれません」。may を使って言ってください。', 'The shop may close early today.', '店は今日早く閉まるかもしれません。', '主語のあとに may を置き、close に -s を付けずに続けます。'),
+  ]),
+  t('a2-modal-obligation-practice', '規則や都合から必要なことを言う', 17, ['a2-obligation', 'a1-do-questions'], [
+    c('what-required', 'example', '次の文では、今日何をする必要がありますか？', '今日この用紙に署名する必要があります。', 'have to のあとに、規則や都合から欠かせない行動を置きます。', 'I have to sign this form today.', '今日はこの用紙に署名しなければなりません。', ['I have to sign this form today.']),
+    w('ask-about-required-step', 'correction', '「彼は制服を着る必要がありますか？」。Does の後ろの動詞を直してください。', 'Does he have to wear a uniform?', '彼は制服を着る必要がありますか？', '質問の Does が主語に応じて変わるので、そのあとでは have to を使います。', ['Does he has to wear a uniform?']),
+    c('need-not-do-both', 'comparison', 'You need to pay now. と You don’t need to pay now. のうち、今払う必要があるのはどちらですか？', 'You need to pay now. です。', 'need to は必要を表し、don’t need to にすると今は必要でないことを表します。', 'You don’t need to pay now.', '今払う必要はありません。', ['You need to pay now.', 'You don’t need to pay now.']),
+    w('no-need-past', 'translation', '「昨日は早く起きる必要がありませんでした」。didn’t have to を使って言ってください。', 'I didn’t have to get up early yesterday.', '昨日は早く起きる必要がありませんでした。', '過去に必要なかったことには didn’t have to を使えます。実際にしたかどうかは、この文だけでは分かりません。'),
+    w('will-have-to', 'application', '「日曜は働かなければならなくなります」。will と have to を使って伝えてください。', 'I’ll have to work on Sunday.', '日曜は働かなければならなくなります。', '未来の必要を言うには、will に have to と動詞を続けられます。'),
+  ]),
+  t('a2-modal-prohibition-or-choice', 'してはいけないことと自由に選べること', 18, ['a2-obligation', 'a2-modal-obligation-practice'], [
+    c('rule-on-a-sign', 'example', '図書館の掲示に次のように書いてあります。飲み物を持ち込めますか？', 'いいえ、持ち込めません。', '掲示での mustn’t は行動が禁止されていると伝えます。', 'You mustn’t bring drinks into the library.', '図書館に飲み物を持ち込んではいけません。', ['You mustn’t bring drinks into the library.']),
+    c('optional-jacket', 'situation', '上着を着ても着なくてもよい店です。「上着を着る必要はありません」。どちらを選びますか？', 'You don’t have to wear a jacket.', '選べることを示したいので、必要がないことを表す don’t have to を使います。', 'You don’t have to wear a jacket.', '上着を着る必要はありません。', ['You mustn’t wear a jacket.', 'You don’t have to wear a jacket.']),
+    w('prohibition-on-phone', 'correction', '授業で電話を使うことは禁止です。許可されていないと分かる文に直してください。', 'You mustn’t use your phone in class.', '授業中は携帯電話を使ってはいけません。', 'don’t have to は必要がないという意味です。禁止を伝えるには mustn’t にします。', ['You don’t have to use your phone in class.']),
+    c('not-necessary-but-possible', 'example', 'You don’t have to come early. と言われました。早く来てもよいですか？', 'はい。早く来る必要がないという意味です。', 'don’t have to は義務がないことを伝えます。この表現だけでは早く来ることを禁止していません。', 'You don’t have to come early.', '早く来る必要はありません。', ['You don’t have to come early.']),
+  ]),
+  t('a2-modal-advice-practice', '助言を求め、強さを選んで答える', 18, ['a2-advice'], [
+    c('ask-what-should', 'example', '次の質問は、何をすべきかといつしたかのどちらを尋ねていますか？', '何をすべきか、助言を求めています。', '疑問詞 What のあとに should を置くと、取るべき行動を尋ねられます。', 'What should I do?', 'どうしたらいいですか？', ['What should I do?']),
+    w('should-question-order', 'ordering', '「何時に着いたほうがよいですか？」になるように並べ替えてください。', 'What time should we arrive?', '私たちは何時に着いたほうがよいですか？', 'What time、should、we、arrive の順です。', ['arrive / we / What time / should']),
+    w('negative-advice', 'translation', '友達に「そんなに遅くまで働かないほうがいいよ」と、shouldn’t を使って言ってください。', 'You shouldn’t work so late.', 'そんなに遅くまで働かないほうがいいよ。', 'しないほうがよいと伝えるので、shouldn’t に work を続けます。'),
+    c('advice-versus-rule', 'comparison', '受付で言われたとします。You should arrive early. と You must arrive early. のどちらが強い要求ですか？', 'You must arrive early. です。', 'should は助言、must は必要なこととして早く来るよう求めています。', 'You should arrive early.', '早く着いたほうがいいです。', ['You should arrive early.', 'You must arrive early.']),
+    c('suggest-ion-choice', 'situation', '駅へ行く相手に、歩く以外の一つの方法としてバスを提案します。could を使ってください。', 'You could take the bus.', 'could はここでは能力を聞くのではなく、一つの方法を挙げるために使っています。', 'You could take the bus.', 'バスに乗るという手もあります。'),
+  ]),
+  t('a2-modal-suggestions', '一緒にする提案を組み立てる', 19, ['a2-advice', 'a2-gerund', 'a1-let-us'], [
+    c('lets-together', 'comparison', '「一緒に昼食にしましょう」と提案する文と、「昼食にしましょうか」と相手に尋ねる文はどちらですか？', 'Let’s have lunch. は提案、Shall we have lunch? は相手にどうか尋ねる形です。', 'どちらも話し手を含めた行動ですが、Shall we は相手の意向を質問の形で尋ねています。', 'Shall we have lunch?', '一緒に昼食にしましょうか？', ['Let’s have lunch.', 'Shall we have lunch?']),
+    c('shall-we-action', 'situation', '一緒に窓を開けようか尋ねます。Shall we と open を使って言ってください。', 'Shall we open the window?', 'Shall we は相手の考えを確かめながら、一緒にすることを提案できます。', 'Shall we open the window?', '窓を開けましょうか？'),
+    w('how-about-ing', 'correction', '「電車で行くのはどうですか？」。How about の後ろの動詞を直してください。', 'How about taking the train?', '電車で行くのはどうですか？', '動作を提案する How about のあとでは、taking のような -ing 形を使います。', ['How about to take the train?']),
+    w('why-dont-we', 'ordering', '「ここで休憩しませんか？」になるように並べ替えてください。', 'Why don’t we take a break here?', 'ここで休憩しませんか？', 'ここでの Why don’t we は、一緒に何かしようと提案する言い方です。後ろに取る行動を続けます。', ['here / Why don’t we / take a break']),
+    c('accept-suggestion', 'situation', '一緒に歩いていこうと提案されました。「いいですね」と答えてください。', 'That sounds good.', 'sounds good は、提案を聞いていいと思ったことを伝える表現です。', 'How about walking? That sounds good.', '歩くのはどうですか？　いいですね。', ['How about walking?']),
+  ]),
+  t('a2-modal-offers', '物や手助けを勧め、誘いに答える', 19, ['a2-requests', 'a2-some-any', 'a2-infinitive', 'a1-would-like'], [
+    c('noun-or-action', 'comparison', 'Would you like a coffee? と Would you like to have coffee with me? では、どちらが一緒に飲むことへの誘いですか？', 'Would you like to have coffee with me? です。', 'Would you like のあとに品物を置くと品物を勧められます。to ＋ 動詞なら、することへの誘いとして使えます。', 'Would you like to have coffee with me?', '一緒にコーヒーを飲みませんか？', ['Would you like a coffee?', 'Would you like to have coffee with me?']),
+    c('accept-tea', 'situation', 'お茶を勧められました。yes を使い、丁寧に受けてください。', 'Yes, please.', '物を勧められた場面では Yes, please. で丁寧に受けられます。', 'Would you like some tea? Yes, please.', 'お茶はいかがですか？　はい、お願いします。', ['Would you like some tea?']),
+    c('decline-invitation', 'situation', '誘いを受けましたが、明日は仕事です。「ありがとう、でも明日は仕事です」と断ってください。', 'Thanks, but I’m working tomorrow.', 'お礼を言い、but で引き受けられない事情を伝えられます。', 'Would you like to go to the beach tomorrow? Thanks, but I’m working tomorrow.', '明日、海へ行きませんか？　ありがとう、でも明日は仕事です。', ['Would you like to go to the beach tomorrow?']),
+    w('offer-assistance', 'translation', '相手が荷物を持っています。「私がこれを持ちましょうか？」と Shall I を使ってください。', 'Shall I carry this?', '私がこれを持ちましょうか？', '自分が手伝うことを提案するので、Shall I のあとに carry を置きます。'),
+    w('place-please', 'ordering', '「もう少しゆっくり話していただけますか？」になるように並べ替えてください。', 'Could you speak more slowly, please?', 'もう少しゆっくり話していただけますか？', 'Could you のあとに頼みたい動作を置き、文末に please を添えられます。', ['more slowly / Could you / speak / please']),
+  ]),
+  t('a2-modal-permission-alternatives', 'be allowed to で規則上の許可や禁止を伝える', 26, ['a2-modal-permission', 'a2-passive'], [
+    c('allowed-to', 'example', '次の案内では、客はこの席に座ってよいですか？', '座ってよいです。', 'be allowed to は、決まりや許可によってしてよいことを表します。', 'Customers are allowed to sit here.', 'お客様はここにお座りいただけます。', ['Customers are allowed to sit here.']),
+    w('not-allowed-order', 'ordering', '「ここで食事をしてはいけません」になるよう、not allowed to を使って並べ替えてください。', 'You’re not allowed to eat here.', 'ここで食事をしてはいけません。', 'be allowed to の否定は、be 動詞のあとに not を置きます。', ['eat here / allowed / You’re / not / to']),
+    w('rules-question', 'translation', '会場で「ここで飲食してもよいですか？」。Are we allowed to で聞いてください。', 'Are we allowed to eat and drink here?', 'ここで飲食してもよいですか？', '規則としてできることを尋ねるので、Are we allowed to のあとに行動を続けます。'),
+    c('can-or-allowed', 'comparison', 'You can bring a friend. と You’re allowed to bring a friend. のうち、ルール上の許可だと形から分かるのはどちらですか？', 'You’re allowed to bring a friend. です。', 'どちらも許可を伝えられます。allowed to は許されていることが表現にはっきり出ます。', 'You’re allowed to bring a friend.', '友達を一人連れてきてもよいです。', ['You can bring a friend.', 'You’re allowed to bring a friend.']),
+    c('permission-this-once', 'situation', '先生にこの授業だけ録音してよいか聞きます。Could I を使ってください。', 'Could I record this lesson?', '今この授業で自分がしてもよいか、Could I で丁寧に尋ねられます。', 'Could I record this lesson?', 'この授業を録音してもよろしいですか？'),
+  ]),
+  t('a2-modal-ask-and-reply', '依頼や申し出のあとに自然に答える', 20, ['a2-modal-offers', 'a2-modal-permission'], [
+    c('do-action-requests', 'comparison', 'Can I carry your bag? と Can you carry my bag? のうち、話し手が荷物を持つ申し出はどちらですか？', 'Can I carry your bag? です。', '主語の I が動作をします。Can you のほうは相手にしてほしいことを頼んでいます。', 'Can I carry your bag?', '荷物を持ちましょうか？', ['Can I carry your bag?', 'Can you carry my bag?']),
+    c('yes-respond-to-could', 'situation', 'Could you pass me the salt, please? と頼まれました。引き受ける返事を短く言ってください。', 'Of course.', '依頼の Could you に対して、能力を説明せず短く引き受けることができます。', 'Could you pass me the salt, please? Of course.', '塩を取っていただけますか？　もちろんです。', ['Could you pass me the salt, please?']),
+    w('now-unavailable', 'translation', '今は電話できません。「すみません、今は電話できません」。can’t を使って断ってください。', 'Sorry, I can’t call right now.', 'すみません、今は電話できません。', 'can’t はこの場面では今の都合でできないことを伝えています。'),
+    c('would-or-do', 'comparison', 'Do you like tea? と Would you like some tea? のうち、今お茶を勧めているのはどちらですか？', 'Would you like some tea? です。', 'Do you like tea? は普段の好みを尋ねています。Would you like は今どうしたいか尋ねて勧める形です。', 'Would you like some tea?', 'お茶はいかがですか？', ['Do you like tea?', 'Would you like some tea?']),
+    w('please-help-with-task', 'application', '相手に「この荷物を運んでいただけますか？」と Would you で丁寧に頼んでください。', 'Would you carry this bag, please?', 'この荷物を運んでいただけますか？', 'Would you のあとに carry this bag を置いて、相手にしてもらいたい行動を伝えます。'),
+  ]),
+  t('a2-modal-notes-and-rules', '身近な場面の掲示から規則の強さを読み取る', 20, ['a2-modal-prohibition-or-choice', 'a2-modal-permission', 'a2-future-time-distance'], [
+    c('must-on-sign', 'example', '次の掲示では、利用者は何をしないと入れませんか？', '身分証を見せる必要があります。', '掲示での must は、規則で必須の行動を伝えます。', 'Visitors must show ID.', '来訪者は身分証を提示しなければなりません。', ['Visitors must show ID.']),
+    c('must-or-can', 'situation', '無料のロッカーは使っても使わなくてもよいです。「使えます」と案内するには can と must のどちらですか？', 'can', '義務を伝えるのではなく、施設で許されていることを案内するので can が自然です。', 'You can use the lockers.', 'ロッカーを使えます。'),
+    w('leave-before-closing', 'ordering', '「訪問者は5時までに出なければなりません」になるように並べ替えてください。', 'Visitors must leave by five.', '訪問者は5時までに出なければなりません。', 'must の後ろに行動を置き、by five で期限を示します。', ['by five / visitors / leave / must']),
+    c('cannot-full-spelling', 'structure', '掲示の cannot を会話でよく使う短い形にするとどうなりますか？', 'can’t', '一語の cannot と短い can’t は同じ助動詞の否定形です。規則を伝えるこの文では禁止を表します。', 'You cannot leave your bags here.', 'ここに荷物を置いてはいけません。', ['You cannot leave your bags here.']),
+    w('tell-the-rule', 'translation', '「私はここに荷物を置いてもよいですが、机には置いてはいけません」。can と mustn’t を使って言ってください。', 'I can leave my bag here, but I mustn’t put it on the desk.', 'ここに荷物を置いてもよいですが、机には置いてはいけません。', '許可の can と禁止の mustn’t を but でつないで、どこに置いてよいかを説明できます。'),
+  ]),
+]
+
+export const a2VerbTopics = [
+  t('a2-verb-infinitive-choices', '希望・決定・必要を to 不定詞で続ける', 14, ['a2-infinitive'], [
+    c('hope-to-action', 'example', '次の文で、話し手ができるといいと思っているのは何ですか？', '明日ミアに会うことです。', 'hope に to ＋ 動詞を続けると、そうなるといいと思っていることを表せます。', 'I hope to see Mia tomorrow.', '明日ミアに会えるといいと思います。', ['I hope to see Mia tomorrow.']),
+    w('decide-to', 'correction', '「バスで行くと決めました」。decided の後ろを直してください。', 'I decided to take the bus.', 'バスで行くことに決めました。', 'decide のあとに決めた行動を置くときは to take の形にします。', ['I decided taking the bus.']),
+    c('need-to-buy', 'cloze', '「牛乳を買う必要があります」。buy を使って、need の後ろの空欄に2語を入れてください。', 'to buy', '必要な行動を need の後ろに続けるときは to buy です。', 'We need to buy milk.', '牛乳を買う必要があります。', ['We need ___ milk.']),
+    w('agree-to', 'translation', '「私たちは2時に会うことに同意しました」。agreed と meet を使って言ってください。', 'We agreed to meet at two.', '私たちは2時に会うことに同意しました。', 'agree に引き受けた行動を続けるときは to meet にします。'),
+    w('to-after-would-like', 'application', '店で「このジャケットを試着したいです」。I’d like と try on を使って言ってください。', 'I’d like to try on this jacket.', 'このジャケットを試着したいです。', 'I’d like に to try on を続けると、試着したいと伝えられます。'),
+  ]),
+  t('a2-verb-gerund-choices', '終えた活動や続ける練習を -ing で表す', 15, ['a2-gerund'], [
+    c('finish-doing', 'example', '次の文で、彼女はどんな作業を終えましたか？', '部屋の掃除を終えました。', 'finish に終えた動作を続けるときは cleaning のような -ing 形を使います。', 'She finished cleaning the room.', '彼女は部屋の掃除を終えました。', ['She finished cleaning the room.']),
+    w('keep-doing', 'correction', '「彼は話し続けました」。kept の後ろの動詞を直してください。', 'He kept talking.', '彼は話し続けました。', 'keep のあとに続いている行動を置くときは talking のような -ing 形です。', ['He kept to talk.']),
+    c('practice-doing', 'cloze', '「私たちは毎週英語を話す練習をします」。speak を適切な形にして入れてください。', 'speaking', 'practice に何を練習するかを続けるときは -ing の形にします。', 'We practice speaking English every week.', '私たちは毎週英語を話す練習をします。', ['We practice ___ English every week.']),
+    w('like-both-forms', 'translation', '「私は読書が好きです」。like と read の -ing 形を使ってください。', 'I like reading.', '私は読書が好きです。', 'like のあとに活動を表す -ing 形を置けます。I like to read. のように to 不定詞も使えます。'),
+    c('activity-contrast', 'comparison', 'I want to swim. と I enjoy swimming. は、これからしたいことと好きな活動のどちらですか？', 'want to swim はしたいこと、enjoy swimming は好きな活動です。', 'want と enjoy は意味が異なり、この場合に後ろへ続ける動詞の形も違います。', 'I enjoy swimming.', '泳ぐのが好きです。', ['I want to swim.', 'I enjoy swimming.']),
+  ]),
+  t('a2-verb-ing-after-preposition', '前置詞の後ろで「〜すること」を言う', 16, ['a2-gerund', 'a1-place'], [
+    c('in-verb-ing', 'example', '次の文では、どんなことに興味があると言っていますか？', '料理を習うことです。', 'interested in に動作を続けるときは、in のあとに learning のような -ing 形を置きます。', 'I’m interested in learning to cook.', '料理を習うことに興味があります。', ['I’m interested in learning to cook.']),
+    w('good-at-ing', 'correction', '「彼女は絵を描くのが上手です」。at の後ろの動詞を直してください。', 'She’s good at drawing.', '彼女は絵を描くのが上手です。', 'good at のあとで動作を表すので、at に drawing を続けます。', ['She’s good at draw.']),
+    c('before-doing', 'example', '次の文では、夕食と宿題のどちらを先にしますか？', '宿題を先にします。', 'before dinner は夕食の前という意味です。before eating dinner のように、after や before のあとで動作を表すなら -ing 形も使えます。', 'I do my homework before eating dinner.', '夕食を食べる前に宿題をします。', ['I do my homework before eating dinner.']),
+    w('after-ing', 'translation', '「仕事を終えたあとで電話します」。after と finish の -ing 形を使ってください。', 'I’ll call after finishing work.', '仕事を終えたあとで電話します。', 'after の後ろに finishing work を置くと、終える動作が先になります。'),
+    w('thank-for-ing', 'ordering', '「手伝ってくれてありがとうございます」になるように並べ替えてください。', 'Thank you for helping me.', '手伝ってくれてありがとうございます。', 'お礼の理由を for の後ろに動詞で続けるときは helping とします。', ['me / Thank you / helping / for']),
+  ]),
+  t('a2-verb-purpose-or-use', 'to と for で目的と用途を説明する', 16, ['a2-infinitive-purpose', 'a2-verb-ing-after-preposition'], [
+    c('why-or-tool-use', 'comparison', 'I bought a knife to cut bread. と This knife is for cutting bread. のうち、買った人の目的を述べるのはどちらですか？', 'I bought a knife to cut bread. です。', 'to cut bread は買った目的、for cutting bread はそのナイフを何に使うかを表します。', 'This knife is for cutting bread.', 'このナイフはパンを切るためのものです。', ['I bought a knife to cut bread.', 'This knife is for cutting bread.']),
+    w('replace-for-to', 'correction', '「本を借りるために図書館に行きました」。図書館へ行った目的を to で表してください。', 'I went to the library to borrow a book.', '本を借りるために図書館に行きました。', '人が行動した目的には to ＋ 動詞を使えます。', ['I went to the library for borrow a book.']),
+    c('purpose-with-instrument', 'situation', 'ボトルを開ける道具を説明します。「これはボトルを開けるためのものです」を for で言ってください。', 'This is for opening bottles.', '道具の用途を for で説明し、動作 opening を続けます。', 'This is for opening bottles.', 'これはボトルを開けるためのものです。'),
+    w('come-to-see', 'translation', '「あなたに会うために来ました」。come の過去形と to を使ってください。', 'I came to see you.', 'あなたに会うために来ました。', 'to see you がここへ来た目的です。'),
+    c('why-question-reply', 'situation', 'なぜ店に行ったのか聞かれました。「パンを買うため」と短く答えてください。', 'To buy bread.', 'Why の質問への返事では、目的を表す to ＋ 動詞だけで答えられます。', 'Why did you go to the shop? To buy bread.', 'なぜ店に行きましたか？　パンを買うためです。', ['Why did you go to the shop?']),
+  ]),
+  t('a2-verb-infinitive-after-noun', '名詞の後ろにすることを添える', 27, ['a2-infinitive', 'a2-indefinite'], [
+    c('thing-to-drink', 'example', '次の文で、探しているのは飲み物と食べ物のどちらですか？', '飲み物です。', 'something のあとに to drink が続き、「飲める何か」という意味になります。', 'I’d like something to drink.', '何か飲むものが欲しいです。', ['I’d like something to drink.']),
+    c('place-to-sit', 'cloze', '「座る場所が必要です」。sit を使って、place の後ろに2語を入れてください。', 'to sit', 'a place to sit は、場所を何に使うのかを後ろから説明します。', 'We need a place to sit.', '座る場所が必要です。', ['We need a place ___.']),
+    w('time-to-finish', 'ordering', '「宿題を終える時間が必要です」になるように並べ替えてください。', 'I need time to finish my homework.', '宿題を終える時間が必要です。', '何をするための時間かを、time のあとに to finish my homework と続けます。', ['my homework / time / I need / to finish']),
+    w('contrast-adjective-and-infinitive', 'translation', '「私は何か読むものが欲しいです」。want と something を使ってください。', 'I want something to read.', '何か読むものが欲しいです。', 'want に続く something は、何かが欲しいという意味です。その後ろの to read で、読むものだと伝えます。'),
+  ]),
+  t('a2-verb-recipient-benefit', 'to と for で行き先と相手のためを分ける', 10, ['a2-double-objects'], [
+    c('for-someone', 'example', '次の文で、誰のために昼食を作りましたか？', 'レオのためです。', 'make は相手を先に置けます。物を先に置くときは for Leo と言えます。', 'I made lunch for Leo.', 'レオのために昼食を作りました。', ['I made lunch for Leo.']),
+    w('buy-for-not-to', 'correction', '「妹のために本を買いました」。妹の前の前置詞を直してください。', 'I bought a book for my sister.', '妹のために本を買いました。', '買った物が誰のためかを言うので for を使います。', ['I bought a book to my sister.']),
+    c('recipient-vs-benefit', 'comparison', 'I sent a card to Ana. と I made a card for Ana. のうち、カードの送り先を示すのはどちらですか？', 'I sent a card to Ana. です。', 'send の to は送り先、make の for は誰のためかを示します。', 'I sent a card to Ana.', 'アナにカードを送りました。', ['I sent a card to Ana.', 'I made a card for Ana.']),
+    w('two-objects-no-for', 'ordering', '「母に紅茶を一杯いれました」。相手を物より先に置いて並べ替えてください。', 'I made my mother a cup of tea.', '母に紅茶を一杯いれました。', '相手を先に置くときは、make のあとに my mother、次に a cup of tea を並べます。', ['a cup of tea / my mother / I made']),
+    w('send-it-to', 'application', '「それをミアに送ってください」。send、it、to を使ってください。', 'Please send it to Mia.', 'それをミアに送ってください。', '物が it のとき、先に it を置いて to で受け取る人を示すと自然です。'),
+  ]),
+  t('a2-verb-say-and-tell', 'say と tell で言葉や相手を続ける', 19, ['a2-double-objects', 'a2-content-that'], [
+    c('say-hello-to', 'example', '次の文で、誰にあいさつしましたか？', 'ミアです。', 'say のあとに言った言葉を置き、相手は to Mia で示せます。', 'I said hello to Mia.', 'ミアにあいさつしました。', ['I said hello to Mia.']),
+    c('tell-a-story', 'comparison', 'said hello と told me a story のうち、言った相手が動詞のすぐ後ろにあるのはどちらですか？', 'told me a story です。', 'tell は「相手 ＋ 話した内容」の順で置けます。この例の me が相手です。', 'Leo told me a story.', 'レオが私に話を一つ聞かせてくれました。'),
+    w('say-to-person', 'correction', '「レオはミアにお礼を言いました」。say を残し、相手を示す語を足してください。', 'Leo said thanks to Mia.', 'レオはミアにお礼を言いました。', 'この say で誰に言ったかを示すときは、相手の前に to を置きます。', ['Leo said thanks Mia.']),
+    w('tell-me-your-name', 'ordering', '「お名前を教えてください」になるように並べ替えてください。', 'Please tell me your name.', 'お名前を教えてください。', 'tell に相手の me、伝える内容の your name を順に続けます。', ['me / Please / your name / tell']),
+  ]),
+  t('a2-verb-look-and-listen', 'look と listen に前置詞を続けて対象を示す', 10, ['a2-basic-phrasal', 'a1-place'], [
+    c('look-at-or-for', 'comparison', 'look at my key と look for my key のうち、鍵を探すのはどちらですか？', 'look for my key です。', 'look at は目を向けること、look for は見つけようとすることを表します。', 'I’m looking for my key.', '鍵を探しています。'),
+    c('who-to-listen', 'example', '次の文で、何を聞いていると言っていますか？', '音楽です。', 'listen で耳を向ける対象を示すときは、listen to のあとに名詞を置きます。', 'I listen to music every night.', '毎晩音楽を聞きます。', ['I listen to music every night.']),
+    w('waiting-for-transport', 'correction', '「バスを待っています」。wait のあとに必要な語を足してください。', 'We’re waiting for the bus.', '私たちはバスを待っています。', 'この wait は、待っている対象を for で示します。', ['We’re waiting the bus.']),
+    c('listen-or-hear', 'comparison', 'I can hear music. と I’m listening to music. のうち、自分から音楽に耳を向けているのはどちらですか？', 'I’m listening to music. です。', 'hear は自然に音が聞こえることを表せます。listen to は聞こうとして耳を向けるときに使えます。', 'I can hear music.', '音楽が聞こえます。', ['I can hear music.', 'I’m listening to music.']),
+    w('point-out-photo', 'translation', '「この写真を見てください」。look と at を使ってください。', 'Please look at this photo.', 'この写真を見てください。', '目を向ける対象を at のあとに置きます。'),
+  ]),
+  t('a2-verb-be-ready', '行動を始める準備や気持ちを表す', 17, ['a2-infinitive', 'a1-adjectives'], [
+    c('ready-noun-or-infinitive', 'comparison', 'ready for lunch と ready to leave のうち、出発できる準備ができているのはどちらですか？', 'ready to leave です。', 'ready for に名詞、ready to に動作を続けられます。', 'We’re ready to leave.', '出発の準備ができています。'),
+    w('glad-to-see', 'ordering', '「あなたに会えてうれしいです」になるように並べ替えてください。', 'I’m glad to see you.', 'あなたに会えてうれしいです。', 'glad に to see you を続けて、何がうれしいかを伝えます。', ['you / glad / to see / I’m']),
+    w('ready-to-order', 'translation', '「もう注文できます」。ready と order を使って言ってください。', 'We’re ready to order.', 'もう注文できます。', '準備ができている行動を ready to order で表します。'),
+    c('sorry-to-hear', 'situation', '相手が病気だと聞きました。「それはお気の毒です」。sorry と hear を使って答えてください。', 'I’m sorry to hear that.', 'ここでは聞いた知らせへの気持ちを be sorry to hear that で伝えています。', 'I’m sorry to hear that.', 'それはお気の毒です。'),
+  ]),
+]

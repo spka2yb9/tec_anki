@@ -1,16 +1,18 @@
 // 進捗の集計。ホーム・統計ページで共有する。
 
-import { allVocabulary, LEVELS } from '../content/vocabulary'
-import type { CardMap } from './srs'
-import { State } from './srs'
-import type { DailyMap } from './daily'
+import { grammarById, grammarEntries } from '../content/grammar'
+import { allVocabulary, findWord, LEVELS } from '../content/vocabulary'
+import { isDue, State, type CardMap } from './srs'
+import { statFor, type DailyMap } from './daily'
 import { dateString, shiftDate, todayString } from './dates'
+
+type CatalogCard = { id: string; level: string }
 
 export type StateCounts = { total: number; unseen: number; learning: number; review: number }
 
-export function countStates(cards: CardMap): StateCounts {
-  const counts: StateCounts = { total: allVocabulary.length, unseen: 0, learning: 0, review: 0 }
-  for (const entry of allVocabulary) {
+export function countStates(cards: CardMap, catalog: readonly CatalogCard[] = allVocabulary): StateCounts {
+  const counts: StateCounts = { total: catalog.length, unseen: 0, learning: 0, review: 0 }
+  for (const entry of catalog) {
     const card = cards[entry.id]
     if (!card || card.state === State.New) counts.unseen += 1
     else if (card.state === State.Learning || card.state === State.Relearning) counts.learning += 1
@@ -21,14 +23,14 @@ export function countStates(cards: CardMap): StateCounts {
 
 export type LevelRow = { level: string; total: number; started: number; learned: number }
 
-export function levelProgress(cards: CardMap): LevelRow[] {
+export function levelProgress(cards: CardMap, catalog: readonly CatalogCard[] = allVocabulary): LevelRow[] {
   const rows = new Map<string, LevelRow>(LEVELS.map((level) => [level, { level, total: 0, started: 0, learned: 0 }]))
-  for (const entry of allVocabulary) {
+  for (const entry of catalog) {
     const row = rows.get(entry.level)
     if (!row) continue
     row.total += 1
     const card = cards[entry.id]
-    if (card) {
+    if (card && card.state !== State.New) {
       row.started += 1
       if (card.state === State.Review) row.learned += 1
     }
@@ -70,10 +72,10 @@ export type RatingTotals = { again: number; hard: number; good: number; easy: nu
 export function ratingTotals(daily: DailyMap): RatingTotals {
   const totals: RatingTotals = { again: 0, hard: 0, good: 0, easy: 0 }
   for (const stat of Object.values(daily)) {
-    totals.again += stat.again
-    totals.hard += stat.hard
-    totals.good += stat.good
-    totals.easy += stat.easy
+    totals.again += stat?.again ?? 0
+    totals.hard += stat?.hard ?? 0
+    totals.good += stat?.good ?? 0
+    totals.easy += stat?.easy ?? 0
   }
   return totals
 }
@@ -93,9 +95,9 @@ export type MaturityBuckets = {
   total: number
 }
 
-export function maturityBuckets(cards: CardMap): MaturityBuckets {
+export function maturityBuckets(cards: CardMap, catalog: readonly CatalogCard[] = allVocabulary): MaturityBuckets {
   const out: MaturityBuckets = { mature: 0, young: 0, learning: 0, fresh: 0, total: 0 }
-  for (const entry of allVocabulary) {
+  for (const entry of catalog) {
     out.total += 1
     const card = cards[entry.id]
     if (!card || card.state === State.New) out.fresh += 1
@@ -173,6 +175,51 @@ export function overdueCount(cards: CardMap, today = todayString()): number {
     if (dateString(new Date(card.dueAt)) < today) count += 1
   }
   return count
+}
+
+const grammarCatalog = grammarEntries.map(({ id, topic }) => ({ id, level: topic.level }))
+
+export function deckStats(cards: CardMap, deck: 'words' | 'grammar', now = new Date()) {
+  const isVocabulary = deck === 'words'
+  const catalog = isVocabulary ? allVocabulary : grammarCatalog
+  const knownCards = Object.fromEntries(Object.entries(cards).filter(([id, card]) =>
+    card?.cardId === id && (isVocabulary ? findWord(id) !== undefined : grammarById.has(id)),
+  ))
+  const today = dateString(now)
+
+  return {
+    counts: countStates(knownCards, catalog),
+    maturity: maturityBuckets(knownCards, catalog),
+    levels: levelProgress(knownCards, catalog),
+    forecast: forecast(knownCards, 14, today),
+    due: Object.values(knownCards).filter((card) => isDue(card, now.getTime())).length,
+    overdue: overdueCount(knownCards, today),
+  }
+}
+
+/** 両方の教材を学んだ日は、各回答数を足して1日分の記録にする。 */
+export function combineDailyLogs(words: DailyMap, grammar: DailyMap): DailyMap {
+  const dates = new Set([...Object.keys(words), ...Object.keys(grammar)])
+  return Object.fromEntries([...dates].map((date) => {
+    const wordDay = statFor(words, date)
+    const grammarDay = statFor(grammar, date)
+    return [date, {
+      newCards: wordDay.newCards + grammarDay.newCards,
+      reviews: wordDay.reviews + grammarDay.reviews,
+      again: wordDay.again + grammarDay.again,
+      hard: wordDay.hard + grammarDay.hard,
+      good: wordDay.good + grammarDay.good,
+      easy: wordDay.easy + grammarDay.easy,
+    }]
+  }))
+}
+
+/** 学習日の記録を照合し、日次ログだけがある日も含める。 */
+export function combineStudyDays(words: readonly string[], grammar: readonly string[], daily: DailyMap = {}): string[] {
+  const fromDaily = Object.entries(daily)
+    .filter(([, stat]) => (stat?.newCards ?? 0) + (stat?.reviews ?? 0) > 0)
+    .map(([date]) => date)
+  return [...new Set([...words, ...grammar, ...fromDaily])].sort()
 }
 
 export type CalendarCell = { date: string; total: number; level: number }

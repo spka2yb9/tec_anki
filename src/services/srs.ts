@@ -81,8 +81,11 @@ function serialize(card: SerializableCard): StoredCard {
 }
 
 function deserialize(stored: StoredCard): SerializableCard {
+  // 古い保存データの state から、現在のスケジューラーが要求する保存状態を補う。
+  const status = stored.state === State.New ? 'new' : stored.state === State.Review ? 'review' : 'learning'
   return {
     ...stored,
+    scheduleStatus: stored.scheduleStatus ?? status,
     dueAt: new Date(stored.dueAt),
     lastReviewAt: stored.lastReviewAt ? new Date(stored.lastReviewAt) : null,
   }

@@ -50,6 +50,16 @@ describe('session state machine', () => {
     expect(due.current).toBe('a')
   })
 
+  it('keeps a later learning card in the queue when the first one becomes due', () => {
+    let s = startSession(['first', 'second'])
+    s = completeCard(s, 5_000, 1_000)
+    s = completeCard(s, 15_000, 6_000)
+    expect(s.current).toBe('first')
+    s = completeCard(s, null, 7_000)
+    expect(s.waitUntil).toBe(15_000)
+    expect(s.learning).toEqual([{ id: 'second', dueAt: 15_000 }])
+  })
+
   it('continueNow skips the wait', () => {
     let s = startSession(['a'])
     s = completeCard(s, 60_000, 1_000)

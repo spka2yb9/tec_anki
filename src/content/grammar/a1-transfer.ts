@@ -1,0 +1,102 @@
+import type { GrammarTopic } from './types'
+import { a1Cards as cards } from './a1-practice'
+
+export const a1TransferTopics: GrammarTopic[] = [
+  {
+    id: 'a1-explicit-subjects',
+    title: 'ふつうの英文では主語を示す',
+    level: 'A1', difficulty: 22,
+    prerequisites: ['a1-time-weather-it', 'a1-imperative', 'a1-noun-groups'],
+    cards: cards(
+      ['add-i', 'concept', '会話で「疲れています」と自分のことを一文で伝えます。am の前には何を置きますか？', 'I を置きます。', '日本語では「私は」を省けますが、英語のふつうの文では誰が疲れているかを主語 I で示します。', 'I am tired.', '疲れています。'],
+      ['refer-back', 'example', 'Mia has a bike. の次に「赤いです」と自転車を説明します。is の前に何を置きますか？', 'It を置きます。', '先に話題にした自転車は it で指せます。文に必要な主語を繰り返し長く言う必要がありません。', 'Mia has a bike. It is red.', 'ミアは自転車を持っています。赤いです。'],
+      ['plural-refer-back', 'cloze', 'I have two dogs. の直後で「二匹とも小さいです」と言います。空欄にどの代名詞を入れますか？', 'They', '前の文の two dogs を受けるので、複数の物や動物を指す they を使います。', 'I have two dogs. They are small.', '犬を二匹飼っています。二匹とも小さいです。', 'I have two dogs. ___ are small.'],
+      ['weather-or-object', 'comparison', 'お茶を渡しながら Here is your tea. It is cold. と言いました。It は何を指していますか？', '相手に渡すお茶です。', '直前に出てきたお茶の温度を伝えています。外の天気を話す It is cold today. では、it は物を指しません。', 'Here is your tea. It is cold.', 'お茶をどうぞ。冷たいです。'],
+      ['imperative-different', 'comparison', 'Please come in. で you を入れずに話しかけられるのは、文が何をするためのものだからですか？', '相手に入るよう促す命令文だからです。', '命令文では話し相手に向けることが分かるので、ふつう主語の you は省きます。', 'Please come in.', 'どうぞお入りください。'],
+      ['move-name-to-pronoun', 'correction', 'The keys are on the desk. の次の文で、同じ鍵を指す主語を補ってください。', 'They are next to the book.', '鍵が複数なので they で指します。the book は鍵の場所の目印です。', 'They are next to the book.', 'その鍵は本の隣にあります。', 'Are next to the book.'],
+    ),
+  },
+  {
+    id: 'a1-sentence-transfer',
+    title: '短い文で人・動作・様子を伝え分ける',
+    level: 'A1', difficulty: 26,
+    prerequisites: ['a1-coordination', 'a1-explicit-subjects', 'a1-place-time-order', 'a1-be-or-action'],
+    cards: cards(
+      ['subject-and-plural-verb', 'example', 'My mother and I work at home. の主語はどこまでですか？', 'My mother and I です。', '母と私の二人を and でつないでいます。二人とも work する人です。', 'My mother and I work at home.', '母と私は自宅で働きます。'],
+      ['complement-versus-object', 'comparison', 'I like my new bag. と My new bag is red. で、性質を表す語を be 動詞の後ろに置くのはどちらですか？', 'My new bag is red. です。', 'red は主語のかばんの色を説明します。I like ... の my new bag は好きな物で、目的語です。', 'My new bag is red.', '私の新しいかばんは赤いです。', 'I like my new bag.\nMy new bag is red.', undefined, [{ english: "I like my new bag.", japanese: "私は新しいかばんが気に入っています。" }]],
+      ['keep-verb-object-together', 'correction', '「私は家で赤いペンを使います」。使う物を use のすぐ後ろに置いてください。', 'I use a red pen at home.', 'use の目的語は a red pen 全体です。場所の at home は、このまとまりの後ろに置けます。', 'I use a red pen at home.', '私は家で赤いペンを使います。', 'I use a at home red pen.'],
+      ['swap-person-role', 'application', '「エミがレンを手伝います」と「レンがエミを手伝います」で、何を入れ替えますか？', '動詞の前の名前と、後ろの名前を入れ替えます。', '同じ helps でも、前に置いた人が手伝う人、後ろが手伝ってもらう人です。', 'Emi helps Ren. Ren helps Emi.', 'エミがレンを手伝います。レンがエミを手伝います。'],
+      ['join-two-contrasting-facts', 'translation', 'but を使い、「その部屋は小さいですが、暖かいです」と言ってください。', 'The room is small but warm.', '同じ部屋の二つの特徴を比べるので、small と warm を but でつなげます。', 'The room is small but warm.', 'その部屋は小さいですが、暖かいです。', undefined, ['The room is small, but it is warm.']],
+      ['combine-time-place-and-subject', 'ordering', '「ミアと私は朝、家でお茶を飲みます」。時間は最後に置いて並べ替えてください。', 'Mia and I drink tea at home in the morning.', 'Mia and I が一つの主語で、drink tea が何をするかを示します。場所、時間を後ろに加えます。', 'Mia and I drink tea at home in the morning.', 'ミアと私は朝、家でお茶を飲みます。', 'in the morning / drink tea / at home / Mia and I'],
+    ),
+  },
+  {
+    id: 'a1-be-information-exchange',
+    title: 'be 動詞を使って状態や場所をやり取りする',
+    level: 'A1', difficulty: 19,
+    prerequisites: ['a1-be-sentences', 'a1-quantity-questions', 'a1-place', 'a1-adjectives'],
+    cards: cards(
+      ['respond-with-place', 'example', 'Where is Emi? に She is at home. と答えました。is の後ろに何の情報を加えていますか？', 'いる場所を加えています。', 'Where が場所を尋ねているので、at home で居場所を伝えています。', 'Emi is at home.', 'エミは家にいます。'],
+      ['respond-with-condition', 'situation', '疲れているかと聞かれました。「私は疲れています」と、I am の形を使って答えてください。', 'I am tired.', 'tired は疲れた状態を示します。I と tired を am でつなぎます。', 'I am tired.', '疲れています。', undefined, ['I’m tired.']],
+      ['ask-price', 'structure', 'How much is the ticket? では、ものの数と値段のどちらを尋ねていますか？', '切符の値段です。', '値段を尋ねるときは How much のあとに is と品物を置けます。', 'How much is the ticket?', '切符はいくらですか？'],
+      ['share-one-origin', 'ordering', '「その二人の学生はカナダ出身です」になるように並べ替えてください。', 'The two students are from Canada.', '主語が二人なので are を使います。from Canada が出身地を示します。', 'The two students are from Canada.', 'その二人の学生はカナダ出身です。', 'from Canada / are / The two students'],
+      ['where-are-objects', 'correction', '「私の鍵はどこですか？」。複数の keys に合う be 動詞に直してください。', 'Where are my keys?', '鍵が複数なので are を使います。場所を尋ねる Where は先頭に置きます。', 'Where are my keys?', '私の鍵はどこですか？', 'Where is my keys?'],
+      ['multiple-conditions', 'translation', '「私は空腹で、彼はのどが渇いています」。hungry と thirsty を使って、英文を一文ずつ作ってください。', 'I am hungry. He is thirsty.', '主語が I なら am、He なら is を使って、それぞれの状態を伝えます。', 'I am hungry. He is thirsty.', '私は空腹で、彼はのどが渇いています。', undefined, ['I’m hungry. He’s thirsty.']],
+    ),
+  },
+  {
+    id: 'a1-agreement-transfer',
+    title: '主語が変わっても伝えたい習慣を保つ',
+    level: 'A1', difficulty: 20,
+    prerequisites: ['a1-third-person', 'a1-do-questions', 'a1-frequency', 'a1-prepositions-around-us'],
+    cards: cards(
+      ['singular-group', 'example', 'My family lives in Sapporo. では、lives の -s は何に合わせていますか？', '家族を一つのまとまりとして表す My family に合わせています。', 'family を一つの集団として扱うと、単数の主語になります。', 'My family lives in Sapporo.', '私の家族は札幌に住んでいます。'],
+      ['identify-noun-not-owner', 'comparison', 'My sister’s dogs play here. の play に -s が付かない理由を、dogs の数に注目して答えてください。', '複数の犬が主語だからです。', 'my sister’s は持ち主を示す部分です。動詞は dogs の数に合わせます。', 'My sister’s dogs play here.', '私の姉（妹）が飼っている犬たちはここで遊びます。'],
+      ['single-to-group', 'translation', 'Mia goes to school by bus. の主語を「ミアと私」に替えてください。', 'Mia and I go to school by bus.', '主語が二人になったので、goes を go に替えます。', 'Mia and I go to school by bus.', 'ミアと私はバスで学校へ行きます。'],
+      ['double-do', 'correction', '「ミアは毎日宿題をしますか？」。does が二つある英文を直してください。', 'Does Mia do her homework every day?', '最初の Does は質問を作ります。宿題をする動作の do は、ここではもとの形です。', 'Does Mia do her homework every day?', 'ミアは毎日宿題をしますか？', 'Does Mia does her homework every day?'],
+      ['he-and-they', 'application', 'レンと友人たちの普段の移動について話します。レン一人が歩くという情報に合うのはどちらですか？', 'Ren walks. です。', '話題にしているのが一人のレンなので、現在形の肯定文で walks を選びます。', 'Ren walks. His friends take the bus.', 'レンは歩き、レンの友人たちはバスに乗ります。', 'Ren walks.\nThey walk.'],
+      ['has-or-baseline', 'ordering', '「ミアは小さな犬を飼っています」。have・has のうち必要な方を使って並べ替えてください。', 'Mia has a small dog.', '主語が一人なので have は has になります。犬の説明 small は dog の前に置きます。', 'Mia has a small dog.', 'ミアは小さな犬を飼っています。', 'small dog / Mia / have・has / a'],
+    ),
+  },
+  {
+    id: 'a1-determiner-choices',
+    title: '一つ・どれ・誰の物かを名詞の前で指定する',
+    level: 'A1', difficulty: 20,
+    prerequisites: ['a1-demonstratives', 'a1-noun-groups', 'a1-there', 'a1-imperative'],
+    cards: cards(
+      ['choose-a-first', 'situation', '初めて「近くにコンビニがあります」と知らせます。a と the のどちらを使いますか？', 'a です。', 'どの店か聞き手が知らないときに、一軒あることを a で伝えられます。', 'There is a convenience store near here.', 'この近くにコンビニが一軒あります。'],
+      ['pick-up-one', 'comparison', 'Take a pen. と Take the pen. のうち、相手がどのペンか分かっている前提なのはどちらですか？', 'Take the pen. です。', 'the はペンがどれか分かるときに使います。Take a pen. なら、どれか一本を取るよう伝えられます。', 'Take the pen.', 'そのペンを取ってください。', 'Take a pen.\nTake the pen.', undefined, [{ english: "Take a pen.", japanese: "ペンを1本取ってください。" }]],
+      ['single-count-needs-determiner', 'correction', '「毎月本を一冊買います」。book の前に一語補ってください。', 'I buy a book every month.', '特定していない一冊の book には a を使います。', 'I buy a book every month.', '私は毎月、本を一冊買います。', 'I buy book every month.'],
+      ['number-overrides-article', 'correction', '「二本のペンを持っています」。two の前から余分な語を取ってください。', 'I have two pens.', 'a は一つを表すので、ここで二本を表す two とは並べません。', 'I have two pens.', '私はペンを二本持っています。', 'I have a two pens.'],
+      ['near-vs-owner', 'comparison', 'this red bag と my red bag のうち、持ち主が誰かを示すのはどちらですか？', 'my red bag です。', 'my は「私の」、this は「この」です。どちらも red bag の前で、物を指す手がかりになります。', 'My red bag is small.', '私の赤いかばんは小さいです。', 'this red bag\nmy red bag', undefined, [{ english: "This red bag is small.", japanese: "この赤いかばんは小さいです。" }]],
+      ['group-by-owner', 'application', 'エミの赤いかばんを、a red bag と Emi’s red bag のどちらで指せば、持ち主まで伝わりますか？', 'Emi’s red bag です。', 'Emi’s が持ち主、red が色を示します。a red bag だけでは持ち主は分かりません。', 'Emi’s red bag is on the chair.', 'エミの赤いかばんは椅子の上にあります。', 'a red bag\nEmi’s red bag'],
+    ),
+  },
+  {
+    id: 'a1-time-reference-review',
+    title: 'いつもの話・今の動作・終わった出来事を言い分ける',
+    level: 'A1', difficulty: 26,
+    prerequisites: ['a1-past-questions', 'a1-present-contrast', 'a1-frequency'],
+    cards: cards(
+      ['mark-three-times', 'comparison', 'I work on Mondays.、I’m working now.、I worked yesterday. のうち、昨日の出来事はどれですか？', 'I worked yesterday. です。', 'worked は過去形で、yesterday は「昨日」です。on Mondays は習慣、now は今していることを示しています。', 'I worked yesterday.', '私は昨日働きました。', 'I work on Mondays.\nI’m working now.\nI worked yesterday.', undefined, [{ english: "I work on Mondays.", japanese: "私は月曜日に働きます。" }, { english: "I’m working now.", japanese: "私は今、仕事をしています。" }]],
+      ['state-yesterday', 'translation', '「私は昨日忙しかったです」。busy を使って英語にしてください。', 'I was busy yesterday.', 'busy はそのときの状態です。主語 I のあとを過去の was にします。', 'I was busy yesterday.', '私は昨日忙しかったです。'],
+      ['today-activity', 'situation', '電話で「今は学校に向かって歩いています」と答えます。walk to school を使ってください。', 'I’m walking to school.', '話している最中に進んでいる動作を、am walking で表します。', 'I’m walking to school.', '今は学校に向かって歩いています。', undefined, ['I am walking to school now.']],
+      ['present-and-past-two', 'application', '普段コーヒーを飲みますが、昨日はお茶を飲みました。drink の現在形と、過去形 drank を使って一文ずつ述べてください。', 'I drink coffee. I drank tea yesterday.', '普段の好みや習慣には drink、昨日の出来事には drank を使います。', 'I drink coffee. I drank tea yesterday.', '私は普段コーヒーを飲みます。昨日はお茶を飲みました。', undefined, ['I usually drink coffee. I drank tea yesterday.']],
+      ['where-last-night', 'correction', '「昨晩どこで食事をしましたか？」。did の後ろの ate を直してください。', 'Where did you eat last night?', '過去を表す did を使うので、食べる動作の ate を eat に戻します。', 'Where did you eat last night?', '昨晩どこで食事をしましたか？', 'Where did you ate last night?'],
+    ),
+  },
+  {
+    id: 'a1-can-requests',
+    title: 'can で相手に頼む・自分に許可をもらう',
+    level: 'A1', difficulty: 20,
+    prerequisites: ['a1-can', 'a1-would-like', 'a1-imperative'],
+    cards: cards(
+      ['can-you-vs-can-i', 'comparison', '相手に窓を開けてもらうなら、Can you open the window? と Can I open the window? のどちらですか？', 'Can you open the window? です。', 'open する人を you にすると相手に頼めます。I にすると、自分が開けてもいいかと尋ねる形になります。', 'Can you open the window?', '窓を開けてもらえますか？', 'Can you open the window?\nCan I open the window?', undefined, [{ english: "Can I open the window?", japanese: "窓を開けてもいいですか？" }]],
+      ['pragmatic-context', 'example', '荷物を持っている人が Can you help me? と言いました。ここでは何をしてほしいのでしょうか？', '自分を手伝ってほしいのです。', 'Can you ...? は能力を尋ねる形ですが、場面によって頼みごとにも使えます。', 'Can you help me?', '手伝ってもらえますか？'],
+      ['can-you-question-order', 'ordering', '「写真を撮ってもらえますか？」になるように並べ替えてください。', 'Can you take a photo?', '文頭の Can、動作をする人の you、頼む内容 take a photo の順に置きます。', 'Can you take a photo?', '写真を撮ってもらえますか？', 'you / take a photo / Can'],
+      ['decline-request', 'situation', 'Can you help now? と頼まれましたが、今は手がふさがっています。Sorry と can’t を使って短く返事してください。', 'Sorry, I can’t.', '依頼を断るときは、Sorry を添え、I can’t で今はできないと伝えられます。', 'Sorry, I can’t.', 'すみません、今はできません。', undefined, ['I’m sorry, but I can’t.']],
+      ['permission-ask-i', 'translation', 'ここで写真を撮る許可をもらいたいです。Can I で尋ねてください。', 'Can I take a photo here?', '写真を撮るのは自分なので、最初を Can I にします。', 'Can I take a photo here?', 'ここで写真を撮ってもいいですか？'],
+      ['offer-or-request', 'application', '客に水を勧めます。Can you get me some water? と Would you like a glass of water? のどちらが合いますか？', 'Would you like a glass of water? です。', 'Would you like ...? は相手が水を欲しいかを聞く勧めです。Can you get me ...? は自分のために水を取ってほしいという頼みです。', 'Would you like a glass of water?', 'お水を一杯いかがですか？', 'Can you get me some water?\nWould you like a glass of water?', undefined, [{ english: "Can you get me some water?", japanese: "お水を取ってもらえますか？" }]],
+    ),
+  },
+]

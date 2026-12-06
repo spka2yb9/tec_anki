@@ -1,30 +1,22 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { findWord } from '../content/vocabulary'
-import { vocabularyIllustrations } from '../content/vocabulary/illustrations'
-import { AudioButton } from '../components/AudioButton'
-import { ExampleSentence } from '../components/ExampleSentence'
-import { VocabularyMemoryImage } from '../components/VocabularyMemoryImage'
 import { getCards, saveCards } from '../services/cards'
-import { getSettings } from '../services/settings'
-import { todayStat, recordReview } from '../services/daily'
+import { getSettings, type Settings } from '../services/settings'
+import { todayStat, recordReview, type DailyStat } from '../services/daily'
 import { recordStudyDay } from '../services/studyDays'
-import { buildTodayPlan } from '../services/queue'
+import { dateString } from '../services/dates'
 import {
-  newCard,
-  previewGrades,
-  reviewCard,
-  requeueAfterMs,
-  isNew,
-  Rating,
-  type CardMap,
-  type GradePreview,
-  type ReviewGrade,
-  type StoredCard,
+  newCard, previewGrades, reviewCard, requeueAfterMs, isNew, Rating,
+  type CardMap, type GradePreview, type ReviewGrade, type StoredCard,
 } from '../services/srs'
-import { completeCard, continueNow, remainingCount, startSession, type SessionState } from '../services/session'
-import { flushPush } from '../services/sync'
+import { completeCard, continueNow, remainingCount, startSession } from '../services/session'
+import { cardRevision, resumeStudy, snapshotStudy, type SavedStudy, type StudyRun } from '../services/studyResume'
+import type { TodayPlan } from '../services/studyPlan'
+import { loadJson, saveJson, type DeckKeys } from '../services/storage'
+import { flushPush, PROGRESS_SYNCED_EVENT } from '../services/sync'
 import { NORMAL_RATE, speechService } from '../services/speech'
+
+const STUDY_SAVED_EVENT = 'anki-study-saved'
 
 const RATING_BUTTONS = [
   { grade: Rating.Again, key: '1', label: 'もう一度', tone: 'again' },
@@ -33,106 +25,196 @@ const RATING_BUTTONS = [
   { grade: Rating.Easy, key: '4', label: '簡単', tone: 'easy' },
 ] as const
 
-type PreviewMap = Record<number, GradePreview>
-
-function freshSession(): SessionState {
-  const plan = buildTodayPlan(getCards(), getSettings(), todayStat())
-  return startSession([...plan.reviewIds, ...plan.newIds])
+export type StudyDeck = {
+  keys: DeckKeys
+  title: string
+  listUrl: string
+  listLabel: string
+  progressLink?: { to: string; label: string }
+  /** 学習ステップの再出題にも1日の復習上限を適用する。 */
+  limitRepeats?: boolean
+  startNote?: (plan: TodayPlan) => ReactNode
+  hasCard: (id: string) => boolean
+  plan: (cards: CardMap, settings: Settings, daily: DailyStat, now: number) => TodayPlan
+  presentation: (id: string, stored?: StoredCard) => {
+    front: ReactNode
+    back: ReactNode
+    hint: string
+    audio?: string
+  } | undefined
 }
 
-export function Study() {
-  const [session, setSession] = useState<SessionState>(freshSession)
-  const [card, setCard] = useState<StoredCard | null>(null)
-  const [preview, setPreview] = useState<PreviewMap | null>(null)
-  const [revealedFor, setRevealedFor] = useState<string | null>(null)
-  const [busy, setBusy] = useState(false)
-  const [tick, setTick] = useState(() => Date.now())
-  const cardsRef = useRef<CardMap>(getCards())
-  const word = session.current ? findWord(session.current) : undefined
-  const currentId = session.current
-  const waitUntil = session.waitUntil
-  const revealKey = currentId === null ? null : `${currentId}:${session.answered}`
-  const revealed = revealKey !== null && revealedFor === revealKey
+function readStudy(deck: StudyDeck, now = new Date()) {
+  const date = dateString(now)
+  const cards = getCards(deck.keys.cards)
+  const saved = loadJson<SavedStudy | null>(deck.keys.session, null)
+  const settings = getSettings(deck.keys.settings)
+  const daily = todayStat(now, deck.keys.daily)
+  const calculated = deck.plan(cards, settings, daily, now.getTime())
+  const plan = { ...calculated, reviewIds: calculated.reviewIds.filter(deck.hasCard) }
+  const canRepeat = !deck.limitRepeats || daily.reviews < settings.reviewsPerDay
+  const run = resumeStudy(saved, plan, date, cards, deck.hasCard, canRepeat, now.getTime())
+  return { date, cards, run, plan, started: !deck.startNote || saved?.date === date }
+}
 
-  // 現在のカードを用意(未学習語はメモリ上だけ。最初の回答時に保存する)
+export function Study({ deck }: { deck: StudyDeck }) {
+  const [initial] = useState(() => readStudy(deck))
+  const [run, setRun] = useState(initial.run)
+  const [plan, setPlan] = useState(initial.plan)
+  const [started, setStarted] = useState(initial.started)
+  const [prepared, setPrepared] = useState<{
+    id: string; answered: number; card: StoredCard; grades: Record<ReviewGrade, GradePreview>
+  } | null>(null)
+  const [busy, setBusy] = useState(false)
+  const [tick, setTick] = useState(Date.now)
+  const [error, setError] = useState('')
+  const cardsRef = useRef(initial.cards)
+  const runRef = useRef(initial.run)
+  const dateRef = useRef(initial.date)
+  const answering = useRef(false)
+  const { session, revealed } = run
+  const currentId = started ? session.current : null
+  const waitUntil = session.waitUntil
+  const ready = prepared?.id === currentId && prepared.answered === session.answered ? prepared : null
+  const content = currentId ? deck.presentation(currentId, ready?.card) : undefined
+
+  const saveRun = useCallback((next: StudyRun) => {
+    runRef.current = next
+    setRun(next)
+    saveJson(deck.keys.session, snapshotStudy(next, dateRef.current, cardsRef.current))
+    if (next.session.finished) {
+      const now = new Date()
+      setPlan(deck.plan(cardsRef.current, getSettings(deck.keys.settings), todayStat(now, deck.keys.daily), now.getTime()))
+      flushPush()
+    }
+  }, [deck])
+
+  const refresh = useCallback(() => {
+    const next = readStudy(deck)
+    dateRef.current = next.date
+    cardsRef.current = next.cards
+    runRef.current = next.run
+    setRun(next.run)
+    setPlan(next.plan)
+    setStarted(next.started)
+    setPrepared(null)
+    setError('')
+  }, [deck])
+
   useEffect(() => {
-    const id = currentId
-    if (!id) return
+    const onProgress = (event: Event) => {
+      if (answering.current) return
+      if (event instanceof StorageEvent && !Object.values(deck.keys).includes(event.key ?? '')) return
+      if (event instanceof CustomEvent && event.detail !== deck.keys.session) return
+      refresh()
+    }
+    window.addEventListener(PROGRESS_SYNCED_EVENT, onProgress)
+    window.addEventListener('storage', onProgress)
+    window.addEventListener(STUDY_SAVED_EVENT, onProgress)
+    return () => {
+      window.removeEventListener(PROGRESS_SYNCED_EVENT, onProgress)
+      window.removeEventListener('storage', onProgress)
+      window.removeEventListener(STUDY_SAVED_EVENT, onProgress)
+    }
+  }, [deck, refresh])
+
+  useEffect(() => {
+    if (!currentId) return
     let cancelled = false
     void (async () => {
-      const current = cardsRef.current[id] ?? (await newCard(id))
-      const grades = await previewGrades(current)
-      if (!cancelled) {
-        setCard(current)
-        setPreview(grades)
+      try {
+        const card = cardsRef.current[currentId] ?? await newCard(currentId)
+        const grades = await previewGrades(card)
+        if (!cancelled) setPrepared({ id: currentId, answered: session.answered, card, grades })
+      } catch {
+        if (!cancelled) setError('カードを読み込めませんでした。もう一度読み込んでください。')
       }
     })()
-    return () => {
-      cancelled = true
-    }
-  }, [currentId, session.answered])
+    return () => { cancelled = true }
+  }, [currentId, session.answered, run.session])
 
-  // 完了したら Gist へ即送信
-  useEffect(() => {
-    if (session.finished) flushPush()
-  }, [session.finished])
+  const advanceWaiting = useCallback(() => {
+    if (dateRef.current !== dateString(new Date())) return refresh()
+    saveRun({ session: continueNow(runRef.current.session), revealed: false })
+  }, [refresh, saveRun])
 
-  // 学習ステップ待ちのカウントダウン
   useEffect(() => {
-    if (currentId !== null || waitUntil === null) return
+    if (!started || currentId !== null || waitUntil === null) return
     const timer = setInterval(() => {
-      setTick(Date.now())
-      setSession((s) =>
-        s.current === null && s.waitUntil !== null && Date.now() >= s.waitUntil ? continueNow(s) : s,
-      )
+      const now = Date.now()
+      setTick(now)
+      if (now >= waitUntil && runRef.current.session.waitUntil === waitUntil) advanceWaiting()
     }, 500)
     return () => clearInterval(timer)
-  }, [currentId, waitUntil])
+  }, [advanceWaiting, currentId, started, waitUntil])
 
-  const rate = useCallback(
-    async (grade: ReviewGrade) => {
-      const id = currentId
-      if (!id || !card || !revealed || busy) return
-      setBusy(true)
-      try {
-        const at = new Date()
-        const wasNew = isNew(card)
-        const next = await reviewCard(card, grade, at)
-        const map = { ...cardsRef.current, [id]: next }
-        cardsRef.current = map
-        saveCards(map)
-        recordReview(grade, wasNew, at)
-        recordStudyDay()
-        const delta = requeueAfterMs(next, at.getTime())
-        setSession((s) => completeCard(s, delta === null ? null : at.getTime() + delta, at.getTime()))
-      } finally {
-        setBusy(false)
-      }
-    },
-    [currentId, card, revealed, busy],
-  )
+  const reveal = useCallback(() => {
+    if (dateRef.current !== dateString(new Date())) return refresh()
+    saveRun({ ...runRef.current, revealed: true })
+  }, [refresh, saveRun])
 
-  const replay = useCallback(() => {
-    if (!word) return
-    void speechService.speak(word.word, { rate: NORMAL_RATE })
-  }, [word])
+  const rate = useCallback(async (grade: ReviewGrade) => {
+    if (!ready || !revealed || answering.current) return
+    const at = new Date()
+    const date = dateString(at)
+    if (date !== dateRef.current) return refresh()
+    const keys = deck.keys
+    const id = ready.id
+    const current = getCards(keys.cards)[id]
+    const daily = todayStat(at, keys.daily)
+    const settings = getSettings(keys.settings)
+    const wasNew = isNew(ready.card)
+    if (
+      cardRevision(current) !== cardRevision(ready.card) ||
+      (wasNew && daily.newCards >= settings.newPerDay) ||
+      (!wasNew && deck.limitRepeats && daily.reviews >= settings.reviewsPerDay)
+    ) return refresh()
 
-  // キーボード: Space/Enter で答え表示、1〜4 で評価、R で再生
+    answering.current = true
+    setBusy(true)
+    setError('')
+    try {
+      const next = await reviewCard(ready.card, grade, at)
+      const cards = getCards(keys.cards)
+      if (cardRevision(cards[id]) !== cardRevision(current)) return refresh()
+      cardsRef.current = { ...cards, [id]: next }
+      saveCards(cardsRef.current, keys.cards)
+      const stat = recordReview(grade, wasNew, at, keys.daily)
+      recordStudyDay(date, keys.studyDays)
+      const limited = deck.limitRepeats && stat.reviews >= settings.reviewsPerDay
+      const delta = limited ? null : requeueAfterMs(next, at.getTime())
+      const active = runRef.current.session
+      const remaining = limited ? {
+        ...active, learning: [], queue: active.queue.filter((cardId) => !cardsRef.current[cardId]),
+      } : active
+      saveRun({ session: completeCard(remaining, delta === null ? null : at.getTime() + delta, at.getTime()), revealed: false })
+      setTick(Date.now())
+      window.dispatchEvent(new CustomEvent(STUDY_SAVED_EVENT, { detail: keys.session }))
+    } catch {
+      setError('回答を保存できませんでした。もう一度お試しください。')
+    } finally {
+      answering.current = false
+      setBusy(false)
+    }
+  }, [deck, ready, refresh, revealed, saveRun])
+
+  const audio = content?.audio
   useEffect(() => {
+    if (!ready) return
     const onKey = (e: KeyboardEvent) => {
-      if (e.repeat || e.metaKey || e.ctrlKey || e.altKey) return
-      if (currentId === null) return
-      if (!revealed) {
-        if (e.key === ' ' || e.key === 'Enter') {
-          e.preventDefault()
-          setRevealedFor(revealKey)
-        }
-        return
-      }
-      if (e.key.toLowerCase() === 'r') {
+      if (
+        e.repeat || e.metaKey || e.ctrlKey || e.altKey || e.defaultPrevented ||
+        (e.target instanceof Element && e.target.closest('input, select, textarea, [contenteditable]'))
+      ) return
+      if (!revealed && (e.key === ' ' || e.key === 'Enter')) {
+        if (e.target instanceof Element && e.target.closest('button, a, summary')) return
         e.preventDefault()
-        replay()
-        return
+        reveal()
+      }
+      if (!revealed) return
+      if (audio && e.key.toLowerCase() === 'r') {
+        e.preventDefault()
+        void speechService.speak(audio, { rate: NORMAL_RATE })
       }
       const found = RATING_BUTTONS.find((button) => button.key === e.key)
       if (found) {
@@ -142,130 +224,107 @@ export function Study() {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [currentId, revealKey, revealed, rate, replay])
+  }, [audio, ready, revealed, rate, reveal])
 
   const restart = () => {
-    cardsRef.current = getCards()
-    setSession(freshSession())
+    const next = readStudy(deck)
+    dateRef.current = next.date
+    cardsRef.current = next.cards
+    setPlan(next.plan)
+    setStarted(true)
+    setPrepared(null)
+    setError('')
+    saveRun({ session: startSession([...next.plan.reviewIds, ...next.plan.newIds]), revealed: false })
   }
 
-  if (session.total === 0) {
+  if (!started || session.total === 0 || session.finished) {
     return (
-      <div className="page study-page">
-        <h1>Anki</h1>
-        <div className="empty-state">
-          <p className="eyebrow">今日の分は完了</p>
-          <h2>出題するカードがありません</h2>
+      <section className="page study-page" aria-label={deck.title}>
+        <div className="study-complete">
+          {started && session.finished && session.total > 0 ? (
+            <div role="status">
+              <p className="study-complete-mark" aria-hidden="true">✓</p>
+              <h2>今日のセッション完了</h2>
+              <p>{session.answered}回回答しました。</p>
+            </div>
+          ) : (
+            <h2>{session.total ? '今日の学習' : '出題するカードがありません'}</h2>
+          )}
+          {(!started || session.total === 0) && deck.startNote?.(plan)}
+          {started && session.total > 0 && deck.limitRepeats && plan.dueTotal > 0 && <p>期日が来た復習が {plan.dueTotal}枚残っています。</p>}
           <div className="home-actions">
-            <Link className="btn-primary" to="/words">単語一覧を見る</Link>
+            {session.total > 0 && (
+              <button type="button" className="btn-primary btn-large" onClick={restart}>
+                {started ? 'もう一度' : '学習を始める'}
+              </button>
+            )}
+            <Link className="btn-secondary btn-large" to={deck.listUrl}>{deck.listLabel}</Link>
+            {deck.progressLink && (
+              <Link className="btn-secondary btn-large" to={deck.progressLink.to}>{deck.progressLink.label}</Link>
+            )}
           </div>
         </div>
-      </div>
-    )
-  }
-
-  if (session.finished) {
-    return (
-      <div className="page study-page">
-        <h1>Anki</h1>
-        <div className="study-complete" role="status">
-          <p className="study-complete-mark" aria-hidden="true">✓</p>
-          <h2>今日のセッション完了</h2>
-          <p>
-            {session.total}枚を出題し、{session.answered}回回答しました。
-            期日が来た復習と新しい単語の処理が終わっています。
-          </p>
-          <div className="home-actions">
-            <Link className="btn-primary btn-large" to="/words">単語一覧を見る</Link>
-            <button type="button" className="btn-secondary btn-large" onClick={restart}>
-              もう一度
-            </button>
-          </div>
-        </div>
-      </div>
+      </section>
     )
   }
 
   const remaining = remainingCount(session)
   const progress = Math.max(0, Math.min(100, (1 - remaining / Math.max(session.total, 1)) * 100))
-  const waiting = session.current === null && session.waitUntil !== null
-  const seconds = session.waitUntil === null ? 0 : Math.max(0, Math.ceil((session.waitUntil - tick) / 1000))
+  const waiting = currentId === null && waitUntil !== null
+  const seconds = waitUntil === null ? 0 : Math.max(0, Math.ceil((waitUntil - tick) / 1000))
 
   return (
-    <div className="page study-page">
+    <section className="page study-page" aria-label={deck.title}>
       <div className="study-head">
-        <h1>Anki</h1>
-        <p className="study-progress-text">
-          残り {remaining}枚 ・ {session.answered}回回答
-        </p>
+        <div className="study-progress-text">
+          <span>残り {remaining}枚 ・ {session.answered}回回答</span>
+          {deck.progressLink && (
+            <Link className="study-progress-link" to={deck.progressLink.to}>{deck.progressLink.label}</Link>
+          )}
+        </div>
       </div>
-      <div className="study-progress" role="progressbar" aria-valuenow={Math.round(progress)} aria-valuemin={0} aria-valuemax={100}>
+      <div className="study-progress" role="progressbar" aria-label="セッションの進捗" aria-valuenow={Math.round(progress)} aria-valuemin={0} aria-valuemax={100}>
         <span style={{ width: `${progress}%` }} />
       </div>
 
+      {error && <p className="sync-error" role="alert">{error}</p>}
       {waiting ? (
         <div className="study-wait" role="status">
           <p className="study-wait-label">学習ステップの待ち時間です</p>
-          <p className="study-wait-time">{formatClock(seconds)}</p>
+          <p className="study-wait-time">{Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}</p>
           <p className="study-wait-note">あと{seconds}秒で次のカードを出します。待たずに続けることもできます。</p>
-          <button type="button" className="btn-primary" onClick={() => setSession((s) => continueNow(s))}>
-            今すぐ続ける
-          </button>
+          <button type="button" className="btn-primary" onClick={advanceWaiting}>今すぐ続ける</button>
         </div>
-      ) : !word || !card ? (
-        <div className="page-loading" role="status">カードを準備しています…</div>
+      ) : !content || !ready ? (
+        error ? <button type="button" className="btn-secondary" onClick={refresh}>もう一度読み込む</button> :
+          <div className="page-loading" role="status">カードを準備しています…</div>
       ) : (
-        <article className={`study-card${revealed ? ' revealed' : ''}`}>
+        <article key={`${currentId}:${session.answered}`} className={`study-card${revealed ? ' revealed' : ''}`}>
           <div className="study-front">
-            <p className="study-word" lang="en">
-              {word.word}
-              <AudioButton text={word.word} />
-            </p>
+            {content.front}
             {!revealed && (
-              <p className="study-front-hint">意味を思い出してから答えを表示してください。</p>
-            )}
-            {!revealed && (
-              <button type="button" className="btn-primary btn-large study-reveal" onClick={() => setRevealedFor(revealKey)}>
-                答えを表示 <span className="study-key">Space</span>
-              </button>
+              <>
+                <p className="study-front-hint">{content.hint}</p>
+                <button type="button" className="btn-primary btn-large study-reveal" onClick={reveal}>
+                  答えを表示 <span className="study-key">Space</span>
+                </button>
+              </>
             )}
           </div>
-
           {revealed && (
             <div className="study-back">
-              <div className="study-meta">
-                {word.pronunciation && <span className="study-ipa" lang="en">{word.pronunciation}</span>}
-                <span className="study-pos">{word.partOfSpeech}</span>
-                <span className={`level-badge level-${word.level.toLowerCase()}`}>{word.level}</span>
-              </div>
-              <p className="study-meaning">{word.meaningsJa.join('、')}</p>
-
-              <div className="study-example">
-                <p className="example-en">
-                  <ExampleSentence key={word.id} sentence={word.exampleSentence} />
-                  <span className="example-audio">
-                    <AudioButton text={word.exampleSentence} />
-                    <AudioButton text={word.exampleSentence} slow />
-                  </span>
-                </p>
-                <p className="example-ja">{word.exampleTranslationJa}</p>
-              </div>
-
-              {vocabularyIllustrations[word.id] && (
-                <VocabularyMemoryImage key={word.id} illustration={vocabularyIllustrations[word.id]} />
-              )}
-
+              {content.back}
               <div className="rating-row" role="group" aria-label="回答を評価">
                 {RATING_BUTTONS.map((button) => (
                   <button
                     key={button.grade}
                     type="button"
                     className={`rating-btn rating-${button.tone}`}
-                    disabled={busy || preview === null}
+                    disabled={busy}
                     onClick={() => void rate(button.grade)}
                   >
                     <span className="rating-label">{button.label}</span>
-                    <span className="rating-next">{preview?.[button.grade]?.label ?? '…'}</span>
+                    <span className="rating-next">{ready.grades[button.grade]?.label ?? '…'}</span>
                     <span className="rating-key">{button.key}</span>
                   </button>
                 ))}
@@ -274,18 +333,7 @@ export function Study() {
           )}
         </article>
       )}
-
-      {!revealed && (
-        <div className="study-keybar">
-          <p>Space または Enter で答えを表示</p>
-        </div>
-      )}
-    </div>
+      {!revealed && <div className="study-keybar"><p>Space または Enter で答えを表示</p></div>}
+    </section>
   )
-}
-
-function formatClock(seconds: number): string {
-  const m = Math.floor(seconds / 60)
-  const s = seconds % 60
-  return `${m}:${String(s).padStart(2, '0')}`
 }

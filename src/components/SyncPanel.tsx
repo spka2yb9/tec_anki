@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { push, signedIn, signIn, signOut } from '../services/sync'
 
-const TOKEN_URL = 'https://github.com/settings/tokens/new?scopes=gist&description=TecAnki'
+const TOKEN_URL = 'https://github.com/settings/tokens/new?scopes=gist&description=Anki%20Card'
 
 /** 端末間で進捗を同期するための1人用サインイン。保存先は自分の private Gist。 */
 export function SyncPanel() {
@@ -31,7 +31,7 @@ export function SyncPanel() {
       <h2 id="sync-heading">端末間の同期</h2>
       {signedIn() ? (
         <>
-          <p>この端末の進捗は、あなたの private Gist に自動保存されています。</p>
+          <p>Words AnkiとGrammar Ankiの進捗を、同じGistで自動同期します。</p>
           <div className="sync-actions">
             <button type="button" className="btn-primary" disabled={busy} onClick={() => void run(push, false, '同期しました')}>
               今すぐ同期
@@ -49,7 +49,7 @@ export function SyncPanel() {
           }}
         >
           <p>
-            GitHub の <code>gist</code> スコープだけのトークンを貼ると、複数の端末で進捗を共有できます。
+            GitHubの <code>gist</code> スコープを持つトークンを貼ると、複数の端末で両方の学習進捗を共有できます。
             <a href={TOKEN_URL} target="_blank" rel="noreferrer">
               トークンを作る
             </a>
@@ -65,9 +65,6 @@ export function SyncPanel() {
               placeholder="ghp_..."
             />
           </label>
-          <p className="sync-warning">
-            保存済みの進捗がある場合、この端末の進捗はそちらで上書きされます。
-          </p>
           <button type="submit" className="btn-primary" disabled={busy}>
             {busy ? '接続中…' : '同期を有効にする'}
           </button>

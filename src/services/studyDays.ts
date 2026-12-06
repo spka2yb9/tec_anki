@@ -6,18 +6,18 @@ import { KEYS, loadJson, saveJson } from './storage'
 
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/
 
-export function getStudyDays(): string[] {
-  const raw = loadJson<unknown>(KEYS.studyDays, [])
+export function getStudyDays(key: string = KEYS.studyDays): string[] {
+  const raw = loadJson<unknown>(key, [])
   if (!Array.isArray(raw)) return []
   const set = new Set<string>()
   for (const value of raw) if (typeof value === 'string' && DATE_PATTERN.test(value)) set.add(value)
   return [...set].sort()
 }
 
-export function recordStudyDay(today: string = todayString()): void {
-  const days = getStudyDays()
+export function recordStudyDay(today: string = todayString(), key: string = KEYS.studyDays): void {
+  const days = getStudyDays(key)
   if (days.includes(today)) return
-  saveJson(KEYS.studyDays, [...days, today].sort())
+  saveJson(key, [...days, today].sort())
 }
 
 export function totalStudyDays(): number {

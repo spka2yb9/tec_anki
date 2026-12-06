@@ -42,9 +42,9 @@ export default defineConfig({
       injectRegister: 'auto',
       includeAssets: ['favicon.svg', 'icons/*.png'],
       manifest: {
-        name: 'TecAnki — 英単語',
-        short_name: 'TecAnki',
-        description: 'FSRSで間隔反復する英単語学習アプリ。イメージと例文で覚える。',
+        name: 'Anki Card',
+        short_name: 'Anki Card',
+        description: '英単語とCEFR A1〜B2の英文法を、例文付きカードとFSRSの間隔反復で学ぶ。',
         lang: 'ja',
         theme_color: '#173f5f',
         background_color: '#f6f8f7',

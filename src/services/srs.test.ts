@@ -43,6 +43,13 @@ describe('srs wrapper', () => {
     expect(new Date(next.dueAt).getTime() - T0.getTime()).toBe(60_000)
   })
 
+  it('accepts persisted cards without a scheduleStatus field', async () => {
+    const reviewed = await reviewCard(await newCard('apple', T0), Rating.Easy, T0)
+    const old = { ...reviewed, scheduleStatus: undefined }
+    const at = new Date(old.dueAt)
+    expect(await previewGrades(old, at)).toEqual(await previewGrades(reviewed, at))
+  })
+
   it('formats intervals for display', () => {
     expect(formatInterval(T0, new Date(T0.getTime() + 60_000))).toBe('1分')
     expect(formatInterval(T0, new Date(T0.getTime() + 3 * 86_400_000))).toBe('3日')

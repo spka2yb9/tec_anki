@@ -1,28 +1,43 @@
-import { render, screen } from '@testing-library/react'
-import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { render, screen, within } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
+import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 
 vi.mock('./services/speech', () => ({
   NORMAL_RATE: 1,
   SLOW_RATE: 0.5,
-  speechService: { isSupported: () => false, speak: vi.fn(), stop: vi.fn() },
+  speechService: { isSupported: () => true, speak: vi.fn(), stop: vi.fn() },
 }))
 
 import App from './App'
+import { grammarEntries, grammarTopics } from './content/grammar'
+import { newCard, Rating, reviewCard, State } from './services/srs'
+import { GRAMMAR_KEYS } from './services/storage'
 
 function visit(path: string) {
   window.history.pushState({}, '', path)
   render(<App />)
 }
 
+beforeAll(async () => {
+  vi.spyOn(window, 'scrollTo').mockImplementation(() => {})
+  await Promise.all([
+    import('./pages/WordsStudy'),
+    import('./pages/Words'),
+    import('./pages/GrammarStudy'),
+    import('./pages/Settings'),
+  ])
+}, 120_000)
+
 beforeEach(() => {
   window.localStorage.clear()
 })
 
-describe('TecAnki の画面', () => {
-  it('初期表示でAnkiページを表示する', async () => {
+describe('Anki Card の画面', () => {
+  it('初期表示でWords Ankiを開き、ページ名を学習画面内に重ねて表示しない', async () => {
     visit('/')
-    expect(await screen.findByRole('heading', { level: 1, name: 'Anki' }, { timeout: 5000 })).toBeInTheDocument()
     expect(await screen.findByRole('button', { name: /答えを表示/ }, { timeout: 5000 })).toBeInTheDocument()
+    expect(document.title).toBe('Words Anki | Anki Card')
+    expect(screen.queryByRole('heading', { level: 1, name: 'Words Anki' })).not.toBeInTheDocument()
   })
 
   it('単語一覧を表示する', async () => {
@@ -31,7 +46,94 @@ describe('TecAnki の画面', () => {
     expect(screen.getByRole('searchbox')).toBeInTheDocument()
   })
 
-  it('Ankiページで最初のカードを表示する', async () => {
+  it('共通ナビゲーションから文法一覧を開き、レベルごとの単元を切り替える', async () => {
+    const user = userEvent.setup()
+    visit('/words')
+    const navigation = screen.getByRole('navigation', { name: 'メインナビゲーション' })
+    await user.click(within(navigation).getByRole('link', { name: '文法一覧' }))
+
+    expect(await screen.findByRole('heading', { level: 1, name: '文法一覧' }, { timeout: 5000 })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞' })).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { level: 2, name: '過去形・過去進行形・時制の使い分け' })).not.toBeInTheDocument()
+    expect(screen.getAllByRole('heading', { level: 3 })).toHaveLength(grammarTopics.filter(({ level }) => level === 'A1').length)
+    const a1 = screen.getByRole('link', { name: 'A1' })
+    expect(a1).toHaveAttribute('aria-current', 'page')
+    expect(screen.getByRole('status')).toHaveTextContent(`${grammarEntries.filter(({ topic }) => topic.level === 'A1').length}枚`)
+
+    const topic = screen.getByRole('button', { name: /文の基本の語順と品詞/ })
+    const prompt = '英語で「鳥が鳴く」と言うとき、「鳥が」と「鳴く」のどちらを先に置きますか？'
+    expect(topic).toHaveAttribute('aria-expanded', 'false')
+    expect(screen.queryByRole('button', { name: prompt })).not.toBeInTheDocument()
+    await user.click(topic)
+    const card = screen.getByRole('button', { name: prompt })
+    expect(screen.queryByText('「鳥が」を先に置きます。')).not.toBeInTheDocument()
+    await user.click(card)
+    expect(screen.getByText('「鳥が」を先に置きます。')).toBeInTheDocument()
+    expect(screen.getByText('鳥が鳴きます。')).toBeInTheDocument()
+    expect(window.localStorage.getItem(GRAMMAR_KEYS.cards)).toBeNull()
+
+    const levelUnits = [
+      ['A2', '過去形・過去進行形・時制の使い分け'],
+      ['B1', '現在完了形・現在完了進行形・過去完了形'],
+      ['B2', '仮定法過去完了・混合仮定法'],
+    ] as const
+    for (const [level, unit] of levelUnits) {
+      await user.click(screen.getByRole('link', { name: level }))
+      expect(window.location.pathname + window.location.search).toBe(`/grammar/list?level=${level}`)
+      expect(screen.getByRole('link', { name: level })).toHaveAttribute('aria-current', 'page')
+      expect(screen.getByRole('heading', { level: 2, name: unit })).toBeInTheDocument()
+      expect(screen.queryByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞' })).not.toBeInTheDocument()
+      expect(screen.getAllByRole('heading', { level: 3 })).toHaveLength(grammarTopics.filter((topic) => topic.level === level).length)
+      expect(screen.getByRole('status')).toHaveTextContent(`${grammarEntries.filter(({ topic }) => topic.level === level).length}枚`)
+    }
+
+    await user.click(screen.getByRole('link', { name: 'A1' }))
+    expect(screen.getByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞' })).toBeInTheDocument()
+  })
+
+  it('A2の文法一覧をURLから直接開き、単元の絞り込みと文法事項の検索ができる', async () => {
+    const user = userEvent.setup()
+    visit('/grammar/list?level=A2')
+    expect(await screen.findByRole('heading', { level: 1, name: '文法一覧' }, { timeout: 5000 })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /数えられる名詞・数えられない名詞/ })).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞' })).not.toBeInTheDocument()
+
+    const unit = screen.getByRole('combobox', { name: '単元で絞り込む' })
+    const past = '過去形・過去進行形・時制の使い分け'
+    await user.selectOptions(unit, screen.getByRole('option', { name: past }))
+    expect(screen.getAllByRole('heading', { level: 2 })).toHaveLength(1)
+    expect(screen.getByRole('heading', { level: 2, name: past })).toBeInTheDocument()
+
+    await user.selectOptions(unit, screen.getByRole('option', { name: 'すべての単元' }))
+    await user.click(screen.getByRole('searchbox'))
+    await user.paste('some・any で量や数をぼかす')
+    expect(screen.getByRole('button', { name: /some・any で量や数をぼかす/ })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /数えられる名詞・数えられない名詞/ })).not.toBeInTheDocument()
+  })
+
+  it.each([
+    ['B1', '間接疑問文・間接話法・付加疑問文'],
+    ['B2', '強調・倒置・省略・代用表現'],
+  ])('%sの文法一覧をURLから直接開ける', async (level, unit) => {
+    visit(`/grammar/list?level=${level}`)
+    expect(await screen.findByRole('heading', { level: 1, name: '文法一覧' }, { timeout: 5000 })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: level })).toHaveAttribute('aria-current', 'page')
+    expect(screen.getByRole('heading', { level: 2, name: unit })).toBeInTheDocument()
+  })
+
+  it('Grammar Ankiの学習前画面から文法一覧と文法の進捗をそれぞれ開ける', async () => {
+    const user = userEvent.setup()
+    visit('/grammar')
+    await user.click(await screen.findByRole('link', { name: '文法一覧を見る' }, { timeout: 5000 }))
+    expect(await screen.findByRole('heading', { level: 1, name: '文法一覧' }, { timeout: 5000 })).toBeInTheDocument()
+
+    const navigation = screen.getByRole('navigation', { name: '学習ページ' })
+    await user.click(within(navigation).getByRole('link', { name: 'Grammar Anki' }))
+    await user.click(await screen.findByRole('link', { name: '文法の進捗を見る' }, { timeout: 5000 }))
+    expect(await screen.findByRole('heading', { level: 1, name: '文法の進捗' }, { timeout: 5000 })).toBeInTheDocument()
+  })
+
+  it('従来の学習URLで最初の単語カードを表示する', async () => {
     visit('/study')
     expect(await screen.findByRole('button', { name: /答えを表示/ }, { timeout: 5000 })).toBeInTheDocument()
   })
@@ -40,4 +142,65 @@ describe('TecAnki の画面', () => {
     visit('/nope')
     expect(await screen.findByRole('heading', { level: 1, name: 'ページが見つかりません' }, { timeout: 5000 })).toBeInTheDocument()
   })
+  it('学習中に両ページを往復しても、それぞれのカードと答えを再開できる', async () => {
+    const user = userEvent.setup()
+    visit('/study')
+    const nav = await screen.findByRole('navigation', { name: '学習ページ' })
+    await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
+    const word = screen.getByRole('article').textContent
+    await user.click(within(nav).getByRole('link', { name: 'Grammar Anki' }))
+    const start = await screen.findByRole('button', { name: '学習を始める' })
+    expect(document.title).toBe('Grammar Anki | Anki Card')
+    expect(screen.queryByRole('heading', { level: 1, name: 'Grammar Anki' })).not.toBeInTheDocument()
+    await user.click(start)
+    expect(screen.queryByRole('button', { name: /音声を再生/ })).not.toBeInTheDocument()
+    await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
+    expect(screen.queryByRole('heading', { level: 1, name: 'Grammar Anki' })).not.toBeInTheDocument()
+    expect(screen.getAllByRole('button', { name: /音声を再生/ }).length).toBeGreaterThan(0)
+    await user.click(screen.getByRole('button', { name: /簡単/ }))
+    await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
+    const grammar = screen.getByRole('article').textContent
+    await user.click(within(nav).getByRole('link', { name: 'Words Anki' }))
+    await screen.findByRole('button', { name: /簡単/ })
+    expect(screen.getByRole('article').textContent).toBe(word)
+    await user.click(within(nav).getByRole('link', { name: 'Grammar Anki' }))
+    await screen.findByRole('button', { name: /簡単/ })
+    expect(screen.getByRole('article').textContent).toBe(grammar)
+    expect(window.localStorage.getItem('tecanki.cards.v1')).toBeNull()
+    expect(Object.keys(JSON.parse(window.localStorage.getItem('tecanki.grammar.cards.v1')!))).toHaveLength(1)
+  })
+
+  it('単語と文法の学習上限を個別に保存する', async () => {
+    const user = userEvent.setup()
+    visit('/settings')
+    const word = await screen.findByRole('spinbutton', { name: 'Words Anki 新規カードの上限' })
+    const grammar = screen.getByRole('spinbutton', { name: 'Grammar Anki 新規カードの上限' })
+    expect(word).toHaveValue(15)
+    expect(grammar).toHaveValue(4)
+    await user.clear(grammar)
+    await user.type(grammar, '3')
+    await user.click(within(grammar.closest('form')!).getByRole('button', { name: '保存' }))
+    expect(JSON.parse(window.localStorage.getItem('tecanki.grammar.settings.v1')!).newPerDay).toBe(3)
+    expect(window.localStorage.getItem('tecanki.settings.v1')).toBeNull()
+    expect(word).toHaveValue(15)
+  })
+
+  it('文法の復習上限で学習ステップを止め、残りの復習予定を保持する', async () => {
+    const user = userEvent.setup()
+    const [first, second] = grammarEntries.map(({ id }) => id)
+    const reviewedAt = new Date(Date.now() - 30 * 86_400_000)
+    const firstCard = await reviewCard(await newCard(first, reviewedAt), Rating.Easy, reviewedAt)
+    const secondCard = await reviewCard(await newCard(second, reviewedAt), Rating.Easy, reviewedAt)
+    localStorage.setItem(GRAMMAR_KEYS.cards, JSON.stringify({ [first]: firstCard, [second]: secondCard }))
+    localStorage.setItem(GRAMMAR_KEYS.settings, JSON.stringify({ newPerDay: 0, reviewsPerDay: 1 }))
+    visit('/grammar')
+    await user.click(await screen.findByRole('button', { name: '学習を始める' }))
+    await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
+    await user.click(screen.getByRole('button', { name: /もう一度/ }))
+    expect(await screen.findByRole('heading', { name: '今日のセッション完了' })).toBeInTheDocument()
+    const cards = JSON.parse(localStorage.getItem(GRAMMAR_KEYS.cards)!)
+    expect(cards[first].state).toBe(State.Relearning)
+    expect(cards[second]).toEqual(secondCard)
+  })
+
 })

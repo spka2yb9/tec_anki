@@ -1,4 +1,4 @@
-// TecAnki のコンテンツ型。語彙専用アプリなので VocabularyEntry だけを持つ。
+// 英単語教材のコンテンツ型。
 
 export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B2'
 
@@ -22,7 +22,7 @@ export type VocabularyEntry = {
   }
   collocations?: string[]
 
-  // --- 旧データ互換の任意フィールド。TecAnki の画面には表示しない。 ---
+  // --- 旧データ互換の任意フィールド。Words Anki の画面には表示しない。 ---
   wordFormation?: string
   mnemonic?: string
   relatedWords?: string[]

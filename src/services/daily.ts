@@ -22,8 +22,8 @@ export const EMPTY_DAY: DailyStat = { newCards: 0, reviews: 0, again: 0, hard: 0
 
 const KEEP_DAYS = 400
 
-export function getDaily(): DailyMap {
-  const raw = loadJson<DailyMap>(KEYS.daily, {})
+export function getDaily(key: string = KEYS.daily): DailyMap {
+  const raw = loadJson<DailyMap>(key, {})
   return raw && typeof raw === 'object' ? raw : {}
 }
 
@@ -31,13 +31,13 @@ export function statFor(map: DailyMap, date: string): DailyStat {
   return { ...EMPTY_DAY, ...(map[date] ?? {}) }
 }
 
-export function todayStat(now: Date = new Date()): DailyStat {
-  return statFor(getDaily(), dateString(now))
+export function todayStat(now: Date = new Date(), key: string = KEYS.daily): DailyStat {
+  return statFor(getDaily(key), dateString(now))
 }
 
 /** 1回の回答を記録する。新規カードの初回だけ newCards を増やす。 */
-export function recordReview(grade: Rating, wasNew: boolean, now: Date = new Date()): DailyStat {
-  const map = getDaily()
+export function recordReview(grade: Rating, wasNew: boolean, now: Date = new Date(), key: string = KEYS.daily): DailyStat {
+  const map = getDaily(key)
   const date = dateString(now)
   const prev = statFor(map, date)
   const next: DailyStat = {
@@ -49,7 +49,7 @@ export function recordReview(grade: Rating, wasNew: boolean, now: Date = new Dat
     easy: prev.easy + (grade === R.Easy ? 1 : 0),
   }
   map[date] = next
-  saveJson(KEYS.daily, prune(map, date))
+  saveJson(key, prune(map, date))
   return next
 }
 

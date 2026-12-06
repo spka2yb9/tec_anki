@@ -42,13 +42,13 @@ export function completeCard(state: SessionState, requeueAt: number | null, now:
   const learning = requeueAt === null
     ? state.learning
     : [...state.learning, { id: state.current, dueAt: requeueAt }]
-  return advance(
+  return advanceSession(
     { ...state, learning, current: null, answered: state.answered + 1 },
     now,
   )
 }
 
-function advance(state: SessionState, now: number): SessionState {
+export function advanceSession(state: SessionState, now: number): SessionState {
   if (state.queue.length > 0) {
     const [next, ...rest] = state.queue
     return { ...state, queue: rest, current: next, waitUntil: null }
@@ -58,8 +58,8 @@ function advance(state: SessionState, now: number): SessionState {
     .filter((entry) => entry.dueAt <= now)
     .sort((a, b) => a.dueAt - b.dueAt)
   if (due.length > 0) {
-    const [first, ...rest] = due
-    return { ...state, learning: rest, current: first.id, waitUntil: null }
+    const [first] = due
+    return { ...state, learning: state.learning.filter((entry) => entry !== first), current: first.id, waitUntil: null }
   }
 
   if (state.learning.length > 0) {

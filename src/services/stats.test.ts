@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { grammarEntries } from '../content/grammar'
 import { allVocabulary } from '../content/vocabulary'
 import { shiftDate } from './dates'
 import type { DailyStat } from './daily'
@@ -7,6 +8,9 @@ import {
   activityCalendar,
   activitySummary,
   answerSummary,
+  combineDailyLogs,
+  combineStudyDays,
+  deckStats,
   maturityBuckets,
   overdueCount,
   weekTotals,
@@ -32,6 +36,69 @@ function card(id: string, state: number, dueAt: string, scheduledDays = 1): Stor
 function stat(partial: Partial<DailyStat>): DailyStat {
   return { newCards: 0, reviews: 0, again: 0, hard: 0, good: 0, easy: 0, ...partial }
 }
+
+describe('deckStats', () => {
+  it('keeps deck IDs separate and distinguishes due now from later today', () => {
+    const [word] = allVocabulary
+    const [past, laterToday, unseen, mismatched] = grammarEntries
+    const removedId = 'test:removed-card'
+    const yesterday = shiftDate(TODAY, -1)
+    const tomorrow = shiftDate(TODAY, 1)
+    const cards = {
+      [word.id]: card(word.id, State.Review, tomorrow),
+      [past.id]: card(past.id, State.Relearning, yesterday),
+      [laterToday.id]: {
+        ...card(laterToday.id, State.Review, TODAY, 30),
+        dueAt: new Date(`${TODAY}T18:00:00`).toISOString(),
+      },
+      [unseen.id]: card(unseen.id, State.New, yesterday),
+      [mismatched.id]: card(word.id, State.Review, yesterday),
+      [removedId]: card(removedId, State.Review, yesterday),
+    }
+    const now = new Date(`${TODAY}T12:00:00`)
+    const grammar = deckStats(cards, 'grammar', now)
+    const vocabulary = deckStats(cards, 'words', now)
+
+    expect(grammar.counts).toEqual({
+      total: grammarEntries.length, unseen: grammarEntries.length - 2, learning: 1, review: 1,
+    })
+    expect(grammar.maturity.mature).toBe(1)
+    expect(grammar.levels.map(({ level }) => level)).toEqual(['A1', 'A2', 'B1', 'B2'])
+    expect(grammar.levels[0]).toMatchObject({ started: 2, learned: 1 })
+    expect(grammar.due).toBe(1)
+    expect(grammar.overdue).toBe(1)
+    expect(grammar.forecast).toHaveLength(14)
+    expect(grammar.forecast[0]).toEqual({ date: TODAY, count: 2 })
+    expect(vocabulary.counts).toEqual({
+      total: allVocabulary.length, unseen: allVocabulary.length - 1, learning: 0, review: 1,
+    })
+    expect(vocabulary.due).toBe(0)
+    expect(vocabulary.overdue).toBe(0)
+    expect(vocabulary.forecast[0]).toEqual({ date: TODAY, count: 0 })
+    expect(vocabulary.forecast[1]).toEqual({ date: tomorrow, count: 1 })
+  })
+})
+
+describe('combined history', () => {
+  it('adds the two decks’ daily counters and counts shared study dates once', () => {
+    const earlier = shiftDate(TODAY, -2)
+    const yesterday = shiftDate(TODAY, -1)
+    const olderRecord = shiftDate(TODAY, -10)
+    const words = { [TODAY]: stat({ newCards: 3, again: 1, good: 2 }), [earlier]: stat({ reviews: 2 }) }
+    const grammar = { [TODAY]: stat({ newCards: 2, reviews: 3, hard: 2, good: 1, easy: 2 }) }
+    const combined = combineDailyLogs(words, grammar)
+
+    expect(combined).toEqual({
+      [TODAY]: stat({ newCards: 5, reviews: 3, again: 1, hard: 2, good: 3, easy: 2 }),
+      [earlier]: stat({ reviews: 2 }),
+    })
+    expect(combineStudyDays([olderRecord, TODAY], [yesterday, TODAY], combined)).toEqual([
+      olderRecord, earlier, yesterday, TODAY,
+    ])
+    expect(words[TODAY].newCards).toBe(3)
+    expect(grammar[TODAY].reviews).toBe(3)
+  })
+})
 
 describe('maturityBuckets', () => {
   it('splits vocabulary by FSRS state and interval maturity', () => {

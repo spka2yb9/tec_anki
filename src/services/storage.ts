@@ -1,10 +1,12 @@
 // localStorage の型付きラッパー。ストレージ不可・破損データでもアプリは動作する。
 
-import { progressKeys, schedulePush } from './sync'
+import { noteProgressWrite, progressKeys, schedulePush } from './sync'
+
+const unsaved = new Map<string, string>()
 
 export function loadJson<T>(key: string, fallback: T): T {
   try {
-    const raw = localStorage.getItem(key)
+    const raw = unsaved.get(key) ?? localStorage.getItem(key)
     if (raw === null) return fallback
     return JSON.parse(raw) as T
   } catch {
@@ -13,19 +15,30 @@ export function loadJson<T>(key: string, fallback: T): T {
 }
 
 export function saveJson(key: string, value: unknown): void {
+  const next = JSON.stringify(value)
   try {
-    localStorage.setItem(key, JSON.stringify(value))
-    schedulePush() // 同期がオフなら即 return するだけ
+    const previous = localStorage.getItem(key)
+    localStorage.setItem(key, next)
+    unsaved.delete(key)
+    noteProgressWrite(key, previous, next)
+    schedulePush()
   } catch {
-    // ストレージ不可(プライベートモード等)でも学習は継続できる
+    // 保存できない間も、このタブ内のカード状態を維持する。
+    unsaved.set(key, next)
   }
 }
 
 /** 進捗キーを消す。同期の設定(トークン・Gist)は残す。 */
 export function resetProgress(prefixes: readonly string[]): void {
+  for (const key of unsaved.keys()) {
+    if (prefixes.some((prefix) => key.startsWith(prefix))) unsaved.delete(key)
+  }
   try {
     for (const key of progressKeys()) {
-      if (prefixes.some((prefix) => key.startsWith(prefix))) localStorage.removeItem(key)
+      if (!prefixes.some((prefix) => key.startsWith(prefix))) continue
+      const previous = localStorage.getItem(key)
+      localStorage.removeItem(key)
+      noteProgressWrite(key, previous, null)
     }
     schedulePush()
   } catch {
@@ -42,4 +55,16 @@ export const KEYS = {
   daily: 'tecanki.daily.v1',
   /** string[] 学習した日(YYYY-MM-DD)。ストリークと合計日数に使う。 */
   studyDays: 'tecanki.studyDays.v1',
+  settings: 'tecanki.settings.v1',
+  session: 'tecanki.session.v1',
 } as const
+
+export const GRAMMAR_KEYS: DeckKeys = {
+  cards: 'tecanki.grammar.cards.v1',
+  daily: 'tecanki.grammar.daily.v1',
+  studyDays: 'tecanki.grammar.studyDays.v1',
+  settings: 'tecanki.grammar.settings.v1',
+  session: 'tecanki.grammar.session.v1',
+}
+
+export type DeckKeys = Readonly<Record<keyof typeof KEYS, string>>
