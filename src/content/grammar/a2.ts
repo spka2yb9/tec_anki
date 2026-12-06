@@ -3,6 +3,7 @@ import { a2PastTopics, a2FutureTopics } from './a2-time'
 import { a2PerfectTopics, a2ComparisonTopics } from './a2-perfect-comparison'
 import { a2ModalTopics, a2VerbTopics } from './a2-modal-verb'
 import { a2NounTopics, a2ClauseTopics } from './a2-noun-clause'
+import { a2Expansion } from './foundation-expansion'
 import type { GrammarTopic } from './types'
 
 export const a2: GrammarTopic[] = [
@@ -318,9 +319,9 @@ export const a2: GrammarTopic[] = [
         'I’ll get it. と言えます。',
         'その場で決めた行動には will を使えます。後ろに辞書に載る形の動詞を置きます。I will は I’ll、will not は won’t に縮められます。',
         [['I’ll get it.', '私が電話に出ます。'], ['I’ll help you.', '私が手伝います。']]),
-      card('prediction-evidence', 'nuance', '黒い雲を見て「今にも雨が降りそう」と伝えるとき、次のどちらが自然ですか？',
-        'どちらも予測に使えます。going to は目の前の根拠に基づく場面でよく使われます。',
-        '自分の見通しを述べるなら I think it’ll rain. と言えます。黒い雲を指しながらなら It’s going to rain. が自然です。',
+      card('prediction-evidence', 'nuance', '空に黒い雲が広がっています。雲を指さして「今にも雨が降りそう」と伝えるとき、次のどちらがより自然ですか？',
+        'It’s going to rain. です。',
+        '目の前の様子を根拠に予測するときは going to がよく使われます。will も予測を表せます。自分の見通しを述べるなら I think it’ll rain. と言えます。',
         [['I think it’ll rain.', '雨が降ると思います。'], ['It’s going to rain.', '雨が降りそうです。']],
         { front: ['It will rain.', 'It’s going to rain.'] }),
       card('offer-help', 'situation', '同僚が重い箱を持っています。その場で「手伝います」と、will を使って申し出てください。',
@@ -750,4 +751,5 @@ export const a2: GrammarTopic[] = [
   ...a2VerbTopics,
   ...a2NounTopics,
   ...a2ClauseTopics,
+  ...a2Expansion,
 ]

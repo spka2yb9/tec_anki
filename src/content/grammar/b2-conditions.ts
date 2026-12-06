@@ -34,7 +34,7 @@ export const b2Conditions = [
   topic("b2-mixed-present-to-past", "普段の性質を変えて昨日の結果を考える", 11, ["b2-mixed-conditionals"], [
     card("food-preference", "example", "辛い物の好みと、注文するか決めた時はそれぞれいつの話ですか？",
       "If I liked spicy food, I'd have ordered the soup yesterday.", "辛い物を好まないのは普段のこと、注文を決めたのは昨日です。",
-      "if 節で、普段から辛い物が好きだったらと想像します。結果の would have ordered は、昨日の注文を振り返っています。",
+      "if の後ろは、普段から辛い物が好きだと仮定する部分です。would have ordered で、昨日その場合にしたであろうことを表します。",
       "If I liked spicy food, I'd have ordered the soup yesterday.", "辛い物が好きだったら、昨日はそのスープを注文していたでしょう。"),
     card("read-both-times", "comparison", "どちらが「今もそうである性質」を条件にしていますか？",
       ["If he weren't so shy, he'd have asked last night.", "If he hadn't been tired, he'd have asked last night."], "weren't so shy の文です。",

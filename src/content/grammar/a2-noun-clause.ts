@@ -32,7 +32,7 @@ export const a2NounTopics = [
     c('through-or-past', 'comparison', 'Walk through the park. と Walk past the park. のうち、公園の中を通るのはどちらですか？', 'Walk through the park. です。', 'through は内部を通り、past はそばを通り過ぎることを表します。', 'Walk past the park.', '公園の前を通り過ぎてください。', ['Walk through the park.', 'Walk past the park.']),
     w('along-the-river', 'translation', '「川に沿って歩いてください」。along を使ってください。', 'Walk along the river.', '川に沿って歩いてください。', 'along は川や道の長さに沿って進む動きを示します。'),
     w('from-to-route', 'ordering', '「駅からホテルまで歩きました」になるように並べ替えてください。', 'I walked from the station to the hotel.', '駅からホテルまで歩きました。', '出発した場所に from、向かった場所に to を付けます。', ['the hotel / I walked / to / from / the station']),
-    c('by-transport-or-location', 'comparison', 'by bus と on the bus のうち、移動手段を示す言い方はどちらですか？', 'by bus です。', 'by bus は何で移動するか、on the bus は特定のバスに乗っている場所を表します。', 'I go to work by bus.', '仕事へはバスで行きます。'),
+    c('by-transport-or-location', 'comparison', '電話で「今バスに乗っています」と伝えます。I’m by bus now. と I’m on the bus now. のどちらが合いますか？', 'I’m on the bus now. です。', 'on the bus は今バスの中にいることを表します。by bus は I go to work by bus. のように「バスで」という移動手段を示し、by の後ろに a や the を付けません。', 'I’m on the bus now.', '今バスに乗っています。', ['I’m by bus now.', 'I’m on the bus now.']),
   ]),
   t('a2-noun-duration-and-deadline', 'いつまで続くかと提出の期限を示す', 9, ['a2-past-time-anchors', 'a1-time'], [
     c('until-closing', 'example', '次のお知らせで、お店は6時まで開き続けますか。それとも6時に開きますか？', '6時まで開き続けます。', 'until six は、それまで同じ状態が続くことを表します。', 'The shop is open until six.', 'お店は6時まで開いています。', ['The shop is open until six.']),
@@ -66,7 +66,7 @@ export const a2ClauseTopics = [
   t('a2-passive-past-focus', '何を話題にするかで受動態を選ぶ', 26, ['a2-passive-present-how'], [
     c('known-thing-unknown-person', 'comparison', '次の2文のうち、割られた窓を主語にしているのはどちらですか？', 'The window was broken last night. です。', '窓に何が起きたかを話題にするときは、窓を主語にした受動態が使えます。', 'The window was broken last night.', '昨晩、窓が割られました。', ['Someone broke the window last night.', 'The window was broken last night.']),
     c('by-vs-in', 'comparison', '次の文の by Leo と in April は、作った人と時期のどちらを示していますか？', 'by Leo は作った人、in April は時期です。', '受動態で動作をした人を添えるときは by を使います。', 'The chair was made by Leo in April.', 'そのいすは4月にレオが作りました。', ['The chair was made by Leo in April.']),
-    w('past-be-agreement', 'correction', '「この二つの窓は昨日きれいにされました」。複数の主語に合う be 動詞に直してください。', 'These two windows were cleaned yesterday.', 'この二つの窓は昨日きれいにされました。', '窓が二つなので、過去の受動態では were と過去分詞 cleaned を使います。', ['These two windows was cleaned yesterday.']),
+    w('past-be-agreement', 'correction', '「この二つの窓は昨日掃除されました」。複数の主語に合う be 動詞に直してください。', 'These two windows were cleaned yesterday.', 'この二つの窓は昨日掃除されました。', '窓が二つなので、過去の受動態では were と過去分詞 cleaned を使います。', ['These two windows was cleaned yesterday.']),
     w('past-passive-question', 'translation', '「この写真はいつ撮られましたか？」。When と take を使い、写真を主語にしてください。', 'When was this photo taken?', 'この写真はいつ撮られましたか？', 'When の次に was を置き、主語 this photo と過去分詞 taken を続けます。'),
   ]),
   t('a2-relative-clauses-scope', '関係詞で必要な情報を後ろから足す', 27, ['a2-relative'], [
@@ -104,7 +104,7 @@ export const a2ClauseTopics = [
   ]),
   t('a2-clause-that-basic-reports', 'that で言った内容や分かっている内容を示す', 20, ['a2-content-that', 'a2-verb-say-and-tell'], [
     c('what-was-said', 'example', '次の文で、リナが言った内容はどの部分ですか？', 'the bus is late です。', 'say のあとに that を置いて、発言の内容を主語と動詞のまとまりで続けられます。', 'Lina says that the bus is late.', 'リナはバスが遅れていると言っています。', ['Lina says that the bus is late.']),
-    c('that-subject-retained', 'comparison', '次の2文のうち、「窓が開いていると分かっています」と伝える文はどちらですか？', 'どちらも同じ内容を伝えます。', 'この know には that を付けても省いても、窓のことを伝える内容は変わりません。', 'I know the window is open.', '窓が開いていると分かっています。', ['I know that the window is open.', 'I know the window is open.']),
+    c('that-subject-retained', 'comparison', '次の2文で、伝える内容に違いはありますか？', '違いはありません。どちらも「窓が開いているのは知っています」です。', 'know の後ろの that は省けます。省いても、the window is open が know の内容であることは変わりません。', 'I know the window is open.', '窓が開いているのは知っています。', ['I know that the window is open.', 'I know the window is open.']),
     w('say-clause-order', 'ordering', '「ミアは忙しいと言っています」。that のあとにミアが言った内容を置いてください。', 'Mia says that she is busy.', 'ミアは忙しいと言っています。', 'says と伝えた内容の間に that を置き、その後ろに主語 she と動詞 is を続けます。', ['says / that / Mia / busy / she is']),
     w('relative-or-that-clause', 'application', '「このバスは駅に行くと私は思います」。I think と that を使ってください。', 'I think that this bus goes to the station.', 'このバスは駅に行くと思います。', 'that がつないでいるのは think の内容です。this bus が goes の主語になります。'),
   ]),

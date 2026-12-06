@@ -142,7 +142,7 @@ export const a1AdditionalCards: Readonly<Partial<Record<string, GrammarCard[]>>>
   'a1-have-got': cards(
     ['has-got-agreement', 'cloze', '「レンには弟がいます」。have と has のどちらを入れますか？', 'has', 'Ren は一人を指すので has got にします。', 'Ren has got a little brother.', 'レンには弟がいます。', 'Ren ___ got a little brother.'],
     ['got-short-positive', 'example', 'She’s got a bike. の She’s は、She is と She has のどちらを縮めていますか？', 'She has です。', '持ち物を話す has got の形です。短くすると she’s got になります。', 'She’s got a bike.', '彼女は自転車を持っています。'],
-    ['dont-have-alternative', 'comparison', 'We don’t have a car. と We haven’t got a car. のうち、車を持っていないと伝える文はどちらですか？', 'どちらも車を持っていないと伝えます。', 'have を使う否定は don’t have、have got を使う否定は haven’t got です。', 'We haven’t got a car.', '私たちは車を持っていません。', 'We don’t have a car.\nWe haven’t got a car.', undefined, [{ english: "We don’t have a car.", japanese: "私たちは車を持っていません。" }]],
+    ['dont-have-alternative', 'comparison', 'We don’t have a car. と We haven’t got a car. は、同じ内容を伝えますか？', 'はい。どちらも「私たちは車を持っていません」です。', 'have を使う否定は don’t have、have got を使う否定は haven’t got です。', 'We haven’t got a car.', '私たちは車を持っていません。', 'We don’t have a car.\nWe haven’t got a car.', undefined, [{ english: "We don’t have a car.", japanese: "私たちは車を持っていません。" }]],
     ['daily-habit-vs-possession', 'example', 'I have lunch at noon. の have は、昼食を持っていることと食べることのどちらを表しますか？', '食べることです。', 'have lunch は「昼食をとる」という動作です。持ち物を表す have got と同じ意味ではありません。', 'I have lunch at noon.', '私は正午に昼食をとります。'],
   ),
   'a1-like-ing': cards(

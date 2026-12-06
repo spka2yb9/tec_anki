@@ -3,8 +3,9 @@ import { a2 } from './a2'
 import { b1 } from './b1'
 import { b2 } from './b2'
 import { orderTopics } from './curriculum'
+import { withFoundationVariants } from './foundation-variants'
 
-export const grammarTopics = orderTopics([...a1, ...a2, ...b1, ...b2])
+export const grammarTopics = orderTopics([...withFoundationVariants([...a1, ...a2]), ...b1, ...b2])
 
 export function grammarCardId(topicId: string, cardId: string): string {
   return `grammar:${topicId}:${cardId}`

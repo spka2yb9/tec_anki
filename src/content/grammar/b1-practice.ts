@@ -4,7 +4,7 @@ export function card(
   id: string,
   kind: GrammarCard['kind'],
   prompt: string,
-  front: string | null,
+  front: string | string[] | null,
   answer: string,
   explanation: string,
   english: string,
@@ -12,7 +12,10 @@ export function card(
   alternatives?: string[],
   additionalExamples: GrammarCard['examples'] = [],
 ): GrammarCard {
-  return { id, kind, prompt, front: front ? [front] : undefined, answer, explanation, examples: [{ english, japanese }, ...additionalExamples], alternatives }
+  return {
+    id, kind, prompt, front: typeof front === 'string' ? [front] : front ?? undefined,
+    answer, explanation, examples: [{ english, japanese }, ...additionalExamples], alternatives,
+  }
 }
 
 export function topic(id: string, title: string, difficulty: number, prerequisites: string[], cards: GrammarCard[]): GrammarTopic {
@@ -34,7 +37,7 @@ export const b1Practice: GrammarTopic[] = [
       "so far は「ここまで」という意味です。これまでの数を報告するので have visited が合います。",
       "We've visited two towns so far.", "今のところ2つの町を訪れました。", ["So far, we've visited two towns."]),
     card("still-yet", "example", "メールが届くのを待っています。still は、届いていないことに何を付け加えていますか？",
-      "I still haven't received the email.", "もう届くと思っていたのに、今も届いていないと感じていそうです。",
+      "I still haven't received the email.", "もう届くと見込んでいたのに、今も届いていないという含みです。",
       "haven't received は今まで届いていないことを伝えます。still を添えると、届いていない状態が続いていることが伝わります。",
       "I still haven't received the email.", "メールがまだ届いていません。"),
   ]),
@@ -157,7 +160,7 @@ export const b1Practice: GrammarTopic[] = [
       "Ali's mother ___ her use the bike.", "let",
       "自転車を使ってよいと許したので let を使います。made ならアリに使わせたという意味になります。",
       "Ali's mother let her use the bike.", "アリのお母さんはアリがその自転車を使うのを許しました。"),
-    card("make-correction", "correction", "スタッフが外で待つよう求めました。余分な語を一つ除いてください。",
+    card("make-correction", "correction", "スタッフに外で待たされました。余分な語を一つ除いてください。",
       "The staff made us to wait outside.", "The staff made us wait outside.",
       "能動態の make では、動作する人 us に to のない wait を続けます。",
       "The staff made us wait outside.", "スタッフに外で待たされました。"),
@@ -228,7 +231,7 @@ export const b1Practice: GrammarTopic[] = [
       "The plates broken during delivery will be replaced.", "配送中に割れた皿は交換されます。"),
   ]),
   topic("b1-embedded-choice", "間接疑問で確認したいことを伝える", 15, ["b1-embedded-questions", "a2-subject-questions"], [
-    card("question-word-subject", "example", "who が主語です。直接尋ねた文を文の中に入れると who called の順はどうなりますか？",
+    card("question-word-subject", "example", "who が主語です。2つの文を比べると、who と called の語順は変わりますか？",
       "Who called? / Do you know who called?", "who called のままです。",
       "who 自体が電話した人なので、そのあとに別の主語を足す必要がありません。",
       "Who called?", "誰から電話がありましたか。", undefined,
@@ -371,7 +374,7 @@ export const b1Practice: GrammarTopic[] = [
       "If you need help, call me.", "助けがいるなら私に電話してください。"),
     card("if-might", "nuance", "晴れたら必ず散歩するという約束ですか？",
       "If it clears up, we might go for a walk.", "晴れれば散歩するかもしれない、という話です。",
-      "結果に might を使うと、その条件が実現しても散歩するかはまだ決まっていないと伝わります。",
+      "結果の部分に might を置くと、晴れたら散歩する可能性があると伝わります。",
       "If it clears up, we might go for a walk.", "晴れてきたら散歩に行くかもしれません。"),
     card("would-vs-could", "comparison", "「時間があれば行けるのに」と、行くことが可能だと示すのはどちらですか？",
       "If I had time, I would go. / If I had time, I could go.", "If I had time, I could go. です。",
@@ -490,7 +493,7 @@ export const b1Practice: GrammarTopic[] = [
       "No, I haven't.", "いいえ、まだです。"),
     card("modal-tag-step", "cloze", "「明日来られますよね」と確認します。空欄を埋めてください。",
       "You can come tomorrow, ___?", "can't you",
-      "can で始まる肯定の内容を確認するので、文末の短い質問には can't を使います。",
+      "You can come は can を含む肯定文です。文末の短い質問では、否定の can't に you を続けます。",
       "You can come tomorrow, can't you?", "明日来られますよね。"),
     card("am-tag", "cloze", "「私は次の順番ですよね」と確認します。会話でよく使う形を入れてください。",
       "I'm next, ___?", "aren't I",
@@ -618,7 +621,7 @@ export const b1Practice: GrammarTopic[] = [
       [{ english: "We don't have enough big envelopes.", japanese: "大きい封筒の枚数が足りません。" }]),
     card("too-reword", "application", "「持ち上げられないほど重かった」と同じ意味になるよう、too を使って一文にしてください。",
       "The table was so heavy that I couldn't lift it.", "The table was too heavy for me to lift.",
-      "so heavy that の結果を、too heavy for me to lift で表せます。lift が指す対象は主語の the table です。",
+      "too heavy for me to lift は「私が持ち上げられないほど重い」です。持ち上げる物は文の主語 the table から分かります。",
       "The table was too heavy for me to lift.", "そのテーブルは私が持ち上げるには重すぎました。"),
   ]),
   topic("b1-passive-and-states", "起きた動作とそのあとの状態を区別する", 9, ["b1-passive-questions"], [
@@ -728,7 +731,7 @@ export const b1Practice: GrammarTopic[] = [
       "I'd already ___ by the time you called.", "left",
       "I'd は I had の短い形です。過去分詞 left を入れると、電話より前に出たことが伝わります。",
       "I'd already left by the time you called.", "あなたが電話したときには、私はもう出発していました。"),
-    card("final-time-reason", "application", "終電の時刻に間に合いませんでした。先に電車が出た理由を already を使って伝えてください。",
+    card("final-time-reason", "application", "駅に着いたときには、終電がすでに出ていました。空欄を埋め、到着より先に終電が出たことを伝えてください。",
       "We got to the station late. The last train ___ already ___.", "had / left",
       "到着した時点より先に終電が出たので、had already left を使います。",
       "We got to the station late. The last train had already left.", "駅に着くのが遅く、終電はすでに出てしまっていました。"),
@@ -771,7 +774,7 @@ export const b1Practice: GrammarTopic[] = [
       null, "The letters are delivered every morning.",
       "日々行われるので、複数の the letters に現在形の are ＋ 過去分詞 delivered を続けます。",
       "The letters are delivered every morning.", "手紙は毎朝配達されます。"),
-    card("people-focus", "application", "送るのが誰かを言わずに「注文した商品は明日発送されます」と伝えてください。",
+    card("people-focus", "application", "送る人には触れず、「注文した商品は明日発送されます」と伝えてください。",
       null, "The order will be sent tomorrow.",
       "will に受け身の be sent を続けると、注文について今後の処理を述べられます。",
       "The order will be sent tomorrow.", "注文した商品は明日発送されます。", ["The order will be shipped tomorrow."]),

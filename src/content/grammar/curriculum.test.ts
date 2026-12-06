@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { orderTopics } from './curriculum'
 import { grammarEntries, grammarTopics } from './index'
 import { CARD_KINDS, GRAMMAR_LEVELS, type GrammarTopic } from './types'
+import { grammarUnitsFor } from './units'
 
 describe('文法カリキュラム', () => {
   it('CEFR・難易度・前提の順序を守り、全形式に訳付きの例文がある', () => {
@@ -42,5 +43,26 @@ describe('文法カリキュラム', () => {
     expect(() => orderTopics([next])).toThrow('見つかりません')
     expect(() => orderTopics([{ ...topic, prerequisites: ['two'] }, next])).toThrow('循環')
     expect(() => orderTopics([{ ...topic, level: 'A2' }, next])).toThrow('難易度')
+  })
+
+  it('一覧の単元に全事項が一度ずつ含まれる', () => {
+    for (const level of GRAMMAR_LEVELS) {
+      const units = grammarUnitsFor(level)
+      expect(units.map(({ id }) => id)).not.toContain('other')
+      const listed = units.flatMap(({ topics }) => topics.map(({ id }) => id)).sort()
+      expect(listed).toEqual(grammarTopics.filter((topic) => topic.level === level).map(({ id }) => id).sort())
+    }
+  })
+
+  it('同じ設問と提示文を繰り返し登録しない', () => {
+    const faces = new Map<string, string>()
+    for (const { id, content } of grammarEntries) {
+      for (const face of [content, content.variant]) {
+        if (!face) continue
+        const key = JSON.stringify([face.prompt, ...(face.front ?? [])].map((line) => line.trim()))
+        expect(faces.get(key), `${id} と ${faces.get(key)} の設問が重複しています`).toBeUndefined()
+        faces.set(key, id)
+      }
+    }
   })
 })

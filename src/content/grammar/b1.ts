@@ -1,8 +1,13 @@
 import type { GrammarTopic } from './types'
 import { b1Practice } from './b1-practice'
 import { b1Application } from './b1-application'
+import { b1ContextTime } from './b1-context-time'
+import { b1ContextClauses } from './b1-context-clauses'
+import { b1ContextCommunication } from './b1-context-communication'
+import { b1ContextConditions } from './b1-context-conditions'
+import { withB1Variants } from './b1-context-variants'
 
-export const b1: GrammarTopic[] = [
+export const b1: GrammarTopic[] = withB1Variants([
   {
     id: "b1-perfect-or-past",
     title: "現在完了と過去形",
@@ -1405,4 +1410,8 @@ export const b1: GrammarTopic[] = [
   },
   ...b1Practice,
   ...b1Application,
-]
+  ...b1ContextTime,
+  ...b1ContextClauses,
+  ...b1ContextCommunication,
+  ...b1ContextConditions,
+])

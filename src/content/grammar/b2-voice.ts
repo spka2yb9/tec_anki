@@ -17,8 +17,8 @@ export const b2Voice = [
       "The room had already been cleaned when I arrived.", "私が着いたときには、部屋はすでに掃除されていました。"),
   ]),
   topic("b2-particle-passive", "句動詞を受け身にするとき短い語を残す", 15, ["b1-passive-aspect", "b1-phrasal-objects"], [
-    card("postponed-event", "structure", "延期されたのは何ですか。延期するを表す語句はどこですか？",
-      "The trip was put off until Friday.", "延期されたのは旅行で、was put off が延期されたことを表します。",
+    card("postponed-event", "structure", "「延期された」を表す語句はどこですか？",
+      "The trip was put off until Friday.", "was put off です。旅行が延期されたと述べています。",
       "put off はまとめて「延期する」です。受け身にするときも off を残します。",
       "The trip was put off until Friday.", "旅行は金曜に延期されました。"),
     card("look-after", "application", "世話をする人が誰かを言わず、子どもたちを主語にした受け身にしてください。look after を使います。",
@@ -85,7 +85,7 @@ export const b2Voice = [
       [{ english: "He insisted that we leave at once.", japanese: "彼は私たちに、その場からすぐ立ち去るよう強く求めました。" }]),
     card("base-for-demand", "structure", "参加者に署名を求めています。every guest の後ろが原形の sign になるのはなぜですか？",
       "The organiser insisted that every guest sign the form.", "要求の that 節で動詞の原形 sign を使っているからです。",
-      "要求を伝える insist の後ろはthat ＋ 主語 ＋ 動詞の原形で表せます。should sign も使えます。",
+      "要求を伝える insist には that ＋ 主語 ＋ 動詞の原形を続けられます。should sign も使えます。",
       "The organiser insisted that every guest sign the form.", "主催者は来場者全員に用紙への署名を強く求めました。"),
     card("demand-recall", "cloze", "主催者は「会場は7時に開けるように」と求めました。open を使って、that の後ろを受け身にしてください。",
       "The organiser insisted that the venue ___ at seven.", "be opened",
@@ -96,7 +96,7 @@ export const b2Voice = [
   topic("b2-report-remind-and-persuade", "気づかせたことと行動させたことを伝える", 18, ["b2-reporting-verbs", "b1-verb-object-to"], [
     card("remind-task-or-fact", "comparison", "事実を思い出させた文と、するべき行動を思い出させた文はどちらですか？",
       ["She reminded me that the door was locked.", "She reminded me to lock the door."], "事実を思い出させたのは that the door was locked、行動は to lock the door です。",
-      "remind に that を続けると、思い出した事実や予定を言えます。to を続けると、これからする行動を指します。",
+      "remind me に that を続けると、何を思い出したかを伝えられます。to を続けると、思い出すよう促された行動を伝えられます。",
       "She reminded me to lock the door.", "彼女はドアに鍵をかけるよう念を押しました。", undefined,
       [{ english: "She reminded me that the door was locked.", japanese: "彼女はドアに鍵がかかっていることを私に思い出させてくれました。" }]),
     card("persuade-success", "example", "言ってみただけですか。それとも、この文では承諾してもらえましたか？",

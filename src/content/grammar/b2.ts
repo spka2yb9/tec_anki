@@ -1,4 +1,6 @@
 import type { GrammarTopic } from './types'
+import { b2ExpansionCore } from './b2-expansion-core'
+import { b2ExpansionContext } from './b2-expansion-context'
 import { b2ConditionApplication, b2ModalApplication, b2TimeApplication } from './b2-application'
 import { b2Conditions } from './b2-conditions'
 import { b2ContextPractice } from './b2-context-practice'
@@ -562,7 +564,7 @@ export const b2: GrammarTopic[] = [
       {
         id: "other-person",
         kind: "comparison",
-        prompt: "自分だけで帰ることと、相手も一緒に帰ること。どちらを望んでいるか、それぞれの文で答えてください。",
+        prompt: "二人で外出しています。自分が帰りたいと言う文と、二人で帰りたいと言う文はどちらですか？",
         front: ["I'd rather go home now.", "I'd rather we went home now."],
         answer: "1文目は自分が帰りたい、2文目は相手も含めて一緒に帰りたいという希望です。",
         explanation: "2文目は I'd rather の後ろに、帰る人を示す we と動詞 went を置きます。went は過去形ですが、now とあるので今からすることへの希望です。",
@@ -1393,7 +1395,7 @@ export const b2: GrammarTopic[] = [
   },
   {
     id: "b2-cleft",
-    title: "強調構文で焦点を示す",
+    title: "強調構文で焦点を示す（発展）",
     level: "B2",
     difficulty: 31,
     prerequisites: ["b1-relative-object", "b2-fused-what", "b2-emphasis-auxiliaries", "a2-one-ones"],
@@ -1435,7 +1437,7 @@ export const b2: GrammarTopic[] = [
   },
   {
     id: "b2-negative-inversion",
-    title: "否定の語句を文頭に置く倒置",
+    title: "否定の語句を文頭に置く倒置（発展）",
     level: "B2",
     difficulty: 32,
     prerequisites: ["b2-emphasis-auxiliaries", "b2-cleft", "b1-perfect-or-past"],
@@ -1552,7 +1554,7 @@ export const b2: GrammarTopic[] = [
       {
         id: "general",
         kind: "nuance",
-        prompt: "例外があるかもしれない傾向を伝えるのはどちらですか？",
+        prompt: "冬は値下がりしやすいと明示しているのはどちらですか？",
         front: ["Prices fall in winter.", "Prices tend to fall in winter."],
         answer: "Prices tend to fall in winter.",
         explanation: "tend to は起きやすいことを述べるので、冬の値下がりを一律に言い切りません。",
@@ -1585,4 +1587,6 @@ export const b2: GrammarTopic[] = [
   ...b2Focus,
   ...b2Discourse,
   ...b2ContextPractice,
+  ...b2ExpansionCore,
+  ...b2ExpansionContext,
 ]

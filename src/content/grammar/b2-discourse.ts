@@ -1,7 +1,7 @@
 import { card, topic } from './b2-authoring'
 
 export const b2Discourse = [
-  topic("b2-as-if", "as if で見た様子と実際を分ける", 21, ["b2-subordinate-nuance", "b1-second-conditional"], [
+  topic("b2-as-if", "as if で見た様子と実際を分ける", 21, ["b2-subordinate-nuance", "b1-second-conditional", "b1-past-perfect"], [
     card("looks-like-possibility", "example", "実際に雨が降り始めたと伝えていますか？",
       "It looks as if it's going to rain.", "いいえ。空などの様子から雨になりそうだと見ています。",
       "look as if で、見た様子からどう思えるか伝えられます。",
@@ -82,7 +82,7 @@ export const b2Discourse = [
       "so that she could ... は意図したこと、so she called me はこの場面では実際の結果をつなげています。",
       "I left my number so that she could call me.", "彼女が電話できるようにと、私の番号を残しました。", undefined,
       [{ english: "I left my number, so she called me.", japanese: "番号を残したので、彼女から電話がありました。" }]),
-    card("prevent-unwanted", "example", "保険を掛けるのは何を心配したためですか？",
+    card("prevent-unwanted", "example", "荷物に保険を掛けたのは、何を心配したためですか？",
       "We insured the package for fear of losing it.", "荷物がなくなることを心配したためです。",
       "for fear of に、避けたい出来事を ing 形で続けると、何を心配して行動したかが伝わります。",
       "We insured the package for fear of losing it.", "荷物がなくなると困るので、保険を掛けました。"),
@@ -95,13 +95,13 @@ export const b2Discourse = [
     card("past-form-now", "situation", "いま席が空いているか問い合わせています。was wondering は過去の質問だけを伝えていますか？",
       "I was wondering whether you had a table for two tonight.", "いいえ。今夜2人分の席を取れるか、その場で丁寧に聞いています。",
       "I was wondering に疑問の内容を続けると、現在の依頼や問い合わせを控えめに言えます。",
-      "I was wondering whether you had a table for two tonight.", "今夜2名で座れる席はありますでしょうか。"),
+      "I was wondering whether you had a table for two tonight.", "今夜、2人で座れる席はありますか。"),
     card("ask-availability", "comparison", "相手の都合も考え、予定変更ができるかを丁寧に聞くのはどちらですか？",
       ["Move the appointment to Tuesday.", "Would it be possible to move the appointment to Tuesday?"], "Would it be possible to ...? の文です。",
       "命令の形で指定する代わりに、変更できるかを質問すると、相手の都合を先に確認できます。",
       "Would it be possible to move the appointment to Tuesday?", "予約を火曜日に変更することはできますか。", undefined,
       [{ english: "Move the appointment to Tuesday.", japanese: "予約を火曜日に変更してください。" }]),
-    card("request-with-embedded-if", "application", "「午後に電話してもよいか伺いたかったです」。I was wondering と if を使って、控えめに確認してください。",
+    card("request-with-embedded-if", "application", "今日の午後に電話してもよいか、相手に今尋ねます。I was wondering と if を使って、控えめに聞いてください。",
       null, "I was wondering if I could call this afternoon.",
       "if の後ろは I could の順です。I was wondering を添えて、相手が断ったり都合を伝えたりできる聞き方にしています。",
       "I was wondering if I could call this afternoon.", "今日の午後にお電話してもよろしいでしょうか。"),

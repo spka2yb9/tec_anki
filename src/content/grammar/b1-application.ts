@@ -21,7 +21,7 @@ export const b1Application = [
       "It's been two years since we moved here.", "私たちがここに引っ越しました。",
       "It's been は It has been の短い形です。two years が経過した長さ、since の後ろが起点です。",
       "It's been two years since we moved here.", "ここに引っ越してから2年になります。"),
-    card("ago-and-for", "comparison", "店を始めたのはいつで、店を続けた期間はどのくらいですか？",
+    card("ago-and-for", "comparison", "開店したのはいつですか？ 開店から今まで何年たっていますか？",
       "We opened two years ago. / We've been open for two years.", "2年前に開店し、開店してから2年たっています。",
       "ago は今からさかのぼった時点を表します。for と現在完了を使った文は今まで続く長さを伝えます。",
       "We opened two years ago.", "2年前に開店しました。", undefined,

@@ -3,6 +3,7 @@ import { a1AdditionalCards, a1ExtraTopics } from './a1-practice'
 import { a1SituationPractice, a1SituationTopics } from './a1-situation-practice'
 import { a1TransferTopics } from './a1-transfer'
 import { a1VerbPractice, a1VerbTopics } from './a1-verb-practice'
+import { a1Expansion } from './foundation-expansion'
 
 export function grammarCard(
   id: string,
@@ -656,4 +657,5 @@ export const a1: GrammarTopic[] = [
   ...a1SituationTopics,
   ...a1VerbTopics,
   ...a1TransferTopics,
+  ...a1Expansion,
 ]

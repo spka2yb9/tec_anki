@@ -203,4 +203,28 @@ describe('Anki Card の画面', () => {
     expect(cards[second]).toEqual(secondCard)
   })
 
+  it('既習カードの別問題を同じIDで復習し、FSRSの回数を引き継ぐ', async () => {
+    const user = userEvent.setup()
+    const id = 'grammar:a1-articles:first-second-mention'
+    const entry = grammarEntries.find((card) => card.id === id)!
+    const oldDate = new Date(Date.now() - 60 * 86_400_000)
+    const saved = await reviewCard(await newCard(id, oldDate), Rating.Easy, oldDate)
+    localStorage.setItem(GRAMMAR_KEYS.cards, JSON.stringify({ [id]: saved }))
+    localStorage.setItem(GRAMMAR_KEYS.settings, JSON.stringify({ newPerDay: 0, reviewsPerDay: 1 }))
+
+    visit('/grammar')
+    await user.click(await screen.findByRole('button', { name: '学習を始める' }))
+    expect(await screen.findByRole('heading', { name: entry.content.variant!.prompt })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /音声を再生/ })).not.toBeInTheDocument()
+    await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
+    expect(screen.getByText(entry.content.variant!.examples[0].japanese)).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: /普通/ }))
+    await screen.findByRole('heading', { name: '今日のセッション完了' })
+
+    const cards = JSON.parse(localStorage.getItem(GRAMMAR_KEYS.cards)!)
+    expect(Object.keys(cards)).toEqual([id])
+    expect(cards[id].reps).toBe(saved.reps + 1)
+    expect(localStorage.getItem('tecanki.cards.v1')).toBeNull()
+  })
+
 })

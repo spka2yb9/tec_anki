@@ -32,11 +32,11 @@ export const b2Focus = [
       "Group A visited the museum and Group B the library.", "A班は博物館を、B班は図書館を訪れました。"),
   ]),
   topic("b2-so-do-i-so-i-do", "同意と確認で so の後ろの語順を変える", 25, ["b1-short-agreement", "b2-emphasis-auxiliaries"], [
-    card("same-fact-or-new-person", "comparison", "「私もそうです」と別の人のことを足す返事はどちらですか？",
-      ["A: I like tea. B: So do I.", "A: You like tea. B: So I do."], "So do I. です。",
+    card("same-fact-or-new-person", "comparison", "「私もそうです」と、相手と同じことが自分にも当てはまると答えているのはどちらですか？",
+      ["A: I like tea. B: So do I.", "A: You have both keys. B: So I do."], "So do I. です。",
       "So do I は相手と同じだと伝えます。So I do は、相手が言った自分のことを認める返事です。",
       "I like tea. So do I.", "私は紅茶が好きです。私もです。", undefined,
-      [{ english: "You like tea. So I do.", japanese: "紅茶が好きなんだね。うん、好きだよ。" }]),
+      [{ english: "You have both keys. So I do.", japanese: "鍵は2本ともあなたが持っていますよ。あ、本当だ。" }]),
     card("recognised-now", "situation", "「シャツが裏返しですよ」と言われて今気づきました。So am I と So I am のどちらで答えますか？",
       ["You're wearing your shirt inside out.", "So am I. / So I am."], "So I am. です。",
       "自分について指摘されたことをその場で認めるので、主語 I を am の前に置きます。",
@@ -61,7 +61,7 @@ export const b2Focus = [
       "売った物を限定するので、only を the red bags の前に置きます。",
       "She sold only the red bags.", "彼女は赤いバッグだけを売りました。"),
   ]),
-  topic("b2-cleft-focus-contrast", "強調構文で人と出来事を切り分ける", 32, ["b2-cleft", "b2-fused-what"], [
+  topic("b2-cleft-focus-contrast", "強調構文で人や場所などを強調する（発展）", 32, ["b2-cleft", "b2-fused-what"], [
     card("focus-person", "comparison", "場所について訂正する文と、人について訂正する文はどちらですか？",
       ["It was at the library that I saw Mei.", "It was Mei that I saw at the library."], "at the library を前に出した文が場所、Mei を前に出した文が人を示しています。",
       "It was のすぐ後ろを入れ替えると、何について訂正しているかが変わります。",
@@ -76,7 +76,7 @@ export const b2Focus = [
       "理由を訂正したり強調したりするため、because of the snow を It was のすぐ後ろに置きます。",
       "It was because of the snow that we stayed home.", "私たちが家にいたのは雪のためでした。"),
   ]),
-  topic("b2-inversion-only-and-until", "only when・not until を前に出して強調する", 33, ["b2-negative-inversion", "b1-future-time-clauses"], [
+  topic("b2-inversion-only-and-until", "only when・not until を前に出して強調する（発展）", 33, ["b2-negative-inversion", "b1-future-time-clauses"], [
     card("main-clause-order", "structure", "どちらに倒置がありますか。Only when で始まる部分ですか、その後ろですか？",
       "Only when I got home did I notice the mistake.", "その後ろの did I notice です。",
       "Only when I got home の部分は I got の順です。気づいたことを述べる部分で did を I の前に置きます。",
@@ -90,7 +90,7 @@ export const b2Focus = [
       "Only after she called の後ろに did I understand と続けます。過去は did が示すので understand は原形です。",
       "Only after she called did I understand the plan.", "彼女が電話してから初めて、計画が分かりました。"),
   ]),
-  topic("b2-inversion-closely-following", "直後に起きた出来事を改まった形で伝える", 34, ["b2-inversion-only-and-until", "b2-past-perfect-process"], [
+  topic("b2-inversion-closely-following", "直後に起きた出来事を改まった形で伝える（発展）", 34, ["b2-inversion-only-and-until", "b2-past-perfect-process"], [
     card("no-sooner", "example", "荷物を開けたのと、電話が鳴ったのはどちらが先ですか？",
       "No sooner had I opened the parcel than the phone rang.", "荷物を開けたのが先で、その直後に電話が鳴りました。",
       "No sooner を文頭に置くと had と主語を入れ替え、そのすぐ後に起きたことを than から続けます。",

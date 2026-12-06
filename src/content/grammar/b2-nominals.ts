@@ -3,8 +3,8 @@ import { card, topic } from './b2-authoring'
 export const b2Nominals = [
   topic("b2-content-versus-relative", "that の後ろが内容か名詞の説明かを見分ける", 20, ["b2-noun-clauses", "b1-relative-object"], [
     card("what-happened", "comparison", "report の中身を伝える文と、どの報告書かを示す文はどちらですか？",
-      ["We received a report that the bridge was closed.", "I read the report that you sent."], "橋が閉鎖されたと伝える1文目が報告の中身を、あなたが送ったと示す2文目がどの報告書かを説明します。",
-      "1文目は the bridge was closed が報告の中身です。2文目の that はyou sent の目的語である報告書を指しています。",
+      ["We received a report that the bridge was closed.", "I read the report that you sent."], "報告の中身を伝えるのは1文目、どの報告書かを示すのは2文目です。",
+      "1文目の報告の中身は、橋が閉鎖されたことです。2文目の that は you sent の目的語に当たる報告書を指しています。",
       "I read the report that you sent.", "あなたが送った報告書を読みました。", undefined,
       [{ english: "We received a report that the bridge was closed.", japanese: "橋が閉鎖されたという報告を受けました。" }]),
     card("no-missing-object", "example", "that we missed the deadline は、事実の中身と、どの事実を見逃したかのどちらを表しますか？",
@@ -35,8 +35,8 @@ export const b2Nominals = [
       "Whoever finishes first can bring the papers upstairs.", "いいえ。最初に終えた人なら誰でも持ってこられます。",
       "whoever finishes first は「誰であれ、最初に終えた人」を表します。",
       "Whoever finishes first can bring the papers upstairs.", "最初に終わった人は誰でも書類を上の階に持っていけます。"),
-    card("limited-choices", "comparison", "どれでもよい場合と、選択肢が決まっている中でどれでもよい場合に、どの語を使いますか？",
-      ["Take whatever you need.", "Of these three keys, take whichever you need."], "どんな物でもよいなら whatever、示された鍵の中のどれでもよいなら whichever です。",
+    card("limited-choices", "comparison", "必要な物を自由に選ぶ文と、示された選択肢から必要な物を選ぶ文で、どの語を使っていますか？",
+      ["Take whatever you need.", "Of these three keys, take whichever you need."], "必要な物を自由に選ぶ文では whatever、示された鍵の中から選ぶ文では whichever です。",
       "whichever は、聞き手が分かっている選択肢の中から自由に選べる場面で使えます。",
       "Of these three keys, take whichever you need.", "この3本の鍵のうち必要なものを取ってください。", undefined,
       [{ english: "Take whatever you need.", japanese: "必要なものは何でも取ってください。" }]),
@@ -60,8 +60,8 @@ export const b2Nominals = [
       "I don't know whether or not she's coming.", "彼女が来るかどうか、まだ分かりません。"),
   ]),
   topic("b2-number-and-agreement", "人数の合計と「何人もいる」を区別する", 19, ["b2-noun-phrases", "a2-quantities"], [
-    card("head-or-quantity", "comparison", "待っている人数そのものを話題にしているのはどちらですか？",
-      ["The number of visitors is rising.", "A number of visitors are waiting outside."], "The number of visitors is rising. です。",
+    card("head-or-quantity", "comparison", "来訪者の人数そのものを話題にしているのはどちらですか？",
+      ["The number of visitors is rising.", "A number of visitors are waiting outside."], "1文目です。来訪者の数が増えていると述べています。",
       "the number of visitors は人数という一つの数を表します。a number of visitors は何人かの来訪者をまとめて指します。",
       "The number of visitors is rising.", "来訪者の数が増えています。", undefined,
       [{ english: "A number of visitors are waiting outside.", japanese: "何人かの来訪者が外で待っています。" }]),
