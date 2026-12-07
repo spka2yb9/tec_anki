@@ -138,7 +138,7 @@ function EstimateNote({ deck, remaining, newPerDay, newDoneToday }: {
   if (!estimate) {
     return (
       <p className="settings-estimate">
-        新規の上限が0{deck.unit}のため、未出題の{deck.subject} {number(remaining)}{deck.unit}はこの設定では出題されません。
+        新規の上限が0{deck.unit}のため、未出題の{deck.subject}{number(remaining)}{deck.unit}はこの設定では出題されません。
       </p>
     )
   }
@@ -149,8 +149,8 @@ function EstimateNote({ deck, remaining, newPerDay, newDoneToday }: {
   return (
     <div className="settings-estimate">
       <p>
-        未出題の{deck.subject} <strong>{number(remaining)}{deck.unit}</strong> を1日
-        <strong>{number(newPerDay)}{deck.unit}</strong> ずつ出題すると、約
+        未出題の{deck.subject}<strong>{number(remaining)}{deck.unit}</strong>を、1日
+        <strong>{number(newPerDay)}{deck.unit}</strong>ずつ出題すると、約
         <strong>{number(estimate.days)}日</strong>（{formatDate(estimate.finishDate)}ごろ）で一度ずつ出題し終えます。
       </p>
       {deck.note && <p className="settings-estimate-note">{deck.note}</p>}
