@@ -1134,6 +1134,28 @@
 
 .settings-saved { color: var(--green); font-size: 0.82rem; }
 
+.settings-estimate {
+  flex-basis: 100%;
+  display: grid;
+  gap: 0.3rem;
+  margin: 0;
+  padding: 0.7rem 0.85rem;
+  background: var(--canvas-warm);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--ink-650);
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+.settings-estimate p { margin: 0; }
+.settings-estimate strong {
+  color: var(--ink-800);
+  font-variant-numeric: tabular-nums;
+}
+
+.settings-estimate-note { color: var(--ink-500); font-size: 0.8rem; }
+
 .settings-info {
   display: grid;
   gap: 0.5rem;

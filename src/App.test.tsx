@@ -177,6 +177,7 @@ describe('Anki Card の画面', () => {
     const grammar = screen.getByRole('spinbutton', { name: 'Grammar Anki 新規カードの上限' })
     expect(word).toHaveValue(15)
     expect(grammar).toHaveValue(4)
+    expect(screen.getByText(/未出題の単語/)).toBeInTheDocument()
     await user.clear(grammar)
     await user.type(grammar, '3')
     await user.click(within(grammar.closest('form')!).getByRole('button', { name: '保存' }))
