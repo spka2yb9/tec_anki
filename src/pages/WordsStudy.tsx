@@ -12,6 +12,8 @@ const deck: StudyDeck = {
   title: 'Words Anki',
   listUrl: '/words',
   listLabel: '単語一覧を見る',
+  progressLink: { to: '/study/progress', label: '単語の進捗を見る' },
+  startNote: (plan) => <p>新規 {plan.newIds.length}枚 ／ 復習 {plan.reviewIds.length}枚</p>,
   hasCard: (id) => Boolean(findWord(id)),
   plan: buildTodayPlan,
   presentation(id) {
@@ -36,7 +38,7 @@ const deck: StudyDeck = {
           <p className="study-meaning">{word.meaningsJa.join('、')}</p>
           <div className="study-example">
             <p className="example-en">
-              <ExampleSentence sentence={word.exampleSentence} />
+              <ExampleSentence sentence={word.exampleSentence} card={word} />
               <span className="example-audio">
                 <AudioButton text={word.exampleSentence} />
                 <AudioButton text={word.exampleSentence} slow />

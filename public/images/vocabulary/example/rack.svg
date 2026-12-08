@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="キャスター付きのハンガーラックに、値札のついたシャツやワンピースが並んでかかっているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<path d="M130 96V328M470 96V328" stroke="#80909d" stroke-width="8"/><path d="M118 96h364" stroke="#80909d" stroke-width="9" stroke-linecap="round"/>
+<path d="M98 330h66M436 330h66" stroke="#80909d" stroke-width="8" stroke-linecap="round"/>
+<circle cx="102" cy="340" r="8" class="ink"/><circle cx="160" cy="340" r="8" class="ink"/><circle cx="440" cy="340" r="8" class="ink"/><circle cx="498" cy="340" r="8" class="ink"/>
+<g transform="translate(182 96)"><path d="M0 4v-6q0-8 7-8t7 7" fill="none" stroke="#2f4055" stroke-width="3"/><path d="M0 4l-30 14h60z" fill="none" stroke="#2f4055" stroke-width="3"/></g><g transform="translate(246 96)"><path d="M0 4v-6q0-8 7-8t7 7" fill="none" stroke="#2f4055" stroke-width="3"/><path d="M0 4l-30 14h60z" fill="none" stroke="#2f4055" stroke-width="3"/></g><g transform="translate(306 96)"><path d="M0 4v-6q0-8 7-8t7 7" fill="none" stroke="#2f4055" stroke-width="3"/><path d="M0 4l-30 14h60z" fill="none" stroke="#2f4055" stroke-width="3"/></g><g transform="translate(366 96)"><path d="M0 4v-6q0-8 7-8t7 7" fill="none" stroke="#2f4055" stroke-width="3"/><path d="M0 4l-30 14h60z" fill="none" stroke="#2f4055" stroke-width="3"/></g><g transform="translate(426 96)"><path d="M0 4v-6q0-8 7-8t7 7" fill="none" stroke="#2f4055" stroke-width="3"/><path d="M0 4l-30 14h60z" fill="none" stroke="#2f4055" stroke-width="3"/></g><g transform="translate(182 96)"><path d="M-30 12l-22 14 10 20 12-6v66h60v-66l12 6 10-20-22-14q-10 10-30 10t-30-10z" fill="#e86452" class="o"/><path d="M14 36l14 6-4 12-14-6z" class="paper"/></g><g transform="translate(246 96)"><path d="M-18 12h36l4 30 22 96h-88l22-96z" fill="#816eb2" class="o"/><path d="M-22 42h44" stroke="#fffefd" stroke-width="3"/><path d="M10 50l14 6-4 12-14-6z" class="paper"/></g><g transform="translate(306 96)"><path d="M-28 12l-14 8-6 100h14l4-80v96h60v-96l4 80h14l-6-100-14-8q-12 10-28 10t-28-10z" fill="#4e86c6" class="o"/><path d="M0 22v94" stroke="#2f4055" stroke-width="2"/><path d="M18 40l14 6-4 12-14-6z" class="paper"/></g><g transform="translate(366 96)"><path d="M-30 12l-22 14 10 20 12-6v66h60v-66l12 6 10-20-22-14q-10 10-30 10t-30-10z" fill="#d99a2b" class="o"/><path d="M14 36l14 6-4 12-14-6z" class="paper"/></g><g transform="translate(426 96)"><path d="M-18 12h36l4 30 22 96h-88l22-96z" fill="#238b83" class="o"/><path d="M-22 42h44" stroke="#fffefd" stroke-width="3"/><path d="M10 50l14 6-4 12-14-6z" class="paper"/></g>
+<path d="M470 140l40 10" stroke="#2f4055" stroke-width="2"/><g transform="translate(530 166) rotate(10)"><path d="M-22-26h30l16 26-16 26h-30z" class="coral o"/><path d="M-6-12v22M-14 2l8 10 8-10" fill="none" stroke="#fffefd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

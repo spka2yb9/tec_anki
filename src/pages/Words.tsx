@@ -181,7 +181,7 @@ function WordRow({
           <p className="study-meaning">{entry.meaningsJa.join('、')}</p>
           <div className="study-example">
             <p className="example-en">
-              <ExampleSentence key={entry.id} sentence={entry.exampleSentence} />
+              <ExampleSentence key={entry.id} sentence={entry.exampleSentence} card={entry} />
               <span className="example-audio">
                 <AudioButton text={entry.exampleSentence} />
                 <AudioButton text={entry.exampleSentence} slow />

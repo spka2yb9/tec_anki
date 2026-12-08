@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="夜、ベッドの子どもがドアのところの母親に手を振っているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect width="600" height="400" rx="20" fill="#2f4055" opacity=".1"/>
+<path d="M0 300h600v100H0z" fill="#d5dbe6"/>
+<g transform="translate(60 44)"><rect width="140" height="104" rx="6" fill="#315f98" class="o"/><path d="M100 36a20 20 0 1 1-22-24 16 16 0 0 0 22 24z" class="goldp"/><g fill="#fff0c5"><circle cx="28" cy="30" r="3"/><circle cx="50" cy="74" r="2.5"/><circle cx="116" cy="84" r="3"/></g><path d="M70 0v104M0 52h140" stroke="#2f4055" stroke-width="4"/></g>
+<g transform="translate(220 300)">
+<path d="M-180-20h340v60h-340z" fill="#fffdf6" class="o"/>
+<path d="M-180 40h20v40h-20zM140 40h20v40h-20z" fill="#c9d3dc" class="o"/>
+<path d="M-180-20h100v-40h-100z" fill="#e8f4fb" class="o"/>
+<path d="M-90-80l-16-30" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round"/>
+<circle cx="-108" cy="-116" r="8" fill="#f2c29d" stroke="#a86f55" stroke-width="2"/>
+<circle cx="-130" cy="-48" r="28" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/>
+<path d="M-160-44q-4-34 30-34 28 0 32 30-4-10-10-14-12 6-32 2-10 4-20 16z" fill="#34475a"/>
+<path d="M-142-48q4 4 8 0M-124-48q4 4 8 0" fill="none" stroke="#2f4055" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M-136-36q6 5 12 0" fill="none" stroke="#2f4055" stroke-width="2" stroke-linecap="round"/>
+<path d="M-96-20q0-30 30-30h226v30z" class="coralp o"/>
+<path d="M-100-50l20-26" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round"/>
+</g>
+<path d="M430 306V80h120v226" fill="#e0c48c" class="o"/>
+<path d="M446 306V96h88v210" fill="#fff0c5"/>
+<g transform="translate(486 346) scale(1.2 1.2)"><path d="M-12-8l-7 35M12-8l7 35" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#4e986a" class="o"/><path d="M-22-70l-24-24-2-24M22-70l14 44" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-29-108q1-31 29-31t30 31v23l-11-9v-18q-20 9-40 0v20l-8 8z" fill="#34475a" stroke="#34475a" stroke-width="2"/><path d="M-13-104q4-4 8 0M5-104q4-4 8 0" fill="none" stroke="#2f4055" stroke-width="2.2" stroke-linecap="round"/><path d="M-8-94q8 8 16 0" fill="none" stroke="#2f4055" stroke-width="2"/></g>
+<g class="gold o"><path d="M330 120l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path d="M380 70l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g>
+</svg>

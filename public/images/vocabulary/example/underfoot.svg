@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="秋の木の下、落ち葉の積もった道を人が踏みしめて歩き、足もとで葉が音を立てているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 320h600v80H0z" fill="#f3e2c0"/>
+<path d="M80 320V120" stroke="#8b6437" stroke-width="22"/>
+<path d="M80 150q-70 0-60-60 0-50 60-60 60 0 60 60 10 60-60 60z" class="gold o"/>
+<ellipse cx="342" cy="372" rx="40" ry="10" class="goldp"/>
+<g transform="translate(300 336) scale(1.3 1.3)"><path d="M-12-8l-14 32M12-8l20 26" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round"/><path d="M-34 26h16M28 22h16" fill="none" stroke="#3a4756" stroke-width="10" stroke-linecap="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#816eb2" class="o"/><path d="M-22-70l-16 40M22-70l16 40" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-24-109q3-28 25-28 24 0 28 25-13-10-27-4-12-11-26 7z" fill="#34475a" stroke="#34475a" stroke-width="2"/><circle cx="-6" cy="-100" r="2.2" class="ink"/><circle cx="10" cy="-100" r="2.2" class="ink"/><path d="M-6-91q8 7 16 0" fill="none" stroke="#2f4055" stroke-width="2"/></g>
+<g class="o"><path d="M120 350q16-18 32 0-16 18-32 0z" class="coral"/><path d="M190 380q16-18 32 0-16 18-32 0z" class="gold"/><path d="M240 340q16-18 32 0-16 18-32 0z" class="goldd"/><path d="M330 384q16-18 32 0-16 18-32 0z" class="corald"/><path d="M400 340q16-18 32 0-16 18-32 0z" class="gold"/><path d="M460 370q16-18 32 0-16 18-32 0z" class="coral"/><path d="M520 340q16-18 32 0-16 18-32 0z" class="goldd"/><path d="M40 376q16-18 32 0-16 18-32 0z" class="gold"/><path d="M290 366q16-18 32 0-16 18-32 0z" class="coral"/><path d="M366 360q16-18 32 0-16 18-32 0z" class="gold"/></g>
+<g class="o"><path d="M430 120q12-14 24 0-12 14-24 0z" class="coral" transform="rotate(30 442 120)"/><path d="M500 200q12-14 24 0-12 14-24 0z" class="gold" transform="rotate(-20 512 200)"/><path d="M160 90q12-14 24 0-12 14-24 0z" class="goldd"/></g>
+<g fill="none" stroke="#e86452" stroke-width="3.5" stroke-linecap="round"><path d="M392 358l14-8M394 376l16 2M372 338l6-12"/></g>
+</svg>

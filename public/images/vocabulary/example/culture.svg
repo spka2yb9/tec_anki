@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="日本の鳥居、ギリシャの神殿、玉ねぎ形の屋根の建物が並んでいるイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<rect x="85" y="172" width="14" height="134" class="coral o"/><rect x="161" y="172" width="14" height="134" class="coral o"/>
+<rect x="70" y="194" width="120" height="12" class="coral o"/><rect x="124" y="176" width="12" height="18" class="coral o"/>
+<rect x="64" y="166" width="132" height="10" class="coral o"/><path d="M52 150q78 14 156 0l-6 18q-72 8-144 0z" class="ink"/>
+<path d="M222 292h156v14H222z" fill="#f4ead9" class="o"/><path d="M230 280h140v12H230z" fill="#f4ead9" class="o"/>
+<rect x="239" y="196" width="14" height="84" fill="#f4ead9" class="o"/><rect x="266" y="196" width="14" height="84" fill="#f4ead9" class="o"/><rect x="293" y="196" width="14" height="84" fill="#f4ead9" class="o"/><rect x="320" y="196" width="14" height="84" fill="#f4ead9" class="o"/><rect x="347" y="196" width="14" height="84" fill="#f4ead9" class="o"/>
+<path d="M226 184h148v12H226z" fill="#f4ead9" class="o"/><path d="M222 184l78-40 78 40z" fill="#f4ead9" class="o"/>
+<path d="M436 206h88v100h-88z" class="violetp o"/><path d="M450 186h60v20h-60z" class="violetp o"/>
+<path d="M480 104c8 22 52 40 44 82h-88c-8-42 36-60 44-82z" class="gold o"/>
+<path d="M480 104v-24" stroke="#2f4055" stroke-width="4"/><circle cx="480" cy="76" r="5" class="gold o"/>
+<path d="M466 306v-34a14 14 0 0 1 28 0v34z" class="violet o"/>
+<path d="M446 238v-14a8 8 0 0 1 16 0v14zM498 238v-14a8 8 0 0 1 16 0v14z" class="violetd"/>
+<path d="M60 386h480" class="a"/>
+</svg>

@@ -3,7 +3,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { LearningIcon } from './LearningIcon'
 
 const NAV_ITEMS = [
-  { to: '/study', label: 'Words Anki', icon: 'study' },
+  { to: '/study', label: 'Anki', icon: 'study' },
   { to: '/words', label: '単語一覧', icon: 'reading' },
   { to: '/grammar/list', label: '文法一覧', icon: 'reading' },
   { to: '/stats', label: '統計', icon: 'stats' },
@@ -18,7 +18,7 @@ export function Layout() {
   useEffect(() => {
     const title = pathname === '/grammar/list' ? '文法一覧'
       : pathname.startsWith('/grammar') ? 'Grammar Anki'
-      : pathname === '/study' ? 'Words Anki' : ''
+      : pathname.startsWith('/study') ? 'Words Anki' : ''
     document.title = title ? `${title} | Anki Card` : 'Anki Card'
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
   }, [pathname])
@@ -81,7 +81,7 @@ export function Layout() {
             <li key={item.to}>
               <NavLink
                 to={item.to}
-                className={({ isActive }) => (isActive ? 'active' : '')}
+                className={({ isActive }) => (isActive || (item.to === '/study' && ['/grammar', '/grammar/progress'].includes(pathname)) ? 'active' : '')}
                 onClick={() => setDrawerOpen(false)}
               >
                 <span aria-hidden="true" className="nav-icon">

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="ふさふさのたてがみで足の短い小さな馬が、柵のある野原で歩いているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/><g stroke="#a0764a" stroke-width="8" stroke-linecap="round"><path d="M30 226h540M30 262h540"/><path d="M60 210v96M200 210v96M400 210v96M540 210v96" stroke-width="10"/></g><g transform="translate(250 306)"><path d="M-92-4l-6 36M-58-4l-2 36M56-4l16 16-8 18M88-4l6 36" fill="none" stroke="#a86b3a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M-98 32h-2M-60 32h-2M64 34h-2M94 32h-2" stroke="#2f4055" stroke-width="14" stroke-linecap="round"/><path d="M-124-48q-44 10-50 58 0 26 10 34 6-40 24-60 12-14 22-20z" fill="#f0d9a0" class="o"/><path d="M-124-24q-6-56 64-62 88-8 150 4 50 12 50 46 0 32-54 38-112 12-180-2-34-6-30-24z" fill="#c58a4f" class="o"/><path d="M84-64q12-48 40-68l50 24q-26 30-34 72z" fill="#c58a4f" class="o"/><path d="M124-134q26-30 56-18 24 10 20 34-4 20-28 22l-52 4z" fill="#c58a4f" class="o"/><path d="M138-142l-2-24 20 14z" fill="#c58a4f" class="o"/><circle cx="164" cy="-118" r="5" class="ink"/><circle cx="190" cy="-100" r="3" class="ink"/><path d="M82-60q2-52 40-80 12-10 22-2-8 4-10 14-6-2-10 6-10 20-10 52z" fill="#f0d9a0" class="o"/><path d="M134-146q16-16 34-2-16 2-22 16z" fill="#f0d9a0" class="o"/></g><g transform="translate(516 350) scale(0.85 0.85)"><path d="M-12-8l-7 35M12-8l7 35" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#e86452" class="o"/><path d="M-22-70l-30 8M22-70l16 45" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-29-108q1-31 29-31t30 31v23l-11-9v-18q-20 9-40 0v20l-8 8z" fill="#34475a" stroke="#34475a" stroke-width="2"/><circle cx="-11" cy="-104" r="2.2" class="ink"/><circle cx="5" cy="-104" r="2.2" class="ink"/><path d="M-8-94q8 8 16 0" fill="none" stroke="#2f4055" stroke-width="2"/></g><path d="M90 372q4-16 0-30M106 372q8-12 12-26" class="greens"/><circle cx="96" cy="336" r="6" class="coral"/><path d="M60 386h480" class="a"/>
+</svg>

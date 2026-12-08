@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="夜、ベッドで目を閉じた子どもに、母親が掛け布団をあごの下まで引き上げてかけてあげているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<rect x="400" y="50" width="130" height="110" rx="6" fill="#34475a" class="o"/><path d="M465 50v110M400 105h130" stroke="#fffaf1" stroke-width="6"/>
+<path d="M440 68a18 18 0 1 0 14 28 14 14 0 1 1-14-28z" class="gold"/><path d="M500 71l2.0 7.0 7.0 2.0-7.0 2.0-2.0 7.0-2.0-7.0-7.0-2.0 7.0-2.0z" class="gold"/><path d="M498 125l1.6 5.4 5.4 1.6-5.4 1.6-1.6 5.4-1.6-5.4-5.4-1.6 5.4-1.6z" class="gold"/>
+<g transform="translate(286 300) scale(-1.2 1.2)"><path d="M-12-8l-7 35M12-8l7 35" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#816eb2" class="o"/><path d="M22-70q34 6 44 50M-22-70q30 30 56 50" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-29-108q1-31 29-31t30 31v23l-11-9v-18q-20 9-40 0v20l-8 8z" fill="#34475a" stroke="#34475a" stroke-width="2"/><circle cx="-8" cy="-104" r="2.2" class="ink"/><circle cx="8" cy="-104" r="2.2" class="ink"/><path d="M-8-94q8 8 16 0" fill="none" stroke="#2f4055" stroke-width="2" stroke-linecap="round"/></g>
+<g transform="translate(300 330)">
+  <path d="M-196 0h392v16h-392z" fill="#8b6437"/>
+  <path d="M-190 16v34M182 16v34" fill="none" stroke="#8b6437" stroke-width="14" stroke-linecap="round"/>
+  <path d="M-196-108h24v108h-24z" fill="#8b6437"/><path d="M172-70h24v70h-24z" fill="#8b6437"/>
+  <rect x="-170" y="-44" width="342" height="46" rx="12" fill="#fffefd" class="o"/>
+  <rect x="-164" y="-70" width="80" height="34" rx="15" fill="#fffefd" class="o"/>
+  <circle cx="-116" cy="-78" r="27" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/>
+  <path d="M-142-82q4-26 28-24 22 0 26 18-12-8-26-4-14-6-28 10z" fill="#34475a"/>
+  <path d="M-128-76q4 4 8 0M-110-76q4 4 8 0" fill="none" stroke="#2f4055" stroke-width="2" stroke-linecap="round"/>
+  <path d="M-120-64q4 3 8 0" fill="none" stroke="#2f4055" stroke-width="2" stroke-linecap="round"/>
+  <path d="M-96-56q100-14 260-8v60h-260z" class="teal o"/>
+  <path d="M-96-56q100-14 260-8v16q-160-8-260 8z" fill="#dff4ef" class="o"/>
+</g>
+<circle cx="208" cy="276" r="9" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><circle cx="245" cy="276" r="9" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/>
+<g fill="none" stroke="#80909d" stroke-width="3" stroke-linecap="round"><path d="M150 200l10-8h-10l10-8M128 180l7-6h-7l7-6"/></g>
+</svg>

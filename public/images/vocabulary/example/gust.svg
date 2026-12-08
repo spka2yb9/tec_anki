@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="急に吹きつけた強い風で、人の傘がおちょこになり、帽子や木の葉が吹き飛ばされているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/><g transform="translate(490 306)"><path d="M0 0q0-60 30-110" fill="none" stroke="#8b6437" stroke-width="14" stroke-linecap="round"/><ellipse cx="46" cy="-130" rx="40" ry="56" transform="rotate(30 46 -130)" class="green o"/></g><g fill="none" stroke="#80909d" stroke-width="7" stroke-linecap="round"><path d="M20 120q120-30 220 10t180-10M30 200q100-30 180 0M20 280q140-30 200 0"/></g><path d="M420 120q40-20 50 10" class="a" stroke="#80909d"/><g transform="rotate(-14 300 372)"><g transform="translate(300 340) scale(1.25 1.25)"><path d="M-12-8l-7 35M12-8l7 35" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#d99a2b" class="o"/><path d="M-22-70l-30-20M22-70l24-50" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-24-109q3-28 25-28 24 0 28 25-13-10-27-4-12-11-26 7z" fill="#34475a" stroke="#34475a" stroke-width="2"/><circle cx="-8" cy="-103" r="2.2" class="ink"/><circle cx="8" cy="-103" r="2.2" class="ink"/><path d="M-14-108l10-4M14-108l-10-4" fill="none" stroke="#2f4055" stroke-width="2.5"/><ellipse cx="0" cy="-91" rx="5" ry="6" class="ink"/><g transform="translate(70 -196) rotate(20)"><path d="M0 0v80" fill="none" stroke="#2f4055" stroke-width="4"/><path d="M-50-40q20 30 50 40 30-10 50-40-30 14-50 10-20 4-50-10z" class="coral o"/><path d="M0 0l-30-34M0 0l30-34" fill="none" stroke="#2f4055" stroke-width="2"/></g></g></g><g transform="translate(470 110) rotate(-30)"><ellipse rx="30" ry="8" class="blue o"/><path d="M-16 0q0-24 16-24t16 24z" class="blue o"/></g><ellipse cx="400" cy="200" rx="12" ry="6" transform="rotate(30 400 200)" class="green o" stroke-width="2"/><ellipse cx="520" cy="180" rx="12" ry="6" transform="rotate(-20 520 180)" class="green o" stroke-width="2"/><ellipse cx="440" cy="260" rx="12" ry="6" transform="rotate(60 440 260)" class="green o" stroke-width="2"/><ellipse cx="560" cy="240" rx="12" ry="6" transform="rotate(10 560 240)" class="green o" stroke-width="2"/><g fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round"><path d="M440 90l-18 4M444 108l-20 8"/></g><path d="M60 386h480" class="a"/>
+</svg>

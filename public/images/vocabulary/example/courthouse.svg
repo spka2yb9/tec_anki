@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="三角屋根にてんびんの印があり、太い柱が並んで正面に階段のある石造りの建物のイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<path d="M80 340V160M520 340V160" stroke="#80909d" stroke-width="4"/><path d="M82 162h34v22H82zM522 162h34v22h-34z" class="blue o"/>
+<rect x="120" y="128" width="360" height="20" fill="#fffdf6" class="o"/>
+<path d="M108 128L300 56l192 72z" fill="#fffdf6" class="o"/>
+<g transform="translate(300 106) scale(0.7)"><path d="M-3-24h6v40h-6z" class="ink"/><path d="M-26-22h52" stroke="#2f4055" stroke-width="4"/><path d="M-36-6h20q0 12-10 12t-10-12zM16-6h20q0 12-10 12t-10-12z" class="gold o"/><path d="M-26-22l-8 16M-26-22l8 16M26-22l-8 16M26-22l8 16" stroke="#2f4055" stroke-width="2"/><path d="M-12 18h24" stroke="#2f4055" stroke-width="5"/></g>
+<rect x="276" y="214" width="48" height="84" fill="#8b6437" class="o"/>
+<rect x="136" y="152" width="28" height="146" fill="#fffdf6" class="o"/><path d="M145 158v134M155 158v134" stroke="#c3cbd1" stroke-width="2.5"/><rect x="130" y="146" width="40" height="10" fill="#fffdf6" class="o"/><rect x="196" y="152" width="28" height="146" fill="#fffdf6" class="o"/><path d="M205 158v134M215 158v134" stroke="#c3cbd1" stroke-width="2.5"/><rect x="190" y="146" width="40" height="10" fill="#fffdf6" class="o"/><rect x="256" y="152" width="28" height="146" fill="#fffdf6" class="o"/><path d="M265 158v134M275 158v134" stroke="#c3cbd1" stroke-width="2.5"/><rect x="250" y="146" width="40" height="10" fill="#fffdf6" class="o"/><rect x="316" y="152" width="28" height="146" fill="#fffdf6" class="o"/><path d="M325 158v134M335 158v134" stroke="#c3cbd1" stroke-width="2.5"/><rect x="310" y="146" width="40" height="10" fill="#fffdf6" class="o"/><rect x="376" y="152" width="28" height="146" fill="#fffdf6" class="o"/><path d="M385 158v134M395 158v134" stroke="#c3cbd1" stroke-width="2.5"/><rect x="370" y="146" width="40" height="10" fill="#fffdf6" class="o"/><rect x="436" y="152" width="28" height="146" fill="#fffdf6" class="o"/><path d="M445 158v134M455 158v134" stroke="#c3cbd1" stroke-width="2.5"/><rect x="430" y="146" width="40" height="10" fill="#fffdf6" class="o"/>
+<path d="M118 298h364v14H118z" fill="#e4e9ee" class="o"/>
+<path d="M104 312h392v14H104z" fill="#e4e9ee" class="o"/>
+<path d="M90 326h420v14H90z" fill="#e4e9ee" class="o"/>
+</svg>

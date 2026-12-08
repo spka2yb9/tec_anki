@@ -48,11 +48,10 @@
   line-height: 1.2;
   letter-spacing: 0.02em;
   text-decoration: none;
-  transition: background 150ms ease;
 }
 
 .sidebar-brand:hover {
-  background: rgb(255 255 255 / 6%);
+  color: #eef6f8;
 }
 
 .sidebar-brand small {
@@ -3047,7 +3046,8 @@
     font-size: 1.15rem;
   }
 
-  .topbar-title {
+  .topbar-title,
+  .topbar-title:hover {
     color: inherit;
     font-family: var(--english);
     font-size: 0.94rem;

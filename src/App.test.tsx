@@ -34,8 +34,10 @@ beforeEach(() => {
 
 describe('Anki Card の画面', () => {
   it('初期表示でWords Ankiを開き、ページ名を学習画面内に重ねて表示しない', async () => {
+    const user = userEvent.setup()
     visit('/')
-    expect(await screen.findByRole('button', { name: /答えを表示/ }, { timeout: 5000 })).toBeInTheDocument()
+    await user.click(await screen.findByRole('button', { name: '学習を始める' }, { timeout: 5000 }))
+    expect(await screen.findByRole('button', { name: /答えを表示/ })).toBeInTheDocument()
     expect(document.title).toBe('Words Anki | Anki Card')
     expect(screen.queryByRole('heading', { level: 1, name: 'Words Anki' })).not.toBeInTheDocument()
   })
@@ -134,8 +136,13 @@ describe('Anki Card の画面', () => {
   })
 
   it('従来の学習URLで最初の単語カードを表示する', async () => {
+    const user = userEvent.setup()
     visit('/study')
-    expect(await screen.findByRole('button', { name: /答えを表示/ }, { timeout: 5000 })).toBeInTheDocument()
+    expect(await screen.findByText(/^新規 \d+枚 ／ 復習 \d+枚$/, {}, { timeout: 5000 })).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: '学習を始める' }))
+    expect(await screen.findByRole('button', { name: /答えを表示/ })).toBeInTheDocument()
+    await user.click(screen.getByRole('link', { name: '単語の進捗を見る' }))
+    expect(await screen.findByRole('heading', { level: 1, name: '単語の進捗' }, { timeout: 5000 })).toBeInTheDocument()
   })
 
   it('404 を表示する', async () => {
@@ -146,6 +153,7 @@ describe('Anki Card の画面', () => {
     const user = userEvent.setup()
     visit('/study')
     const nav = await screen.findByRole('navigation', { name: '学習ページ' })
+    await user.click(await screen.findByRole('button', { name: '学習を始める' }))
     await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
     const word = screen.getByRole('article').textContent
     await user.click(within(nav).getByRole('link', { name: 'Grammar Anki' }))
@@ -198,10 +206,31 @@ describe('Anki Card の画面', () => {
     await user.click(await screen.findByRole('button', { name: '学習を始める' }))
     await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
     await user.click(screen.getByRole('button', { name: /もう一度/ }))
-    expect(await screen.findByRole('heading', { name: '今日のセッション完了' })).toBeInTheDocument()
+    expect(await screen.findByRole('heading', { name: '出題するカードがありません' })).toBeInTheDocument()
     const cards = JSON.parse(localStorage.getItem(GRAMMAR_KEYS.cards)!)
     expect(cards[first].state).toBe(State.Relearning)
     expect(cards[second]).toEqual(secondCard)
+  })
+
+  it('一通り出題したら完了画面を挟まず、次の計画のカードへ進む', async () => {
+    const user = userEvent.setup()
+    const [first] = grammarEntries.map(({ id }) => id)
+    const reviewedAt = new Date(Date.now() - 30 * 86_400_000)
+    const firstCard = await reviewCard(await newCard(first, reviewedAt), Rating.Easy, reviewedAt)
+    localStorage.setItem(GRAMMAR_KEYS.cards, JSON.stringify({ [first]: firstCard }))
+    // 復習が多い日は新規を半分に抑えるので、復習1枚 + 新規1枚で始まり、終えると残りの新規枠が出る。
+    localStorage.setItem(GRAMMAR_KEYS.settings, JSON.stringify({ newPerDay: 2, reviewsPerDay: 2 }))
+    visit('/grammar')
+    await user.click(await screen.findByRole('button', { name: '学習を始める' }))
+    await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
+    await user.click(screen.getByRole('button', { name: /簡単/ }))
+
+    await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
+    await user.click(screen.getByRole('button', { name: /簡単/ }))
+    expect(await screen.findByRole('button', { name: /答えを表示/ })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'もう一度' })).not.toBeInTheDocument()
+    expect(screen.getByText('残り 1枚 ・ 0回回答')).toBeInTheDocument()
+    expect(Object.keys(JSON.parse(localStorage.getItem(GRAMMAR_KEYS.cards)!))).toHaveLength(2)
   })
 
   it('既習カードの別問題を同じIDで復習し、FSRSの回数を引き継ぐ', async () => {
@@ -220,7 +249,7 @@ describe('Anki Card の画面', () => {
     await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
     expect(screen.getByText(entry.content.variant!.examples[0].japanese)).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: /普通/ }))
-    await screen.findByRole('heading', { name: '今日のセッション完了' })
+    await screen.findByRole('heading', { name: '出題するカードがありません' })
 
     const cards = JSON.parse(localStorage.getItem(GRAMMAR_KEYS.cards)!)
     expect(Object.keys(cards)).toEqual([id])

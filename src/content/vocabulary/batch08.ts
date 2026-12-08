@@ -1468,7 +1468,7 @@ export const batch08: VocabularyEntry[] = [
     word: 'take off',
     level: 'B1',
     partOfSpeech: '句動詞',
-    meaningsJa: ['(飛行機が)離陸する', '(服などを)脱ぐ', '(事業などが)急成長する'],
+    meaningsJa: ['(飛行機が)離陸する', '(服などを)脱ぐ', '(事業などが)急成長する', '(休みを)取る'],
     pronunciation: '/ˌteɪk ˈɔːf/',
     exampleSentence: 'The plane will take off on time despite the rain.',
     exampleTranslationJa: '雨にもかかわらず、飛行機は定刻に離陸する予定だ。',

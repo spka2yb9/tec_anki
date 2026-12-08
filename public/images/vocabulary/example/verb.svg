@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="主語の男の子のカードと目的語のボールのカードのあいだに、ボールをける人を描いた黄色く光るカードが入っているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="30" y="140" width="140" height="130" rx="16" class="tealp o"/>
+<g transform="translate(100 214)"><path d="M-36 50q0-36 36-36t36 36z" class="teal o"/><circle cx="0" cy="-12" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-24-14q2-26 24-26 22 0 26 22-12-10-26-6-12-8-24 10z" fill="#34475a"/><circle cx="-8" cy="-10" r="2.2" class="ink"/><circle cx="8" cy="-10" r="2.2" class="ink"/><path d="M-6 0q6 6 12 0" fill="none" stroke="#2f4055" stroke-width="2"/></g>
+<rect x="430" y="140" width="140" height="130" rx="16" class="paper"/>
+<g transform="translate(500 205)"><defs><clipPath id="verb-ball"><circle r="34"/></clipPath></defs><circle r="34" fill="#fffefd"/><g clip-path="url(#verb-ball)" class="ink"><path d="M0.0 -12.0L11.4 -3.7L7.1 9.7L-7.1 9.7L-11.4 -3.7zM21.2 -41.1L32.6 -32.8L28.2 -19.4L14.1 -19.4L9.7 -32.8zM34.2 -0.9L45.7 7.4L41.3 20.8L27.2 20.8L22.8 7.4zM0.0 24.0L11.4 32.3L7.1 45.7L-7.1 45.7L-11.4 32.3zM-34.2 -0.9L-22.8 7.4L-27.2 20.8L-41.3 20.8L-45.7 7.4zM-21.2 -41.1L-9.7 -32.8L-14.1 -19.4L-28.2 -19.4L-32.6 -32.8z"/></g><g fill="none" stroke="#2f4055" stroke-width="2.5"><path d="M0.0 -12.0L0.0 -26.0"/><path d="M11.4 -3.7L24.7 -8.0"/><path d="M7.1 9.7L15.3 21.0"/><path d="M-7.1 9.7L-15.3 21.0"/><path d="M-11.4 -3.7L-24.7 -8.0"/></g><circle r="34" fill="none" class="o"/></g>
+<rect x="196" y="100" width="208" height="210" rx="20" fill="#fff0c5" stroke="#d99a2b" stroke-width="6"/>
+<g transform="translate(290 270) scale(0.95 0.95)"><path d="M-12-8l-10 34M12-8l40-14" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#e86452" class="o"/><path d="M-22-70l-30 10M22-70l20 26" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-24-109q3-28 25-28 24 0 28 25-13-10-27-4-12-11-26 7z" fill="#34475a" stroke="#34475a" stroke-width="2"/><circle cx="-8" cy="-104" r="2.2" class="ink"/><circle cx="8" cy="-104" r="2.2" class="ink"/><path d="M-10-96q10 14 20 0z" fill="#fffefd" stroke="#2f4055" stroke-width="2" stroke-linejoin="round"/></g>
+<g fill="none" stroke="#e86452" stroke-width="4" stroke-linecap="round"><path d="M352 240l20-6M350 256l22 2M346 224l16-12"/></g>
+<path d="M214 80l5.0 11.0 11.0 5.0-11.0 5.0-5.0 11.0-5.0-11.0-11.0-5.0 11.0-5.0z" class="gold o"/><path d="M398 306l3.8 8.2 8.2 3.8-8.2 3.8-3.8 8.2-3.8-8.2-8.2-3.8 8.2-3.8z" class="gold o"/>
+<path d="M174 205h16" class="a" marker-end="url(#ar)"/><path d="M408 205h16" class="a" marker-end="url(#ar)"/>
+<path d="M60 350h480" class="a" marker-end="url(#ar)"/>
+</svg>

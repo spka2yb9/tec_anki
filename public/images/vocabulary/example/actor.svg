@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="赤い幕の舞台でスポットライトを浴び、仮面を手に演じる人と観客のイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M20 20h560v300H20z" fill="#eee8fb"/>
+<path d="M262 22h76l118 276H144z" class="goldp"/>
+<path d="M20 296h560v40H20z" fill="#c9a464" class="o"/>
+<path d="M20 316h560" fill="none" stroke="#a0764a" stroke-width="2"/>
+<ellipse cx="300" cy="300" rx="156" ry="12" fill="#fff0c5"/>
+<path d="M20 20h112q-26 130 8 276H20z" class="coral o"/><path d="M580 20H468q26 130-8 276h120z" class="coral o"/>
+<path d="M60 60q-8 110 6 236M100 60q-14 110 4 236M540 60q8 110-6 236M500 60q14 110-4 236" fill="none" stroke="#b74338" stroke-width="4"/>
+<path d="M20 20h560v34q-35 24-70 0-35 24-70 0-35 24-70 0-35 24-70 0-35 24-70 0-35 24-70 0-35 24-70 0-35 24-70 0z" class="corald o"/>
+<g transform="translate(300 330) scale(1.2 1.2)"><path d="M-24-76l-44 100h136l-44-100z" fill="#b74338" class="o"/><path d="M-12-8l-7 35M12-8l7 35" fill="none" stroke="#2f4055" stroke-width="11" stroke-linecap="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#816eb2" class="o"/><path d="M-22-70l-30-24-8-26M22-70l34 18 22-8" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="-82" rx="22" ry="7" fill="#fffefd" class="o"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-24-109q3-28 25-28 24 0 28 25-13-10-27-4-12-11-26 7z" fill="#34475a" stroke="#34475a" stroke-width="2"/><circle cx="-8" cy="-104" r="2.2" class="ink"/><circle cx="8" cy="-104" r="2.2" class="ink"/><ellipse cx="0" cy="-92" rx="5" ry="4" fill="#b74338"/></g>
+<g transform="translate(408 238)"><path d="M-22-20q22-10 44 0 2 34-22 44-24-10-22-44z" class="gold o"/><ellipse cx="-9" cy="-5" rx="5" ry="3" class="ink"/><ellipse cx="9" cy="-5" rx="5" ry="3" class="ink"/><path d="M-9 8q9 8 18 0" fill="none" stroke="#2f4055" stroke-width="2.5" stroke-linecap="round"/></g>
+<g fill="#34475a"><circle cx="70" cy="372" r="20"/><circle cx="170" cy="376" r="20"/><circle cx="270" cy="372" r="20"/><circle cx="370" cy="376" r="20"/><circle cx="470" cy="372" r="20"/><circle cx="560" cy="376" r="20"/><path d="M36 400q34-28 68 0zM136 400q34-24 68 0zM236 400q34-28 68 0zM336 400q34-24 68 0zM436 400q34-28 68 0zM526 400q34-24 68 0z"/></g>
+</svg>

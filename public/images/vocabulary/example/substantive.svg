@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="天びんの片側で中身の詰まった箱がずっしり下がり、きれいに包まれた空っぽの箱が上がっているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/><g transform="translate(0 36)"><g transform="translate(300 0)"><path d="M0 330v-250" fill="none" stroke="#8b6437" stroke-width="10" stroke-linecap="round"/><path d="M-60 330h120" fill="none" stroke="#8b6437" stroke-width="12" stroke-linecap="round"/><path d="M-170 60L170 120" fill="none" stroke="#8b6437" stroke-width="8" stroke-linecap="round"/><circle cy="90" r="10" class="goldd o"/><path d="M-170 60l-40 80M-170 60l40 80M170 120l-40 80M170 120l40 80" fill="none" stroke="#80909d" stroke-width="2.5"/><path d="M-220 140h100q-6 16-50 16t-50-16zM120 200h100q-6 16-50 16t-50-16z" fill="#c3cbd1" class="o"/></g><g transform="translate(130 112)"><path d="M-36-14h72v42h-72z" class="violetp o"/><path d="M-30-14h60" fill="none" stroke="#5f4d91" stroke-width="2"/><path d="M-6-14h12v42h-12z" class="gold"/><path d="M-36-14h72v42h-72z" fill="none" class="o"/><g transform="translate(52 -2) rotate(80)"><path d="M-40-8h80v14h-80z" class="violet o"/><path d="M0-8q-20-20-24-6 4 8 24 6zM0-8q20-20 24-6-4 8-24 6z" class="gold o" stroke-width="2"/></g></g><g transform="translate(470 160)"><path d="M-44-18h88v58h-88z" fill="#c9a464" class="o"/><path d="M-38-18l8-16h22l-6 16zM6-18l4-18h24l4 18z" class="gold o"/><circle cx="-14" cy="-30" r="10" class="coral o"/><circle cx="12" cy="-34" r="10" class="green o"/><path d="M-30-40h20v22h-20z" class="blue o"/><path d="M-44-18l-12-14M44-18l12-14" fill="none" stroke="#a0764a" stroke-width="5" stroke-linecap="round"/></g><path d="M540 82l6.3 7.7 7.7 6.3-7.7 6.3-6.3 7.7-6.3-7.7-7.7-6.3 7.7-6.3z" class="gold o"/></g><path d="M60 386h480" class="a"/>
+</svg>

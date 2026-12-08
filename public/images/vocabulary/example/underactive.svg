@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="首の甲状腺から点線が電池につながり、電池の残量がわずかで下向きの矢印があるイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M80 400q0-112 140-122 140 10 140 122z" fill="#4e86c6" class="o"/><path d="M194 200h52v86h-52z" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><circle cx="220" cy="146" r="62" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M158 144q4-70 64-70 58 0 62 66-26-20-58-12-30-18-68 16z" fill="#34475a"/><path d="M186 152h20M234 152h20" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/><path d="M186 164q10 5 20 0M234 164q10 5 20 0" fill="none" stroke="#b8a2c8" stroke-width="3"/><path d="M206 190q14-8 28 0" fill="none" stroke="#2f4055" stroke-width="3"/><rect x="208" y="214" width="24" height="70" fill="#f6d5d0" stroke="#a86f55" stroke-width="2"/><path d="M208 226h24M208 238h24M208 250h24M208 262h24M208 274h24" stroke="#d9a7a0" stroke-width="2.5"/><ellipse cx="204" cy="252" rx="12" ry="22" transform="rotate(-12 204 252)" fill="#f0a493" class="o"/><ellipse cx="236" cy="252" rx="12" ry="22" transform="rotate(12 236 252)" fill="#f0a493" class="o"/><rect x="210" y="256" width="20" height="10" rx="4" fill="#f0a493" stroke="#2f4055" stroke-width="2"/><path d="M262 248Q330 250 392 210" class="muted"/><rect x="400" y="160" width="130" height="64" rx="10" fill="#fffefd" class="o"/><rect x="530" y="178" width="12" height="28" rx="3" class="ink"/><rect x="410" y="170" width="22" height="44" rx="4" class="coral"/><path d="M455 244h20v44h18l-28 34-28-34h18z" class="blue o"/><g class="muted"><path d="M300 70q14-10 0-20t0-20M330 96q14-10 0-20t0-20"/></g>
+</svg>

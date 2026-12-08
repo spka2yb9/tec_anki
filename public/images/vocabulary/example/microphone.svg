@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="スタンドに立てたマイクの両側に、音の波が広がっているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<defs><clipPath id="microphone-c"><circle cx="300" cy="124" r="44"/></clipPath></defs>
+<ellipse cx="300" cy="364" rx="76" ry="14" fill="#3a4756" class="o"/>
+<path d="M300 362V246" stroke="#80909d" stroke-width="10" stroke-linecap="round"/>
+<path d="M318 250q24 50 14 80t60 34 70-20" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/>
+<path d="M282 160h36l-6 92h-24z" fill="#3a4756" class="o"/>
+<rect x="292" y="196" width="16" height="22" rx="3" class="coral o"/>
+<rect x="276" y="158" width="48" height="14" rx="4" class="gold o"/>
+<circle cx="300" cy="124" r="46" fill="#c9d3dc"/>
+<g clip-path="url(#microphone-c)" stroke="#80909d" stroke-width="2.5"><path d="M240 70l120 120M240 90l120 120M240 110l120 120M240 50l120 120M240 30l120 120M240 10l120 120M240 130l120 120M360 70L240 190M360 90L240 210M360 50L240 170M360 30L240 150M360 10L240 130M360 110L240 230"/></g>
+<circle cx="300" cy="124" r="46" fill="none" stroke="#2f4055" stroke-width="3"/>
+<path d="M272 96q12-14 30-14" fill="none" stroke="#fffefd" stroke-width="6" stroke-linecap="round"/>
+<g class="corals"><path d="M370 92a50 50 0 0 1 0 64M398 72a84 84 0 0 1 0 104M230 92a50 50 0 0 0 0 64M202 72a84 84 0 0 0 0 104"/></g>
+</svg>

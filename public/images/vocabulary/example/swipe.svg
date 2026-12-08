@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="カード読み取り機の溝にクレジットカードを差し込み、手で横にすべらせて通すと、画面に緑のチェックが出ているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<path d="M60 306h480" class="a"/>
+<g transform="translate(300 92)"><rect x="-70" y="-46" width="140" height="94" rx="10" class="blue o"/><rect x="-70" y="22" width="140" height="18" fill="#2f4055"/><rect x="-48" y="-30" width="30" height="22" rx="4" class="gold o"/></g>
+<g transform="translate(330 220)">
+  <rect x="-110" y="-80" width="220" height="166" rx="18" fill="#56667a" class="o"/>
+  <rect x="-120" y="-104" width="240" height="30" rx="8" fill="#2f4055"/><path d="M-112-90h224" stroke="#9aa6b2" stroke-width="4"/>
+  <rect x="-86" y="-60" width="110" height="60" rx="6" class="greenp o"/><path d="M-46-30l10 10 20-22" fill="none" stroke="#34734d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#dfe6ea" class="o"><rect x="40" y="-60" width="22" height="16" rx="3"/><rect x="68" y="-60" width="22" height="16" rx="3"/><rect x="40" y="-38" width="22" height="16" rx="3"/><rect x="68" y="-38" width="22" height="16" rx="3"/><rect x="40" y="-16" width="22" height="16" rx="3"/><rect x="68" y="-16" width="22" height="16" rx="3"/></g>
+  <circle cx="-70" cy="40" r="10" class="green o"/><rect x="-40" y="32" width="120" height="16" rx="8" fill="#2f4055"/>
+</g>
+<g transform="translate(212 84)" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"><ellipse cx="-10" cy="0" rx="30" ry="24"/><rect x="0" y="-26" width="40" height="13" rx="6.5"/><rect x="2" y="-6" width="34" height="13" rx="6.5"/></g>
+<path d="M182 84l-70-8" stroke="#816eb2" stroke-width="26" stroke-linecap="round"/>
+<path d="M392 60h120" class="a" marker-end="url(#ar)"/>
+<g stroke="#80909d" stroke-width="4" stroke-linecap="round"><path d="M140 120h-40M150 136h-30"/></g>
+</svg>

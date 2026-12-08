@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="体の中の脳や首の分泌腺から、小さな粒の化学物質が血管を通って全身へ運ばれていくイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 0h600v400H0z" fill="#fffaf1"/><g transform="translate(220 0)"><circle cx="0" cy="88" r="46" class="tealp o"/><path d="M-20 130h40v22h-40z" class="tealp o"/><path d="M-96 400V214q0-56 56-62h80q56 6 56 62v186z" class="tealp o"/><circle cx="0" cy="86" r="10" class="coral o"/><path d="M0 146q-8-12-18-6-6 10 6 14 8 2 12-8 4 10 12 8 12-4 6-14-10-6-18 6z" class="gold o" stroke-width="2"/><path d="M-2 220q-30-30-30 0 0 20 30 40 30-20 30-40 0-30-30 0z" fill="#fde9e3" class="o"/></g><path d="M230 96q160 0 140 120t-140 100" fill="none" stroke="#e86452" stroke-width="5" stroke-dasharray="10 8"/><path transform="translate(320 100)" d="M-10-6l10-6 10 6v12l-10 6-10-6z" class="violet o" stroke-width="2"/><path transform="translate(368 170)" d="M-10-6l10-6 10 6v12l-10 6-10-6z" class="violet o" stroke-width="2"/><path transform="translate(360 250)" d="M-10-6l10-6 10 6v12l-10 6-10-6z" class="gold o" stroke-width="2"/><path transform="translate(300 300)" d="M-10-6l10-6 10 6v12l-10 6-10-6z" class="gold o" stroke-width="2"/><g transform="translate(480 200)"><circle r="70" fill="#fffefd" class="o"/><path transform="translate(-26 -20)" d="M-10-6l10-6 10 6v12l-10 6-10-6z" class="violet o" stroke-width="2"/><path transform="translate(20 -30)" d="M-10-6l10-6 10 6v12l-10 6-10-6z" class="gold o" stroke-width="2"/><path transform="translate(0 18)" d="M-10-6l10-6 10 6v12l-10 6-10-6z" class="violet o" stroke-width="2"/><path transform="translate(30 30)" d="M-10-6l10-6 10 6v12l-10 6-10-6z" class="gold o" stroke-width="2"/><path transform="translate(-30 34)" d="M-10-6l10-6 10 6v12l-10 6-10-6z" class="gold o" stroke-width="2"/></g><path d="M408 160l-30 10" class="a"/>
+</svg>

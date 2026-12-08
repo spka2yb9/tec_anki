@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="つららの下がる寒い日に、凍った道で足を滑らせて転びそうな人のイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M20 22h560v22H20z" fill="#a0764a" class="o"/>
+<path d="M52 44l8 44 8-44zM104 44l6 30 6-30zM150 44l9 54 9-54zM214 44l6 28 6-28zM380 44l6 32 6-32zM432 44l9 50 9-50zM494 44l6 26 6-26zM540 44l8 40 8-40z" fill="#e1edfb" class="o"/>
+<path d="M0 290h600v110H0z" fill="#e8f4fb"/>
+<ellipse cx="300" cy="334" rx="250" ry="38" fill="#cfe3f7" class="o"/>
+<path d="M120 330l34-10M432 346l40-12M400 320l22-6M200 352l26-6" stroke="#fffefd" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(290 318) rotate(-28) scale(1.15)"><path d="M-12-8l-10 34M12-8l32 20" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#4e86c6" class="o"/><path d="M-22-70l-34-12-10-22M22-70l30-24 16-4" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-22-82q22 10 44 0v10q-22 10-44 0z" class="coral o"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-24-109q3-28 25-28 24 0 28 25-13-10-27-4-12-11-26 7z" fill="#34475a" stroke="#34475a" stroke-width="2"/><circle cx="-8" cy="-104" r="3" class="ink"/><circle cx="8" cy="-104" r="3" class="ink"/><ellipse cx="0" cy="-92" rx="4" ry="5" fill="#b74338"/></g>
+<g class="a"><path d="M360 316q16-10 34-6M352 334q18-2 34 6"/><path d="M196 172l-14-10M186 196h-18M212 156l-6-14"/></g>
+<g stroke="#4e86c6" stroke-width="3" stroke-linecap="round"><path d="M480 130v24M469.6 136l20.8 12M469.6 148l20.8-12M90 190v20M81.3 195l17.4 10M81.3 205l17.4-10M520 220v18M512.2 224.5l15.6 9M512.2 233.5l15.6-9"/></g>
+</svg>

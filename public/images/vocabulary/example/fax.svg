@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="受話器のついたファクス機に紙が差し込まれ、手前から文字の書かれた紙が出てきて、横に電波が描かれているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<g transform="translate(290 240)">
+  <path d="M-56-148h112v100h-112z" class="paper"/>
+  <path d="M-38-126h76M-38-108h60M-38-90h70" stroke="#80909d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M-160-10l24-50h272l24 50z" fill="#c3cbd1" class="o"/>
+  <rect x="-160" y="-10" width="320" height="86" rx="8" fill="#dfe6ea" class="o"/>
+  <path d="M-150-26q-4-30 20-30h40q24 0 20 30" fill="none" stroke="#2f4055" stroke-width="14" stroke-linecap="round"/>
+  <rect x="-156" y="-34" width="30" height="18" rx="8" class="ink"/><rect x="-94" y="-34" width="30" height="18" rx="8" class="ink"/>
+  <rect x="10" y="-52" width="64" height="18" rx="3" fill="#2f4055" transform="skewX(-20)"/>
+  <g class="ink"><circle cx="90" cy="-30" r="5"/><circle cx="106" cy="-30" r="5"/><circle cx="122" cy="-30" r="5"/><circle cx="86" cy="-18" r="5"/><circle cx="102" cy="-18" r="5"/><circle cx="118" cy="-18" r="5"/></g>
+  <rect x="-80" y="14" width="160" height="10" rx="5" fill="#2f4055"/>
+  <path d="M-64 20h128l10 92h-148z" class="paper"/>
+  <path d="M-42 50h84M-42 68h66M-42 86h80" stroke="#80909d" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g class="blues"><path d="M470 110q16 16 0 32M490 96q30 30 0 60M510 82q44 44 0 88"/></g>
+</svg>

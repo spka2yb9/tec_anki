@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="ほこりが積もってクモの巣が張った机と電気スタンドのイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<path d="M152 236v70M428 236v70" stroke="#a0764a" stroke-width="12" stroke-linecap="round"/>
+<path d="M330 236h92v44h-92z" fill="#c9a464" class="o"/><circle cx="376" cy="258" r="5" class="ink"/>
+<path d="M140 220h300v16H140z" fill="#c9a464" class="o"/>
+<path d="M142 222q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0q7-8 14 0v-2z" fill="#d6d1c4" stroke="#b8b4a8" stroke-width="2"/>
+<path d="M200 220h70v-18h-70z" class="blue o"/><path d="M198 202q37-8 74 0" fill="none" stroke="#d6d1c4" stroke-width="6" stroke-linecap="round"/>
+<path d="M370 220h40l-20-8z" fill="#80909d" class="o"/><path d="M390 212l-10-46 28-20" fill="none" stroke="#80909d" stroke-width="6" stroke-linecap="round"/><path d="M396 140l30-4-6 34z" fill="#80909d" class="o"/><path d="M400 138l24-3" stroke="#d6d1c4" stroke-width="5" stroke-linecap="round"/>
+<g fill="none" stroke="#9aa6b0" stroke-width="1.8"><path d="M158 236l0 50M158 236l20 40M158 236l34 22M158 236l40 4"/><path d="M158 252q9 2 13-4 7 3 12-3M158 268q13 2 18-7 10 2 16-8M158 284q18 0 26-14 13 0 18-14"/></g>
+<g fill="none" stroke="#9aa6b0" stroke-width="1.8"><path d="M440 128l0 92M440 128l-36 50M440 128l-60 8"/><path d="M440 150q-8 4-12 0-6 0-14 0M440 176q-12 6-18 2-12 0-24-12M440 200q-14 8-26 2"/></g>
+<path d="M300 0v128" stroke="#80909d" stroke-width="1.5"/><g transform="translate(300 136)"><path d="M-14-6l-6-6M-14 0h-10M-14 6l-6 8M14-6l6-6M14 0h10M14 6l6 8" stroke="#2f4055" stroke-width="2.5" stroke-linecap="round"/><ellipse rx="10" ry="12" class="ink"/></g>
+<circle cx="200" cy="150" r="3" fill="#b8b4a8"/><circle cx="230" cy="120" r="3" fill="#b8b4a8"/><circle cx="330" cy="140" r="3" fill="#b8b4a8"/><circle cx="390" cy="96" r="3" fill="#b8b4a8"/><circle cx="250" cy="170" r="3" fill="#b8b4a8"/><circle cx="180" cy="190" r="3" fill="#b8b4a8"/><circle cx="470" cy="140" r="3" fill="#b8b4a8"/><circle cx="350" cy="180" r="3" fill="#b8b4a8"/>
+</svg>

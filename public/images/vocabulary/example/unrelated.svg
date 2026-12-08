@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="リンゴと目覚まし時計がそれぞれ別の台に置かれ、そのあいだの鎖が途中で切れてつながっていないイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<path d="M100 330V236h100v94z" fill="#e4e9ee" class="o"/><path d="M90 236h120v-14H90z" fill="#c3cbd1" class="o"/>
+<path d="M400 330V236h100v94z" fill="#e4e9ee" class="o"/><path d="M390 236h120v-14H390z" fill="#c3cbd1" class="o"/>
+<path d="M150 214v-8M450 214v-8" stroke="#2f4055" stroke-width="0"/>
+<g transform="translate(150 170)"><path d="M0-34c-30-18-56 2-50 34 4 26 24 44 38 40 6-2 8-4 12-4s6 2 12 4c14 4 34-14 38-40 6-32-20-52-50-34z" class="coral o"/><path d="M0-34q-2-16 8-24" class="a"/><path d="M4-48q16-14 28-4-14 12-28 4z" class="green o"/><path d="M-30-14q-4 14 2 24" fill="none" stroke="#fffefd" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(450 166)"><path d="M-40-34l-12-12M40-34l12-12" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle r="46" class="blue o"/><circle r="36" fill="#fffefd" class="o"/><path d="M0 0v-24M0 0l16 10" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle r="4" class="ink"/><path d="M-30 46l-8 10M30 46l8 10" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/></g>
+<ellipse cx="214" cy="214" rx="16" ry="9" fill="none" stroke="#80909d" stroke-width="6"/><path d="M226 214h28" stroke="#80909d" stroke-width="7" stroke-linecap="round"/><ellipse cx="266" cy="214" rx="16" ry="9" fill="none" stroke="#80909d" stroke-width="6"/><path d="M288 206q16-8 18 4" fill="none" stroke="#80909d" stroke-width="6" stroke-linecap="round"/><path d="M288 222q12 6 16-2" fill="none" stroke="#80909d" stroke-width="6" stroke-linecap="round"/><ellipse cx="386" cy="214" rx="16" ry="9" fill="none" stroke="#80909d" stroke-width="6"/><path d="M346 214h28" stroke="#80909d" stroke-width="7" stroke-linecap="round"/><ellipse cx="334" cy="214" rx="16" ry="9" fill="none" stroke="#80909d" stroke-width="6"/><path d="M312 206q-16-8 -18 4" fill="none" stroke="#80909d" stroke-width="6" stroke-linecap="round"/><path d="M312 222q-12 6 -16-2" fill="none" stroke="#80909d" stroke-width="6" stroke-linecap="round"/>
+<path d="M286 196l28 28M314 196l-28 28" stroke="#e86452" stroke-width="7" stroke-linecap="round"/>
+</svg>

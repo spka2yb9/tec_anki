@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="牧場で牛と羊が頭を下げて草を食べているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<circle cx="520" cy="70" r="28" class="gold o"/>
+<path d="M0 230q150-20 300 0t300 0v170H0z" fill="#d7ecd9"/>
+<path d="M0 230q150-20 300 0t300 0" class="a"/>
+<path d="M40 196v40M140 194v40M460 194v40M560 196v40" stroke="#a0764a" stroke-width="8" stroke-linecap="round"/>
+<path d="M20 206q130-6 160-6M20 222h160M440 206h150M440 222h150" fill="none" stroke="#a0764a" stroke-width="5"/>
+<path d="M436 236q30 20 22 70" fill="none" stroke="#3a4756" stroke-width="9" stroke-linecap="round"/>
+<path d="M256 290v50M292 296v46M380 296v46M416 290v50" fill="none" stroke="#3a4756" stroke-width="15" stroke-linecap="round"/>
+<ellipse cx="335" cy="250" rx="105" ry="54" fill="#fffefd" class="o"/>
+<path d="M300 214q30-14 50 6t-16 34q-26 8-38-14zM392 226q22-10 34 6t-10 26q-18 6-26-10z" fill="#3a4756"/>
+<ellipse cx="362" cy="302" rx="20" ry="9" class="coralp o"/>
+<path d="M256 222q-44 0-64 30l-26 54q-6 18 10 24l22 6q18 2 24-14l34-58z" fill="#fffefd" class="o"/>
+<path d="M226 248l22-10 2 18zM190 262l-22-6 10 16z" fill="#3a4756" class="o"/>
+<ellipse cx="184" cy="328" rx="22" ry="14" transform="rotate(20 184 328)" class="coralp o"/>
+<circle cx="178" cy="326" r="2.5" class="ink"/><circle cx="192" cy="331" r="2.5" class="ink"/>
+<circle cx="204" cy="286" r="4.5" class="ink"/>
+<path d="M160 350l6-20M172 352l2-24M184 352l-4-20M196 350l-6-18" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/>
+<path d="M486 316v32M500 318v30M530 318v30M544 316v32" stroke="#3a4756" stroke-width="7" stroke-linecap="round"/>
+<path d="M470 300q-10-26 14-30 6-20 30-14 18-14 36 4 22 0 20 24 12 18-8 30-10 14-30 8-20 12-40 0-24 6-22-22z" fill="#fffefd" class="o"/>
+<ellipse cx="462" cy="330" rx="12" ry="19" transform="rotate(30 462 330)" fill="#3a4756" class="o"/>
+<path d="M470 316l12-4" stroke="#3a4756" stroke-width="7" stroke-linecap="round"/>
+<path d="M446 352l2-16M456 354v-18M466 352l-2-14" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/>
+<g stroke="#4e986a" stroke-width="4" stroke-linecap="round"><path d="M60 300l-4-14M68 300l4-16M100 370l-4-14M108 370l4-16M300 376l-4-14M308 376l4-16M560 380l-4-14M568 380l4-16"/></g>
+</svg>

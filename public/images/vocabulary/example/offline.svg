@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="電源プラグが抜け、雲とのつながりも切れて、Wi-Fiマークに赤い斜線が入った画面のイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<g transform="translate(110 80) scale(1.1)"><path d="M-52 16q-5-25 19-31 8-31 39-20 17 2 22 20 28-3 30 22 1 22-24 24h-66q-17-1-20-15z" class="bluep o"/></g>
+<path d="M140 112L200 156" fill="none" stroke="#80909d" stroke-width="3" stroke-dasharray="8 8"/>
+<path d="M160 124l16 16M176 124l-16 16" fill="none" stroke="#e86452" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(290 210)">
+<path d="M-14 60h28v40h-28zM-50 100h100" fill="#c9d3dc" class="o"/>
+<rect x="-140" y="-96" width="280" height="160" rx="12" class="ink"/>
+<rect x="-128" y="-84" width="256" height="136" rx="4" fill="#dfe4e8"/>
+<g transform="translate(0 -24)"><path d="M-44-16a64 64 0 0 1 88 0M-28 2a40 40 0 0 1 56 0M-13 18a18 18 0 0 1 26 0" fill="none" stroke="#9aa5ae" stroke-width="8" stroke-linecap="round"/><circle cx="0" cy="34" r="6" fill="#9aa5ae"/></g>
+<path d="M-50-56l100 88" fill="none" stroke="#e86452" stroke-width="8" stroke-linecap="round"/>
+</g>
+<path d="M300 310q0 30 60 30h70" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/>
+<g transform="translate(456 340)"><path d="M-26-16h40v32h-40z" fill="#c9d3dc" class="o"/><path d="M14-8h16M14 8h16" fill="none" stroke="#2f4055" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(540 300)"><rect x="-26" y="-40" width="52" height="80" rx="8" class="paper"/><path d="M-6-20v14M6-20v14M-6 8v14M6 8v14" fill="none" stroke="#2f4055" stroke-width="4" stroke-linecap="round"/></g>
+<path d="M494 326l10-6M494 340h12M494 354l10 6" fill="none" stroke="#80909d" stroke-width="3" stroke-linecap="round"/>
+</svg>

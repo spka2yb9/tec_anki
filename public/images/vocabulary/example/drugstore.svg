@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="緑の十字の看板を掲げ、窓の棚に薬のびんや箱が並ぶ店のイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 330h600v70H0z" fill="#dfe6ea"/>
+<path d="M0 330h600" class="a"/>
+<rect x="90" y="78" width="420" height="252" class="paper"/>
+<rect x="90" y="78" width="420" height="60" class="teal o"/>
+<rect x="272" y="86" width="56" height="44" rx="8" fill="#fffefd" class="o"/>
+<path d="M293 92h14v11h11v14h-11v11h-14v-11h-11v-14h11z" class="green"/>
+<path d="M90 138h420v14H90z" class="greenp o"/>
+<path d="M90 152a21 14 0 0 0 42 0a21 14 0 0 0 42 0a21 14 0 0 0 42 0a21 14 0 0 0 42 0a21 14 0 0 0 42 0a21 14 0 0 0 42 0a21 14 0 0 0 42 0a21 14 0 0 0 42 0a21 14 0 0 0 42 0a21 14 0 0 0 42 0z" class="green o"/>
+<rect x="110" y="184" width="226" height="130" class="bluep o"/>
+<path d="M110 236h226M110 284h226" fill="none" stroke="#2f4055" stroke-width="4"/>
+<g class="o">
+  <rect x="122" y="206" width="20" height="30" rx="4" fill="#fffefd"/><rect x="124" y="198" width="16" height="9" class="coral"/>
+  <rect x="150" y="200" width="22" height="36" rx="4" fill="#fffefd"/><rect x="153" y="192" width="16" height="9" class="teal"/>
+  <rect x="180" y="210" width="30" height="26" fill="#fff0c5"/>
+  <rect x="218" y="204" width="20" height="32" rx="4" fill="#fffefd"/><rect x="220" y="196" width="16" height="9" class="blue"/>
+  <rect x="122" y="256" width="34" height="28" fill="#e1edfb"/>
+  <rect x="164" y="250" width="22" height="34" rx="4" fill="#fffefd"/><rect x="167" y="242" width="16" height="9" class="green"/>
+  <rect x="194" y="260" width="34" height="24" fill="#fde9e3"/>
+  <rect x="236" y="252" width="20" height="32" rx="4" fill="#fffefd"/><rect x="238" y="244" width="16" height="9" class="violet"/>
+</g>
+<g transform="translate(294 214) rotate(-35)"><path d="M-30-14h30v28h-30a14 14 0 0 1 0-28z" class="coral o"/><path d="M0-14h30a14 14 0 0 1 0 28h-30z" fill="#fffefd" class="o"/></g>
+<rect x="370" y="184" width="110" height="146" fill="#c9d3dc" class="o"/>
+<rect x="382" y="196" width="86" height="134" class="bluep o"/>
+<path d="M454 252v26" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/>
+<path d="M510 170h26" fill="none" stroke="#2f4055" stroke-width="5"/>
+<circle cx="546" cy="200" r="28" class="green o"/>
+<path d="M540 184h12v10h10v12h-10v10h-12v-10h-10v-12h10z" fill="#fffefd"/>
+</svg>

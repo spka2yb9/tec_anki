@@ -58,8 +58,8 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // 語彙データ・イラスト(SVG)・IPAフォントまで含めて完全オフライン化する。
-        globPatterns: ['**/*.{js,css,html,svg,png,woff,woff2,ttf}'],
+        // 語彙データ・イラスト(SVG)・IPAフォント・読み上げ音声(mesm-tts, 約6.6MB)まで含めて完全オフライン化する。
+        globPatterns: ['**/*.{js,css,html,svg,png,woff,woff2,ttf}', 'mesm-tts/**'],
         maximumFileSizeToCacheInBytes: 12 * 1024 * 1024,
         cleanupOutdatedCaches: true,
         navigateFallback: 'index.html',

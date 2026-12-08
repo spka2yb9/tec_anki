@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="カレンダーの数日分が帯でつながれ、始まりと終わりの日の間に両矢印が引かれているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M120 52h360v262H120z" class="paper"/>
+<path d="M120 52h360v46H120z" class="coral o"/>
+<path d="M190 38v28M410 38v28" stroke="#2f4055" stroke-width="8" stroke-linecap="round"/>
+<rect x="136" y="110" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="184" y="110" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="232" y="110" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="280" y="110" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="328" y="110" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="376" y="110" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="424" y="110" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="136" y="160" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="184" y="160" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="232" y="160" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="280" y="160" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="328" y="160" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="376" y="160" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="424" y="160" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="136" y="210" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="184" y="210" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="232" y="210" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="280" y="210" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="328" y="210" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="376" y="210" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="424" y="210" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="136" y="260" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="184" y="260" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="232" y="260" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="280" y="260" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="328" y="260" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="376" y="260" width="40" height="42" rx="6" fill="#f1ece2"/><rect x="424" y="260" width="40" height="42" rx="6" fill="#f1ece2"/>
+<rect x="180" y="257" width="232" height="48" rx="24" class="gold" opacity=".6"/>
+<circle cx="204" cy="281" r="10" class="coral o"/><circle cx="388" cy="281" r="10" class="coral o"/>
+<path d="M204 300v44M388 300v44" class="muted"/>
+<path d="M212 350h168" class="a" marker-start="url(#ar)" marker-end="url(#ar)"/>
+</svg>

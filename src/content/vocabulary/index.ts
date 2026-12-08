@@ -3,7 +3,9 @@
 // - 既存8,800語(baseVocabulary)を読み込む。
 // - 「A1相当の内容語」を集約時に A1 へ再分類する。basicWords に載っている A2 の
 //   名詞・動詞・形容詞・副詞だけを対象にし、冠詞・代名詞・前置詞などの機能語は動かさない。
-// - TecAnki で追加した新規語・表現(newVocabulary)を足して、合計12,000件にする。
+// - TecAnki で追加した新規語・表現(newVocabulary)を足して12,000件にする。
+// - 例文に出てくるのに未収録だった語(exampleWordVocabulary)を最後に足す。
+//   takeoff と take off のように綴りが近い別語もあるため、重複除去の対象にしない。
 // - 記憶のコツ(mnemonic)は表示しないため読み込まない。コロケーションだけ後付け分を補完する。
 
 import type { CefrLevel, VocabularyEntry } from '../types'
@@ -11,6 +13,7 @@ import { baseVocabulary } from './base.ts'
 import { vocabularyCollocations } from './collocations.ts'
 import { newVocabulary } from './new/index.ts'
 import { basicWords } from '../basicWords.ts'
+import { exampleWordVocabulary } from './exampleWords.ts'
 
 const FUNCTION_POS = new Set(['冠詞', '代名詞', '前置詞', '接続詞', '限定詞', '数詞', '間投詞', '助動詞'])
 
@@ -46,7 +49,7 @@ const merged = dedupe([...baseVocabulary, ...newVocabulary]).map((entry) => {
   return extra ? { ...next, collocations: extra } : next
 })
 
-export const allVocabulary: VocabularyEntry[] = merged
+export const allVocabulary: VocabularyEntry[] = [...merged, ...exampleWordVocabulary]
 
 const vocabMap = new Map(allVocabulary.map((entry) => [entry.id, entry]))
 

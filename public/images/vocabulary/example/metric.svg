@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="一定の間隔で目盛りが刻まれた定規と、目盛り付きのメスシリンダー、おもり、巻き尺のイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 330h600v70H0z" fill="#e0c48c"/><path d="M0 330h600" class="a"/>
+<rect x="60" y="112" width="480" height="70" rx="6" class="goldp o"/>
+<path d="M80.0 120v30M84.4 120v11M88.8 120v11M93.2 120v11M97.6 120v11M102.0 120v20M106.4 120v11M110.8 120v11M115.2 120v11M119.6 120v11M124.0 120v30M128.4 120v11M132.8 120v11M137.2 120v11M141.6 120v11M146.0 120v20M150.4 120v11M154.8 120v11M159.2 120v11M163.6 120v11M168.0 120v30M172.4 120v11M176.8 120v11M181.2 120v11M185.6 120v11M190.0 120v20M194.4 120v11M198.8 120v11M203.2 120v11M207.6 120v11M212.0 120v30M216.4 120v11M220.8 120v11M225.2 120v11M229.6 120v11M234.0 120v20M238.4 120v11M242.8 120v11M247.2 120v11M251.6 120v11M256.0 120v30M260.4 120v11M264.8 120v11M269.2 120v11M273.6 120v11M278.0 120v20M282.4 120v11M286.8 120v11M291.2 120v11M295.6 120v11M300.0 120v30M304.4 120v11M308.8 120v11M313.2 120v11M317.6 120v11M322.0 120v20M326.4 120v11M330.8 120v11M335.2 120v11M339.6 120v11M344.0 120v30M348.4 120v11M352.8 120v11M357.2 120v11M361.6 120v11M366.0 120v20M370.4 120v11M374.8 120v11M379.2 120v11M383.6 120v11M388.0 120v30M392.4 120v11M396.8 120v11M401.2 120v11M405.6 120v11M410.0 120v20M414.4 120v11M418.8 120v11M423.2 120v11M427.6 120v11M432.0 120v30M436.4 120v11M440.8 120v11M445.2 120v11M449.6 120v11M454.0 120v20M458.4 120v11M462.8 120v11M467.2 120v11M471.6 120v11M476.0 120v30M480.4 120v11M484.8 120v11M489.2 120v11M493.6 120v11M498.0 120v20M502.4 120v11M506.8 120v11M511.2 120v11M515.6 120v11M520.0 120v30" stroke="#2f4055" stroke-width="2"/>
+<g transform="translate(140 330)"><path d="M-32-126h64v126h-64z" fill="#fffefd" class="o"/><path d="M-30-80h60v78h-60z" class="bluep"/><path d="M-30-80h60" class="blues"/>
+<path d="M-32-110h16M-32-90h10M-32-70h16M-32-50h10M-32-30h16M-32-10h10" stroke="#2f4055" stroke-width="2.5"/><path d="M-40-126h80" stroke="#2f4055" stroke-width="4" stroke-linecap="round"/></g>
+<path d="M256 330l12-58h64l12 58z" fill="#3a4756" class="o"/><path d="M282 272v-14q18-16 36 0v14" fill="none" stroke="#3a4756" stroke-width="9"/>
+<g transform="translate(450 300)"><path d="M10 18h100v12H10z" fill="#fff0c5" class="o"/><path d="M24 18v6M38 18v6M52 18v10M66 18v6M80 18v6M94 18v10" stroke="#2f4055" stroke-width="2"/><circle r="30" class="coral o"/><circle r="10" fill="#fffefd" class="o"/></g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="上の段では同じ四角が等間隔に並び、下の段では大きさも形も間隔もばらばらな図形が並んでいるイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M60 160h480" class="a"/>
+<g class="tealp o"><rect x="74" y="112" width="48" height="48" rx="6"/><rect x="154" y="112" width="48" height="48" rx="6"/><rect x="234" y="112" width="48" height="48" rx="6"/><rect x="314" y="112" width="48" height="48" rx="6"/><rect x="394" y="112" width="48" height="48" rx="6"/><rect x="474" y="112" width="48" height="48" rx="6"/></g>
+<g fill="none" stroke="#80909d" stroke-width="3"><path d="M98 172v10M178 172v10M258 172v10M338 172v10M418 172v10M498 172v10"/></g>
+<path d="M60 330h480" class="a"/>
+<g class="coral o">
+  <rect x="70" y="270" width="30" height="60" rx="6"/>
+  <rect x="112" y="300" width="64" height="30" rx="6"/>
+  <rect x="206" y="236" width="26" height="94" rx="6"/>
+  <rect x="246" y="290" width="40" height="40" rx="6" transform="rotate(10 266 310)"/>
+  <rect x="330" y="312" width="74" height="18" rx="6"/>
+  <rect x="420" y="256" width="38" height="74" rx="6" transform="rotate(-8 439 293)"/>
+  <rect x="490" y="286" width="44" height="44" rx="22"/>
+</g>
+<g fill="none" stroke="#80909d" stroke-width="3"><path d="M85 342v10M144 342v10M219 342v10M268 342v10M367 342v10M440 342v10M512 342v10"/></g>
+</svg>

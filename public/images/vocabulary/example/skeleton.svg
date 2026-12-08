@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="博物館の台の上に立つ首の長い恐竜の骨格を、子どもが指さして見上げているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 330h600v70H0z" fill="#e4e0d8"/>
+<path d="M0 330h600" class="a"/>
+<rect x="196" y="304" width="372" height="26" fill="#c9d3dc" class="o"/>
+<path d="M231 304V130M509 304V212" fill="none" stroke="#80909d" stroke-width="4"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M165 95C210 90 250 150 300 168S400 150 440 165S540 220 572 284M318 168q-14 40 2 80M342 164q-14 44 2 86M366 160q-12 46 4 88M390 158q-10 44 4 84M414 160q-8 40 4 76M312 182l-16 56 10 58h-20M328 182l4 58-8 56h-18M440 172l18 60-10 64h-20M426 172l-6 64 10 60h-20" stroke="#2f4055" stroke-width="13"/><path d="M165 95C210 90 250 150 300 168S400 150 440 165S540 220 572 284M318 168q-14 40 2 80M342 164q-14 44 2 86M366 160q-12 46 4 88M390 158q-10 44 4 84M414 160q-8 40 4 76M312 182l-16 56 10 58h-20M328 182l4 58-8 56h-18M440 172l18 60-10 64h-20M426 172l-6 64 10 60h-20" stroke="#f4efe2" stroke-width="8"/><path d="M165 95C210 90 250 150 300 168S400 150 440 165S540 220 572 284" stroke="#2f4055" stroke-width="8" stroke-dasharray="2 11"/></g>
+<ellipse cx="318" cy="180" rx="22" ry="12" transform="rotate(-20 318 180)" fill="#f4efe2" class="o"/>
+<ellipse cx="434" cy="176" rx="26" ry="14" transform="rotate(15 434 176)" fill="#f4efe2" class="o"/>
+<path d="M184 88q-24-16-56-6-10 10-2 18 30 10 58-2z" fill="#f4efe2" class="o"/>
+<circle cx="164" cy="88" r="5" class="ink"/>
+<path d="M134 98h36" fill="none" stroke="#2f4055" stroke-width="2.5" stroke-dasharray="3 4"/>
+<g transform="translate(104 356) scale(0.8)"><path d="M-12-8l-7 35M12-8l7 35" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#d99a2b" class="o"/><path d="M-22-70l-16 45M22-70l26-46" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-24-109q3-28 25-28 24 0 28 25-13-10-27-4-12-11-26 7z" fill="#34475a" stroke="#34475a" stroke-width="2"/><circle cx="-6" cy="-108" r="2.2" class="ink"/><circle cx="10" cy="-108" r="2.2" class="ink"/><ellipse cx="2" cy="-94" rx="4" ry="5" class="ink"/></g>
+</svg>

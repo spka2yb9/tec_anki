@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="給与明細の紙に、支給のプラスと控除のマイナスの行、合計の欄が並び、横に給料袋と硬貨があるイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 320h600v80H0z" fill="#c9a464"/><path d="M0 320h600" class="a"/><g transform="rotate(-3 300 190)"><rect x="180" y="36" width="230" height="300" rx="6" class="paper"/><path d="M180 36h230v52H180z" class="teal"/><path d="M180 88h230" stroke="#2f4055" stroke-width="2.5"/><circle cx="212" cy="56" r="10" fill="#fffefd"/><path d="M196 80q16-18 32 0" fill="#fffefd"/><rect x="240" y="52" width="100" height="8" rx="4" fill="#dff4ef"/><rect x="240" y="66" width="70" height="6" rx="3" fill="#dff4ef"/><circle cx="204" cy="110" r="10" class="green"/><path d="M198 110h12M204 104v12" stroke="#fffefd" stroke-width="3" stroke-linecap="round"/><rect x="224" y="106" width="90" height="8" rx="4" fill="#80909d"/><rect x="340" y="105" width="54" height="10" rx="3" fill="#5a6773"/><circle cx="204" cy="150" r="10" class="coral"/><path d="M198 150h12" stroke="#fffefd" stroke-width="3" stroke-linecap="round"/><rect x="224" y="146" width="70" height="8" rx="4" fill="#80909d"/><rect x="354" y="145" width="40" height="10" rx="3" fill="#5a6773"/><circle cx="204" cy="186" r="10" class="coral"/><path d="M198 186h12" stroke="#fffefd" stroke-width="3" stroke-linecap="round"/><rect x="224" y="182" width="70" height="8" rx="4" fill="#80909d"/><rect x="354" y="181" width="40" height="10" rx="3" fill="#5a6773"/><circle cx="204" cy="222" r="10" class="coral"/><path d="M198 222h12" stroke="#fffefd" stroke-width="3" stroke-linecap="round"/><rect x="224" y="218" width="70" height="8" rx="4" fill="#80909d"/><rect x="354" y="217" width="40" height="10" rx="3" fill="#5a6773"/><path d="M194 254h204" stroke="#80909d" stroke-width="2.5" stroke-dasharray="6 6"/><rect x="192" y="268" width="206" height="40" rx="6" class="goldp o"/><circle cx="214" cy="288" r="11" class="gold o"/><rect x="326" y="280" width="62" height="14" rx="3" fill="#2f4055"/></g><g transform="translate(500 300) rotate(8)"><rect x="-60" y="-40" width="120" height="80" rx="6" fill="#d6b080" class="o"/><path d="M-60-40l60 40 60-40" fill="none" stroke="#2f4055" stroke-width="2.5"/></g><g><ellipse cx="100" cy="312" rx="26" ry="8" class="gold o"/><ellipse cx="100" cy="302" rx="26" ry="8" class="gold o"/><ellipse cx="100" cy="292" rx="26" ry="8" class="gold o"/><ellipse cx="96" cy="282" rx="26" ry="8" class="gold o"/></g>
+</svg>

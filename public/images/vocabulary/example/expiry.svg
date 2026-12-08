@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="クレジットカードの小さな期限の欄が赤く囲まれ、カレンダーの印をつけた日へ点線の矢印がつながっているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<g transform="translate(178 205) rotate(-8)">
+  <rect x="-118" y="-74" width="236" height="148" rx="16" class="blue o"/>
+  <rect x="-118" y="-46" width="236" height="26" fill="#2f4055"/>
+  <rect x="-92" y="-6" width="44" height="34" rx="6" class="gold o"/>
+  <path d="M-92 11h44M-70-6v34" stroke="#a66b15" stroke-width="2" fill="none"/>
+  <rect x="-92" y="42" width="110" height="9" rx="4.5" fill="#e1edfb"/>
+  <rect x="38" y="38" width="56" height="16" rx="5" fill="#fffefd"/>
+  <ellipse cx="66" cy="46" rx="42" ry="22" class="corals" stroke-width="5"/>
+</g>
+<g transform="translate(436 196)">
+  <rect x="-98" y="-96" width="196" height="200" rx="12" class="paper"/>
+  <path d="M-98-58v-26a12 12 0 0 1 12-12h172a12 12 0 0 1 12 12v26z" class="coral o"/>
+  <path d="M-50-108v26M50-108v26" stroke="#2f4055" stroke-width="8" stroke-linecap="round"/>
+  <rect x="-78" y="-34" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M-74 -31l16 14M-58 -31l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="-46" y="-34" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M-42 -31l16 14M-26 -31l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="-14" y="-34" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M-10 -31l16 14M6 -31l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="18" y="-34" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M22 -31l16 14M38 -31l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="50" y="-34" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M54 -31l16 14M70 -31l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="-78" y="-6" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M-74 -3l16 14M-58 -3l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="-46" y="-6" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M-42 -3l16 14M-26 -3l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="-14" y="-6" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M-10 -3l16 14M6 -3l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="18" y="-6" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M22 -3l16 14M38 -3l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="50" y="-6" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M54 -3l16 14M70 -3l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="-78" y="22" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M-74 25l16 14M-58 25l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="-46" y="22" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M-42 25l16 14M-26 25l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="-14" y="22" width="24" height="20" rx="3" fill="#e3e8ec"/><path d="M-10 25l16 14M6 25l-16 14" stroke="#80909d" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="18" y="22" width="24" height="20" rx="3" fill="#e3e8ec"/><rect x="50" y="22" width="24" height="20" rx="3" fill="#e3e8ec"/><rect x="-78" y="50" width="24" height="20" rx="3" fill="#e3e8ec"/><rect x="-46" y="50" width="24" height="20" rx="3" fill="#e3e8ec"/><rect x="-14" y="50" width="24" height="20" rx="3" fill="#e3e8ec"/><rect x="18" y="50" width="24" height="20" rx="3" fill="#e3e8ec"/><rect x="50" y="50" width="24" height="20" rx="3" fill="#e3e8ec"/>
+  <circle cx="30" cy="32" r="19" fill="none" stroke="#e86452" stroke-width="5"/>
+</g>
+<path d="M268 268q100 40 180-12" class="muted"/><path d="M454.0 252.0L445.4 268.1L435.8 253.4z" fill="#80909d"/>
+<g transform="translate(70 70)"><path d="M-18-26h36M-18 26h36M-14-26q0 18 14 26-14 8-14 26M14-26q0 18-14 26 14 8 14 26" fill="#fff0c5" class="o"/><path d="M-9 22h18l-9-8z" class="gold"/></g>
+</svg>

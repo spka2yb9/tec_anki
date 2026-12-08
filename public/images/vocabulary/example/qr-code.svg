@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="テーブルの上に立てた四角い模様のコードに、手に持ったスマートフォンを向けて読み取っているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 290h600v110H0z" fill="#c9a464"/><path d="M0 290h600" class="a"/>
+<path d="M136 290l16-196h136l16 196z" fill="#fffefd" class="o"/>
+<path transform="translate(172 124) scale(5.2)" d="M0 0h7v1h-7zM8 0h1v1h-1zM12 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM12 1h1v1h-1zM18 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM12 2h1v1h-1zM14 2h3v1h-3zM18 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h3v1h-3zM18 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM14 4h3v1h-3zM18 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM12 5h1v1h-1zM18 5h1v1h-1zM0 6h7v1h-7zM9 6h2v1h-2zM12 6h7v1h-7zM8 7h1v1h-1zM0 8h6v1h-6zM7 8h1v1h-1zM9 8h3v1h-3zM13 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM0 9h1v1h-1zM3 9h1v1h-1zM6 9h1v1h-1zM8 9h2v1h-2zM11 9h1v1h-1zM14 9h4v1h-4zM1 10h4v1h-4zM7 10h2v1h-2zM12 10h2v1h-2zM15 10h3v1h-3zM8 11h2v1h-2zM11 11h3v1h-3zM15 11h2v1h-2zM0 12h7v1h-7zM9 12h1v1h-1zM11 12h3v1h-3zM15 12h4v1h-4zM0 13h1v1h-1zM6 13h1v1h-1zM8 13h4v1h-4zM13 13h1v1h-1zM15 13h4v1h-4zM0 14h1v1h-1zM2 14h3v1h-3zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM14 14h2v1h-2zM18 14h1v1h-1zM0 15h1v1h-1zM2 15h3v1h-3zM6 15h1v1h-1zM11 15h2v1h-2zM14 15h2v1h-2zM0 16h1v1h-1zM2 16h3v1h-3zM6 16h1v1h-1zM8 16h1v1h-1zM10 16h3v1h-3zM14 16h4v1h-4zM0 17h1v1h-1zM6 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM15 17h2v1h-2zM0 18h7v1h-7zM9 18h2v1h-2zM12 18h1v1h-1zM14 18h1v1h-1zM16 18h3v1h-3z" class="ink"/>
+<g transform="translate(220 258)" fill="none" stroke="#80909d" stroke-width="3.5" stroke-linecap="round"><path d="M-14-14v28M-20-14v8q0 6 6 6t6-6v-8M12-14q8 4 8 14h-6v14"/></g>
+<path d="M248 146L392 176M248 232L392 214" fill="none" stroke="#d99a2b" stroke-width="2.5" stroke-dasharray="6 6"/>
+<path d="M600 400L500 310" fill="none" stroke="#f2c29d" stroke-width="36" stroke-linecap="round"/>
+<g transform="translate(450 200) rotate(-8)">
+<g fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"><ellipse cx="-58" cy="20" rx="13" ry="9"/><ellipse cx="-60" cy="42" rx="13" ry="9"/><ellipse cx="-58" cy="64" rx="13" ry="9"/></g>
+<rect x="-58" y="-100" width="116" height="200" rx="16" class="ink"/>
+<rect x="-50" y="-86" width="100" height="168" rx="6" fill="#e1edfb"/>
+<path transform="translate(-26.6 -26.6) scale(2.8)" d="M0 0h7v1h-7zM8 0h1v1h-1zM12 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM12 1h1v1h-1zM18 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM12 2h1v1h-1zM14 2h3v1h-3zM18 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h3v1h-3zM18 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM14 4h3v1h-3zM18 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM12 5h1v1h-1zM18 5h1v1h-1zM0 6h7v1h-7zM9 6h2v1h-2zM12 6h7v1h-7zM8 7h1v1h-1zM0 8h6v1h-6zM7 8h1v1h-1zM9 8h3v1h-3zM13 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM0 9h1v1h-1zM3 9h1v1h-1zM6 9h1v1h-1zM8 9h2v1h-2zM11 9h1v1h-1zM14 9h4v1h-4zM1 10h4v1h-4zM7 10h2v1h-2zM12 10h2v1h-2zM15 10h3v1h-3zM8 11h2v1h-2zM11 11h3v1h-3zM15 11h2v1h-2zM0 12h7v1h-7zM9 12h1v1h-1zM11 12h3v1h-3zM15 12h4v1h-4zM0 13h1v1h-1zM6 13h1v1h-1zM8 13h4v1h-4zM13 13h1v1h-1zM15 13h4v1h-4zM0 14h1v1h-1zM2 14h3v1h-3zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM14 14h2v1h-2zM18 14h1v1h-1zM0 15h1v1h-1zM2 15h3v1h-3zM6 15h1v1h-1zM11 15h2v1h-2zM14 15h2v1h-2zM0 16h1v1h-1zM2 16h3v1h-3zM6 16h1v1h-1zM8 16h1v1h-1zM10 16h3v1h-3zM14 16h4v1h-4zM0 17h1v1h-1zM6 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM15 17h2v1h-2zM0 18h7v1h-7zM9 18h2v1h-2zM12 18h1v1h-1zM14 18h1v1h-1zM16 18h3v1h-3z" class="ink"/>
+<path d="M-36-22v-14h14M22-36h14v14M36 22v14H22M-22 36h-14V22" fill="none" stroke="#238b83" stroke-width="4" stroke-linecap="round"/>
+<path d="M-40 0h80" fill="none" stroke="#e86452" stroke-width="3"/>
+<g fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"><path d="M-46 96q0-22 30-24h50q30 2 34 28 0 30-36 34h-44q-34-6-34-38z"/><ellipse cx="54" cy="40" rx="11" ry="28" transform="rotate(-6 54 40)"/></g>
+</g>
+<g transform="translate(70 290)"><path d="M-22-36h44l-6 36h-32z" class="paper"/><path d="M22-28q12 0 12 10t-12 10" class="a"/></g>
+</svg>

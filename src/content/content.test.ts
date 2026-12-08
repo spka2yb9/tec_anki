@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { allVocabulary, LEVELS } from './vocabulary'
 import { newVocabularyData } from './vocabulary/new/data.ts'
 import { vocabularyIllustrations } from './vocabulary/illustrations'
+import { exampleWordVocabulary } from './vocabulary/exampleWords.ts'
 
 function stemOf(word: string): string {
   const first = word.split(' ')[0]
@@ -9,8 +10,8 @@ function stemOf(word: string): string {
 }
 
 describe('語彙データ', () => {
-  it('合計12,000件', () => {
-    expect(allVocabulary).toHaveLength(12_000)
+  it('合計12,440件(12,000件 + 例文に出てくる語440件)', () => {
+    expect(allVocabulary).toHaveLength(12_440)
   })
 
   it('見出し語とIDが一意', () => {
@@ -51,6 +52,19 @@ describe('語彙データ', () => {
   it('新規すべてにイラストがある', () => {
     for (const entry of newVocabularyData) {
       expect(vocabularyIllustrations[entry.id], entry.word).toBeDefined()
+    }
+  })
+
+  it('例文由来の追加語すべてに、実在するイラストファイルがある', () => {
+    const files = new Set(
+      Object.keys(import.meta.glob('../../public/images/vocabulary/example/*.svg')).map((path) =>
+        path.replace('../../public/', ''),
+      ),
+    )
+    for (const entry of exampleWordVocabulary) {
+      const illustration = vocabularyIllustrations[entry.id]
+      expect(illustration, entry.word).toBeDefined()
+      expect(files.has(illustration.src), illustration.src).toBe(true)
     }
   })
 

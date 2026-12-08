@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="ディーゼル機関車が、色とりどりのコンテナを積んだ貨車を引いて線路を走っているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 340h600v60H0z" fill="#d8d3ca"/>
+<g fill="#a66b15"><rect x="30" y="344" width="14" height="14"/><rect x="90" y="344" width="14" height="14"/><rect x="150" y="344" width="14" height="14"/><rect x="210" y="344" width="14" height="14"/><rect x="270" y="344" width="14" height="14"/><rect x="330" y="344" width="14" height="14"/><rect x="390" y="344" width="14" height="14"/><rect x="450" y="344" width="14" height="14"/><rect x="510" y="344" width="14" height="14"/><rect x="570" y="344" width="14" height="14"/></g>
+<path d="M0 340h600" stroke="#2f4055" stroke-width="4"/>
+<path d="M16 308h196v12H16zM230 308h196v12H230z" fill="#3a4756" class="o"/>
+<circle cx="40" cy="328" r="12" class="ink"/><circle cx="70" cy="328" r="12" class="ink"/><circle cx="160" cy="328" r="12" class="ink"/><circle cx="190" cy="328" r="12" class="ink"/><circle cx="254" cy="328" r="12" class="ink"/><circle cx="284" cy="328" r="12" class="ink"/><circle cx="374" cy="328" r="12" class="ink"/><circle cx="404" cy="328" r="12" class="ink"/>
+<rect x="22" y="230" width="184" height="78" fill="#e86452" class="o"/><path d="M36 238v62M52 238v62M68 238v62M84 238v62M100 238v62M116 238v62M132 238v62M148 238v62M164 238v62M180 238v62" stroke="#2f4055" stroke-width="2" opacity=".5"/><rect x="236" y="230" width="184" height="78" fill="#4e86c6" class="o"/><path d="M250 238v62M266 238v62M282 238v62M298 238v62M314 238v62M330 238v62M346 238v62M362 238v62M378 238v62M394 238v62" stroke="#2f4055" stroke-width="2" opacity=".5"/><rect x="236" y="152" width="184" height="78" fill="#238b83" class="o"/><path d="M250 160v62M266 160v62M282 160v62M298 160v62M314 160v62M330 160v62M346 160v62M362 160v62M378 160v62M394 160v62" stroke="#2f4055" stroke-width="2" opacity=".5"/>
+<path d="M212 314h18M426 314h18" stroke="#2f4055" stroke-width="5"/>
+<path d="M444 200h110q26 0 30 26l4 94H444z" class="gold o"/>
+<path d="M520 212h36q12 0 14 14l2 20h-52z" class="bluep o"/>
+<path d="M444 270h144" stroke="#a66b15" stroke-width="6"/>
+<path d="M470 200v-16h24v16" fill="#3a4756" class="o"/>
+<circle cx="470" cy="328" r="12" class="ink"/><circle cx="500" cy="328" r="12" class="ink"/><circle cx="540" cy="328" r="12" class="ink"/><circle cx="570" cy="328" r="12" class="ink"/>
+</svg>

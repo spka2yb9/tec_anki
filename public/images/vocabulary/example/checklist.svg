@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="クリップボードの用紙に四角いチェック欄が並び、上から3つに緑のチェックが入り、4つ目に鉛筆でチェックを書き込んでいるイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<g transform="translate(280 212) rotate(-4)">
+<rect x="-132" y="-172" width="264" height="344" rx="14" fill="#b08a62" class="o"/>
+<rect x="-112" y="-142" width="224" height="298" class="paper"/>
+<rect x="-46" y="-188" width="92" height="36" rx="8" fill="#c9d3dc" class="o"/><circle cx="0" cy="-176" r="6" fill="#fffaf1" class="o"/>
+<rect x="-90" y="-116" width="30" height="30" rx="4" fill="#fffefd" stroke="#2f4055" stroke-width="2.5"/><rect x="-44" y="-105" width="120" height="10" rx="5" fill="#c3ccd3"/><path d="M-84 -102l9 10 18-24" fill="none" stroke="#4e986a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="-90" y="-62" width="30" height="30" rx="4" fill="#fffefd" stroke="#2f4055" stroke-width="2.5"/><rect x="-44" y="-51" width="96" height="10" rx="5" fill="#c3ccd3"/><path d="M-84 -48l9 10 18-24" fill="none" stroke="#4e986a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="-90" y="-8" width="30" height="30" rx="4" fill="#fffefd" stroke="#2f4055" stroke-width="2.5"/><rect x="-44" y="3" width="130" height="10" rx="5" fill="#c3ccd3"/><path d="M-84 6l9 10 18-24" fill="none" stroke="#4e986a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="-90" y="46" width="30" height="30" rx="4" fill="#fffefd" stroke="#2f4055" stroke-width="2.5"/><rect x="-44" y="57" width="104" height="10" rx="5" fill="#c3ccd3"/><rect x="-90" y="100" width="30" height="30" rx="4" fill="#fffefd" stroke="#2f4055" stroke-width="2.5"/><rect x="-44" y="111" width="116" height="10" rx="5" fill="#c3ccd3"/>
+<path d="M-84 60l8 8" fill="none" stroke="#4e986a" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g transform="translate(212 282) rotate(-50)"><path d="M0 0l12-7v14z" fill="#f3c7a5" class="o"/><path d="M0 0l5-3v6z" class="ink"/><path d="M12-7h120v14h-120z" class="gold o"/><path d="M132-7h16v14h-16z" class="coral o"/></g>
+</svg>

@@ -31,6 +31,12 @@ describe('ExampleSentence', () => {
     expect(await screen.findByRole('tooltip')).toHaveTextContent('give up')
   })
 
+  it('目的語を挟んだ句動詞も繋げて意味を出す', async () => {
+    render(<ExampleSentence sentence="Please put the books back on the right shelf." />)
+    fireEvent.click(screen.getByRole('button', { name: 'put the books back' }))
+    expect(await screen.findByRole('tooltip')).toHaveTextContent('put back')
+  })
+
   it('代名詞を含む熟語も繋げて意味を出す', async () => {
     render(<ExampleSentence sentence="I'll pick you up at seven." />)
     expect(screen.queryByRole('button', { name: 'pick' })).toBeNull()

@@ -53,7 +53,11 @@ function readStudy(deck: StudyDeck, now = new Date()) {
   const calculated = deck.plan(cards, settings, daily, now.getTime())
   const plan = { ...calculated, reviewIds: calculated.reviewIds.filter(deck.hasCard) }
   const canRepeat = !deck.limitRepeats || daily.reviews < settings.reviewsPerDay
-  const run = resumeStudy(saved, plan, date, cards, deck.hasCard, canRepeat, now.getTime())
+  const resumed = resumeStudy(saved, plan, date, cards, deck.hasCard, canRepeat, now.getTime())
+  // 一通り出題し終えたセッションは完了画面を挟まず、その時点の計画で次を始める。
+  const run = resumed.session.finished && resumed.session.total > 0
+    ? { session: startSession([...plan.reviewIds, ...plan.newIds]), revealed: false }
+    : resumed
   return { date, cards, run, plan, started: !deck.startNote || saved?.date === date }
 }
 
@@ -153,6 +157,17 @@ export function Study({ deck }: { deck: StudyDeck }) {
     saveRun({ ...runRef.current, revealed: true })
   }, [refresh, saveRun])
 
+  const restart = useCallback(() => {
+    const next = readStudy(deck)
+    dateRef.current = next.date
+    cardsRef.current = next.cards
+    setPlan(next.plan)
+    setStarted(true)
+    setPrepared(null)
+    setError('')
+    saveRun({ session: startSession([...next.plan.reviewIds, ...next.plan.newIds]), revealed: false })
+  }, [deck, saveRun])
+
   const rate = useCallback(async (grade: ReviewGrade) => {
     if (!ready || !revealed || answering.current) return
     const at = new Date()
@@ -188,6 +203,8 @@ export function Study({ deck }: { deck: StudyDeck }) {
         ...active, learning: [], queue: active.queue.filter((cardId) => !cardsRef.current[cardId]),
       } : active
       saveRun({ session: completeCard(remaining, delta === null ? null : at.getTime() + delta, at.getTime()), revealed: false })
+      // 一通り出題し終えたら「もう一度」と同じく次のセッションへ進む。計画が空なら「出題するカードがありません」で止まる。
+      if (runRef.current.session.finished) restart()
       setTick(Date.now())
       window.dispatchEvent(new CustomEvent(STUDY_SAVED_EVENT, { detail: keys.session }))
     } catch {
@@ -196,7 +213,7 @@ export function Study({ deck }: { deck: StudyDeck }) {
       answering.current = false
       setBusy(false)
     }
-  }, [deck, ready, refresh, revealed, saveRun])
+  }, [deck, ready, refresh, restart, revealed, saveRun])
 
   const audio = content?.audio
   useEffect(() => {
@@ -226,36 +243,16 @@ export function Study({ deck }: { deck: StudyDeck }) {
     return () => window.removeEventListener('keydown', onKey)
   }, [audio, ready, revealed, rate, reveal])
 
-  const restart = () => {
-    const next = readStudy(deck)
-    dateRef.current = next.date
-    cardsRef.current = next.cards
-    setPlan(next.plan)
-    setStarted(true)
-    setPrepared(null)
-    setError('')
-    saveRun({ session: startSession([...next.plan.reviewIds, ...next.plan.newIds]), revealed: false })
-  }
-
-  if (!started || session.total === 0 || session.finished) {
+  if (!started || session.total === 0) {
     return (
       <section className="page study-page" aria-label={deck.title}>
         <div className="study-complete">
-          {started && session.finished && session.total > 0 ? (
-            <div role="status">
-              <p className="study-complete-mark" aria-hidden="true">✓</p>
-              <h2>今日のセッション完了</h2>
-              <p>{session.answered}回回答しました。</p>
-            </div>
-          ) : (
-            <h2>{session.total ? '今日の学習' : '出題するカードがありません'}</h2>
-          )}
-          {(!started || session.total === 0) && deck.startNote?.(plan)}
-          {started && session.total > 0 && deck.limitRepeats && plan.dueTotal > 0 && <p>期日が来た復習が {plan.dueTotal}枚残っています。</p>}
+          <h2>{session.total ? '今日の学習' : '出題するカードがありません'}</h2>
+          {deck.startNote?.(plan)}
           <div className="home-actions">
             {session.total > 0 && (
               <button type="button" className="btn-primary btn-large" onClick={restart}>
-                {started ? 'もう一度' : '学習を始める'}
+                学習を始める
               </button>
             )}
             <Link className="btn-secondary btn-large" to={deck.listUrl}>{deck.listLabel}</Link>

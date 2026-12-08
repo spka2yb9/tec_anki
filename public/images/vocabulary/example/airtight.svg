@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="パッキンとクリップで閉じた米の容器に、外の空気が入れずに跳ね返されているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 326h600v74H0z" class="ground"/>
+<rect x="200" y="150" width="200" height="176" rx="18" fill="#e8f4fb" class="o"/>
+<path d="M214 214q86-16 172 0v94q0 8-8 8H222q-8 0-8-8z" fill="#fffefd"/>
+<g fill="#fffefd" stroke="#c9d3dc" stroke-width="2"><ellipse cx="236" cy="236" rx="6" ry="3.5" transform="rotate(20 236 236)"/><ellipse cx="270" cy="250" rx="6" ry="3.5" transform="rotate(-30 270 250)"/><ellipse cx="306" cy="232" rx="6" ry="3.5"/><ellipse cx="342" cy="252" rx="6" ry="3.5" transform="rotate(40 342 252)"/><ellipse cx="372" cy="232" rx="6" ry="3.5" transform="rotate(-20 372 232)"/><ellipse cx="250" cy="284" rx="6" ry="3.5" transform="rotate(-40 250 284)"/><ellipse cx="292" cy="278" rx="6" ry="3.5" transform="rotate(10 292 278)"/><ellipse cx="330" cy="292" rx="6" ry="3.5" transform="rotate(-10 330 292)"/><ellipse cx="364" cy="276" rx="6" ry="3.5" transform="rotate(30 364 276)"/><ellipse cx="280" cy="304" rx="6" ry="3.5" transform="rotate(50 280 304)"/></g>
+<path d="M224 172v40" stroke="#fffefd" stroke-width="8" stroke-linecap="round"/>
+<path d="M194 151h212" stroke="#e86452" stroke-width="7"/>
+<rect x="186" y="120" width="228" height="28" rx="10" class="teal o"/>
+<rect x="274" y="104" width="52" height="18" rx="7" class="teald o"/>
+<path d="M176 126h20v48h-20zM404 126h20v48h-20z" class="teald o"/>
+<g fill="none" stroke="#80909d" stroke-width="3" stroke-linecap="round"><path d="M40 150q12-10 24 0t24 0t24 0" marker-end="url(#ar)"/><path d="M30 210q12-10 24 0t24 0t24 0t24 0" marker-end="url(#ar)"/><path d="M40 270q12-10 24 0t24 0t24 0" marker-end="url(#ar)"/><path d="M560 150q-12-10-24 0t-24 0t-24 0" marker-end="url(#ar)"/><path d="M570 210q-12-10-24 0t-24 0t-24 0t-24 0" marker-end="url(#ar)"/><path d="M560 270q-12-10-24 0t-24 0t-24 0" marker-end="url(#ar)"/></g>
+<g stroke="#e86452" stroke-width="5" stroke-linecap="round"><path d="M142 142l14 14M156 142l-14 14M154 202l14 14M168 202l-14 14M142 262l14 14M156 262l-14 14M444 142l14 14M458 142l-14 14M432 202l14 14M446 202l-14 14M444 262l14 14M458 262l-14 14"/></g>
+</svg>

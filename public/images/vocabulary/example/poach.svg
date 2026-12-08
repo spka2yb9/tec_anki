@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="火にかけた鍋の湯の中で、割り入れた卵が静かにゆでられているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M60 330h480v70H60z" fill="#5a6773" class="o"/><path d="M60 330h480" stroke="#2f4055" stroke-width="4"/><path d="M250 330q-9-14 0-26 9 12 0 26zM300 330q-9-14 0-26 9 12 0 26zM350 330q-9-14 0-26 9 12 0 26z" class="blue o"/><path d="M440 232h124" stroke="#2f4055" stroke-width="14" stroke-linecap="round"/><path d="M160 220h280v60q0 30-30 30H190q-30 0-30-30z" fill="#c3cbd1" class="o"/><ellipse cx="300" cy="220" rx="140" ry="34" fill="#dfe6ea" class="o"/><ellipse cx="300" cy="224" rx="124" ry="25" fill="#cfe3f2"/><path d="M246 230q-12-18 18-22 42-10 58 4 24 12-4 24-32 8-58 0-16-4-14-6z" fill="#fffefd" class="o"/><ellipse cx="282" cy="222" rx="15" ry="9" class="gold o"/><g fill="#fffefd" stroke="#9fb8cc" stroke-width="1.5"><circle cx="210" cy="222" r="4"/><circle cx="364" cy="226" r="5"/><circle cx="390" cy="216" r="3.5"/><circle cx="228" cy="236" r="3"/></g><g class="muted"><path d="M250 176q-14-26 4-50M310 168q-14-28 6-54M370 176q-12-24 4-46"/></g><g transform="translate(104 316)"><path d="M-26-16l6-8 6 6 6-8 6 6 6-8 6 6 6-6 4 12q0 28-26 28t-26-28z" fill="#fdf8ec" class="o"/></g><g transform="translate(150 318) rotate(24)"><path d="M-20-12l6-8 6 6 6-8 6 6 6-6 6 10q0 24-18 24t-18-24z" fill="#fdf8ec" class="o"/></g>
+</svg>

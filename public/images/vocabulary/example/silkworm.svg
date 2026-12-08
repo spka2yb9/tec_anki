@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="白いカイコが緑のクワの葉の端をかじって食べ、そばに白い繭があるイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<defs><clipPath id="silkworm-leaf"><path d="M110 300Q150 110 440 100Q420 310 110 300z"/></clipPath></defs>
+<path d="M110 300l-26 30" fill="none" stroke="#34734d" stroke-width="7" stroke-linecap="round"/>
+<path d="M110 300Q150 110 440 100Q420 310 110 300z" class="green o"/>
+<g fill="none" stroke="#34734d" stroke-width="4" stroke-linecap="round"><path d="M116 296Q280 210 432 106"/><path d="M190 250l-8-50M250 214l0-60M310 178l10-50M230 228l40 34M300 186l50 32M366 146l44 20"/></g>
+<g clip-path="url(#silkworm-leaf)"><circle cx="213" cy="156" r="21" fill="#fffaf1" stroke="#2f4055" stroke-width="2.5"/><circle cx="250" cy="138" r="18" fill="#fffaf1" stroke="#2f4055" stroke-width="2.5"/><circle cx="182" cy="182" r="12" fill="#fffaf1" stroke="#2f4055" stroke-width="2.5"/></g>
+<g fill="none" stroke="#c9bfa8" stroke-width="5" stroke-linecap="round"><path d="M260 222v10M290 228v10M320 230v10M350 228v10"/></g>
+<g fill="#f6f1e6" class="o">
+  <circle cx="372" cy="218" r="11"/><circle cx="352" cy="222" r="13"/><circle cx="330" cy="222" r="15"/><circle cx="306" cy="218" r="16"/><circle cx="282" cy="212" r="16"/><circle cx="260" cy="202" r="16"/><circle cx="242" cy="186" r="15"/>
+</g>
+<path d="M376 210l10-8" fill="none" stroke="#2f4055" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M270 196q4 6 10 4M292 200q4 6 10 4" fill="none" stroke="#80909d" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="234" cy="181" r="3" class="ink"/>
+<path d="M226 192q4 3 8 0" fill="none" stroke="#2f4055" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(482 300)"><path d="M-30 30h60" fill="none" stroke="#a0764a" stroke-width="6" stroke-linecap="round"/><ellipse cx="0" cy="4" rx="40" ry="24" fill="#fffefd" class="o"/><g fill="none" stroke="#c9bfa8" stroke-width="2.5" stroke-linecap="round"><path d="M-28-4q10 8 22 0t22 0M-30 10q12 8 26 0t26 0M-16-16q8 6 18 0"/></g></g>
+<path d="M60 360h480" class="a"/>
+</svg>

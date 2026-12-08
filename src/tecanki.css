@@ -223,12 +223,17 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* スクロールしてもヘッダー(107〜108px)の直下に残す。周りの帯で下を流れるカードを隠す。 */
 .study-progress {
+  position: sticky;
+  z-index: 20;
+  top: 113px;
   height: 8px;
   margin: 0.65rem 0 0.9rem;
   overflow: hidden;
   background: #e6ecee;
   border-radius: 999px;
+  box-shadow: 0 0 0 6px var(--canvas);
 }
 
 .study-progress > span {
@@ -464,17 +469,6 @@
 
 .study-complete h2 { margin: 0; }
 .study-complete p { margin: 0; color: var(--ink-650); }
-.study-complete-mark {
-  display: grid;
-  width: 3.2rem;
-  height: 3.2rem;
-  place-items: center;
-  color: #fff;
-  background: var(--green);
-  border-radius: 50%;
-  font-size: 1.7rem;
-  font-weight: 800;
-}
 
 /* ---------- 教材一覧 ---------- */
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="流しに水があふれそうなほどたまり、排水管の曲がった部分にごみのかたまりが詰まって赤いバツがついているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<rect x="80" y="140" width="440" height="30" rx="4" fill="#dfe6ea" class="o"/>
+<path d="M150 170v250M450 170v250" stroke="#c9a464" stroke-width="0"/>
+<path d="M170 170h260l-20 110h-220z" fill="#eef4f8" class="o"/>
+<path d="M171 176h258l-19 104h-220z" class="bluep"/>
+<path d="M170 170h260l-20 110h-220z" fill="none" class="o"/>
+<path d="M290 280v40q0 30 30 30t30-30v-10h120" fill="none" stroke="#8f9aa6" stroke-width="26" stroke-linejoin="round"/>
+<path d="M290 280v40q0 30 30 30t30-30v-10h120" fill="none" stroke="#c3cbd1" stroke-width="18" stroke-linejoin="round"/>
+<rect x="276" y="272" width="28" height="12" rx="3" class="ink"/>
+<path d="M300 140v-60h70" fill="none" stroke="#c3cbd1" stroke-width="16" stroke-linecap="round"/><path d="M300 130v14" stroke="#c3cbd1" stroke-width="22"/>
+<g transform="translate(320 346)"><path d="M-14-8q6-12 16-4 10-8 14 6 8 6-2 12-6 8-16 2-12 2-12-6z" fill="#7a5a3a" stroke="#2f4055" stroke-width="2"/><path d="M-10 0q8-6 14 2M0-6q6 2 8 8" fill="none" stroke="#3a2a1a" stroke-width="1.5"/></g>
+<g fill="#fffefd" stroke="#4e86c6" stroke-width="2"><circle cx="220" cy="196" r="6"/><circle cx="360" cy="208" r="5"/><circle cx="390" cy="190" r="4"/></g>
+<path d="M190 168q-10 20-30 22" fill="none" stroke="#4e86c6" stroke-width="4" stroke-linecap="round"/><path d="M412 168q10 20 30 22" fill="none" stroke="#4e86c6" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(410 370)"><circle r="20" class="coral o"/><path d="M-8-8l16 16M8-8l-16 16" stroke="#fffefd" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M370 96v14" stroke="#4e86c6" stroke-width="4" stroke-linecap="round"/><path d="M370 118c5 5 5 9 0 11c-5-2-5-6 0-11z" class="blue o"/>
+</svg>

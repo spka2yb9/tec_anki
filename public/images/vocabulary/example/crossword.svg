@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="眼鏡をかけた白髪のおじいさんが、鉛筆を持って、黒いマスのある大きなクロスワードパズルのマスを埋めているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<g transform="translate(150 356) scale(1.35 1.35)"><path d="M-12-8l-7 35M12-8l7 35" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#816eb2" class="o"/><path d="M-22-70l-8 40M22-70l46 10" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-25-112q-2-12 6-18M25-112q2-12-6-18" fill="none" stroke="#c9cfd6" stroke-width="8" stroke-linecap="round"/><circle cx="-8" cy="-104" r="2.2" class="ink"/><circle cx="8" cy="-104" r="2.2" class="ink"/><path d="M-7-92h14" fill="none" stroke="#2f4055" stroke-width="2" stroke-linecap="round"/><circle cx="-9" cy="-104" r="8" fill="none" stroke="#2f4055" stroke-width="2.5"/><circle cx="9" cy="-104" r="8" fill="none" stroke="#2f4055" stroke-width="2.5"/><path d="M-1-104h2" stroke="#2f4055" stroke-width="2.5"/><path d="M-10-92q10-6 20 0" fill="none" stroke="#fffefd" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M40 300h520v100H40z" fill="#c9a464" class="o"/><path d="M40 300h520v-12H40z" fill="#a0764a" class="o"/>
+<g transform="translate(380 190) rotate(4)">
+  <rect x="-140" y="-130" width="280" height="260" class="paper"/>
+  <rect x="-105" y="-105" width="210" height="210" fill="#fffefd"/><path d="M-15 -105h30v30h-30zM-75 -75h30v30h-30zM45 -75h30v30h-30zM-15 -45h30v30h-30zM-105 -15h30v30h-30zM-45 -15h30v30h-30zM15 -15h30v30h-30zM75 -15h30v30h-30zM-15 15h30v30h-30zM-75 45h30v30h-30zM45 45h30v30h-30zM-15 75h30v30h-30z" fill="#2f4055"/><path d="M-105 -105h210M-105-105v210M-105 -75h210M-75-105v210M-105 -45h210M-45-105v210M-105 -15h210M-15-105v210M-105 15h210M15-105v210M-105 45h210M45-105v210M-105 75h210M75-105v210M-105 105h210M105-105v210" stroke="#2f4055" stroke-width="2"/><path d="M-96 -83l6-14 6 14M-94 -88h8M-66 -83l6-14 6 14M-64 -88h8M-36 -83l6-14 6 14M-34 -88h8M24 -83l6-14 6 14M26 -88h8M54 -83l6-14 6 14M56 -88h8M84 -83l6-14 6 14M86 -88h8M-96 -53l6-14 6 14M-94 -58h8M-96 -23l6-14 6 14M-94 -28h8M-66 -23l6-14 6 14M-64 -28h8M-36 -23l6-14 6 14M-34 -28h8M-96 37l6-14 6 14M-94 32h8" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M-125-122v8M115-122v8" stroke="#c3cbd1" stroke-width="3"/>
+</g>
+<g transform="translate(240 220) rotate(-40)"><path d="M-5-60h10v80h-10z" class="gold o"/><path d="M-5 20l5 12 5-12z" fill="#f3dca0" class="o"/><path d="M-5-60h10v-10h-10z" class="coral o"/></g>
+<circle cx="228" cy="230" r="10" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/>
+</svg>

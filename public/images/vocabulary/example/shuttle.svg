@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="空港と街の間の道を小型バスが行き来し、上に往復の矢印があるイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 300h600v100H0z" class="ground"/>
+<path d="M0 318h600v46H0z" fill="#c3cbd1"/>
+<path d="M10 341h40M90 341h40M170 341h40M250 341h40M330 341h40M410 341h40M490 341h40M570 341h30" stroke="#fffefd" stroke-width="4"/>
+<path d="M20 318v-56h130v56z" fill="#dfe6ea" class="o"/><path d="M30 274h110v20H30z" class="bluep o"/>
+<path d="M76 262V160h20v102z" fill="#dfe6ea" class="o"/><path d="M62 160l-8-30h64l-8 30z" class="bluep o"/><path d="M58 128h56" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(160 84) rotate(-15)"><path d="M-50 0q0-8 10-8h70q20 0 24 8-4 8-24 8h-70q-10 0-10-8z" fill="#fffefd" class="o"/><path d="M-6 4l-20 26h14l26-26zM-6-4l-12-20h12l18 20z" fill="#c3cbd1" class="o"/><path d="M-46-4l-8-18h10l10 16z" class="coral o"/></g>
+<g class="o"><rect x="456" y="170" width="50" height="148" fill="#c3cbd1"/><rect x="510" y="120" width="44" height="198" class="bluep"/><rect x="556" y="200" width="40" height="118" fill="#dfe6ea"/><rect x="420" y="230" width="40" height="88" class="goldp"/></g>
+<g fill="#80909d"><rect x="466" y="184" width="10" height="12"/><rect x="486" y="184" width="10" height="12"/><rect x="466" y="214" width="10" height="12"/><rect x="486" y="214" width="10" height="12"/><rect x="466" y="244" width="10" height="12"/><rect x="486" y="244" width="10" height="12"/><rect x="520" y="136" width="10" height="12"/><rect x="536" y="136" width="10" height="12"/><rect x="520" y="166" width="10" height="12"/><rect x="536" y="166" width="10" height="12"/><rect x="520" y="196" width="10" height="12"/><rect x="536" y="196" width="10" height="12"/><rect x="566" y="214" width="10" height="12"/><rect x="566" y="244" width="10" height="12"/></g>
+<path d="M170 196q130-56 260 0" class="a" marker-end="url(#ar)"/>
+<path d="M430 222q-130 40-260 0" class="a" marker-end="url(#ar)"/>
+<rect x="218" y="244" width="166" height="80" rx="16" class="teal o"/>
+<path d="M384 268h-20v-20" fill="none"/>
+<g class="bluep o"><rect x="232" y="256" width="30" height="26" rx="4"/><rect x="270" y="256" width="30" height="26" rx="4"/><rect x="308" y="256" width="30" height="26" rx="4"/><path d="M348 256h18q14 0 16 14v12h-34z"/></g>
+<path d="M218 300h166" stroke="#fffefd" stroke-width="5"/>
+<circle cx="252" cy="326" r="15" class="ink"/><circle cx="350" cy="326" r="15" class="ink"/><circle cx="252" cy="326" r="6" fill="#c3cbd1"/><circle cx="350" cy="326" r="6" fill="#c3cbd1"/>
+<rect x="378" y="300" width="8" height="10" rx="2" class="gold"/>
+</svg>

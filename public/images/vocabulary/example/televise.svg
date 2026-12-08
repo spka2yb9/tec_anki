@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="演台で話す人をテレビカメラが撮影し、電波で送られた同じ姿が家のテレビ画面に映っているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/>
+<g transform="translate(100 300) scale(0.95 0.95)"><path d="M-12-8l-7 35M12-8l7 35" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#4e86c6" class="o"/><path d="M-22-70l-16 45M22-70l26-30" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-24-109q3-28 25-28 24 0 28 25-13-10-27-4-12-11-26 7z" fill="#34475a" stroke="#34475a" stroke-width="2"/><circle cx="-8" cy="-104" r="2.2" class="ink"/><circle cx="8" cy="-104" r="2.2" class="ink"/><path d="M-8-94q8 8 16 0" fill="none" stroke="#2f4055" stroke-width="2"/></g>
+<path d="M60 340l10-70h60l10 70z" fill="#a66b15" class="o"/><path d="M118 270l14-20" stroke="#2f4055" stroke-width="3"/><circle cx="134" cy="248" r="5" class="ink"/>
+<path d="M250 236l-30 120M250 236v124M250 236l30 120" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/>
+<rect x="216" y="182" width="96" height="56" rx="8" fill="#3a4756" class="o"/>
+<path d="M216 194h-14v32h14z" fill="#2f3542" class="o"/><circle cx="196" cy="210" r="14" class="bluep o"/>
+<circle cx="296" cy="196" r="6" class="coral"/><path d="M240 182v-14h30v14" fill="#3a4756" class="o"/>
+<g fill="none" stroke="#e86452" stroke-width="5" stroke-linecap="round"><path d="M330 196q10 14 0 28M346 186q18 24 0 48M362 176q26 34 0 68"/></g>
+<path d="M452 120l-24-34M508 120l24-34" stroke="#2f4055" stroke-width="3"/>
+<rect x="392" y="118" width="176" height="140" rx="12" fill="#3a4756" class="o"/>
+<rect x="406" y="132" width="148" height="112" rx="6" class="bluep"/>
+<clipPath id="televise-c"><rect x="406" y="132" width="148" height="112" rx="6"/></clipPath>
+<g clip-path="url(#televise-c)"><g transform="translate(480 246) scale(0.5)"><path d="M-36 0v-40h72v40z" fill="#a66b15"/><g transform="translate(0 -10) scale(1 1)"><path d="M-12-8l-7 35M12-8l7 35" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#4e86c6" class="o"/><path d="M-22-70l-16 45M22-70l26-30" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-24-109q3-28 25-28 24 0 28 25-13-10-27-4-12-11-26 7z" fill="#34475a" stroke="#34475a" stroke-width="2"/><circle cx="-8" cy="-104" r="2.2" class="ink"/><circle cx="8" cy="-104" r="2.2" class="ink"/><path d="M-8-94q8 8 16 0" fill="none" stroke="#2f4055" stroke-width="2"/></g></g></g>
+<path d="M430 258l-10 40M530 258l10 40" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/>
+</svg>

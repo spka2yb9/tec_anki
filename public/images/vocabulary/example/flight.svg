@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="滑走路から飛び立った旅客機が、雲の間を上昇していくイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect width="600" height="400" rx="20" class="bluep"/>
+<g transform="translate(120 96) scale(0.9)"><path d="M-52 16q-5-25 19-31 8-31 39-20 17 2 22 20 28-3 30 22 1 22-24 24h-66q-17-1-20-15z" fill="#fffefd" class="o"/></g><g transform="translate(500 290) scale(0.8)"><path d="M-52 16q-5-25 19-31 8-31 39-20 17 2 22 20 28-3 30 22 1 22-24 24h-66q-17-1-20-15z" fill="#fffefd" class="o"/></g>
+<path d="M0 336h600v64H0z" fill="#9aa6b0"/><path d="M20 368h60M120 368h60M220 368h60M320 368h60M420 368h60M520 368h60" stroke="#fffefd" stroke-width="6" fill="none"/>
+<path d="M30 334q110-6 170-110" class="muted"/>
+<g transform="translate(350 170) rotate(-16)">
+<path d="M10-8l40-44h26l-26 48z" fill="#c3cbd1" class="o"/>
+<path d="M-118-12l-30-50h26l40 42z" class="coral o"/>
+<path d="M-150 0c0-12 8-20 24-20h196c34 0 58 12 70 28-10 8-28 12-50 12h-216c-16 0-24-8-24-20z" fill="#fffefd" class="o"/>
+<path d="M-140 9h240" stroke="#e86452" stroke-width="5" fill="none"/><circle cx="-110" cy="-6" r="4.5" fill="#4e86c6"/><circle cx="-90" cy="-6" r="4.5" fill="#4e86c6"/><circle cx="-70" cy="-6" r="4.5" fill="#4e86c6"/><circle cx="-50" cy="-6" r="4.5" fill="#4e86c6"/><circle cx="-30" cy="-6" r="4.5" fill="#4e86c6"/><circle cx="-10" cy="-6" r="4.5" fill="#4e86c6"/><circle cx="10" cy="-6" r="4.5" fill="#4e86c6"/><circle cx="30" cy="-6" r="4.5" fill="#4e86c6"/><circle cx="50" cy="-6" r="4.5" fill="#4e86c6"/>
+<path d="M100-10q16 0 28 12h-30z" class="blued"/>
+<path d="M-130 4l-26 22h24l28-18z" fill="#dfe6ea" class="o"/>
+<path d="M0 6l-50 58h30l70-56z" fill="#dfe6ea" class="o"/>
+</g>
+</svg>

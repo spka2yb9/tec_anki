@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="地上の入口から階段が地下へ続き、地下のトンネルを電車が走っているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<g class="o" fill="#dfe6ea"><rect x="170" y="54" width="70" height="86"/><rect x="250" y="80" width="56" height="60"/><rect x="420" y="40" width="80" height="100"/><rect x="510" y="70" width="60" height="70"/></g>
+<g fill="#bcd3ee"><rect x="184" y="68" width="14" height="14"/><rect x="212" y="68" width="14" height="14"/><rect x="184" y="98" width="14" height="14"/><rect x="212" y="98" width="14" height="14"/><rect x="436" y="56" width="16" height="16"/><rect x="468" y="56" width="16" height="16"/><rect x="436" y="88" width="16" height="16"/><rect x="468" y="88" width="16" height="16"/></g>
+<path d="M0 140h600v18H0z" fill="#c3cbd1"/><path d="M0 140h600" class="a"/>
+<path d="M0 158h600v222q0 20-20 20H20q-20 0-20-20z" fill="#d9c3a0"/>
+<g fill="#c4a97f"><circle cx="40" cy="380" r="5"/><circle cx="300" cy="190" r="4"/><circle cx="480" cy="196" r="5"/><circle cx="560" cy="380" r="4"/><circle cx="120" cy="230" r="4"/></g>
+<path d="M66 140l140 130h40V140h-40z" fill="none"/>
+<path d="M66 158h70l120 130h-70z" fill="#efe6d6" class="o"/>
+<path d="M76 158v12h12v12h12v12h12v12h12v12h12v12h12v12h12v12h12v12h12v12" fill="none" stroke="#80909d" stroke-width="3"/>
+<path d="M54 140v-38h92v38" fill="none" stroke="#2f4055" stroke-width="4"/>
+<path d="M46 102h108v-12H46z" class="teal o"/>
+<path d="M30 140V60" fill="none" stroke="#2f4055" stroke-width="5"/>
+<circle cx="30" cy="50" r="18" class="blue o"/><circle cx="30" cy="50" r="9" fill="#fffefd"/>
+<rect x="150" y="228" width="480" height="132" rx="50" fill="#4a5561" class="o"/>
+<path d="M150 340h460v20H150z" fill="#80909d"/>
+<path d="M610 256H236q-34 0-40 34v26q0 18 18 18h396z" fill="#e7eef4" class="o"/>
+<path d="M196 300h414" fill="none" stroke="#4e86c6" stroke-width="10"/>
+<path d="M212 268h28v22h-34q0-14 6-22z" class="bluep o"/>
+<g class="bluep o"><rect x="270" y="266" width="46" height="26" rx="4"/><rect x="340" y="266" width="46" height="26" rx="4"/><rect x="410" y="266" width="46" height="26" rx="4"/><rect x="480" y="266" width="46" height="26" rx="4"/><rect x="550" y="266" width="46" height="26" rx="4"/></g>
+<circle cx="214" cy="318" r="5" class="gold"/>
+</svg>

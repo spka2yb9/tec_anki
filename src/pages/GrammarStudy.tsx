@@ -19,7 +19,6 @@ const deck: StudyDeck = {
     const next = grammarById.get(plan.newIds[0] ?? '')
     return (
       <>
-        <p>復習から始め、新しい文法は基礎から順に学びます。</p>
         <p>新規 {plan.newIds.length}枚 ／ 復習 {plan.reviewIds.length}枚</p>
         {plan.dueTotal > plan.reviewIds.length && (
           <p>今回の上限を超えた復習 {plan.dueTotal - plan.reviewIds.length}枚は、次回の学習に残ります。</p>

@@ -8,6 +8,7 @@ const WordsStudy = lazy(() => import('./pages/WordsStudy').then((module) => ({ d
 const GrammarStudy = lazy(() => import('./pages/GrammarStudy').then((module) => ({ default: module.GrammarStudy })))
 const GrammarList = lazy(() => import('./pages/GrammarList').then((module) => ({ default: module.GrammarList })))
 const GrammarProgress = lazy(() => import('./pages/GrammarProgress').then((module) => ({ default: module.GrammarProgress })))
+const WordsProgress = lazy(() => import('./pages/WordsProgress').then((module) => ({ default: module.WordsProgress })))
 const Words = lazy(() => import('./pages/Words').then((module) => ({ default: module.Words })))
 const Stats = lazy(() => import('./pages/Stats').then((module) => ({ default: module.Stats })))
 const Settings = lazy(() => import('./pages/Settings').then((module) => ({ default: module.Settings })))
@@ -32,6 +33,7 @@ function App() {
         <Route element={<Layout />}>
           <Route index element={<Navigate to="/study" replace />} />
           <Route path="study" element={<WordsStudy />} />
+          <Route path="study/progress" element={<WordsProgress />} />
           <Route path="grammar" element={<GrammarStudy />} />
           <Route path="grammar/list" element={<GrammarList />} />
           <Route path="grammar/progress" element={<GrammarProgress />} />

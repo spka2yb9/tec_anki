@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="食べ物の店から出てきた人が、料理の箱と飲み物の入った紙袋を持って帰るイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/><rect x="40" y="92" width="230" height="214" fill="#fde9e3" class="o"/><path d="M30 64h250v36H30z" fill="#fffefd" class="o"/><path d="M30 64h25v36h-25z" class="coral"/><path d="M80 64h25v36h-25z" class="coral"/><path d="M130 64h25v36h-25z" class="coral"/><path d="M180 64h25v36h-25z" class="coral"/><path d="M230 64h25v36h-25z" class="coral"/><path d="M30 64h250v36H30z" fill="none" class="o"/><path d="M30 100q12.5 14 25 0q12.5 14 25 0q12.5 14 25 0q12.5 14 25 0q12.5 14 25 0q12.5 14 25 0q12.5 14 25 0q12.5 14 25 0q12.5 14 25 0q12.5 14 25 0" fill="#fffefd" class="o"/><rect x="60" y="150" width="70" height="64" fill="#e1edfb" class="o"/><path d="M150 306V170h90v136z" fill="#5b4029" class="o"/><path d="M240 170l24 14v136l-24-14z" fill="#a0764a" class="o"/><g transform="translate(340 350) scale(1.2 1.2)"><path d="M-12-8l-16 33M12-8l14 33" fill="none" stroke="#315f98" stroke-width="11" stroke-linecap="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#4e86c6" class="o"/><path d="M-22-70l-14 40M22-70l34 28" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-24-109q3-28 25-28 24 0 28 25-13-10-27-4-12-11-26 7z" fill="#34475a" stroke="#34475a" stroke-width="2"/><circle cx="-8" cy="-104" r="2.2" class="ink"/><circle cx="8" cy="-104" r="2.2" class="ink"/><path d="M-8-94q8 8 16 0" fill="none" stroke="#2f4055" stroke-width="2"/></g><path d="M422 280q-10-22 4-36 8 20-4 36z" class="green o"/><g transform="translate(410 286)"><path d="M-24 0l-4-30h36l-4 30z" fill="#fffefd" class="o"/><path d="M-26-20h32" stroke="#e86452" stroke-width="4"/><path d="M-20-30q10-14 20 0" fill="none" stroke="#80909d" stroke-width="2"/></g><g transform="translate(446 286)"><path d="M-12 0l-3-40h30l-3 40z" class="coralp o"/><path d="M-16-40h32v-6h-32z" fill="#fffefd" class="o"/><path d="M4-46l6-22" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/></g><path d="M388 286h80l6 74h-92z" fill="#c9a464" class="o"/><path d="M412 290q14-22 28 0" fill="none" stroke="#2f4055" stroke-width="3"/><path d="M484 210h60" class="muted" marker-end="url(#ar)"/><path d="M60 386h480" class="a"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="まな板の上で、包丁を使ってキャベツを細かいせん切りにし、細い葉が山になっているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 306h600v94H0z" class="ground"/><path d="M40 300h520v20H40z" fill="#c9a464" class="o"/><path d="M80 320v60M520 320v60" stroke="#a0764a" stroke-width="14" stroke-linecap="round" fill="none"/>
+<rect x="70" y="270" width="470" height="30" rx="8" fill="#e0c48c" class="o"/>
+<path d="M100 270q0-90 84-90t84 90z" fill="#a8d08d" class="o"/>
+<g fill="none" stroke="#e1f3e5" stroke-width="4"><path d="M124 270q0-64 60-64t60 64M150 270q0-38 34-38t34 38"/></g>
+<g fill="none" stroke-width="5" stroke-linecap="round"><path d="M487 261q6 -9 12 -2" stroke="#a8d08d"/><path d="M395 262q-7 -9 -14 -2" stroke="#5fa04a"/><path d="M525 262q6 -9 13 -2" stroke="#cfe8c0"/><path d="M443 247q-6 -9 -11 -2" stroke="#cfe8c0"/><path d="M399 251q4 -9 8 -2" stroke="#7dbb62"/><path d="M479 231q-2 -9 -4 -2" stroke="#cfe8c0"/><path d="M435 228q-8 -9 -16 -2" stroke="#7dbb62"/><path d="M479 251q-5 -9 -9 -2" stroke="#5fa04a"/><path d="M419 253q-5 -9 -10 -2" stroke="#7dbb62"/><path d="M470 228q-6 -9 -12 -2" stroke="#7dbb62"/><path d="M404 256q7 -9 14 -2" stroke="#a8d08d"/><path d="M412 244q4 -9 8 -2" stroke="#5fa04a"/><path d="M433 248q0 -9 0 -2" stroke="#5fa04a"/><path d="M515 265q-6 -9 -12 -2" stroke="#cfe8c0"/><path d="M387 253q-3 -9 -5 -2" stroke="#cfe8c0"/><path d="M505 263q-4 -9 -8 -2" stroke="#7dbb62"/><path d="M389 260q2 -9 4 -2" stroke="#a8d08d"/><path d="M393 262q-6 -9 -12 -2" stroke="#5fa04a"/><path d="M392 250q-5 -9 -9 -2" stroke="#cfe8c0"/><path d="M451 259q-6 -9 -11 -2" stroke="#5fa04a"/><path d="M449 230q-2 -9 -4 -2" stroke="#a8d08d"/><path d="M422 254q-2 -9 -4 -2" stroke="#a8d08d"/><path d="M382 260q0 -9 1 -2" stroke="#a8d08d"/><path d="M452 266q6 -9 12 -2" stroke="#cfe8c0"/><path d="M516 256q-4 -9 -8 -2" stroke="#5fa04a"/><path d="M486 237q3 -9 7 -2" stroke="#7dbb62"/><path d="M417 243q0 -9 1 -2" stroke="#cfe8c0"/><path d="M471 232q6 -9 12 -2" stroke="#5fa04a"/><path d="M403 245q-1 -9 -1 -2" stroke="#5fa04a"/><path d="M381 263q2 -9 5 -2" stroke="#5fa04a"/><path d="M419 260q7 -9 14 -2" stroke="#a8d08d"/><path d="M487 242q-8 -9 -16 -2" stroke="#7dbb62"/><path d="M484 242q-1 -9 -2 -2" stroke="#cfe8c0"/><path d="M452 235q8 -9 16 -2" stroke="#cfe8c0"/><path d="M376 262q-2 -9 -3 -2" stroke="#a8d08d"/><path d="M458 226q1 -9 3 -2" stroke="#cfe8c0"/><path d="M491 265q-3 -9 -5 -2" stroke="#a8d08d"/><path d="M479 240q-8 -9 -16 -2" stroke="#cfe8c0"/><path d="M409 247q6 -9 12 -2" stroke="#cfe8c0"/><path d="M425 263q-1 -9 -1 -2" stroke="#7dbb62"/><path d="M470 235q-4 -9 -7 -2" stroke="#cfe8c0"/><path d="M526 262q5 -9 10 -2" stroke="#7dbb62"/><path d="M524 265q1 -9 2 -2" stroke="#a8d08d"/><path d="M426 238q-8 -9 -15 -2" stroke="#7dbb62"/><path d="M466 256q-4 -9 -8 -2" stroke="#7dbb62"/><path d="M376 265q3 -9 6 -2" stroke="#cfe8c0"/><path d="M390 252q6 -9 12 -2" stroke="#cfe8c0"/><path d="M379 265q-8 -9 -16 -2" stroke="#5fa04a"/><path d="M478 248q4 -9 8 -2" stroke="#5fa04a"/><path d="M377 263q-5 -9 -9 -2" stroke="#5fa04a"/><path d="M459 263q6 -9 12 -2" stroke="#5fa04a"/><path d="M470 238q2 -9 4 -2" stroke="#a8d08d"/><path d="M400 255q7 -9 14 -2" stroke="#cfe8c0"/><path d="M391 250q0 -9 1 -2" stroke="#7dbb62"/><path d="M488 244q-8 -9 -15 -2" stroke="#cfe8c0"/><path d="M422 239q7 -9 14 -2" stroke="#cfe8c0"/><path d="M510 266q8 -9 16 -2" stroke="#a8d08d"/><path d="M422 227q4 -9 8 -2" stroke="#cfe8c0"/><path d="M394 255q2 -9 4 -2" stroke="#cfe8c0"/><path d="M442 252q-8 -9 -15 -2" stroke="#a8d08d"/></g>
+<path d="M256 270v-82q0-14 14-14h70v96z" fill="#dfe6ea" class="o"/><path d="M262 260h72" stroke="#fffefd" stroke-width="3"/>
+<path d="M340 178h78q8 0 8 8v6q0 8-8 8h-78z" fill="#6b4a2a" class="o"/><circle cx="364" cy="189" r="3" fill="#dfe6ea"/><circle cx="398" cy="189" r="3" fill="#dfe6ea"/>
+<path d="M392 182l84-110" stroke="#f2c29d" stroke-width="16" stroke-linecap="round"/><path d="M470 80l70-92" stroke="#e86452" stroke-width="30"/>
+<circle cx="390" cy="186" r="15" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/>
+<g stroke="#80909d" stroke-width="3.5" stroke-linecap="round"><path d="M272 150v-20M300 146v-24M328 150v-20"/></g>
+</svg>

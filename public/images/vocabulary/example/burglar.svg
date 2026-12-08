@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="夜、目出し帽をかぶった人が袋をしょって、はしごで家の2階の窓から忍び込もうとしているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect width="600" height="400" rx="20" fill="#3b4557"/>
+<path d="M90 40a32 32 0 1 0 24 56 26 26 0 1 1-24-56z" class="gold o"/>
+<path d="M180 53l3.3 3.7 3.7 3.3-3.7 3.3-3.3 3.7-3.3-3.7-3.7-3.3 3.7-3.3z" class="goldp o"/><path d="M60 164l2.8 3.2 3.2 2.8-3.2 2.8-2.8 3.2-2.8-3.2-3.2-2.8 3.2-2.8z" class="goldp o"/><path d="M200 145l2.3 2.7 2.7 2.3-2.7 2.3-2.3 2.7-2.3-2.7-2.7-2.3 2.7-2.3z" class="goldp o"/>
+<path d="M0 362h600v38H0z" fill="#34734d"/>
+<path d="M250 40h350v322H250z" fill="#e4d6c0" class="o"/>
+<path d="M236 26h370v18H236z" fill="#b74338" class="o"/>
+<rect x="390" y="90" width="130" height="104" fill="#1f2a38" class="o"/>
+<path d="M520 90l46 14v104l-46-14z" class="bluep o"/>
+<rect x="380" y="192" width="150" height="12" fill="#fffefd" class="o"/>
+<rect x="440" y="262" width="100" height="80" fill="#41506a" class="o"/><path d="M490 262v80M440 302h100" class="a"/>
+<path d="M296 392L398 194M336 392L438 194" stroke="#a66b15" stroke-width="8" stroke-linecap="round"/>
+<path d="M311 364h40M325 335h40M340 307h40M354 279h40M369 251h40M383 222h40" stroke="#a66b15" stroke-width="6"/>
+<g transform="translate(362 302) scale(1.0 1.0)"><path d="M-24-82q-44-6-44 30 0 34 30 34 18 0 14-40z" fill="#b08a62" class="o"/><path d="M-30-82l-6-10" stroke="#2f4055" stroke-width="3"/><path d="M-12-8l4 30M12-8l16 12 0 16" fill="none" stroke="#2f3542" stroke-width="11" stroke-linecap="round"/><path d="M-25-78q25-13 50 0l-8 72h-34z" fill="#3a4756" class="o"/><path d="M-23-62h46M-21-44h42M-19-26h38" stroke="#c3cbd1" stroke-width="5"/><path d="M-22-70l36-34M22-70l26-32" fill="none" stroke="#f2c29d" stroke-width="10" stroke-linecap="round"/><circle cx="0" cy="-108" r="24" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/><path d="M-25-116q8-25 29-21 19 2 23 23z" fill="#2f3542" stroke="#2f3542" stroke-width="2"/><rect x="-25" y="-111" width="50" height="13" rx="6" class="ink"/><circle cx="-8" cy="-104" r="3" fill="#fffefd"/><circle cx="8" cy="-104" r="3" fill="#fffefd"/></g>
+</svg>

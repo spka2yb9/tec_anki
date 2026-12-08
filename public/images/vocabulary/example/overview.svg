@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="気球の上から見下ろす人の視界に、迷路のような区画の全体がすっぽり収まっているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M0 230h600v170H0z" class="ground"/>
+<path d="M300 168L110 252h380z" fill="#fff0c5" opacity=".9"/>
+<path d="M300 168L110 252M300 168L490 252" fill="none" stroke="#d99a2b" stroke-width="2.5" stroke-dasharray="7 7"/>
+<path d="M110 252h380v120H110z" class="greenp o"/>
+<path d="M160 262v40M160 330v28M200 290h60M230 290v40M290 262v50M290 340h60M330 290h80M380 290v50M440 262v36M440 330v28M200 340v28M470 310h-50" fill="none" stroke="#4e986a" stroke-width="9" stroke-linecap="round"/>
+<path d="M110 252h380v120H110z" fill="none" stroke="#2f4055" stroke-width="3"/>
+<circle cx="250" cy="318" r="7" class="coral o"/><circle cx="462" cy="346" r="9" class="gold o"/>
+<path d="M300 136L278 164h44z" fill="none" stroke="#8b6437" stroke-width="2.5"/>
+<path d="M280 156h40v18h-40z" fill="#b08a62" class="o"/>
+<path d="M300 20c-52 0-70 38-62 68 6 22 28 40 46 50h32c18-10 40-28 46-50 8-30-10-68-62-68z" class="coral o"/>
+<path d="M300 20c-18 0-24 44-16 118M300 20c18 0 24 44 16 118" fill="none" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M300 20c-18 0-24 44-16 118h32c8-74 2-118-16-118z" class="goldp"/>
+<path d="M300 20c-18 0-24 44-16 118M300 20c18 0 24 44 16 118" fill="none" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M284 138l-4 18M316 138l4 18" fill="none" stroke="#2f4055" stroke-width="2.5"/>
+<circle cx="300" cy="150" r="12" fill="#f2c29d" stroke="#a86f55" stroke-width="2.5"/>
+<rect x="290" y="152" width="20" height="9" rx="3" class="ink"/>
+</svg>
