@@ -1,5 +1,4 @@
-// 自動生成ファイル。編集せず `node scripts/build-new-illustrations.mjs` を実行する。
-// 既存イラストを流用せず、意味に合わせた新しいフラットシーンを生成している。
+// 描き直したイラストの説明文は plans/illustration-redraw/tools/assemble.mjs で反映する。
 
 export type NewVocabularyIllustration = {
   src: string
@@ -15,43 +14,43 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "beanie": {
     "src": "images/vocabulary/new/beanie.svg",
-    "alt": "「beanie」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「beanie」＝ニット帽。彼は寒い中ニット帽をかぶっていた。"
+    "alt": "雪の中で折り返しのある青い編み帽子をかぶった人のイラスト。",
+    "caption": "寒い日に耳まで覆っている帽子が beanie「ニット帽」です。"
   },
   "sandals": {
     "src": "images/vocabulary/new/sandals.svg",
-    "alt": "「sandals」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「sandals」＝サンダル。彼女は夏にサンダルを履く。"
+    "alt": "砂浜に並んだ、つま先が開いた二足のサンダルのイラスト。",
+    "caption": "つま先が見えて甲を帯で留める夏の履き物が sandals「サンダル」です。"
   },
   "slippers": {
     "src": "images/vocabulary/new/slippers.svg",
-    "alt": "「slippers」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「slippers」＝スリッパ。彼は家の中でスリッパを履く。"
+    "alt": "家の床のマットに足先を覆うスリッパが一足そろっているイラスト。",
+    "caption": "家の中で足をさっと差し込んで履くのが slippers「スリッパ」です。"
   },
   "boots": {
     "src": "images/vocabulary/new/boots.svg",
-    "alt": "「boots」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「boots」＝ブーツ。彼女は出かける前にブーツを履いた。"
+    "alt": "玄関に足首より上まである茶色の編み上げ靴が並んだイラスト。",
+    "caption": "厚い靴底と足首を覆う長い履き口が特徴の靴が boots「ブーツ」です。"
   },
   "sweater": {
     "src": "images/vocabulary/new/sweater.svg",
-    "alt": "「sweater」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「sweater」＝セーター。彼は今日暖かいセーターを着ていた。"
+    "alt": "縄編み模様の入った赤い長袖のセーターが掛かっているイラスト。",
+    "caption": "毛糸を編んで作った温かい上着が sweater「セーター」です。"
   },
   "cufflink": {
     "src": "images/vocabulary/new/cufflink.svg",
-    "alt": "「cufflink」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cufflink」＝カフスボタン。彼は結婚式に銀のカフスボタンをつけた。"
+    "alt": "白いシャツの袖口を留めた銀色のカフスボタンと、外したもう一つのイラスト。",
+    "caption": "シャツの袖口に開いた穴に通して留める飾りが cufflink「カフスボタン」です。"
   },
   "pajamas": {
     "src": "images/vocabulary/new/pajamas.svg",
-    "alt": "「pajamas」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「pajamas」＝パジャマ。その子はパジャマを着た。"
+    "alt": "月の見える窓のそばに、水玉模様のパジャマの上着とズボンが並ぶイラスト。",
+    "caption": "寝るときに着る上下そろいの服が pajamas「パジャマ」です。"
   },
   "jeans": {
     "src": "images/vocabulary/new/jeans.svg",
-    "alt": "「jeans」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「jeans」＝ジーンズ。彼女はジーンズとTシャツを着ていた。"
+    "alt": "ポケットと黄色い縫い目が目立つ、裾の細い青いデニムの長ズボンのイラスト。",
+    "caption": "青いデニム生地でできたズボンが jeans「ジーンズ」です。"
   },
   "shorts": {
     "src": "images/vocabulary/new/shorts.svg",
@@ -60,8 +59,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "tuxedo": {
     "src": "images/vocabulary/new/tuxedo.svg",
-    "alt": "「tuxedo」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「tuxedo」＝タキシード。彼はイベント用にタキシードを借りた。"
+    "alt": "白いシャツと黒い蝶ネクタイを合わせた黒い礼服のイラスト。",
+    "caption": "蝶ネクタイや光沢のある襟を合わせる夜の礼服が tuxedo「タキシード」です。"
   },
   "ladybug": {
     "src": "images/vocabulary/new/ladybug.svg",
@@ -70,58 +69,58 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "waffle": {
     "src": "images/vocabulary/new/waffle.svg",
-    "alt": "「waffle」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「waffle」＝ワッフル。彼女は蜂蜜をかけたワッフルを食べた。"
+    "alt": "四角いくぼみが並んだワッフルに蜂蜜をかけているイラスト。",
+    "caption": "格子状の型で焼き、くぼみに蜂蜜がたまるお菓子が waffle「ワッフル」です。"
   },
   "cookie": {
     "src": "images/vocabulary/new/cookie.svg",
-    "alt": "「cookie」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cookie」＝クッキー。彼はクッキーを焼いた。"
+    "alt": "オーブンの天板にチョコチップ入りの丸いクッキーが並んでいるイラスト。",
+    "caption": "天板で焼き上がったチョコチップ入りのお菓子が cookie「クッキー」です。"
   },
   "donut": {
     "src": "images/vocabulary/new/donut.svg",
-    "alt": "「donut」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「donut」＝ドーナツ。彼女は店でドーナツを買った。"
+    "alt": "中央に穴があり、ピンクのアイシングと色とりどりの砂糖がのったドーナツのイラスト。",
+    "caption": "輪の形に作った揚げ菓子が donut「ドーナツ」です。"
   },
   "pie": {
     "src": "images/vocabulary/new/pie.svg",
-    "alt": "「pie」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「pie」＝パイ。デザートにアップルパイを食べた。"
+    "alt": "格子模様の焼き皮で包んだアップルパイと、切り分けた一切れのイラスト。",
+    "caption": "果物などの具を生地で包んで焼く料理が pie「パイ」です。"
   },
   "yogurt": {
     "src": "images/vocabulary/new/yogurt.svg",
-    "alt": "「yogurt」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「yogurt」＝ヨーグルト。私は果物とヨーグルトを食べる。"
+    "alt": "白いヨーグルトにベリーをのせ、スプーンですくったイラスト。",
+    "caption": "果物をのせて食べる、とろりとした発酵乳が yogurt「ヨーグルト」です。"
   },
   "hamburger": {
     "src": "images/vocabulary/new/hamburger.svg",
-    "alt": "「hamburger」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「hamburger」＝ハンバーガー。彼はハンバーガーとフライドポテトを注文した。"
+    "alt": "丸いバンズで肉と野菜をはさんだハンバーガーとフライドポテトのイラスト。",
+    "caption": "焼いたひき肉のパティを丸いパンではさんだものが hamburger「ハンバーガー」です。"
   },
   "spaghetti": {
     "src": "images/vocabulary/new/spaghetti.svg",
-    "alt": "「spaghetti」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「spaghetti」＝スパゲッティ。夕食にスパゲッティを作った。"
+    "alt": "長い麺の上にトマトソースがのり、フォークに麺が巻かれたイラスト。",
+    "caption": "フォークにくるくる巻ける、細くて長いパスタが spaghetti「スパゲッティ」です。"
   },
   "curry": {
     "src": "images/vocabulary/new/curry.svg",
-    "alt": "「curry」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「curry」＝カレー。彼女は昨夜チキンカレーを作った。"
+    "alt": "白いご飯に、鶏肉と野菜が入った茶色いカレーを添えたイラスト。",
+    "caption": "香辛料で煮込んだ鶏肉と野菜をご飯に添えた料理が curry「カレー」です。"
   },
   "popcorn": {
     "src": "images/vocabulary/new/popcorn.svg",
-    "alt": "「popcorn」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「popcorn」＝ポップコーン。映画館でポップコーンを食べた。"
+    "alt": "映画館の赤い縞の紙箱に、はじけて白く膨らんだ粒がいっぱいに入ったイラスト。",
+    "caption": "とうもろこしの粒を加熱してはじけさせたお菓子が popcorn「ポップコーン」です。"
   },
   "cashew": {
     "src": "images/vocabulary/new/cashew.svg",
-    "alt": "「cashew」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cashew」＝カシューナッツ。彼はサラダにカシューナッツを加えた。"
+    "alt": "サラダのそばに、弓なりに曲がった淡い色のカシューナッツが並ぶイラスト。",
+    "caption": "サラダにも使う、曲がった形の木の実が cashew「カシューナッツ」です。"
   },
   "raisin": {
     "src": "images/vocabulary/new/raisin.svg",
-    "alt": "「raisin」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「raisin」＝レーズン。彼女はパンにレーズンを入れた。"
+    "alt": "しわのある干しぶどうと、その粒が入ったパンの断面のイラスト。",
+    "caption": "ぶどうを乾燥させて作り、パンにも加えるのが raisin「レーズン」です。"
   },
   "cocoa": {
     "src": "images/vocabulary/new/cocoa.svg",
@@ -140,8 +139,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "soda": {
     "src": "images/vocabulary/new/soda.svg",
-    "alt": "「soda」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「soda」＝炭酸飲料。彼女は昼食に炭酸飲料を飲む。"
+    "alt": "泡が次々と浮かぶ炭酸飲料を缶から氷入りのグラスに注ぐイラスト。",
+    "caption": "グラスの中で細かな泡がはじける飲み物が soda「炭酸飲料」です。"
   },
   "espresso": {
     "src": "images/vocabulary/new/espresso.svg",
@@ -160,33 +159,33 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "binder": {
     "src": "images/vocabulary/new/binder.svg",
-    "alt": "「binder」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「binder」＝バインダー。彼は書類をバインダーに綴じた。"
+    "alt": "開いた青いバインダーの金属の輪に穴を開けた書類を綴じたイラスト。",
+    "caption": "金属の輪に用紙を通して、抜き差ししながら綴じる文具が binder「バインダー」です。"
   },
   "protractor": {
     "src": "images/vocabulary/new/protractor.svg",
-    "alt": "「protractor」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「protractor」＝分度器。彼女は分度器で角度を測った。"
+    "alt": "紙に引いた二本の線の角度を半円形の分度器で測るイラスト。",
+    "caption": "二本の線がどれだけ開いているかを目盛りで測る道具が protractor「分度器」です。"
   },
   "janitor": {
     "src": "images/vocabulary/new/janitor.svg",
-    "alt": "「janitor」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「janitor」＝用務員。用務員が廊下を掃除した。"
+    "alt": "学校のロッカーが並ぶ廊下で、用務員がモップをかけるイラスト。",
+    "caption": "学校などの建物で掃除や設備の手入れを担当する人が janitor「用務員」です。"
   },
   "waitress": {
     "src": "images/vocabulary/new/waitress.svg",
-    "alt": "「waitress」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「waitress」＝ウェイトレス。ウェイトレスが注文を取った。"
+    "alt": "レストランでエプロン姿の女性が席の客の注文をメモするイラスト。",
+    "caption": "客の注文を聞いたり料理を運んだりする女性スタッフが waitress「ウェイトレス」です。"
   },
   "astronaut": {
     "src": "images/vocabulary/new/astronaut.svg",
-    "alt": "「astronaut」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「astronaut」＝宇宙飛行士。宇宙飛行士は宇宙を浮遊した。"
+    "alt": "ヘルメットと宇宙服を身につけ、地球を背に浮かぶ宇宙飛行士のイラスト。",
+    "caption": "宇宙服を着て宇宙で活動する人が astronaut「宇宙飛行士」です。"
   },
   "scientist": {
     "src": "images/vocabulary/new/scientist.svg",
-    "alt": "「scientist」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「scientist」＝科学者。科学者は植物を研究した。"
+    "alt": "白衣を着た科学者が実験台で植物の葉を調べ、そばに顕微鏡があるイラスト。",
+    "caption": "白衣で植物を観察しているように、実験や観察を行う専門家が scientist「科学者」です。"
   },
   "subway": {
     "src": "images/vocabulary/new/subway.svg",
@@ -195,8 +194,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "sailboat": {
     "src": "images/vocabulary/new/sailboat.svg",
-    "alt": "「sailboat」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「sailboat」＝ヨット。彼らは小さなヨットを走らせた。"
+    "alt": "風を受けた白い三角帆で波の上を進む小さなヨットのイラスト。",
+    "caption": "マストに張った帆で風を受けて進む船が sailboat「ヨット」です。"
   },
   "bookstore": {
     "src": "images/vocabulary/new/bookstore.svg",
@@ -205,18 +204,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "museum": {
     "src": "images/vocabulary/new/museum.svg",
-    "alt": "「museum」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「museum」＝博物館。日曜日に博物館を訪れた。"
+    "alt": "博物館の展示室で、台に載った恐竜の骨格標本を来館者が見上げるイラスト。",
+    "caption": "骨格標本のような資料を集め、展示する施設が museum「博物館」です。"
   },
   "aquarium": {
     "src": "images/vocabulary/new/aquarium.svg",
-    "alt": "「aquarium」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「aquarium」＝水族館。その水族館には大きなサメの水槽がある。"
+    "alt": "水族館の大きなガラス水槽を泳ぐサメを、来館者が見上げるイラスト。",
+    "caption": "サメなどの水の生き物を飼育して展示する施設が aquarium「水族館」です。"
   },
   "harbor": {
     "src": "images/vocabulary/new/harbor.svg",
-    "alt": "「harbor」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「harbor」＝港。船は港に停まっていた。"
+    "alt": "防波堤に囲まれた水面で何隻もの船が岸壁につながれているイラスト。",
+    "caption": "波を防いだ穏やかな場所で船が停泊するところが harbor「港」です。"
   },
   "airport": {
     "src": "images/vocabulary/new/airport.svg",
@@ -225,8 +224,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "badminton": {
     "src": "images/vocabulary/new/badminton.svg",
-    "alt": "「badminton」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「badminton」＝バドミントン。彼らは放課後バドミントンをした。"
+    "alt": "ラケットで白い羽根付きのシャトルをネット越しに打つイラスト。",
+    "caption": "羽根付きのシャトルをラケットで打ち合う競技が badminton「バドミントン」です。"
   },
   "volleyball": {
     "src": "images/vocabulary/new/volleyball.svg",
@@ -235,38 +234,38 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "bowling": {
     "src": "images/vocabulary/new/bowling.svg",
-    "alt": "「bowling」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「bowling」＝ボウリング。金曜の夜にボウリングに行った。"
+    "alt": "木のレーンを転がったボールがピンに当たり、白いピンが倒れるイラスト。",
+    "caption": "レーンにボールを転がし、ピンを倒す競技が bowling「ボウリング」です。"
   },
   "scanner": {
     "src": "images/vocabulary/new/scanner.svg",
-    "alt": "「scanner」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「scanner」＝スキャナー。彼は写真をコピーするのにスキャナーを使った。"
+    "alt": "開いたスキャナーのガラス面で写真を読み取るイラスト。",
+    "caption": "ガラス面に置いた写真や書類を画像データにする機器が scanner「スキャナー」です。"
   },
   "router": {
     "src": "images/vocabulary/new/router.svg",
-    "alt": "「router」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「router」＝ルーター。ルーターはコンピューターの隣にある。"
+    "alt": "アンテナ付きの機器から、ノートパソコンとスマートフォンへ無線が届く様子のイラスト。",
+    "caption": "回線をつなぎ、パソコンやスマートフォンに通信を届ける機器が router「ルーター」です。"
   },
   "kilogram": {
     "src": "images/vocabulary/new/kilogram.svg",
-    "alt": "「kilogram」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「kilogram」＝キログラム。そのかばんは1キログラムだ。"
+    "alt": "台ばかりの片側にかばん、反対側におもりがあり、両側がつり合うイラスト。",
+    "caption": "かばんとつり合う基準のおもりで示した kilogram は、重さの単位「キログラム」です。"
   },
   "liter": {
     "src": "images/vocabulary/new/liter.svg",
-    "alt": "「liter」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「liter」＝リットル。彼女は水を2リットル買った。"
+    "alt": "水をボトルから目盛り付きの計量カップに注ぐイラスト。",
+    "caption": "ボトルや計量カップに入る水の量を表す単位が liter「リットル」です。"
   },
   "meter": {
     "src": "images/vocabulary/new/meter.svg",
-    "alt": "「meter」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「meter」＝メートル。その部屋は5メートルの長さだ。"
+    "alt": "メジャーを部屋の端から端まで伸ばして長さを測るイラスト。",
+    "caption": "部屋の長さなどを測るときに使う単位が meter「メートル」です。"
   },
   "centimeter": {
     "src": "images/vocabulary/new/centimeter.svg",
-    "alt": "「centimeter」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「centimeter」＝センチメートル。その線は10センチメートルの長さだ。"
+    "alt": "定規の大きな目盛り十区間ぶんに赤い線を引いたイラスト。",
+    "caption": "定規の大きな目盛り一つ分が 1 centimeter「センチメートル」で、赤い線はその十区間分です。"
   },
   "meeting": {
     "src": "images/vocabulary/new/meeting.svg",
@@ -280,28 +279,28 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "hug": {
     "src": "images/vocabulary/new/hug.svg",
-    "alt": "「hug」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「hug」＝抱きしめる。彼女は母を抱きしめて別れを告げた。"
+    "alt": "玄関の前で、娘と母親が互いの背に腕を回して抱きしめるイラスト。",
+    "caption": "別れ際に相手を両腕で包み込む動作が hug「抱きしめる」です。"
   },
   "bump": {
     "src": "images/vocabulary/new/bump.svg",
-    "alt": "「bump」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「bump」＝ぶつかる。彼は棚に頭をぶつけた。"
+    "alt": "立ち上がった人のおでこが低い棚の角に当たるイラスト。",
+    "caption": "立ち上がって棚に頭をぶつけるように、硬いものに当たる動作が bump「ぶつかる」です。"
   },
   "pat": {
     "src": "images/vocabulary/new/pat.svg",
-    "alt": "「pat」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「pat」＝軽くたたく。彼女は犬を優しく軽くたたいた。"
+    "alt": "差し出した手のひらで犬の頭を軽くぽんとたたくイラスト。",
+    "caption": "手のひらで犬の頭にそっと触れて、ぽんぽんとたたく動作が pat「軽くたたく」です。"
   },
   "flip": {
     "src": "images/vocabulary/new/flip.svg",
-    "alt": "「flip」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「flip」＝ひっくり返す。彼はフライパンでパンケーキをひっくり返した。"
+    "alt": "フライパンから離れたパンケーキが、空中でくるりと裏返るイラスト。",
+    "caption": "フライパンで焼いたパンケーキの面を返す動作が flip「ひっくり返す」です。"
   },
   "shave": {
     "src": "images/vocabulary/new/shave.svg",
-    "alt": "「shave」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「shave」＝ひげを剃る。彼は毎朝ひげを剃る。"
+    "alt": "洗面台の鏡の中で、男性が泡をつけたあごにかみそりを当てるイラスト。",
+    "caption": "あごにかみそりを当ててひげを取り除く動作が shave「ひげを剃る」です。"
   },
   "cozy": {
     "src": "images/vocabulary/new/cozy.svg",
@@ -325,13 +324,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "muddy": {
     "src": "images/vocabulary/new/muddy.svg",
-    "alt": "「muddy」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「muddy」＝泥だらけの。雨の後、彼の靴は泥だらけだった。"
+    "alt": "雨上がりのぬかるみのそばで、茶色い泥のついた靴と泥の足跡が残るイラスト。",
+    "caption": "雨でぬかるんだ道を歩いて靴が泥にまみれた状態が muddy「泥だらけの」です。"
   },
   "cracked": {
     "src": "images/vocabulary/new/cracked.svg",
-    "alt": "「cracked」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cracked」＝ひびの入った。そのカップは縁がひび割れていた。"
+    "alt": "マグカップの縁から側面へ枝分かれしたひびが伸びるイラスト。",
+    "caption": "カップの縁や表面に割れ目が入っている状態が cracked「ひびの入った」です。"
   },
   "crooked": {
     "src": "images/vocabulary/new/crooked.svg",
@@ -360,8 +359,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "check-in-desk": {
     "src": "images/vocabulary/new/check-in-desk.svg",
-    "alt": "「check-in desk」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「check-in desk」＝チェックインカウンター。あちらのチェックインカウンターへ行ってください。"
+    "alt": "空港のカウンターで係員が旅客から書類を受け取り、脇にスーツケースの計量台があるイラスト。",
+    "caption": "空港で搭乗手続きをして荷物を預ける窓口が check-in desk「チェックインカウンター」です。"
   },
   "do-the-housework": {
     "src": "images/vocabulary/new/do-the-housework.svg",
@@ -380,8 +379,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "how-are-you-doing": {
     "src": "images/vocabulary/new/how-are-you-doing.svg",
-    "alt": "「how are you doing」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「how are you doing」＝元気ですか、調子はどう。やあ、今日は調子はどう?"
+    "alt": "公園で出会った友人に片手を上げて声をかけ、相手が笑顔で応じるイラスト。",
+    "caption": "会った相手に調子をたずねる気軽なあいさつが how are you doing「元気ですか」です。"
   },
   "play-a-sport": {
     "src": "images/vocabulary/new/play-a-sport.svg",
@@ -435,8 +434,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "nice-to-meet-you": {
     "src": "images/vocabulary/new/nice-to-meet-you.svg",
-    "alt": "「nice to meet you」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「nice to meet you」＝はじめまして。田中さん、はじめまして。"
+    "alt": "初対面の二人が紹介を受けて、向かい合って握手するイラスト。",
+    "caption": "初対面の相手に握手しながら伝えるあいさつが nice to meet you「はじめまして」です。"
   },
   "do-sport": {
     "src": "images/vocabulary/new/do-sport.svg",
@@ -500,8 +499,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "hit-the-snooze-button": {
     "src": "images/vocabulary/new/hit-the-snooze-button.svg",
-    "alt": "「hit the snooze button」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「hit the snooze button」＝スヌーズボタンを押す。彼は毎朝スヌーズボタンを押す。"
+    "alt": "布団から伸ばした手で目覚まし時計のボタンを押し、時計の針が少し進んだ後、目覚ましが再び鳴るイラスト。",
+    "caption": "hit the snooze button は「スヌーズボタンを押す」。朝の目覚ましを一度止め、少し後にまた鳴るようにします。"
   },
   "a-hearty-breakfast": {
     "src": "images/vocabulary/new/a-hearty-breakfast.svg",
@@ -515,8 +514,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "aisle-seat": {
     "src": "images/vocabulary/new/aisle-seat.svg",
-    "alt": "「aisle seat」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「aisle seat」＝通路側の席。通路側の席をお願いします。"
+    "alt": "飛行機の座席を上から見て、中央の通路に直接面する一席を緑色で示したイラスト。",
+    "caption": "列の端から通路へすぐ出られる席が aisle seat「通路側の席」です。"
   },
   "household-chores": {
     "src": "images/vocabulary/new/household-chores.svg",
@@ -525,18 +524,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "take-notes": {
     "src": "images/vocabulary/new/take-notes.svg",
-    "alt": "「take notes」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take notes」＝ノートを取る。講義中はノートを取ってください。"
+    "alt": "講師が黒板の前で話す間、手元のノートに鉛筆で要点を書き留めているイラスト。",
+    "caption": "講義を聞きながら要点を書き留めるのが take notes「ノートを取る」です。"
   },
   "feel-better": {
     "src": "images/vocabulary/new/feel-better.svg",
-    "alt": "「feel better」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「feel better」＝気分が良くなる。早く良くなるといいですね。"
+    "alt": "つらそうだった人が、体調がよくなって起き上がり、笑顔で温かいスープを前にしているイラスト。",
+    "caption": "体調が回復してつらさが和らぐことを feel better「気分が良くなる」と言います。"
   },
   "how-have-you-been": {
     "src": "images/vocabulary/new/how-have-you-been.svg",
-    "alt": "「how have you been」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「how have you been」＝元気にしてましたか。卒業してから元気にしてましたか?"
+    "alt": "卒業式の写真を思い出しながら、久しぶりに会った友人に近況をたずねるイラスト。",
+    "caption": "しばらく会っていなかった相手に how have you been「元気にしてましたか」と近況をたずねます。"
   },
   "win-a-match": {
     "src": "images/vocabulary/new/win-a-match.svg",
@@ -565,8 +564,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "window-seat": {
     "src": "images/vocabulary/new/window-seat.svg",
-    "alt": "「window seat」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「window seat」＝窓側の席。彼女はいつも窓側の席を頼みます。"
+    "alt": "飛行機の座席のうち、外の空が見える窓のすぐ横の席を緑色で示したイラスト。",
+    "caption": "外を眺められる窓のすぐ隣の席が window seat「窓側の席」です。"
   },
   "daily-chores": {
     "src": "images/vocabulary/new/daily-chores.svg",
@@ -580,13 +579,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "feel-worse": {
     "src": "images/vocabulary/new/feel-worse.svg",
-    "alt": "「feel worse」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「feel worse」＝気分が悪くなる。朝は気分がもっと悪かったです。"
+    "alt": "朝日が差す部屋で、先ほどより具合が悪くなり、布団に入って額を押さえる人のイラスト。",
+    "caption": "さっきよりつらさが増して気分が悪くなることを feel worse「気分が悪くなる」と言います。"
   },
   "whats-up": {
     "src": "images/vocabulary/new/whats-up.svg",
-    "alt": "「what's up」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「what's up」＝最近どう、どうしたの。最近どうしてる?"
+    "alt": "街角で友人を見かけた人が、軽く手を上げて気さくに声をかけるイラスト。",
+    "caption": "友人に気軽に近況を聞くあいさつが what's up「最近どう」です。"
   },
   "lose-a-game": {
     "src": "images/vocabulary/new/lose-a-game.svg",
@@ -630,8 +629,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "feel-dizzy": {
     "src": "images/vocabulary/new/feel-dizzy.svg",
-    "alt": "「feel dizzy」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「feel dizzy」＝めまいがする。めまいがして座りました。"
+    "alt": "頭の周りがぐるぐる回るように感じて、こめかみを押さえながら椅子に腰掛ける人のイラスト。",
+    "caption": "目の前が回るような感覚を feel dizzy「めまいがする」と言います。"
   },
   "good-morning-everyone": {
     "src": "images/vocabulary/new/good-morning-everyone.svg",
@@ -725,8 +724,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "turn-in-an-assignment": {
     "src": "images/vocabulary/new/turn-in-an-assignment.svg",
-    "alt": "「turn in an assignment」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「turn in an assignment」＝課題を提出する。彼女は課題を早めに提出した。"
+    "alt": "生徒が書き終えた課題を、教卓越しに先生の手に渡すイラスト。",
+    "caption": "仕上げた課題を先生に渡して提出することを turn in an assignment「課題を提出する」と言います。"
   },
   "feel-tired": {
     "src": "images/vocabulary/new/feel-tired.svg",
@@ -735,8 +734,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "see-you-later": {
     "src": "images/vocabulary/new/see-you-later.svg",
-    "alt": "「see you later」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「see you later」＝またあとで。またあとで駅でね。"
+    "alt": "別れ際に手を振りながら、あとで駅で会う時間を伝えるイラスト。",
+    "caption": "いったん別れ、あとで会う相手に see you later「またあとで」と言います。"
   },
   "keep-score": {
     "src": "images/vocabulary/new/keep-score.svg",
@@ -750,8 +749,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "yawn-and-stretch": {
     "src": "images/vocabulary/new/yawn-and-stretch.svg",
-    "alt": "「yawn and stretch」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「yawn and stretch」＝あくびをして伸びをする。彼はベッドであくびをして伸びをした。"
+    "alt": "布団の中で口を大きく開け、腕を左右の上へ伸ばす人のイラスト。",
+    "caption": "ベッドで両腕を伸ばしながら口を大きく開ける動きが yawn and stretch「あくびをして伸びをする」です。"
   },
   "scramble-the-eggs": {
     "src": "images/vocabulary/new/scramble-the-eggs.svg",
@@ -785,8 +784,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "see-you-around": {
     "src": "images/vocabulary/new/see-you-around.svg",
-    "alt": "「see you around」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「see you around」＝またそのうち。またオフィスでそのうち会おう。"
+    "alt": "オフィスの廊下で、別々の部屋へ向かう同僚に軽く手を振るイラスト。",
+    "caption": "職場などでまた顔を合わせそうな相手に、see you around「またそのうち」と気軽に別れを告げます。"
   },
   "beat-the-other-team": {
     "src": "images/vocabulary/new/beat-the-other-team.svg",
@@ -835,8 +834,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "its-been-a-while": {
     "src": "images/vocabulary/new/its-been-a-while.svg",
-    "alt": "「it's been a while」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「it's been a while」＝しばらくぶりですね。話すのはしばらくぶりですね。"
+    "alt": "重なったカレンダーが長い間隔を示すなか、久しぶりに顔を合わせた二人が笑顔で声をかけ合うイラスト。",
+    "caption": "しばらく会ったり話したりしていなかった相手に、it's been a while「しばらくぶりですね」と声をかけます。"
   },
   "draw-a-match": {
     "src": "images/vocabulary/new/draw-a-match.svg",
@@ -865,8 +864,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "security-check": {
     "src": "images/vocabulary/new/security-check.svg",
-    "alt": "「security check」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「security check」＝保安検査。保安検査は10分かかりました。"
+    "alt": "空港で乗客が検査ゲートを通り、かばんがベルトコンベヤーで検査機へ運ばれるイラスト。",
+    "caption": "空港で乗客や手荷物を調べるのが security check「保安検査」です。"
   },
   "mop-the-kitchen-floor": {
     "src": "images/vocabulary/new/mop-the-kitchen-floor.svg",
@@ -885,8 +884,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "hows-it-going": {
     "src": "images/vocabulary/new/hows-it-going.svg",
-    "alt": "「how's it going」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「how's it going」＝調子はどう。新しい仕事の調子はどう?"
+    "alt": "カフェに立ち寄った友人が、エプロンを着て働く相手に新しい仕事の調子をたずねるイラスト。",
+    "caption": "新しい仕事などが順調かをたずねるときに how's it going「調子はどう」と言えます。"
   },
   "play-against": {
     "src": "images/vocabulary/new/play-against.svg",
@@ -900,8 +899,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "wake-up-early": {
     "src": "images/vocabulary/new/wake-up-early.svg",
-    "alt": "「wake up early」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「wake up early」＝早起きする。私は平日は早起きする。"
+    "alt": "窓の外で朝日が昇り始め、時計が早朝を指すころにベッドで起き上がる人のイラスト。",
+    "caption": "朝の早い時刻に目を覚ますことを wake up early「早起きする」と言います。"
   },
   "a-boiled-egg": {
     "src": "images/vocabulary/new/a-boiled-egg.svg",
@@ -920,23 +919,23 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "wipe-the-floor": {
     "src": "images/vocabulary/new/wipe-the-floor.svg",
-    "alt": "「wipe the floor」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「wipe the floor」＝床を拭く。この布で床を拭いてください。"
+    "alt": "床にひざをついた人が、手で布を押して木の床を拭いているイラスト。",
+    "caption": "布を床に当てて汚れを拭き取ることを wipe the floor「床を拭く」と言います。"
   },
   "attend-a-lecture": {
     "src": "images/vocabulary/new/attend-a-lecture.svg",
-    "alt": "「attend a lecture」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「attend a lecture」＝講義に出席する。私たちは歴史の講義に出席した。"
+    "alt": "教室の客席に座った受講生たちが、歴史を解説する講師の方を向いているイラスト。",
+    "caption": "会場に行き、講師の話を聞くことを attend a lecture「講義に出席する」と言います。"
   },
   "get-better": {
     "src": "images/vocabulary/new/get-better.svg",
-    "alt": "「get better」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get better」＝良くなる、回復する。彼女は1週間で良くなりました。"
+    "alt": "寝込んでいた人が数日を経て回復し、公園で走れるようになったイラスト。",
+    "caption": "病気などの状態が改善して元気を取り戻すことを get better「回復する」と言います。"
   },
   "whats-new-with-you": {
     "src": "images/vocabulary/new/whats-new-with-you.svg",
-    "alt": "「what's new with you」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「what's new with you」＝最近何かあった?。最近何か変わったことある?"
+    "alt": "カフェで友人に最近の出来事をたずねると、相手が新しく迎えた子犬の話をするイラスト。",
+    "caption": "相手に何か新しい出来事があったか聞くときに what's new with you「最近何かあった」と言います。"
   },
   "home-team": {
     "src": "images/vocabulary/new/home-team.svg",
@@ -950,8 +949,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "wake-up-late": {
     "src": "images/vocabulary/new/wake-up-late.svg",
-    "alt": "「wake up late」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「wake up late」＝遅く起きる。彼は今日も遅く起きた。"
+    "alt": "日が高くなり時計が午前の遅い時刻を指すなか、驚いてベッドから起き上がる人のイラスト。",
+    "caption": "予定より遅い時刻に目を覚ますことを wake up late「遅く起きる」と言います。"
   },
   "eggs-on-toast": {
     "src": "images/vocabulary/new/eggs-on-toast.svg",
@@ -965,8 +964,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "passport-control": {
     "src": "images/vocabulary/new/passport-control.svg",
-    "alt": "「passport control」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「passport control」＝入国審査。入国審査は長い列でした。"
+    "alt": "空港で旅行者がかばんを持って列を作り、窓口で審査官が先頭の人のパスポートを確認するイラスト。",
+    "caption": "入国時に審査官が旅行者のパスポートなどを確認する窓口が passport control「入国審査」です。"
   },
   "dust-the-furniture": {
     "src": "images/vocabulary/new/dust-the-furniture.svg",
@@ -980,13 +979,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "get-worse": {
     "src": "images/vocabulary/new/get-worse.svg",
-    "alt": "「get worse」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get worse」＝悪化する。彼の咳は夜に悪化しました。"
+    "alt": "昼は軽かった咳が、夜になって覆った口元に何本も勢いの線が出るほどひどくなったイラスト。",
+    "caption": "夜になって咳などの症状がひどくなることを get worse「悪化する」と言います。"
   },
   "small-talk": {
     "src": "images/vocabulary/new/small-talk.svg",
-    "alt": "「small talk」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「small talk」＝雑談。会議の前に雑談をした。"
+    "alt": "会議の開始前に、二人がテーブルをはさんで天気や飲み物の話をするイラスト。",
+    "caption": "天気などの身近な話題で交わす軽い会話が small talk「雑談」です。"
   },
   "away-game": {
     "src": "images/vocabulary/new/away-game.svg",
@@ -995,8 +994,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "cloudy-sky": {
     "src": "images/vocabulary/new/cloudy-sky.svg",
-    "alt": "「cloudy sky」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cloudy sky」＝曇り空。曇り空で部屋が暗くなった。"
+    "alt": "厚い灰色の雲が窓の外に広がり、部屋の中まで光が弱くなっているイラスト。",
+    "caption": "雲が広がって日差しが弱い空を cloudy sky「曇り空」と言います。"
   },
   "sleep-through-the-alarm": {
     "src": "images/vocabulary/new/sleep-through-the-alarm.svg",
@@ -1015,8 +1014,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "show-your-passport": {
     "src": "images/vocabulary/new/show-your-passport.svg",
-    "alt": "「show your passport」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「show your passport」＝パスポートを見せる。ここでパスポートを見せなければなりません。"
+    "alt": "空港の窓口で、旅行者が顔写真のあるページを開いて係員にパスポートを提示するイラスト。",
+    "caption": "確認してもらうために旅券を相手に提示することを show your passport「パスポートを見せる」と言います。"
   },
   "wipe-down-the-counter": {
     "src": "images/vocabulary/new/wipe-down-the-counter.svg",
@@ -1045,8 +1044,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "blue-sky": {
     "src": "images/vocabulary/new/blue-sky.svg",
-    "alt": "「blue sky」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「blue sky」＝青空。今日は青空がきれいだった。"
+    "alt": "小さな白い雲と明るい太陽が浮かぶ、見渡す限り青く晴れた空のイラスト。",
+    "caption": "晴れた日に青く見える空を blue sky「青空」と言います。"
   },
   "feel-sleepy": {
     "src": "images/vocabulary/new/feel-sleepy.svg",
@@ -1065,8 +1064,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "customs-declaration": {
     "src": "images/vocabulary/new/customs-declaration.svg",
-    "alt": "「customs declaration」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「customs declaration」＝税関申告。税関申告書に記入してください。"
+    "alt": "開いた旅行かばんの横で、持ち込む品について申告書の欄に鉛筆で記入するイラスト。",
+    "caption": "国外から持ち込む品を税関に届け出る手続きが customs declaration「税関申告」です。"
   },
   "vacuum-the-living-room": {
     "src": "images/vocabulary/new/vacuum-the-living-room.svg",
@@ -1075,8 +1074,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "ask-a-question": {
     "src": "images/vocabulary/new/ask-a-question.svg",
-    "alt": "「ask a question」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「ask a question」＝質問する。今質問してもいいですか。"
+    "alt": "授業で生徒が片手をまっすぐに上げ、先生の方を向いて口を開くイラスト。",
+    "caption": "わからないことを尋ねるために声をかけることを ask a question「質問する」と言います。"
   },
   "have-a-cold": {
     "src": "images/vocabulary/new/have-a-cold.svg",
@@ -1095,8 +1094,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "dark-clouds": {
     "src": "images/vocabulary/new/dark-clouds.svg",
-    "alt": "「dark clouds」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「dark clouds」＝黒い雲。黒い雲が町全体を覆った。"
+    "alt": "黒っぽい雲のかたまりが町全体を覆い、家々に日差しが届かなくなったイラスト。",
+    "caption": "日差しをさえぎるほど黒っぽい雲が広がっているときは dark clouds「黒い雲」と言います。"
   },
   "be-half-asleep": {
     "src": "images/vocabulary/new/be-half-asleep.svg",
@@ -1125,13 +1124,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "answer-a-question": {
     "src": "images/vocabulary/new/answer-a-question.svg",
-    "alt": "「answer a question」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「answer a question」＝質問に答える。彼女は質問に正しく答えた。"
+    "alt": "先生が抜けた図形をたずね、生徒が正しい形を示しながら答えを言うイラスト。",
+    "caption": "たずねられたことに返答する動きが answer a question「質問に答える」です。"
   },
   "have-a-fever": {
     "src": "images/vocabulary/new/have-a-fever.svg",
-    "alt": "「have a fever」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a fever」＝熱がある。息子が熱を出しています。"
+    "alt": "顔を赤くして寝ている子どもの体温を、そばにいる大人が体温計で確かめるイラスト。",
+    "caption": "体温が上がって発熱している状態を have a fever「熱がある」と言います。"
   },
   "get-in-touch-with": {
     "src": "images/vocabulary/new/get-in-touch-with.svg",
@@ -1150,8 +1149,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "open-the-curtains": {
     "src": "images/vocabulary/new/open-the-curtains.svg",
-    "alt": "「open the curtains」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「open the curtains」＝カーテンを開ける。彼女は光を取り入れようとカーテンを開けた。"
+    "alt": "窓の前で左右のカーテンを引き開け、明るい日差しを部屋へ入れるイラスト。",
+    "caption": "窓を覆っていた布を横へ引く動きが open the curtains「カーテンを開ける」です。"
   },
   "a-loaf-of-bread": {
     "src": "images/vocabulary/new/a-loaf-of-bread.svg",
@@ -1180,8 +1179,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "have-a-cough": {
     "src": "images/vocabulary/new/have-a-cough.svg",
-    "alt": "「have a cough」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a cough」＝咳が出る。ひどい咳が出ます。"
+    "alt": "口を手で覆った人が、体を少し前に曲げて咳き込むイラスト。",
+    "caption": "喉や胸から息が強く出て咳が続くときに have a cough「咳が出る」と言います。"
   },
   "hear-from-you": {
     "src": "images/vocabulary/new/hear-from-you.svg",
@@ -1195,8 +1194,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "thick-fog": {
     "src": "images/vocabulary/new/thick-fog.svg",
-    "alt": "「thick fog」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「thick fog」＝濃霧。今朝は濃霧が空港を覆った。"
+    "alt": "白い霧が空港を覆い、滑走路の先にある飛行機と管制塔がぼんやりとかすむイラスト。",
+    "caption": "離れたものが見えにくくなるほど濃い霧を thick fog「濃霧」と言います。"
   },
   "let-in-the-light": {
     "src": "images/vocabulary/new/let-in-the-light.svg",
@@ -1250,8 +1249,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "brush-ones-teeth": {
     "src": "images/vocabulary/new/brush-ones-teeth.svg",
-    "alt": "「brush one's teeth」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「brush one's teeth」＝歯を磨く。私は1日2回歯を磨く。"
+    "alt": "洗面台の鏡を見ながら、泡のついた歯ブラシを口に当てて歯を磨くイラスト。",
+    "caption": "歯ブラシで歯の表面を掃除することを brush one's teeth「歯を磨く」と言います。"
   },
   "spread-butter-on-bread": {
     "src": "images/vocabulary/new/spread-butter-on-bread.svg",
@@ -1270,8 +1269,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "scrub-the-bathtub": {
     "src": "images/vocabulary/new/scrub-the-bathtub.svg",
-    "alt": "「scrub the bathtub」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「scrub the bathtub」＝浴槽をこすり洗いする。彼は今朝浴槽をこすり洗いしました。"
+    "alt": "浴槽の内側に泡が立ち、腕を伸ばした人がブラシで底をこすっているイラスト。",
+    "caption": "ブラシなどで浴槽を強くこすって汚れを落とすのが scrub the bathtub「浴槽をこすり洗いする」です。"
   },
   "review-your-notes": {
     "src": "images/vocabulary/new/review-your-notes.svg",
@@ -1280,8 +1279,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "have-a-stomachache": {
     "src": "images/vocabulary/new/have-a-stomachache.svg",
-    "alt": "「have a stomachache」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a stomachache」＝腹痛がある。彼は学校でお腹が痛かったです。"
+    "alt": "学校でお腹が痛くなり、椅子に腰掛けたまま前かがみで腹部を両手で押さえるイラスト。",
+    "caption": "お腹が痛い状態を have a stomachache「腹痛がある」と言います。"
   },
   "give-my-regards-to": {
     "src": "images/vocabulary/new/give-my-regards-to.svg",
@@ -1300,18 +1299,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "brush-ones-hair": {
     "src": "images/vocabulary/new/brush-ones-hair.svg",
-    "alt": "「brush one's hair」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「brush one's hair」＝髪をとかす。彼女は鏡の前で髪をとかした。"
+    "alt": "鏡に向かった人が、ブラシを髪の横に当てて下へとかしているイラスト。",
+    "caption": "ヘアブラシを通して髪を整えることを brush one's hair「髪をとかす」と言います。"
   },
   "put-jam-on-toast": {
     "src": "images/vocabulary/new/put-jam-on-toast.svg",
-    "alt": "「put jam on toast」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「put jam on toast」＝トーストにジャムをのせる。彼女は子どもたちのためにトーストにジャムをのせました。"
+    "alt": "こんがり焼けたトーストに、ナイフで赤いジャムを塗り広げるイラスト。",
+    "caption": "焼いた食パンにジャムを塗ることを put jam on toast「トーストにジャムをのせる」と言います。"
   },
   "in-stock": {
     "src": "images/vocabulary/new/in-stock.svg",
-    "alt": "「in stock」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in stock」＝在庫がある。このジャケットは在庫がありますか。"
+    "alt": "店員が探していた色のジャケットを指し、売り場には同じジャケットが何枚も掛かっているイラスト。",
+    "caption": "買いたい品が店にあってすぐ売れる状態を in stock「在庫がある」と言います。"
   },
   "catch-a-flight": {
     "src": "images/vocabulary/new/catch-a-flight.svg",
@@ -1320,8 +1319,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "scrub-the-sink": {
     "src": "images/vocabulary/new/scrub-the-sink.svg",
-    "alt": "「scrub the sink」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「scrub the sink」＝流しをこすり洗いする。私は流しが光るまでこすり洗いしました。"
+    "alt": "蛇口の下の流しに泡を立て、ブラシで排水口まわりをこすり洗いしているイラスト。",
+    "caption": "流しにこびりついた汚れをこすって落とすことを scrub the sink「流しをこすり洗いする」と言います。"
   },
   "prepare-for-a-test": {
     "src": "images/vocabulary/new/prepare-for-a-test.svg",
@@ -1340,8 +1339,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "team-player": {
     "src": "images/vocabulary/new/team-player.svg",
-    "alt": "「team player」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「team player」＝チームに尽くす人。彼女は本当にチームに尽くす人です。"
+    "alt": "味方がシュートしやすいように、同じユニフォームの選手へボールをパスするイラスト。",
+    "caption": "味方がシュートしやすいようにパスを出す選手のように、チームのためを考えて行動する人が team player「チームに尽くす人」です。"
   },
   "icy-roads": {
     "src": "images/vocabulary/new/icy-roads.svg",
@@ -1355,13 +1354,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "fresh-from-the-oven": {
     "src": "images/vocabulary/new/fresh-from-the-oven.svg",
-    "alt": "「fresh from the oven」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「fresh from the oven」＝焼きたての。このパンは焼きたてです。"
+    "alt": "ミトンを着けた手がオーブンから天板を引き出し、パンから湯気が立っているイラスト。",
+    "caption": "オーブンから出したばかりの食べ物は fresh from the oven「焼きたての」です。"
   },
   "out-of-stock": {
     "src": "images/vocabulary/new/out-of-stock.svg",
-    "alt": "「out of stock」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「out of stock」＝在庫切れで。そのサイズは在庫切れです。"
+    "alt": "売り場で探している色のジャケットの場所が空き、ほかの色だけが掛かっているイラスト。",
+    "caption": "買いたい色やサイズの商品が売れて残っていない状態が out of stock「在庫切れで」です。"
   },
   "miss-a-flight": {
     "src": "images/vocabulary/new/miss-a-flight.svg",
@@ -1380,8 +1379,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "have-a-runny-nose": {
     "src": "images/vocabulary/new/have-a-runny-nose.svg",
-    "alt": "「have a runny nose」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a runny nose」＝鼻水が出る。その子は鼻水が出ています。"
+    "alt": "鼻水が垂れてきた子どもが、箱から取ったティッシュを鼻の下へ持っていくイラスト。",
+    "caption": "鼻水が流れ出る状態を have a runny nose「鼻水が出る」と言います。"
   },
   "bump-into-someone": {
     "src": "images/vocabulary/new/bump-into-someone.svg",
@@ -1450,13 +1449,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "take-a-shower": {
     "src": "images/vocabulary/new/take-a-shower.svg",
-    "alt": "「take a shower」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take a shower」＝シャワーを浴びる。私は毎朝シャワーを浴びる。"
+    "alt": "浴室でシャワーヘッドから落ちる水を頭と肩に浴びているイラスト。",
+    "caption": "シャワーの水で体を洗うことを take a shower「シャワーを浴びる」と言います。"
   },
   "cut-a-slice": {
     "src": "images/vocabulary/new/cut-a-slice.svg",
-    "alt": "「cut a slice」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cut a slice」＝一切れ切る。弟に一切れ切ってあげてください。"
+    "alt": "ナイフで丸いケーキを切り分け、三角形の一切れを小皿にのせるイラスト。",
+    "caption": "ケーキやパンから一人分を切り分けることを cut a slice「一切れ切る」と言います。"
   },
   "shop-till-you-drop": {
     "src": "images/vocabulary/new/shop-till-you-drop.svg",
@@ -1475,8 +1474,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "do-research": {
     "src": "images/vocabulary/new/do-research.svg",
-    "alt": "「do research」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「do research」＝研究する。彼女は言語学習の研究をしている。"
+    "alt": "聞き取った発話の音声波形を見ながら、研究者が記録とグラフを照らし合わせるイラスト。",
+    "caption": "データを集め、比較して調べることを do research「研究する」と言います。"
   },
   "have-a-toothache": {
     "src": "images/vocabulary/new/have-a-toothache.svg",
@@ -1490,8 +1489,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "set-a-record": {
     "src": "images/vocabulary/new/set-a-record.svg",
-    "alt": "「set a record」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「set a record」＝記録を樹立する。彼は昨年新しい記録を樹立しました。"
+    "alt": "走者がゴールのテープを切り、ストップウォッチと以前の記録を上回ったグラフが添えられたイラスト。",
+    "caption": "競技でそれまでより優れた成績を出して新しい記録を作ることを set a record「記録を樹立する」と言います。"
   },
   "weather-conditions": {
     "src": "images/vocabulary/new/weather-conditions.svg",
@@ -1500,8 +1499,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "take-a-quick-shower": {
     "src": "images/vocabulary/new/take-a-quick-shower.svg",
-    "alt": "「take a quick shower」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take a quick shower」＝さっとシャワーを浴びる。彼は仕事の前にさっとシャワーを浴びた。"
+    "alt": "水が流れるシャワーの下にいる人と、そのそばに短い時間を示すタイマーを描いたイラスト。",
+    "caption": "take a quick shower は「さっとシャワーを浴びる」。急いで身支度をするときのように、短時間で浴びることです。"
   },
   "butter-both-sides": {
     "src": "images/vocabulary/new/butter-both-sides.svg",
@@ -1525,13 +1524,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "write-a-report": {
     "src": "images/vocabulary/new/write-a-report.svg",
-    "alt": "「write a report」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「write a report」＝レポートを書く。気候変動についてレポートを書いた。"
+    "alt": "机の上で、グラフを添えたレポートに鉛筆で書き込んでいる手のイラスト。",
+    "caption": "write a report は「レポートを書く」。調べた内容や結果を文章にまとめるときに使えます。"
   },
   "have-a-temperature": {
     "src": "images/vocabulary/new/have-a-temperature.svg",
-    "alt": "「have a temperature」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a temperature」＝熱がある。赤ちゃんが熱を出しています。"
+    "alt": "ベッドの赤ちゃんの額に手を当てる保護者と、そばに置かれた体温計のイラスト。",
+    "caption": "have a temperature は「熱がある」。体温が普段より上がって発熱している状態です。"
   },
   "hang-out-with-friends": {
     "src": "images/vocabulary/new/hang-out-with-friends.svg",
@@ -1540,13 +1539,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "hold-a-record": {
     "src": "images/vocabulary/new/hold-a-record.svg",
-    "alt": "「hold a record」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「hold a record」＝記録を保持する。彼女はまだ国内記録を保持しています。"
+    "alt": "大会で一番高い表彰台にいる走者と、後の大会でもその走者の記録を越えない成績を描いたイラスト。",
+    "caption": "hold a record は「記録を保持する」。出した記録がまだ破られていないときに使います。"
   },
   "climate-change": {
     "src": "images/vocabulary/new/climate-change.svg",
-    "alt": "「climate change」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「climate change」＝気候変動。気候変動は世界中の農家に影響している。"
+    "alt": "緑の多い畑と、ひび割れた土や強い雨で水につかった畑を地球の周りに描いたイラスト。",
+    "caption": "climate change は「気候変動」。干ばつや大雨など、長期的に気候の傾向が変わることです。"
   },
   "take-a-bath": {
     "src": "images/vocabulary/new/take-a-bath.svg",
@@ -1570,13 +1569,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "empty-the-bin": {
     "src": "images/vocabulary/new/empty-the-bin.svg",
-    "alt": "「empty the bin」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「empty the bin」＝ごみ箱を空にする。台所のごみ箱を空にしてください。"
+    "alt": "台所の小さなごみ箱を逆さに傾け、紙くずなどを大きなごみ袋へ落とすイラスト。",
+    "caption": "empty the bin は「ごみ箱を空にする」。ごみ箱に入っているごみを取り出して、中を空にします。"
   },
   "give-a-presentation": {
     "src": "images/vocabulary/new/give-a-presentation.svg",
-    "alt": "「give a presentation」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「give a presentation」＝発表する。彼は英語で発表した。"
+    "alt": "発表者が前に立ってグラフを指し示し、席に着いた聞き手が画面を見ているイラスト。",
+    "caption": "give a presentation は「発表する」。資料を使って、聞き手に調べたことや考えを伝える場面です。"
   },
   "take-a-pill": {
     "src": "images/vocabulary/new/take-a-pill.svg",
@@ -1595,23 +1594,23 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "global-warming": {
     "src": "images/vocabulary/new/global-warming.svg",
-    "alt": "「global warming」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「global warming」＝地球温暖化。地球温暖化は今日深刻な問題だ。"
+    "alt": "海と大陸が見える地球のそばに、赤い液柱が高く上がった温度計を描いたイラスト。",
+    "caption": "global warming は「地球温暖化」。地球全体の平均気温が長期的に上がることです。"
   },
   "have-a-shave": {
     "src": "images/vocabulary/new/have-a-shave.svg",
-    "alt": "「have a shave」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a shave」＝ひげをそる。彼は朝食後にひげをそった。"
+    "alt": "洗面台の鏡を見ながら、泡を付けたあごにカミソリを当てている人のイラスト。",
+    "caption": "have a shave は「ひげをそる」。洗顔や身支度のときに、顔のひげを剃ることです。"
   },
   "a-bowl-of-cereal": {
     "src": "images/vocabulary/new/a-bowl-of-cereal.svg",
-    "alt": "「a bowl of cereal」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a bowl of cereal」＝シリアルのボウル。彼は毎日シリアルのボウル一杯を食べます。"
+    "alt": "朝食のテーブルに置かれた、牛乳とシリアルの入ったボウルとスプーンのイラスト。",
+    "caption": "a bowl of cereal は「シリアルのボウル一杯」。ボウルに盛った一人分の朝食を表しています。"
   },
   "express-lane": {
     "src": "images/vocabulary/new/express-lane.svg",
-    "alt": "「express lane」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「express lane」＝特急レーン。商品が少ないときは特急レーンを使います。"
+    "alt": "スーパーのレジのうち、商品が少ない買い物客が稲妻の看板がある専用レーンを使うイラスト。",
+    "caption": "express lane は「少量の買い物向けの優先レジ」。買い物かごの中身が少ない人が、短時間で会計を済ませるために使うレーンです。"
   },
   "economy-class": {
     "src": "images/vocabulary/new/economy-class.svg",
@@ -1620,8 +1619,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "change-the-trash-bag": {
     "src": "images/vocabulary/new/change-the-trash-bag.svg",
-    "alt": "「change the trash bag」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「change the trash bag」＝ごみ袋を替える。私は今朝ごみ袋を替えました。"
+    "alt": "口を結んだ古いごみ袋を外に置き、新しい袋の縁を空のごみ箱にかぶせるイラスト。",
+    "caption": "change the trash bag は「ごみ袋を替える」。いっぱいになった袋を外し、新しい袋を取り付けるときに使います。"
   },
   "join-a-study-group": {
     "src": "images/vocabulary/new/join-a-study-group.svg",
@@ -1635,8 +1634,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "have-a-chat-with": {
     "src": "images/vocabulary/new/have-a-chat-with.svg",
-    "alt": "「have a chat with」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a chat with」＝〜とおしゃべりする。隣人とおしゃべりをした。"
+    "alt": "庭の柵越しに二人の隣人が笑顔で話し、それぞれの言葉を吹き出しで示したイラスト。",
+    "caption": "have a chat with は「〜とおしゃべりする」。隣人や友人などと、気軽に話をするときに使います。"
   },
   "out-of-shape": {
     "src": "images/vocabulary/new/out-of-shape.svg",
@@ -1645,18 +1644,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "high-temperature": {
     "src": "images/vocabulary/new/high-temperature.svg",
-    "alt": "「high temperature」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「high temperature」＝高温、高熱。高温で氷がすぐに溶けた。"
+    "alt": "強い日差しの下で角氷が溶けて水たまりができ、そばの温度計が高い位置を示すイラスト。",
+    "caption": "high temperature は「高温・高熱」。暑さで氷がすぐ溶けるような、高い温度を指します。"
   },
   "put-on-makeup": {
     "src": "images/vocabulary/new/put-on-makeup.svg",
-    "alt": "「put on makeup」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「put on makeup」＝化粧をする。彼女は仕事の前に化粧をする。"
+    "alt": "手鏡で口元を見ながら、唇に口紅を塗っている人のイラスト。",
+    "caption": "put on makeup は「化粧をする」。口紅やファンデーションなどを顔に付ける動作を表します。"
   },
   "pour-the-milk": {
     "src": "images/vocabulary/new/pour-the-milk.svg",
-    "alt": "「pour the milk」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「pour the milk」＝牛乳を注ぐ。シリアルのボウルに牛乳を注いでください。"
+    "alt": "傾けた牛乳パックから白い牛乳が流れ、シリアルのボウルへ入っていくイラスト。",
+    "caption": "pour the milk は「牛乳を注ぐ」。傾けた容器から牛乳を別の入れ物へ流し入れることです。"
   },
   "queue-up": {
     "src": "images/vocabulary/new/queue-up.svg",
@@ -1695,18 +1694,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "low-temperature": {
     "src": "images/vocabulary/new/low-temperature.svg",
-    "alt": "「low temperature」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「low temperature」＝低温。植物は低温ではゆっくり育つ。"
+    "alt": "霜の降りた畑の小さな苗の横で、青い液柱が低い位置を示す温度計のイラスト。",
+    "caption": "low temperature は「低温」。気温などが低いことです。図では、低温の畑で苗が小さいままです。"
   },
   "do-ones-makeup": {
     "src": "images/vocabulary/new/do-ones-makeup.svg",
-    "alt": "「do one's makeup」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「do one's makeup」＝化粧をする。私は5分で化粧をする。"
+    "alt": "鏡の前で頬にブラシを当ててメイクをし、台の上にアイシャドウや口紅を広げたイラスト。",
+    "caption": "do one's makeup は「化粧をする」。鏡の前で顔を整えるように、自分のメイクをすることです。"
   },
   "add-some-sugar": {
     "src": "images/vocabulary/new/add-some-sugar.svg",
-    "alt": "「add some sugar」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「add some sugar」＝砂糖を少し加える。お好みで砂糖を少し加えてください。"
+    "alt": "スプーンに少量の砂糖をすくい、カップの飲み物へ振り入れるイラスト。",
+    "caption": "add some sugar は「砂糖を少し加える」。砂糖をひとすくい足して、飲み物や料理の甘さを調整します。"
   },
   "wait-in-line": {
     "src": "images/vocabulary/new/wait-in-line.svg",
@@ -1735,13 +1734,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "it-was-nice-talking-to-you": {
     "src": "images/vocabulary/new/it-was-nice-talking-to-you.svg",
-    "alt": "「it was nice talking to you」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「it was nice talking to you」＝話せてよかったです。今日は話せてよかったです。"
+    "alt": "カフェで話を終えた二人が、空になったカップの横で笑顔で手を振り合っているイラスト。",
+    "caption": "it was nice talking to you は「話せてよかったです」。会話を終えるとき、相手との会話が楽しかったと伝えるあいさつです。"
   },
   "join-a-gym": {
     "src": "images/vocabulary/new/join-a-gym.svg",
-    "alt": "「join a gym」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「join a gym」＝ジムに入会する。彼女は家の近くのジムに入会しました。"
+    "alt": "トレーニング器具が並ぶジムの受付で、申込書を記入して会員カードを受け取るイラスト。",
+    "caption": "join a gym は「ジムに入会する」。受付で手続きをして、ジムを利用できる会員になります。"
   },
   "rainy-season": {
     "src": "images/vocabulary/new/rainy-season.svg",
@@ -1750,13 +1749,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "comb-ones-hair": {
     "src": "images/vocabulary/new/comb-ones-hair.svg",
-    "alt": "「comb one's hair」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「comb one's hair」＝髪をくしでとく。彼は髪をきれいにとかした。"
+    "alt": "鏡の前で、くしを頭の上から髪に沿って横へ動かしている人のイラスト。",
+    "caption": "comb one's hair は「髪をくしでとく」。くしを髪に通して、もつれをほどいたり形を整えたりします。"
   },
   "peel-a-banana": {
     "src": "images/vocabulary/new/peel-a-banana.svg",
-    "alt": "「peel a banana」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「peel a banana」＝バナナの皮をむく。バナナの皮をむいて薄く切ってください。"
+    "alt": "片手で持ったバナナの黄色い皮をもう片方の手で下へめくり、白い実を出すイラスト。",
+    "caption": "peel a banana は「バナナの皮をむく」。黄色い皮を取り除き、食べられる中身を出します。"
   },
   "pay-at-the-counter": {
     "src": "images/vocabulary/new/pay-at-the-counter.svg",
@@ -1785,8 +1784,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "same-to-you": {
     "src": "images/vocabulary/new/same-to-you.svg",
-    "alt": "「same to you」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「same to you」＝こちらこそ、あなたもね。こちらこそ、良い週末を!"
+    "alt": "仕事帰りの二人が、休みの日を示す同じカレンダーと日差しの絵を交わしているイラスト。",
+    "caption": "same to you は「こちらこそ・あなたもね」。「よい週末を」と言われ、こちらからも同じように願うときの返事です。"
   },
   "go-to-the-gym": {
     "src": "images/vocabulary/new/go-to-the-gym.svg",
@@ -1805,8 +1804,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "slice-some-fruit": {
     "src": "images/vocabulary/new/slice-some-fruit.svg",
-    "alt": "「slice some fruit」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「slice some fruit」＝果物をいくつか切る。サラダ用に果物をいくつか切ってください。"
+    "alt": "まな板の上でキウイを包丁で薄く切り、横に切ったイチゴとオレンジを並べたイラスト。",
+    "caption": "slice some fruit は「果物をいくつか切る」。何種類かの果物を、サラダなどに使いやすいよう薄く切ります。"
   },
   "customer-service": {
     "src": "images/vocabulary/new/customer-service.svg",
@@ -1820,8 +1819,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "collect-the-rubbish": {
     "src": "images/vocabulary/new/collect-the-rubbish.svg",
-    "alt": "「collect the rubbish」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「collect the rubbish」＝ごみを集める。彼らは毎週火曜にごみを集めます。"
+    "alt": "収集員が通りに並んだごみ袋を拾い、収集車の荷台へ運んでいるイラスト。",
+    "caption": "collect the rubbish は「ごみを集める」。決まった収集日に、各家庭のごみを拾い集める場面です。"
   },
   "set-a-deadline": {
     "src": "images/vocabulary/new/set-a-deadline.svg",
@@ -1835,13 +1834,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "you-too": {
     "src": "images/vocabulary/new/you-too.svg",
-    "alt": "「you too」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「you too」＝あなたもね。あなたもね、良い一日を。"
+    "alt": "朝に分かれる二人が、相手の一日がよいものになるよう同じ太陽の吹き出しであいさつするイラスト。",
+    "caption": "you too は「あなたもね」。「よい一日を」などの言葉に、相手にも同じことを願って返す表現です。"
   },
   "lift-weights": {
     "src": "images/vocabulary/new/lift-weights.svg",
-    "alt": "「lift weights」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「lift weights」＝重量挙げをする、筋トレをする。彼は仕事の後で筋トレをします。"
+    "alt": "ジムで両手にダンベルを持った人が、ひじを曲げておもりを肩の高さへ引き上げるイラスト。",
+    "caption": "lift weights は「重量挙げをする・筋トレをする」。ダンベルなどの重りを持ち上げて筋力を鍛える場面です。"
   },
   "wet-weather": {
     "src": "images/vocabulary/new/wet-weather.svg",
@@ -1855,8 +1854,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-bowl-of-yogurt": {
     "src": "images/vocabulary/new/a-bowl-of-yogurt.svg",
-    "alt": "「a bowl of yogurt」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a bowl of yogurt」＝ヨーグルト一杯。私ははちみつをかけたヨーグルトを一杯食べました。"
+    "alt": "白いヨーグルトを盛ったボウルに、はちみつが糸を引いてかかるイラスト。",
+    "caption": "a bowl of yogurt は「ヨーグルト一杯」。ボウルに盛った一人分のヨーグルトを表しています。"
   },
   "customer-service-desk": {
     "src": "images/vocabulary/new/customer-service-desk.svg",
@@ -1865,8 +1864,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "departure-lounge": {
     "src": "images/vocabulary/new/departure-lounge.svg",
-    "alt": "「departure lounge」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「departure lounge」＝出発ラウンジ。私たちは出発ラウンジで待ちました。"
+    "alt": "大きな窓から飛行機が見える空港の待合室で、乗客が荷物をそばに置いて待つイラスト。",
+    "caption": "departure lounge は「出発ラウンジ」。保安検査の後など、搭乗の案内を待つ空港の待合スペースです。"
   },
   "pick-up-the-litter": {
     "src": "images/vocabulary/new/pick-up-the-litter.svg",
@@ -1875,8 +1874,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "keep-a-notebook": {
     "src": "images/vocabulary/new/keep-a-notebook.svg",
-    "alt": "「keep a notebook」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「keep a notebook」＝ノートを付ける。新しい単語用のノートを付けている。"
+    "alt": "日付ごとの仕切りがあるノートを開き、絵を添えながら新しい単語を記録するイラスト。",
+    "caption": "keep a notebook は「ノートを付ける」。新しく覚えた単語などを一冊のノートに継続して記録することです。"
   },
   "gain-weight": {
     "src": "images/vocabulary/new/gain-weight.svg",
@@ -1905,8 +1904,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "top-with-berries": {
     "src": "images/vocabulary/new/top-with-berries.svg",
-    "alt": "「top with berries」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「top with berries」＝ベリーをのせる。ベリーと少量のはちみつをのせてください。"
+    "alt": "手でつまんだベリーを、ボウルに入ったヨーグルトの上に落としているイラスト。",
+    "caption": "top with berries は「ベリーをのせる」。仕上げにベリーをヨーグルトやデザートの上へ置くことです。"
   },
   "ask-for-a-refund": {
     "src": "images/vocabulary/new/ask-for-a-refund.svg",
@@ -1925,8 +1924,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "take-a-course": {
     "src": "images/vocabulary/new/take-a-course.svg",
-    "alt": "「take a course」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take a course」＝講座を受ける。彼女はデザインの講座を受けた。"
+    "alt": "デザイン講座で受講者が先生の見本を見ながら、机で自分の配色課題に取り組むイラスト。",
+    "caption": "take a course は「講座を受ける」。授業を受けながら、ある分野を体系的に学ぶときに使います。"
   },
   "put-on-weight": {
     "src": "images/vocabulary/new/put-on-weight.svg",
@@ -1955,8 +1954,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-piece-of-fruit": {
     "src": "images/vocabulary/new/a-piece-of-fruit.svg",
-    "alt": "「a piece of fruit」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a piece of fruit」＝果物一個。果物を一個持っていってください。"
+    "alt": "出かける前に、複数の果物が入ったかごからリンゴを一個だけ手に取るイラスト。",
+    "caption": "a piece of fruit は「果物一個」。リンゴやオレンジなどを、一つだけ取ったり勧めたりするときの言い方です。"
   },
   "get-a-refund": {
     "src": "images/vocabulary/new/get-a-refund.svg",
@@ -1980,13 +1979,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "keep-fit": {
     "src": "images/vocabulary/new/keep-fit.svg",
-    "alt": "「keep fit」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「keep fit」＝健康を保つ。健康を保つために泳いでいます。"
+    "alt": "プールで泳いでいる人の横に、定期的な運動を表すチェック付きの予定表を描いたイラスト。",
+    "caption": "keep fit は「健康を保つ」。定期的に泳ぐなど、運動を続けて体の調子を保つことです。"
   },
   "say-goodbye-to-someone": {
     "src": "images/vocabulary/new/say-goodbye-to-someone.svg",
-    "alt": "「say goodbye to someone」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「say goodbye to someone」＝〜に別れを告げる。ホストファミリーに別れを告げた。"
+    "alt": "出発する人がスーツケースを持って、玄関に並ぶホストファミリーに振り返って手を振るイラスト。",
+    "caption": "say goodbye to someone は「〜に別れを告げる」。別れる前に、見送る相手へさよならを伝えることです。"
   },
   "take-up-a-sport": {
     "src": "images/vocabulary/new/take-up-a-sport.svg",
@@ -2005,8 +2004,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "squeeze-some-lemon": {
     "src": "images/vocabulary/new/squeeze-some-lemon.svg",
-    "alt": "「squeeze some lemon」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「squeeze some lemon」＝レモンを搾る。魚の上にレモンを搾ってください。"
+    "alt": "焼いた魚の上で手に持ったレモンを搾り、しずくが魚に落ちていくイラスト。",
+    "caption": "squeeze some lemon は「レモンを搾る」。果実を押して果汁を出し、図のように料理に風味を加えます。"
   },
   "return-an-item": {
     "src": "images/vocabulary/new/return-an-item.svg",
@@ -2035,8 +2034,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "part-ways": {
     "src": "images/vocabulary/new/part-ways.svg",
-    "alt": "「part ways」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「part ways」＝別れ別れになる。コンサートの後、私たちは別れた。"
+    "alt": "コンサート会場を出た二人が、分かれ道で互いに反対の方向へ歩き出すイラスト。",
+    "caption": "part ways は「別れ別れになる」。一緒にいた人たちが別々の方向へ向かうときに使います。"
   },
   "give-up-a-sport": {
     "src": "images/vocabulary/new/give-up-a-sport.svg",
@@ -2055,23 +2054,23 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "mix-in-the-honey": {
     "src": "images/vocabulary/new/mix-in-the-honey.svg",
-    "alt": "「mix in the honey」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「mix in the honey」＝はちみつを混ぜ込む。はちみつを混ぜ込んでよくかき混ぜてください。"
+    "alt": "はちみつを流し入れたボウルをスプーンでかき混ぜ、渦ができているイラスト。",
+    "caption": "mix in the honey は「はちみつを混ぜ込む」。加えたはちみつが全体になじむよう、ほかの材料と一緒に混ぜます。"
   },
   "exchange-an-item": {
     "src": "images/vocabulary/new/exchange-an-item.svg",
-    "alt": "「exchange an item」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「exchange an item」＝商品を交換する。この商品を交換できますか。"
+    "alt": "店員と買い物客がカウンター越しに返品するシャツと交換品のシャツを互いに渡すイラスト。",
+    "caption": "exchange an item は「商品を交換する」。買った商品を、別の色やサイズなどの品に取り替えてもらうことです。"
   },
   "fasten-your-seat-belt": {
     "src": "images/vocabulary/new/fasten-your-seat-belt.svg",
-    "alt": "「fasten your seat belt」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「fasten your seat belt」＝シートベルトを締める。今すぐシートベルトを締めてください。"
+    "alt": "座席の乗客が腰の左右からベルトを引き寄せて、金具をバックルへ差し込むイラスト。",
+    "caption": "fasten your seat belt は「シートベルトを締める」。飛行機や車で、帯の金具を留めて体を座席に固定します。"
   },
   "make-a-mess": {
     "src": "images/vocabulary/new/make-a-mess.svg",
-    "alt": "「make a mess」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「make a mess」＝散らかす。子どもたちはまた散らかしました。"
+    "alt": "子どもたちがおもちゃ箱をひっくり返し、積み木やおもちゃを床いっぱいに散らかすイラスト。",
+    "caption": "make a mess は「散らかす」。物をあちこちに置いたり落としたりして、散らかった状態にすることです。"
   },
   "teach-yourself": {
     "src": "images/vocabulary/new/teach-yourself.svg",
@@ -2080,8 +2079,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "stay-active": {
     "src": "images/vocabulary/new/stay-active.svg",
-    "alt": "「stay active」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「stay active」＝活動的に過ごす。祖父は毎日活動的に過ごしています。"
+    "alt": "白髪の男性が公園を歩き、後ろに自転車と庭の手入れをする場面を描いたイラスト。",
+    "caption": "stay active は「活動的に過ごす」。歩いたり、自転車に乗ったり、庭仕事をしたりして、普段から体を動かします。"
   },
   "keep-in-contact": {
     "src": "images/vocabulary/new/keep-in-contact.svg",
@@ -2090,8 +2089,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "on-the-bench": {
     "src": "images/vocabulary/new/on-the-bench.svg",
-    "alt": "「on the bench」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「on the bench」＝ベンチにいる、控えの。彼は試合中ずっとベンチにいました。"
+    "alt": "試合で選手がコートを走る間、控え選手がユニフォーム姿でコート脇のベンチに座るイラスト。",
+    "caption": "on the bench は「ベンチにいる・控えの」。スポーツでは、選手が出場せずベンチで待機している場面にも使います。"
   },
   "cold-snap": {
     "src": "images/vocabulary/new/cold-snap.svg",
@@ -2110,8 +2109,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "keep-the-receipt": {
     "src": "images/vocabulary/new/keep-the-receipt.svg",
-    "alt": "「keep the receipt」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「keep the receipt」＝レシートを取っておく。返品用にレシートを取っておいてください。"
+    "alt": "買い物でもらったレシートを、ほかのレシートと一緒に仕切りのある引き出しへ入れるイラスト。",
+    "caption": "keep the receipt は「レシートを取っておく」。返品や交換が必要になったときのために、買い物のレシートを捨てずに保管します。"
   },
   "overhead-bin": {
     "src": "images/vocabulary/new/overhead-bin.svg",
@@ -2120,8 +2119,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "organize-the-closet": {
     "src": "images/vocabulary/new/organize-the-closet.svg",
-    "alt": "「organize the closet」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「organize the closet」＝クローゼットを整理する。私は先週末クローゼットを整理しました。"
+    "alt": "クローゼットの中で服を色別にハンガーへ掛け、畳んだ服と収納箱を棚ごとに並べるイラスト。",
+    "caption": "organize the closet は「クローゼットを整理する」。服や持ち物を分けて収納し、必要なものを見つけやすくします。"
   },
   "learn-from-mistakes": {
     "src": "images/vocabulary/new/learn-from-mistakes.svg",
@@ -2130,8 +2129,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "quit-smoking": {
     "src": "images/vocabulary/new/quit-smoking.svg",
-    "alt": "「quit smoking」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「quit smoking」＝禁煙する。彼は去年禁煙しました。"
+    "alt": "火を消したたばこを置いた灰皿のそばに、たばこに禁止印を重ねた日が続く予定表のイラスト。",
+    "caption": "quit smoking は「禁煙する」。それまで吸っていたたばこをやめ、吸わない生活を続けることです。"
   },
   "stay-in-touch": {
     "src": "images/vocabulary/new/stay-in-touch.svg",
@@ -2160,13 +2159,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "proof-of-purchase": {
     "src": "images/vocabulary/new/proof-of-purchase.svg",
-    "alt": "「proof of purchase」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「proof of purchase」＝購入の証明。購入の証明はお持ちですか。"
+    "alt": "店で買った箱に付いた商品タグとレシートを店員が見比べるイラスト。",
+    "caption": "proof of purchase は「購入の証明」。レシートなど、商品を買った事実を確認できるものです。"
   },
   "oxygen-mask": {
     "src": "images/vocabulary/new/oxygen-mask.svg",
-    "alt": "「oxygen mask」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「oxygen mask」＝酸素マスク。酸素マスクが上から落ちてきました。"
+    "alt": "飛行機の客席の上で収納のふたが開き、透明なチューブ付きの酸素マスクが座席の前に下がるイラスト。",
+    "caption": "oxygen mask は「酸素マスク」。口と鼻を覆い、必要なときに酸素を吸えるようにする器具です。"
   },
   "organize-the-drawers": {
     "src": "images/vocabulary/new/organize-the-drawers.svg",
@@ -2175,18 +2174,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "make-progress": {
     "src": "images/vocabulary/new/make-progress.svg",
-    "alt": "「make progress」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「make progress」＝上達する。あなたは英語が上達している。"
+    "alt": "英語を学ぶ人がノートを付け、できることを示すチェックと上向きのグラフが増えていくイラスト。",
+    "caption": "make progress は「上達する」。学習や練習を続け、以前よりできることが増えることです。"
   },
   "stop-smoking": {
     "src": "images/vocabulary/new/stop-smoking.svg",
-    "alt": "「stop smoking」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「stop smoking」＝たばこをやめる。彼女は子どものためにたばこをやめました。"
+    "alt": "たばこをくず入れに捨てる女性と、そばで見守る子どもたちのイラスト。",
+    "caption": "手元のたばこを捨てて、吸う習慣をやめることが stop smoking「たばこをやめる」です。"
   },
   "introduce-myself": {
     "src": "images/vocabulary/new/introduce-myself.svg",
-    "alt": "「introduce myself」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「introduce myself」＝自己紹介する。簡単に自己紹介させてください。"
+    "alt": "胸に手を当て、着席した人たちの前で自分のことを話す人のイラスト。",
+    "caption": "みんなの前で名前や自分のことを伝えるとき、introduce myself は「自己紹介する」。"
   },
   "half-time": {
     "src": "images/vocabulary/new/half-time.svg",
@@ -2215,8 +2214,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "emergency-exit": {
     "src": "images/vocabulary/new/emergency-exit.svg",
-    "alt": "「emergency exit」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「emergency exit」＝非常口。非常口は後ろにあります。"
+    "alt": "廊下の奥にある開いた扉と、走る人のマークが描かれた緑色の非常口標識のイラスト。",
+    "caption": "非常時に建物から出られる扉や通路が emergency exit「非常口」です。"
   },
   "sort-out-the-papers": {
     "src": "images/vocabulary/new/sort-out-the-papers.svg",
@@ -2235,8 +2234,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "introduce-someone-to": {
     "src": "images/vocabulary/new/introduce-someone-to.svg",
-    "alt": "「introduce someone to」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「introduce someone to」＝〜を(人に)紹介する。同僚を紹介させてください。"
+    "alt": "真ん中の人が、向かい合う二人のうち一人を手で示しながら紹介するイラスト。",
+    "caption": "共通の知り合いが一人を指し示して相手に引き合わせるとき、introduce someone to は「〜を（人に）紹介する」です。"
   },
   "extra-time": {
     "src": "images/vocabulary/new/extra-time.svg",
@@ -2245,8 +2244,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "get-wet": {
     "src": "images/vocabulary/new/get-wet.svg",
-    "alt": "「get wet」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get wet」＝濡れる。雪で靴が濡れた。"
+    "alt": "雪解け水のくぼみに踏み込み、濃い色に濡れたスニーカーのイラスト。",
+    "caption": "雪解け水で靴に水が染みるように、get wet は「濡れる」。"
   },
   "take-off-clothes": {
     "src": "images/vocabulary/new/take-off-clothes.svg",
@@ -2265,8 +2264,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "life-jacket": {
     "src": "images/vocabulary/new/life-jacket.svg",
-    "alt": "「life jacket」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「life jacket」＝救命胴衣。救命胴衣は座席の下にあります。"
+    "alt": "航空機の座席の足元にある、黄色とオレンジ色の救命胴衣のイラスト。",
+    "caption": "水に落ちたとき体を浮かせるために身につける胴衣が life jacket「救命胴衣」です。"
   },
   "clear-out-the-closet": {
     "src": "images/vocabulary/new/clear-out-the-closet.svg",
@@ -2285,13 +2284,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "nice-to-finally-meet-you": {
     "src": "images/vocabulary/new/nice-to-finally-meet-you.svg",
-    "alt": "「nice to finally meet you」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「nice to finally meet you」＝やっとお会いできてうれしいです。やっと直接お会いできてうれしいです。"
+    "alt": "ビデオ通話で知り合った二人が、時計のある待ち合わせ場所で直接会って握手するイラスト。",
+    "caption": "画面越しに話してきた相手と直接会えたとき、nice to finally meet you は「やっとお会いできてうれしいです」。"
   },
   "free-kick": {
     "src": "images/vocabulary/new/free-kick.svg",
-    "alt": "「free kick」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「free kick」＝フリーキック。彼はフリーキックから得点しました。"
+    "alt": "サッカーの選手が、守備の壁の上を越えるように止まったボールを蹴るイラスト。",
+    "caption": "反則のあと、止めたボールを所定の位置から蹴って試合を再開するのが free kick「フリーキック」です。"
   },
   "take-shelter": {
     "src": "images/vocabulary/new/take-shelter.svg",
@@ -2325,8 +2324,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "get-a-degree": {
     "src": "images/vocabulary/new/get-a-degree.svg",
-    "alt": "「get a degree」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get a degree」＝学位を取る。彼は法学の学位を取った。"
+    "alt": "角帽をかぶった人が、印の付いた学位記を手にしたイラスト。",
+    "caption": "大学で課程を修了して学位記を受け取るとき、get a degree は「学位を取る」。"
   },
   "get-in-shape": {
     "src": "images/vocabulary/new/get-in-shape.svg",
@@ -2335,13 +2334,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "ive-heard-a-lot-about-you": {
     "src": "images/vocabulary/new/ive-heard-a-lot-about-you.svg",
-    "alt": "「i've heard a lot about you」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i've heard a lot about you」＝お話は伺っています。ケンからあなたのことをよく聞いています。"
+    "alt": "以前に知人から似顔を交えて話を聞いた人が、その話題になった相手と直接会うイラスト。",
+    "caption": "別の人から紹介相手のことを以前から聞いていたと伝えるとき、i've heard a lot about you は「お話は伺っています」。"
   },
   "take-a-penalty": {
     "src": "images/vocabulary/new/take-a-penalty.svg",
-    "alt": "「take a penalty」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take a penalty」＝ペナルティキックを蹴る。彼女はペナルティキックを蹴って決めました。"
+    "alt": "ゴールキーパーと一対一で、ペナルティーマークからボールを蹴る選手のイラスト。",
+    "caption": "ペナルティーマークに置いたボールをゴールキーパーに向かって蹴るのが take a penalty「ペナルティキックを蹴る」です。"
   },
   "rain-or-shine": {
     "src": "images/vocabulary/new/rain-or-shine.svg",
@@ -2355,8 +2354,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-bowl-of-soup": {
     "src": "images/vocabulary/new/a-bowl-of-soup.svg",
-    "alt": "「a bowl of soup」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a bowl of soup」＝スープ一杯。彼女はスープを一杯温めました。"
+    "alt": "湯気の立つスープが入った一つのボウルとスプーンのイラスト。",
+    "caption": "汁物を深い器に一杯盛ったものが a bowl of soup「スープ一杯」です。"
   },
   "try-it-on": {
     "src": "images/vocabulary/new/try-it-on.svg",
@@ -2365,8 +2364,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "terminal-building": {
     "src": "images/vocabulary/new/terminal-building.svg",
-    "alt": "「terminal building」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「terminal building」＝ターミナルビル。ターミナルビルはとても近代的です。"
+    "alt": "飛行機と搭乗橋が並び、旅行者が行き交う空港のガラス張りターミナルのイラスト。",
+    "caption": "空港で搭乗手続きや乗り降りをする建物が terminal building「ターミナルビル」です。"
   },
   "declutter-the-room": {
     "src": "images/vocabulary/new/declutter-the-room.svg",
@@ -2375,8 +2374,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "graduate-from-college": {
     "src": "images/vocabulary/new/graduate-from-college.svg",
-    "alt": "「graduate from college」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「graduate from college」＝大学を卒業する。私は2020年に大学を卒業した。"
+    "alt": "角帽と卒業式のガウンを身に着けた学生たちが、大学の入口で卒業を祝うイラスト。",
+    "caption": "大学の課程を終えて学校を巣立つとき、graduate from college は「大学を卒業する」です。"
   },
   "stay-in-shape": {
     "src": "images/vocabulary/new/stay-in-shape.svg",
@@ -2390,8 +2389,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "corner-kick": {
     "src": "images/vocabulary/new/corner-kick.svg",
-    "alt": "「corner kick」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「corner kick」＝コーナーキック。そのゴールはコーナーキックから生まれました。"
+    "alt": "サッカーのコーナーフラッグのすぐそばから、ゴール前に向けてボールを蹴るイラスト。",
+    "caption": "フィールドの角からボールを蹴って試合を再開するときのキックが corner kick「コーナーキック」です。"
   },
   "a-break-in-the-clouds": {
     "src": "images/vocabulary/new/a-break-in-the-clouds.svg",
@@ -2415,8 +2414,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "on-the-runway": {
     "src": "images/vocabulary/new/on-the-runway.svg",
-    "alt": "「on the runway」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「on the runway」＝滑走路で。飛行機は滑走路で待っています。"
+    "alt": "中央に白い破線がある滑走路の上で、離陸を待つ飛行機のイラスト。",
+    "caption": "飛行機が離着陸するための舗装路上にいる様子が on the runway「滑走路で」です。"
   },
   "make-room-for": {
     "src": "images/vocabulary/new/make-room-for.svg",
@@ -2430,13 +2429,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "feel-stressed": {
     "src": "images/vocabulary/new/feel-stressed.svg",
-    "alt": "「feel stressed」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「feel stressed」＝ストレスを感じる。試験前にストレスを感じます。"
+    "alt": "試験前、時計と勉強中のノートを前にして、額に手を当てて表情を曇らせる人のイラスト。",
+    "caption": "試験が近づいて気持ちが張りつめるように、feel stressed は「ストレスを感じる」。"
   },
   "where-are-you-from": {
     "src": "images/vocabulary/new/where-are-you-from.svg",
-    "alt": "「where are you from」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「where are you from」＝どこ出身ですか。もともとどこの出身ですか?"
+    "alt": "出身地を尋ねられた人が、地図の上に示した町を相手に伝えるイラスト。",
+    "caption": "相手がどこの国や町の出身かを尋ねる表現が where are you from「どこ出身ですか」です。"
   },
   "hit-the-ball": {
     "src": "images/vocabulary/new/hit-the-ball.svg",
@@ -2445,8 +2444,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-bolt-from-the-blue": {
     "src": "images/vocabulary/new/a-bolt-from-the-blue.svg",
-    "alt": "「a bolt from the blue」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a bolt from the blue」＝青天の霹靂。その知らせは青天の霹靂だった。"
+    "alt": "晴れた空に突然稲妻が走り、手にした知らせに驚く人のイラスト。",
+    "caption": "晴天にいきなり稲妻が落ちるような、思いがけない知らせが a bolt from the blue「青天の霹靂」です。"
   },
   "look-in-the-mirror": {
     "src": "images/vocabulary/new/look-in-the-mirror.svg",
@@ -2455,8 +2454,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "stir-the-soup": {
     "src": "images/vocabulary/new/stir-the-soup.svg",
-    "alt": "「stir the soup」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「stir the soup」＝スープをかき混ぜる。スープを二分間ゆっくりかき混ぜてください。"
+    "alt": "鍋のスープに木べらを入れ、輪を描くように回してかき混ぜるイラスト。",
+    "caption": "鍋の中で木べらを回してスープを混ぜることが stir the soup「スープをかき混ぜる」です。"
   },
   "fit-like-a-glove": {
     "src": "images/vocabulary/new/fit-like-a-glove.svg",
@@ -2480,13 +2479,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-under-stress": {
     "src": "images/vocabulary/new/be-under-stress.svg",
-    "alt": "「be under stress」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be under stress」＝ストレスを抱えている。彼女は大きなストレスを抱えています。"
+    "alt": "繰り返し迫る締め切りを表す時計や書類が頭上に重なり、肩をすぼめて仕事を続ける人のイラスト。",
+    "caption": "締め切りや仕事が重なり気が休まらない状態が be under stress「ストレスを抱えている」です。"
   },
   "how-old-are-you": {
     "src": "images/vocabulary/new/how-old-are-you.svg",
-    "alt": "「how old are you」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「how old are you」＝何歳ですか。差し支えなければ何歳ですか?"
+    "alt": "誕生日のケーキを囲む二人のうち、一人が手を上げて自分の年齢を伝えるイラスト。",
+    "caption": "誕生日を迎えた相手などに年齢を尋ねる表現が how old are you「何歳ですか」です。"
   },
   "kick-the-ball": {
     "src": "images/vocabulary/new/kick-the-ball.svg",
@@ -2500,18 +2499,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "check-ones-reflection": {
     "src": "images/vocabulary/new/check-ones-reflection.svg",
-    "alt": "「check one's reflection」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「check one's reflection」＝自分の姿を確認する。彼は窓に映る自分の姿を確認した。"
+    "alt": "窓に映る自分の顔をのぞき込み、襟を整えて見た目を確かめる人のイラスト。",
+    "caption": "窓や鏡に映った自分の見た目を確かめるとき、check one's reflection は「自分の姿を確認する」。"
   },
   "serve-the-soup": {
     "src": "images/vocabulary/new/serve-the-soup.svg",
-    "alt": "「serve the soup」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「serve the soup」＝スープを出す。温めた器にスープを盛って出してください。"
+    "alt": "両手で持ったトレーに温かいスープを二杯載せ、食卓へ運ぶイラスト。",
+    "caption": "器に盛ったスープを食べる人に出すとき、serve the soup は「スープを出す」。"
   },
   "too-tight": {
     "src": "images/vocabulary/new/too-tight.svg",
-    "alt": "「too tight」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「too tight」＝きつすぎる。この靴はきつすぎます。"
+    "alt": "つま先を押しつぶす小さすぎる靴と、両側から締め付ける方向を示す矢印のイラスト。",
+    "caption": "靴を履くと足が強く押されてしまうように、too tight は「きつすぎる」。"
   },
   "airport-bus": {
     "src": "images/vocabulary/new/airport-bus.svg",
@@ -2520,8 +2519,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "put-in-order": {
     "src": "images/vocabulary/new/put-in-order.svg",
-    "alt": "「put in order」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「put in order」＝整理する。彼は道具を整理しました。"
+    "alt": "ばらばらだった工具を、輪郭の目印に合わせて工具板に並べるイラスト。",
+    "caption": "散らばっていた工具を種類ごとに決まった位置に置くとき、put in order は「整理する」。"
   },
   "be-absent-from-class": {
     "src": "images/vocabulary/new/be-absent-from-class.svg",
@@ -2535,8 +2534,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "tell-me-about-yourself": {
     "src": "images/vocabulary/new/tell-me-about-yourself.svg",
-    "alt": "「tell me about yourself」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「tell me about yourself」＝自己紹介してください。簡単に自己紹介してください。"
+    "alt": "面接官が手を差し出して、向かいに座る人に自分のことを話すよう促すイラスト。",
+    "caption": "面接などで相手に自分のことを話してもらうとき、tell me about yourself は「自己紹介してください」。"
   },
   "catch-the-ball": {
     "src": "images/vocabulary/new/catch-the-ball.svg",
@@ -2545,8 +2544,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "raining-cats-and-dogs": {
     "src": "images/vocabulary/new/raining-cats-and-dogs.svg",
-    "alt": "「raining cats and dogs」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「raining cats and dogs」＝土砂降り。一晩中土砂降りだった。"
+    "alt": "夜の街で激しい雨が降り、傘の周りや大きな水たまりにしぶきが上がるイラスト。",
+    "caption": "傘の周りではね返るほど猛烈に雨が降る様子を、raining cats and dogs で「土砂降り」と表します。"
   },
   "fix-ones-hair": {
     "src": "images/vocabulary/new/fix-ones-hair.svg",
@@ -2555,13 +2554,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-green-salad": {
     "src": "images/vocabulary/new/a-green-salad.svg",
-    "alt": "「a green salad」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a green salad」＝グリーンサラダ。私たちはシェア用にグリーンサラダを注文しました。"
+    "alt": "レタスやキュウリなど、緑の野菜がたっぷり載ったサラダのイラスト。",
+    "caption": "葉物などの緑の野菜を主役にした一皿が a green salad「グリーンサラダ」です。"
   },
   "too-loose": {
     "src": "images/vocabulary/new/too-loose.svg",
-    "alt": "「too loose」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「too loose」＝ゆるすぎる。そのシャツはゆるすぎます。"
+    "alt": "大きすぎるシャツを着た人が、余った裾をつまんで広げるイラスト。",
+    "caption": "着たシャツに大きく隙間ができ、生地が余るように、too loose は「ゆるすぎる」。"
   },
   "check-your-bags": {
     "src": "images/vocabulary/new/check-your-bags.svg",
@@ -2570,8 +2569,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "keep-in-order": {
     "src": "images/vocabulary/new/keep-in-order.svg",
-    "alt": "「keep in order」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「keep in order」＝整頓しておく。彼女は書類を整頓しておきます。"
+    "alt": "色別に並べた書類の列に、使い終えたファイルを元の場所へ戻すイラスト。",
+    "caption": "使った書類を元の場所に戻し、いつも整った状態にしておくことが keep in order「整頓しておく」です。"
   },
   "be-late-for-class": {
     "src": "images/vocabulary/new/be-late-for-class.svg",
@@ -2580,8 +2579,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "stretch-your-legs": {
     "src": "images/vocabulary/new/stretch-your-legs.svg",
-    "alt": "「stretch your legs」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「stretch your legs」＝脚を伸ばす。外で脚を伸ばしましょう。"
+    "alt": "車で座っていた人が、車を降りて公園の小道を歩き始めるイラスト。",
+    "caption": "長く座ったあとに立ち上がって少し歩くことを、stretch your legs で「脚を伸ばす」「少し歩いて体をほぐす」と表します。"
   },
   "call-me-by-my-first-name": {
     "src": "images/vocabulary/new/call-me-by-my-first-name.svg",
@@ -2600,13 +2599,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "use-dental-floss": {
     "src": "images/vocabulary/new/use-dental-floss.svg",
-    "alt": "「use dental floss」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「use dental floss」＝デンタルフロスを使う。私は毎晩デンタルフロスを使う。"
+    "alt": "両手で張った細いフロスを、前歯の間に入れている口元のイラスト。",
+    "caption": "細い糸を歯の間に通して手入れをすることが use dental floss「デンタルフロスを使う」です。"
   },
   "toss-the-salad": {
     "src": "images/vocabulary/new/toss-the-salad.svg",
-    "alt": "「toss the salad」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「toss the salad」＝サラダを和える。サラダをオリーブオイルで和えてください。"
+    "alt": "木のサラダサーバーで野菜を持ち上げ、オリーブオイルを絡めるイラスト。",
+    "caption": "葉野菜を下から持ち上げて調味料と軽く混ぜることが toss the salad「サラダを和える」です。"
   },
   "size-down": {
     "src": "images/vocabulary/new/size-down.svg",
@@ -2625,13 +2624,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "copy-from-a-friend": {
     "src": "images/vocabulary/new/copy-from-a-friend.svg",
-    "alt": "「copy from a friend」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「copy from a friend」＝友達のを写す。友達のを写してはいけない。"
+    "alt": "隣の席の友達のノートを横目で見ながら、自分のノートに同じ図を写すイラスト。",
+    "caption": "友達が書いた内容を自分のノートにそのまま書き写すことが copy from a friend「友達のを写す」です。"
   },
   "hurt-yourself": {
     "src": "images/vocabulary/new/hurt-yourself.svg",
-    "alt": "「hurt yourself」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「hurt yourself」＝けがをする。けがをしないように気をつけてください。"
+    "alt": "踏み台から足を滑らせ、ぶつけたすねを手で押さえる人のイラスト。",
+    "caption": "転んだりどこかに体をぶつけたりして自分がけがをすることが hurt yourself「けがをする」です。"
   },
   "go-by-a-nickname": {
     "src": "images/vocabulary/new/go-by-a-nickname.svg",
@@ -2655,8 +2654,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "salad-dressing": {
     "src": "images/vocabulary/new/salad-dressing.svg",
-    "alt": "「salad dressing」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「salad dressing」＝サラダドレッシング。このサラダドレッシングはとても新鮮な味がします。"
+    "alt": "ボトルからとろりとしたドレッシングをサラダの葉に注ぐイラスト。",
+    "caption": "野菜にかけて風味をつける調味料が salad dressing「サラダドレッシング」です。"
   },
   "in-my-size": {
     "src": "images/vocabulary/new/in-my-size.svg",
@@ -2665,8 +2664,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "lost-and-found": {
     "src": "images/vocabulary/new/lost-and-found.svg",
-    "alt": "「lost and found」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「lost and found」＝遺失物取扱所。傘は遺失物取扱所で聞いてください。"
+    "alt": "遺失物の札がついたかばんや財布が並ぶ窓口で、係員が落とし主に傘を返すイラスト。",
+    "caption": "落とし物を預かり、持ち主に返す窓口が lost and found「遺失物取扱所」です。"
   },
   "store-the-boxes": {
     "src": "images/vocabulary/new/store-the-boxes.svg",
@@ -2675,8 +2674,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "open-your-textbook": {
     "src": "images/vocabulary/new/open-your-textbook.svg",
-    "alt": "「open your textbook」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「open your textbook」＝教科書を開く。教科書の10ページを開いてください。"
+    "alt": "授業の机で、両手で教科書を開いていくイラスト。",
+    "caption": "授業で指定されたページを見られるように本を開くとき、open your textbook は「教科書を開く」。"
   },
   "break-a-leg": {
     "src": "images/vocabulary/new/break-a-leg.svg",
@@ -2705,8 +2704,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-side-salad": {
     "src": "images/vocabulary/new/a-side-salad.svg",
-    "alt": "「a side salad」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a side salad」＝付け合わせのサラダ。その食事には付け合わせのサラダが付きます。"
+    "alt": "主菜の大皿の横に、緑の野菜を盛った小さなサラダ皿が添えられたイラスト。",
+    "caption": "メイン料理に添えて出される小皿のサラダが a side salad「付け合わせのサラダ」です。"
   },
   "what-size": {
     "src": "images/vocabulary/new/what-size.svg",
@@ -2720,13 +2719,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "stack-the-boxes": {
     "src": "images/vocabulary/new/stack-the-boxes.svg",
-    "alt": "「stack the boxes」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「stack the boxes」＝箱を積み重ねる。彼は箱を隅に積み重ねました。"
+    "alt": "段ボール箱が積んである部屋の隅で、人がもう一箱をいちばん上に載せるイラスト。",
+    "caption": "箱の上に別の箱を順番に載せていく動作が stack the boxes「箱を積み重ねる」です。"
   },
   "close-your-books": {
     "src": "images/vocabulary/new/close-your-books.svg",
-    "alt": "「close your books」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「close your books」＝本を閉じる。本を閉じてよく聞いてください。"
+    "alt": "読み終えた教科書の表紙を手で押さえ、閉じていくイラスト。",
+    "caption": "授業で読むのをやめて教科書を閉じるときの指示が close your books「本を閉じる」です。"
   },
   "sprain-an-ankle": {
     "src": "images/vocabulary/new/sprain-an-ankle.svg",
@@ -2755,8 +2754,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "add-some-croutons": {
     "src": "images/vocabulary/new/add-some-croutons.svg",
-    "alt": "「add some croutons」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「add some croutons」＝クルトンを加える。出す前にクルトンを加えてください。"
+    "alt": "手でつまんだ角切りのこんがりしたパンを、サラダの上に落とすイラスト。",
+    "caption": "サラダやスープに角切りの焼いたパンを足すとき、add some croutons は「クルトンを加える」。"
   },
   "medium-size": {
     "src": "images/vocabulary/new/medium-size.svg",
@@ -2785,8 +2784,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-born-and-raised": {
     "src": "images/vocabulary/new/be-born-and-raised.svg",
-    "alt": "「be born and raised」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be born and raised」＝生まれも育ちも〜。私は生まれも育ちも大阪です。"
+    "alt": "同じ町を背景に、赤ちゃんから子ども、成人へと成長していく一人のイラスト。",
+    "caption": "一つの町で生まれて、そのまま育ったことを be born and raised「生まれも育ちも〜」で表します。"
   },
   "fair-play": {
     "src": "images/vocabulary/new/fair-play.svg",
@@ -2805,8 +2804,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-hearty-soup": {
     "src": "images/vocabulary/new/a-hearty-soup.svg",
-    "alt": "「a hearty soup」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a hearty soup」＝具だくさんのスープ。私たちは夕食に具だくさんのスープを食べました。"
+    "alt": "肉やじゃがいも、にんじんなどの具がたくさん入った湯気の立つスープのイラスト。",
+    "caption": "肉や野菜の具が充実していて食べごたえのあるスープが a hearty soup「具だくさんのスープ」です。"
   },
   "shoe-size": {
     "src": "images/vocabulary/new/shoe-size.svg",
@@ -2820,8 +2819,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "change-the-pillowcases": {
     "src": "images/vocabulary/new/change-the-pillowcases.svg",
-    "alt": "「change the pillowcases」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「change the pillowcases」＝枕カバーを替える。彼女は毎週枕カバーを替えます。"
+    "alt": "ベッドの上で、枕に新しいカバーをかぶせ、外したカバーを脇に置いたイラスト。",
+    "caption": "使ったカバーを外して別のカバーを枕にかぶせることが change the pillowcases「枕カバーを替える」です。"
   },
   "correct-mistakes": {
     "src": "images/vocabulary/new/correct-mistakes.svg",
@@ -2830,8 +2829,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "cut-your-finger": {
     "src": "images/vocabulary/new/cut-your-finger.svg",
-    "alt": "「cut your finger」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cut your finger」＝指を切る。料理中に指を切りました。"
+    "alt": "まな板の上で料理をしていた人が、切り傷のついた指を確認するイラスト。",
+    "caption": "包丁などで誤って指に切り傷を作ることが cut your finger「指を切る」です。"
   },
   "work-as-a-teacher": {
     "src": "images/vocabulary/new/work-as-a-teacher.svg",
@@ -2875,8 +2874,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "check-answers": {
     "src": "images/vocabulary/new/check-answers.svg",
-    "alt": "「check answers」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「check answers」＝答えを確認する。黒板で答えを確認しよう。"
+    "alt": "先生が黒板に示した答えに目を向け、手元の解答と照らし合わせるイラスト。",
+    "caption": "自分の解答を正解と照らし合わせることが check answers「答えを確認する」です。"
   },
   "burn-your-hand": {
     "src": "images/vocabulary/new/burn-your-hand.svg",
@@ -2920,13 +2919,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "fold-the-blanket": {
     "src": "images/vocabulary/new/fold-the-blanket.svg",
-    "alt": "「fold the blanket」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「fold the blanket」＝毛布をたたむ。毛布をきれいにたたんでください。"
+    "alt": "広げた毛布の端を両手で持ち上げ、半分に折り重ねるイラスト。",
+    "caption": "毛布の端を揃えて折り重ね、しまいやすくすることが fold the blanket「毛布をたたむ」です。"
   },
   "read-aloud": {
     "src": "images/vocabulary/new/read-aloud.svg",
-    "alt": "「read aloud」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「read aloud」＝音読する。その文章を二回音読しなさい。"
+    "alt": "開いた本を見ながら声を出して読み、近くの子どもが耳を傾けるイラスト。",
+    "caption": "本の文章を目で追いながら声に出して読むことが read aloud「音読する」です。"
   },
   "hit-your-head": {
     "src": "images/vocabulary/new/hit-your-head.svg",
@@ -2935,8 +2934,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "major-in-economics": {
     "src": "images/vocabulary/new/major-in-economics.svg",
-    "alt": "「major in economics」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「major in economics」＝経済学を専攻する。彼女は大学で経済学を専攻した。"
+    "alt": "大学の教室で、硬貨の図と価格のグラフを見ながらノートを取る学生のイラスト。",
+    "caption": "大学で物価や市場の仕組みを学ぶように、major in economics は「経済学を専攻する」。"
   },
   "no-pain-no-gain": {
     "src": "images/vocabulary/new/no-pain-no-gain.svg",
@@ -2955,8 +2954,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "drain-the-pasta": {
     "src": "images/vocabulary/new/drain-the-pasta.svg",
-    "alt": "「drain the pasta」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「drain the pasta」＝パスタの湯を切る。パスタの湯を切ってソースを加えてください。"
+    "alt": "流しの上で、ざるに残ったスパゲッティの下から湯が流れ落ちるイラスト。",
+    "caption": "ゆでた麺をざるに入れて余分な湯を落とす動作が drain the pasta「パスタの湯を切る」です。"
   },
   "debit-card": {
     "src": "images/vocabulary/new/debit-card.svg",
@@ -2975,18 +2974,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "spell-a-word": {
     "src": "images/vocabulary/new/spell-a-word.svg",
-    "alt": "「spell a word」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「spell a word」＝単語のつづりを言う。この単語のつづりを言ってもらえますか。"
+    "alt": "リンゴを例に、話し手が一文字ずつ区切って言う様子を記号で示したイラスト。",
+    "caption": "spell a word は「単語のつづりを言う」。単語を作る文字を、順番に一つずつ伝えます。"
   },
   "have-a-bruise": {
     "src": "images/vocabulary/new/have-a-bruise.svg",
-    "alt": "「have a bruise」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a bruise」＝あざがある。彼女は腕にあざがあります。"
+    "alt": "半袖から出た上腕の紫色のあざを、本人が指さすイラスト。",
+    "caption": "腕などに紫色のあざが見えるとき、have a bruise は「あざがある」。"
   },
   "be-interested-in": {
     "src": "images/vocabulary/new/be-interested-in.svg",
-    "alt": "「be interested in」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be interested in」＝〜に興味がある。外国の文化に興味がある。"
+    "alt": "地球儀のそばで、外国の建物や音楽の写真が載った本に見入る人のイラスト。",
+    "caption": "知らない土地の文化をもっと知りたいと思うように、be interested in は「〜に興味がある」。"
   },
   "on-the-ball": {
     "src": "images/vocabulary/new/on-the-ball.svg",
@@ -3005,8 +3004,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-bowl-of-rice": {
     "src": "images/vocabulary/new/a-bowl-of-rice.svg",
-    "alt": "「a bowl of rice」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a bowl of rice」＝ご飯一杯。彼はご飯を一杯すぐに食べました。"
+    "alt": "茶碗に山盛りの白いご飯が入り、その脇に箸が置かれたイラスト。",
+    "caption": "茶碗一杯に盛った白いご飯は a bowl of rice「ご飯一杯」。"
   },
   "gift-card": {
     "src": "images/vocabulary/new/gift-card.svg",
@@ -3020,18 +3019,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "fluff-the-pillows": {
     "src": "images/vocabulary/new/fluff-the-pillows.svg",
-    "alt": "「fluff the pillows」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「fluff the pillows」＝枕をふかふかにする。彼女は寝る前に枕をふかふかにしました。"
+    "alt": "ベッドの上で、両側から押してふくらませた枕を整えるイラスト。",
+    "caption": "寝る前に両側から軽くたたいて枕をふくらませる動作が fluff the pillows「枕をふかふかにする」です。"
   },
   "make-a-mistake": {
     "src": "images/vocabulary/new/make-a-mistake.svg",
-    "alt": "「make a mistake」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「make a mistake」＝間違える。誰でも時々間違える。"
+    "alt": "見本の図とは異なる形を答えに書いたことに気づく生徒のイラスト。",
+    "caption": "見本と違う答えを書いてしまうように、make a mistake は「間違える」。"
   },
   "get-a-cut": {
     "src": "images/vocabulary/new/get-a-cut.svg",
-    "alt": "「get a cut」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get a cut」＝切り傷ができる。彼はひざに切り傷ができました。"
+    "alt": "転んで擦れたひざの小さな切り傷を手で指し示すイラスト。",
+    "caption": "転んだときなどに皮膚に切り傷ができることが get a cut「切り傷ができる」です。"
   },
   "in-my-free-time": {
     "src": "images/vocabulary/new/in-my-free-time.svg",
@@ -3055,13 +3054,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-plate-of-pasta": {
     "src": "images/vocabulary/new/a-plate-of-pasta.svg",
-    "alt": "「a plate of pasta」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a plate of pasta」＝パスタ一皿。彼女はパスタを一皿注文しました。"
+    "alt": "丸い平皿に、トマトソースをかけたスパゲッティが一人分盛り付けられたイラスト。",
+    "caption": "店で注文して平皿に一人分盛られたような a plate of pasta は「パスタ一皿」。"
   },
   "contactless-payment": {
     "src": "images/vocabulary/new/contactless-payment.svg",
-    "alt": "「contactless payment」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「contactless payment」＝非接触決済。その店は非接触決済に対応しています。"
+    "alt": "会計端末の上にカードをかざし、カードと端末の間に通信の波が広がるイラスト。",
+    "caption": "カードを端末に近づけて支払う contactless payment は「非接触決済」。"
   },
   "taxi-stand": {
     "src": "images/vocabulary/new/taxi-stand.svg",
@@ -3080,13 +3079,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "bleed-a-lot": {
     "src": "images/vocabulary/new/bleed-a-lot.svg",
-    "alt": "「bleed a lot」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「bleed a lot」＝たくさん出血する。傷からたくさん血が出ました。"
+    "alt": "腕の傷に当てた布と、その下にいくつも落ちた赤いしずくのイラスト。",
+    "caption": "傷から多くの血が流れ出るように、bleed a lot は「たくさん出血する」。"
   },
   "one-of-my-hobbies": {
     "src": "images/vocabulary/new/one-of-my-hobbies.svg",
-    "alt": "「one of my hobbies」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「one of my hobbies」＝私の趣味の一つ。写真は私の趣味の一つです。"
+    "alt": "飾り棚の画材や楽器のそばで、カメラを手にして写真を撮る支度をする人のイラスト。",
+    "caption": "写真を撮ることなど、自分が楽しんでしているものの一つが one of my hobbies「私の趣味の一つ」です。"
   },
   "the-ball-is-in-your-court": {
     "src": "images/vocabulary/new/the-ball-is-in-your-court.svg",
@@ -3095,8 +3094,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "in-spring": {
     "src": "images/vocabulary/new/in-spring.svg",
-    "alt": "「in spring」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in spring」＝春に。ここでは春に花が咲く。"
+    "alt": "春の日差しの下で、芽吹いた木のそばに色とりどりの花が咲くイラスト。",
+    "caption": "花が咲き若葉が出る季節に何かをするなら、in spring は「春に」。"
   },
   "drink-coffee": {
     "src": "images/vocabulary/new/drink-coffee.svg",
@@ -3105,13 +3104,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "stir-the-sauce": {
     "src": "images/vocabulary/new/stir-the-sauce.svg",
-    "alt": "「stir the sauce」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「stir the sauce」＝ソースをかき混ぜる。弱火でソースをかき混ぜてください。"
+    "alt": "弱火にかけた片手鍋の赤いソースを、木べらで円を描くように混ぜるイラスト。",
+    "caption": "鍋のソースを弱火にかけ、木べらを回して混ぜる動作が stir the sauce「ソースをかき混ぜる」です。"
   },
   "mobile-payment": {
     "src": "images/vocabulary/new/mobile-payment.svg",
-    "alt": "「mobile payment」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「mobile payment」＝モバイル決済。今はもっと多くの人がモバイル決済を使います。"
+    "alt": "スマートフォンに表示した決済用コードを、店員が読み取り機にかざすイラスト。",
+    "caption": "スマートフォンで支払いを済ませることが mobile payment「モバイル決済」です。"
   },
   "share-a-taxi": {
     "src": "images/vocabulary/new/share-a-taxi.svg",
@@ -3120,13 +3119,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "unload-the-dishwasher": {
     "src": "images/vocabulary/new/unload-the-dishwasher.svg",
-    "alt": "「unload the dishwasher」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「unload the dishwasher」＝食洗機から食器を出す。私は毎朝食洗機から食器を出します。"
+    "alt": "開いた食洗機のラックから、手で洗い終えた皿を持ち上げるイラスト。",
+    "caption": "洗い終わった皿やコップを食洗機から取り出すときは、unload the dishwasher「食洗機から食器を出す」。"
   },
   "give-an-example": {
     "src": "images/vocabulary/new/give-an-example.svg",
-    "alt": "「give an example」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「give an example」＝例を挙げる。その例を挙げてください。"
+    "alt": "先生が動物の仲間を説明し、犬や鳥の中からウサギを例として示すイラスト。",
+    "caption": "具体的なものを一つ示して説明するように、give an example は「例を挙げる」。"
   },
   "have-a-black-eye": {
     "src": "images/vocabulary/new/have-a-black-eye.svg",
@@ -3145,8 +3144,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "in-summer": {
     "src": "images/vocabulary/new/in-summer.svg",
-    "alt": "「in summer」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in summer」＝夏に。夏は海で泳ぐ。"
+    "alt": "夏の日差しの下、海で泳ぐ人と砂浜のパラソルを描いたイラスト。",
+    "caption": "日差しの強い季節に海で泳ぐ例のように、in summer は「夏に」。"
   },
   "make-tea": {
     "src": "images/vocabulary/new/make-tea.svg",
@@ -3155,8 +3154,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "add-grated-cheese": {
     "src": "images/vocabulary/new/add-grated-cheese.svg",
-    "alt": "「add grated cheese」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「add grated cheese」＝すりおろしたチーズを加える。出す直前にすりおろしたチーズを加えてください。"
+    "alt": "すりおろし器から細かなチーズが、盛り付けたパスタの上に落ちるイラスト。",
+    "caption": "仕上げに削ったチーズを料理に加えるように、add grated cheese は「すりおろしたチーズを加える」。"
   },
   "tap-to-pay": {
     "src": "images/vocabulary/new/tap-to-pay.svg",
@@ -3185,8 +3184,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "make-friends-with": {
     "src": "images/vocabulary/new/make-friends-with.svg",
-    "alt": "「make friends with」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「make friends with」＝〜と友達になる。隣人と友達になった。"
+    "alt": "隣り合う家の前で、住人同士が一緒に花を植えながら笑顔で話すイラスト。",
+    "caption": "隣人と顔を合わせるうちに親しい関係になるように、make friends with は「〜と友達になる」。"
   },
   "keep-your-eye-on-the-ball": {
     "src": "images/vocabulary/new/keep-your-eye-on-the-ball.svg",
@@ -3195,8 +3194,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "in-autumn": {
     "src": "images/vocabulary/new/in-autumn.svg",
-    "alt": "「in autumn」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in autumn」＝秋に。秋には葉が赤くなる。"
+    "alt": "赤や黄色に色づいた木から葉が舞い落ちる秋の公園のイラスト。",
+    "caption": "木の葉が赤や黄色に変わり始める季節には、in autumn は「秋に」。"
   },
   "boil-water": {
     "src": "images/vocabulary/new/boil-water.svg",
@@ -3205,8 +3204,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-creamy-sauce": {
     "src": "images/vocabulary/new/a-creamy-sauce.svg",
-    "alt": "「a creamy sauce」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a creamy sauce」＝クリーミーなソース。そのパスタにはクリーミーなソースがかかっています。"
+    "alt": "小さなピッチャーからとろりとした白いソースが流れ、パスタを覆うイラスト。",
+    "caption": "パスタを覆う、なめらかでコクのあるソースが a creamy sauce「クリーミーなソース」です。"
   },
   "pay-up": {
     "src": "images/vocabulary/new/pay-up.svg",
@@ -3225,18 +3224,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "solve-a-problem": {
     "src": "images/vocabulary/new/solve-a-problem.svg",
-    "alt": "「solve a problem」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「solve a problem」＝問題を解く。私たちは授業でその問題を解いた。"
+    "alt": "授業で示された形の並びの空欄に、生徒が正しい形を当てはめるイラスト。",
+    "caption": "順番の規則を見つけて正解を出すように、solve a problem は「問題を解く」。"
   },
   "be-in-agony": {
     "src": "images/vocabulary/new/be-in-agony.svg",
-    "alt": "「be in agony」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be in agony」＝ひどく苦しんでいる。転んで彼はひどく苦しんでいました。"
+    "alt": "転んで地面に座り込んだ人が脚を抱え、強い痛みに顔をしかめるイラスト。",
+    "caption": "転んだ直後の強い痛みでつらそうにしているように、be in agony は「ひどく苦しんでいる」。"
   },
   "hit-it-off": {
     "src": "images/vocabulary/new/hit-it-off.svg",
-    "alt": "「hit it off」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「hit it off」＝すぐ意気投合する。私たちはすぐ意気投合した。"
+    "alt": "出会った二人が同じレコードを手に取り、すぐに笑顔で音楽の話を始めるイラスト。",
+    "caption": "会ってすぐ共通の話題で盛り上がるように、hit it off は「すぐ意気投合する」。"
   },
   "hit-the-gym": {
     "src": "images/vocabulary/new/hit-the-gym.svg",
@@ -3245,18 +3244,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "in-winter": {
     "src": "images/vocabulary/new/in-winter.svg",
-    "alt": "「in winter」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in winter」＝冬に。冬はたくさん雪が降る。"
+    "alt": "防寒着を着た人と、雪の降り積もる道に建つ家のイラスト。",
+    "caption": "雪が降り積もるような寒い季節に何かをするとき、in winter は「冬に」。"
   },
   "pour-a-cup": {
     "src": "images/vocabulary/new/pour-a-cup.svg",
-    "alt": "「pour a cup」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「pour a cup」＝カップに注ぐ。彼はカップにお茶を注いだ。"
+    "alt": "急須を傾け、湯気の立つお茶を空のカップに注ぐイラスト。",
+    "caption": "急須からカップ一杯分のお茶を注ぐように、pour a cup は「カップに注ぐ」。"
   },
   "leftover-rice": {
     "src": "images/vocabulary/new/leftover-rice.svg",
-    "alt": "「leftover rice」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「leftover rice」＝残りご飯。私たちは残りご飯でチャーハンを作りました。"
+    "alt": "使いかけのご飯が残る保存容器から、フライパンへご飯を移すイラスト。",
+    "caption": "前の食事で余ったご飯をチャーハンにする例のように、leftover rice は「残りご飯」。"
   },
   "pay-in-full": {
     "src": "images/vocabulary/new/pay-in-full.svg",
@@ -3270,8 +3269,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "soak-the-pans": {
     "src": "images/vocabulary/new/soak-the-pans.svg",
-    "alt": "「soak the pans」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「soak the pans」＝鍋を浸しておく。洗う前に鍋を浸しておいてください。"
+    "alt": "汚れの残る鍋とフライパンが、流しに張った水につかっているイラスト。",
+    "caption": "洗う前に水に入れて汚れをふやかしておくように、soak the pans は「鍋を浸しておく」。"
   },
   "check-your-work": {
     "src": "images/vocabulary/new/check-your-work.svg",
@@ -3325,8 +3324,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "do-an-experiment": {
     "src": "images/vocabulary/new/do-an-experiment.svg",
-    "alt": "「do an experiment」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「do an experiment」＝実験をする。私たちは理科で実験をした。"
+    "alt": "理科の机で、二つの透明なコップに落とした色の広がりを見比べ、記録するイラスト。",
+    "caption": "条件を比べながら結果を観察するように、do an experiment は「実験をする」。"
   },
   "ease-the-pain": {
     "src": "images/vocabulary/new/ease-the-pain.svg",
@@ -3375,8 +3374,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "write-an-essay": {
     "src": "images/vocabulary/new/write-an-essay.svg",
-    "alt": "「write an essay」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「write an essay」＝エッセイを書く。今夜エッセイを書かなければならない。"
+    "alt": "夜の机で、自分の考えを文章にまとめながら原稿を書く人のイラスト。",
+    "caption": "考えを順序立てて文章に書き表すことが write an essay「エッセイを書く」です。"
   },
   "relieve-pain": {
     "src": "images/vocabulary/new/relieve-pain.svg",
@@ -3385,8 +3384,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "i-dont-think-weve-met": {
     "src": "images/vocabulary/new/i-dont-think-weve-met.svg",
-    "alt": "「i don't think we've met」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i don't think we've met」＝お会いしたことありませんよね。以前お会いしたことありませんよね。"
+    "alt": "初対面らしい二人の間に、思い出の写真の空欄を示す吹き出しが浮かぶイラスト。",
+    "caption": "相手と以前に会った覚えがないとき、i don't think we've met は「お会いしたことありませんよね」。"
   },
   "go-running": {
     "src": "images/vocabulary/new/go-running.svg",
@@ -3395,8 +3394,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "winter-holidays": {
     "src": "images/vocabulary/new/winter-holidays.svg",
-    "alt": "「winter holidays」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「winter holidays」＝冬休み。子どもたちは冬休みが大好きだ。"
+    "alt": "雪の日に子どもたちがそりで遊び、学校の休みが続く日をカレンダーで示すイラスト。",
+    "caption": "学校を休んで雪遊びなどを楽しむ期間が winter holidays「冬休み」です。"
   },
   "scramble-eggs": {
     "src": "images/vocabulary/new/scramble-eggs.svg",
@@ -3415,8 +3414,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "platform-number": {
     "src": "images/vocabulary/new/platform-number.svg",
-    "alt": "「platform number」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「platform number」＝ホーム番号。ホーム番号は何番ですか。"
+    "alt": "複数の乗り場が描かれた駅の案内板で、切符と対応するホームの標識を指さすイラスト。",
+    "caption": "駅で列車が発着する乗り場を番号で区別したものが platform number「ホーム番号」です。"
   },
   "clean-the-fridge": {
     "src": "images/vocabulary/new/clean-the-fridge.svg",
@@ -3425,8 +3424,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "read-a-chapter": {
     "src": "images/vocabulary/new/read-a-chapter.svg",
-    "alt": "「read a chapter」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「read a chapter」＝章を読む。次の授業までに一章読みなさい。"
+    "alt": "開いた本の見出しから、しおりを挟んだ章の終わりまで読み進めるイラスト。",
+    "caption": "本の中のまとまった一章を読むことが read a chapter「章を読む」です。"
   },
   "a-sharp-pain": {
     "src": "images/vocabulary/new/a-sharp-pain.svg",
@@ -3435,8 +3434,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "may-i-ask-your-name": {
     "src": "images/vocabulary/new/may-i-ask-your-name.svg",
-    "alt": "「may i ask your name」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「may i ask your name」＝お名前を伺ってもいいですか。お名前を伺ってもいいですか。"
+    "alt": "話しかけた人が、相手の胸元にある名札を見て名前を尋ねるイラスト。",
+    "caption": "初対面の相手などに、丁寧に名前を聞く言い方が may i ask your name「お名前を伺ってもいいですか」です。"
   },
   "go-swimming": {
     "src": "images/vocabulary/new/go-swimming.svg",
@@ -3445,8 +3444,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "autumn-leaves": {
     "src": "images/vocabulary/new/autumn-leaves.svg",
-    "alt": "「autumn leaves」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「autumn leaves」＝紅葉。去年の紅葉は美しかった。"
+    "alt": "赤や黄色に色づいたモミジやイチョウの葉を大きく並べたイラスト。",
+    "caption": "秋に赤や黄色に色づいた木の葉が autumn leaves「紅葉」です。"
   },
   "make-a-sandwich": {
     "src": "images/vocabulary/new/make-a-sandwich.svg",
@@ -3455,8 +3454,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "roast-a-chicken": {
     "src": "images/vocabulary/new/roast-a-chicken.svg",
-    "alt": "「roast a chicken」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「roast a chicken」＝鶏一羽をローストする。彼女は日曜の夕食に鶏を一羽ローストしました。"
+    "alt": "オーブンから、丸ごとの鶏がきつね色に焼けた天板を取り出すイラスト。",
+    "caption": "丸ごとの鶏をオーブンで焼き上げる動作が roast a chicken「鶏一羽をローストする」です。"
   },
   "pay-a-deposit": {
     "src": "images/vocabulary/new/pay-a-deposit.svg",
@@ -3465,8 +3464,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "on-the-platform": {
     "src": "images/vocabulary/new/on-the-platform.svg",
-    "alt": "「on the platform」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「on the platform」＝ホームで。私たちはホームで待ちました。"
+    "alt": "駅のホームで、乗客が黄色い線の内側に立って電車を待つイラスト。",
+    "caption": "駅で電車を待つ場所にいることを示す on the platform は「ホームで」。"
   },
   "defrost-the-freezer": {
     "src": "images/vocabulary/new/defrost-the-freezer.svg",
@@ -3485,8 +3484,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "what-brings-you-here": {
     "src": "images/vocabulary/new/what-brings-you-here.svg",
-    "alt": "「what brings you here」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「what brings you here」＝どうしてここへ?。どうしてこの辺へ?"
+    "alt": "街角で出会った人が、地図の目印と仕事かばんを思い浮かべて相手に話しかけるイラスト。",
+    "caption": "街角でばったり会った相手に、ここを訪れた理由を聞く what brings you here は「どうしてここへ？」。"
   },
   "go-cycling": {
     "src": "images/vocabulary/new/go-cycling.svg",
@@ -3495,13 +3494,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "cherry-blossom-season": {
     "src": "images/vocabulary/new/cherry-blossom-season.svg",
-    "alt": "「cherry blossom season」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cherry blossom season」＝桜の季節。桜の季節はとても短い。"
+    "alt": "桜並木が一斉に淡い花をつけ、公園の小道に花びらが舞うイラスト。",
+    "caption": "桜が開花し、見頃を迎える時期が cherry blossom season「桜の季節」です。"
   },
   "cut-some-fruit": {
     "src": "images/vocabulary/new/cut-some-fruit.svg",
-    "alt": "「cut some fruit」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cut some fruit」＝果物を切る。彼女は子供たちに果物を切った。"
+    "alt": "まな板の上でリンゴを切り、切り分けた果物を子ども用の皿に盛るイラスト。",
+    "caption": "リンゴなどを食べやすい大きさに切り分けることが cut some fruit「果物を切る」です。"
   },
   "brown-the-meat": {
     "src": "images/vocabulary/new/brown-the-meat.svg",
@@ -3520,8 +3519,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "empty-the-fridge": {
     "src": "images/vocabulary/new/empty-the-fridge.svg",
-    "alt": "「empty the fridge」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「empty the fridge」＝冷蔵庫を空にする。引っ越す前に冷蔵庫を空にしてください。"
+    "alt": "開いた冷蔵庫から最後の牛乳を取り出し、食品を段ボール箱へ移すイラスト。",
+    "caption": "引っ越し前に中の物を全部取り出すように、empty the fridge は「冷蔵庫を空にする」。"
   },
   "retake-an-exam": {
     "src": "images/vocabulary/new/retake-an-exam.svg",
@@ -3545,18 +3544,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "harvest-season": {
     "src": "images/vocabulary/new/harvest-season.svg",
-    "alt": "「harvest season」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「harvest season」＝収穫の季節。農家は収穫の季節に忙しい。"
+    "alt": "実った穂を手に取り、収穫した作物をかごに集める農家のイラスト。",
+    "caption": "畑の作物が育ち、農家が取り入れをする時期が harvest season「収穫の季節」です。"
   },
   "pour-cereal": {
     "src": "images/vocabulary/new/pour-cereal.svg",
-    "alt": "「pour cereal」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「pour cereal」＝シリアルを注ぐ。彼はボウルにシリアルを注いだ。"
+    "alt": "傾けた箱の口から、ミルクを入れる前のボウルにシリアルがこぼれ落ちるイラスト。",
+    "caption": "箱から朝食用のシリアルをボウルに入れる動作が pour cereal「シリアルを注ぐ」です。"
   },
   "cut-the-steak": {
     "src": "images/vocabulary/new/cut-the-steak.svg",
-    "alt": "「cut the steak」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cut the steak」＝ステーキを切る。ステーキを薄切りにしてください。"
+    "alt": "焼いたステーキをフォークで押さえ、ナイフで薄く切り分けるイラスト。",
+    "caption": "焼いた肉をナイフで切り分ける動作が cut the steak「ステーキを切る」です。"
   },
   "bank-account": {
     "src": "images/vocabulary/new/bank-account.svg",
@@ -3575,18 +3574,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "get-a-scholarship": {
     "src": "images/vocabulary/new/get-a-scholarship.svg",
-    "alt": "「get a scholarship」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get a scholarship」＝奨学金を得る。彼女は留学の奨学金を得た。"
+    "alt": "大学から奨学金の通知を受け取った学生と、留学先に向かう飛行機のイラスト。",
+    "caption": "勉強を続けたり留学したりするための支援金を受け取ることが get a scholarship「奨学金を得る」です。"
   },
   "have-a-nosebleed": {
     "src": "images/vocabulary/new/have-a-nosebleed.svg",
-    "alt": "「have a nosebleed」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a nosebleed」＝鼻血が出る。息子は学校で鼻血を出しました。"
+    "alt": "教室の机で、鼻から血が出た子どもが鼻の下にティッシュを当てるイラスト。",
+    "caption": "鼻から血が出ることを表す have a nosebleed は「鼻血が出る」。"
   },
   "do-you-want-to": {
     "src": "images/vocabulary/new/do-you-want-to.svg",
-    "alt": "「do you want to」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「do you want to」＝〜したい?。コーヒーでも飲みたい?"
+    "alt": "通りで会った人が、コーヒーを一緒に飲もうと友人に声をかけるイラスト。",
+    "caption": "コーヒーでもどうかと相手を誘うように、do you want to は「〜したい？」と尋ねるときに使います。"
   },
   "go-fishing": {
     "src": "images/vocabulary/new/go-fishing.svg",
@@ -3600,13 +3599,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "add-some-milk": {
     "src": "images/vocabulary/new/add-some-milk.svg",
-    "alt": "「add some milk」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「add some milk」＝牛乳を加える。コーヒーに牛乳を加えて。"
+    "alt": "小さなミルクピッチャーを傾け、コーヒーの表面に白い渦が広がるイラスト。",
+    "caption": "コーヒーにミルクを注ぐように、add some milk は「牛乳を加える」です。"
   },
   "a-juicy-steak": {
     "src": "images/vocabulary/new/a-juicy-steak.svg",
-    "alt": "「a juicy steak」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a juicy steak」＝ジューシーなステーキ。彼は夕食にジューシーなステーキを注文しました。"
+    "alt": "皿に載った焼き目のあるステーキにナイフとフォークを入れると、切り口から肉汁が出てくるイラスト。",
+    "caption": "切ると肉汁がしたたる a juicy steak は「ジューシーなステーキ」です。"
   },
   "savings-account": {
     "src": "images/vocabulary/new/savings-account.svg",
@@ -3635,8 +3634,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "how-about-going": {
     "src": "images/vocabulary/new/how-about-going.svg",
-    "alt": "「how about going」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「how about going」＝〜するのはどう?。ビーチに行くのはどう?"
+    "alt": "ビーチの絵を見せて行き先を提案する人と、それに笑顔で応じる友人のイラスト。",
+    "caption": "ビーチなどへ出かけることを提案する how about going は「〜に行くのはどう？」です。going のあとに行き先を続けます。"
   },
   "go-skiing": {
     "src": "images/vocabulary/new/go-skiing.svg",
@@ -3645,8 +3644,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "early-spring": {
     "src": "images/vocabulary/new/early-spring.svg",
-    "alt": "「early spring」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「early spring」＝早春。早春はまだかなり寒い。"
+    "alt": "雪が残る地面からクロッカスの花と若い芽が出て、帽子とマフラーを着けた人が眺めるイラスト。",
+    "caption": "雪が残るころに花が咲き始める early spring は「早春」です。"
   },
   "have-a-cup-of-tea": {
     "src": "images/vocabulary/new/have-a-cup-of-tea.svg",
@@ -3680,13 +3679,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-slight-fever": {
     "src": "images/vocabulary/new/a-slight-fever.svg",
-    "alt": "「a slight fever」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a slight fever」＝微熱。彼は今日微熱があります。"
+    "alt": "頬が少し赤い人が椅子に座り、体温計の赤い液柱が目盛りを少しだけ上回るイラスト。",
+    "caption": "平熱より少しだけ体温が高いときは、a slight fever「微熱」と表します。"
   },
   "why-dont-we": {
     "src": "images/vocabulary/new/why-dont-we.svg",
-    "alt": "「why don't we」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「why don't we」＝〜しませんか。少し休憩しませんか。"
+    "alt": "作業中の二人のうち一人がマグカップと時計を示し、短い休憩を提案するイラスト。",
+    "caption": "why don't we は「〜しませんか」です。「少し休憩しませんか」のように、一緒にすることを提案します。"
   },
   "go-skating": {
     "src": "images/vocabulary/new/go-skating.svg",
@@ -3695,8 +3694,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "late-autumn": {
     "src": "images/vocabulary/new/late-autumn.svg",
-    "alt": "「late autumn」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「late autumn」＝晩秋。晩秋の夜はとても寒い。"
+    "alt": "夜の黄昏にほとんど葉が落ちた木が立ち、厚手の上着とマフラーを着けた人が歩くイラスト。",
+    "caption": "落ち葉が積もり夜は冷え込む late autumn は「晩秋」です。"
   },
   "eat-a-light-breakfast": {
     "src": "images/vocabulary/new/eat-a-light-breakfast.svg",
@@ -3715,8 +3714,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "ticket-machine": {
     "src": "images/vocabulary/new/ticket-machine.svg",
-    "alt": "「ticket machine」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「ticket machine」＝券売機。券売機は故障中です。"
+    "alt": "鉄道駅の券売機から切符が出て、隣の窓の向こうには電車が見えるイラスト。",
+    "caption": "画面で行き先などを選び、乗車券を買う機械が ticket machine「券売機」です。"
   },
   "do-a-load-of-laundry": {
     "src": "images/vocabulary/new/do-a-load-of-laundry.svg",
@@ -3730,8 +3729,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-high-fever": {
     "src": "images/vocabulary/new/a-high-fever.svg",
-    "alt": "「a high fever」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a high fever」＝高熱。その男の子は高熱でした。"
+    "alt": "額に冷たいタオルを置いて寝込む男の子と、赤い液柱が上のほうまで達した体温計のイラスト。",
+    "caption": "体温が大きく上がっている a high fever は「高熱」です。"
   },
   "lets-grab-lunch": {
     "src": "images/vocabulary/new/lets-grab-lunch.svg",
@@ -3780,8 +3779,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-bad-cough": {
     "src": "images/vocabulary/new/a-bad-cough.svg",
-    "alt": "「a bad cough」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a bad cough」＝ひどい咳。彼女はまたひどい咳が出ています。"
+    "alt": "身を前にかがめて肘で口を覆う人から、激しい咳を表す複数の線が出るイラスト。",
+    "caption": "何度も強い咳が出る a bad cough は「ひどい咳」です。"
   },
   "invite-someone-over": {
     "src": "images/vocabulary/new/invite-someone-over.svg",
@@ -3800,13 +3799,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "set-the-table": {
     "src": "images/vocabulary/new/set-the-table.svg",
-    "alt": "「set the table」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「set the table」＝食卓の準備をする。朝食用に食卓を準備して。"
+    "alt": "朝日の差す食卓で、並べた皿とカップのそばにフォークを置く手のイラスト。",
+    "caption": "食事の前に皿やカトラリーを並べることが set the table「食卓の準備をする」です。"
   },
   "a-seafood-platter": {
     "src": "images/vocabulary/new/a-seafood-platter.svg",
-    "alt": "「a seafood platter」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a seafood platter」＝シーフードの盛り合わせ。そのレストランはシーフードの盛り合わせを出します。"
+    "alt": "大皿に焼いた魚、殻付きのエビ、ムール貝とレモンが盛り付けられたイラスト。",
+    "caption": "魚や貝、エビなどをひと皿に盛ったものが a seafood platter「シーフードの盛り合わせ」です。"
   },
   "transfer-money": {
     "src": "images/vocabulary/new/transfer-money.svg",
@@ -3815,8 +3814,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "book-a-seat": {
     "src": "images/vocabulary/new/book-a-seat.svg",
-    "alt": "「book a seat」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「book a seat」＝席を予約する。私は窓際の席を予約しました。"
+    "alt": "スマートフォンの座席図で窓側の席を選び、予約の確認が表示されるイラスト。",
+    "caption": "交通機関の窓側の席などを前もって確保することが book a seat「席を予約する」です。"
   },
   "hang-the-clothes-on-the-line": {
     "src": "images/vocabulary/new/hang-the-clothes-on-the-line.svg",
@@ -3840,13 +3839,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "do-yoga": {
     "src": "images/vocabulary/new/do-yoga.svg",
-    "alt": "「do yoga」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「do yoga」＝ヨガをする。彼女は毎朝ヨガをします。"
+    "alt": "朝日に照らされた部屋で、ヨガマットの上で片足で立ち、頭上で両手を合わせる人のイラスト。",
+    "caption": "朝にヨガのポーズをとるように、do yoga は「ヨガをする」です。"
   },
   "changing-seasons": {
     "src": "images/vocabulary/new/changing-seasons.svg",
-    "alt": "「changing seasons」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「changing seasons」＝移り変わる季節。日本の移り変わる季節が好きだ。"
+    "alt": "同じ窓の向こうに、春の花、夏の緑、秋の紅葉、冬の雪へと変化していく同じ木のイラスト。",
+    "caption": "同じ景色が開花から緑、紅葉、雪景色へ変わるような、changing seasons は「移り変わる季節」です。"
   },
   "clear-the-table": {
     "src": "images/vocabulary/new/clear-the-table.svg",
@@ -3860,8 +3859,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "check-my-balance": {
     "src": "images/vocabulary/new/check-my-balance.svg",
-    "alt": "「check my balance」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「check my balance」＝残高を確認する。残高を確認させてください。"
+    "alt": "ATMの画面に預金残高を表すコインと明細が表示され、画面を指で確かめるイラスト。",
+    "caption": "口座にいくら残っているか確かめることが check my balance「残高を確認する」です。"
   },
   "reserved-seat": {
     "src": "images/vocabulary/new/reserved-seat.svg",
@@ -3895,8 +3894,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "four-seasons": {
     "src": "images/vocabulary/new/four-seasons.svg",
-    "alt": "「four seasons」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「four seasons」＝四季。日本にははっきりした四季がある。"
+    "alt": "花の咲く春、日差しの強い夏、紅葉の秋、雪の冬が時計回りに並んだイラスト。",
+    "caption": "春・夏・秋・冬の四つをまとめて four seasons「四季」と呼びます。"
   },
   "do-the-dishes": {
     "src": "images/vocabulary/new/do-the-dishes.svg",
@@ -3905,8 +3904,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "chop-some-onions": {
     "src": "images/vocabulary/new/chop-some-onions.svg",
-    "alt": "「chop some onions」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「chop some onions」＝玉ねぎを刻む。スープ用に玉ねぎを刻んでください。"
+    "alt": "まな板の玉ねぎを包丁で細かく刻み、そばに刻んだ玉ねぎがたまるイラスト。",
+    "caption": "玉ねぎを細かいかけらに切ることが chop some onions「玉ねぎを刻む」です。"
   },
   "bank-charges": {
     "src": "images/vocabulary/new/bank-charges.svg",
@@ -3930,8 +3929,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "take-an-x-ray": {
     "src": "images/vocabulary/new/take-an-x-ray.svg",
-    "alt": "「take an X-ray」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take an X-ray」＝レントゲンを撮る。医者がレントゲンを撮りました。"
+    "alt": "撮影装置の前に立つ人のそばで、医師が操作し、骨が写った胸部の画像が表示されるイラスト。",
+    "caption": "装置で骨などが見える画像を撮ることが take an X-ray「レントゲンを撮る」です。"
   },
   "tag-along": {
     "src": "images/vocabulary/new/tag-along.svg",
@@ -3940,8 +3939,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "do-martial-arts": {
     "src": "images/vocabulary/new/do-martial-arts.svg",
-    "alt": "「do martial arts」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「do martial arts」＝武道をする。彼は放課後に武道をします。"
+    "alt": "道場で道着と帯を着けた二人が向かい合い、畳の上で礼をするイラスト。",
+    "caption": "道場で空手や柔道などを稽古することが do martial arts「武道をする」です。"
   },
   "natural-beauty": {
     "src": "images/vocabulary/new/natural-beauty.svg",
@@ -3955,13 +3954,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "steam-the-broccoli": {
     "src": "images/vocabulary/new/steam-the-broccoli.svg",
-    "alt": "「steam the broccoli」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「steam the broccoli」＝ブロッコリーを蒸す。ブロッコリーが柔らかくなるまで蒸してください。"
+    "alt": "湯気が立つ鍋の穴の開いた蒸し器にブロッコリーを並べ、ふたを開けたイラスト。",
+    "caption": "沸いた湯から出る蒸気でブロッコリーに火を通すことが steam the broccoli「ブロッコリーを蒸す」です。"
   },
   "interest-rate": {
     "src": "images/vocabulary/new/interest-rate.svg",
-    "alt": "「interest rate」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「interest rate」＝金利。金利が上がりました。"
+    "alt": "同じ額の元金を表す紙幣の上に、以前より多くの利息を表すコインが積まれ、矢印が上昇するイラスト。",
+    "caption": "元金に対してどれくらい利息が付くかを示す割合が interest rate「金利」です。"
   },
   "express-train": {
     "src": "images/vocabulary/new/express-train.svg",
@@ -3975,13 +3974,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "mark-the-papers": {
     "src": "images/vocabulary/new/mark-the-papers.svg",
-    "alt": "「mark the papers」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「mark the papers」＝答案を採点する。彼は昨夜答案を採点した。"
+    "alt": "机に重ねた答案を赤ペンで採点し、解答の横に丸や訂正の印を付けるイラスト。",
+    "caption": "提出された答案の正誤を確かめて点を付けることが mark the papers「答案を採点する」です。"
   },
   "get-a-shot": {
     "src": "images/vocabulary/new/get-a-shot.svg",
-    "alt": "「get a shot」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get a shot」＝注射を打ってもらう。その子は今日注射を打ってもらいました。"
+    "alt": "診察室で子どもが腕の小さな絆創膏を見ていて、看護師が注射器を置いたトレーのそばで微笑むイラスト。",
+    "caption": "診察室で注射を打ってもらうことが get a shot「注射を打ってもらう」です。"
   },
   "hang-out-together": {
     "src": "images/vocabulary/new/hang-out-together.svg",
@@ -4005,13 +4004,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "peel-the-potatoes": {
     "src": "images/vocabulary/new/peel-the-potatoes.svg",
-    "alt": "「peel the potatoes」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「peel the potatoes」＝じゃがいもの皮をむく。じゃがいもをゆでる前に皮をむいてください。"
+    "alt": "ピーラーでじゃがいもの茶色い皮をむき、黄色い表面が現れて皮が長く落ちるイラスト。",
+    "caption": "じゃがいもの皮を取り除く作業が peel the potatoes「じゃがいもの皮をむく」です。"
   },
   "take-out-a-loan": {
     "src": "images/vocabulary/new/take-out-a-loan.svg",
-    "alt": "「take out a loan」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take out a loan」＝ローンを組む。彼らは車のローンを組みました。"
+    "alt": "銀行員と車の購入資金を借りる契約をし、書類に署名する人のイラスト。",
+    "caption": "車を買う資金などを借りる契約をすることが take out a loan「ローンを組む」です。"
   },
   "local-train": {
     "src": "images/vocabulary/new/local-train.svg",
@@ -4020,8 +4019,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "separate-the-whites": {
     "src": "images/vocabulary/new/separate-the-whites.svg",
-    "alt": "「separate the whites」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「separate the whites」＝白物を分ける。白物を色物から分けてください。"
+    "alt": "洗濯前の白いシャツを白い服のかごに入れ、色物は隣の別のかごにまとめるイラスト。",
+    "caption": "洗濯するときに白い衣類を色物と分けることが separate the whites「白物を分ける」です。"
   },
   "give-homework": {
     "src": "images/vocabulary/new/give-homework.svg",
@@ -4030,8 +4029,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "have-an-injection": {
     "src": "images/vocabulary/new/have-an-injection.svg",
-    "alt": "「have an injection」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have an injection」＝注射を受ける。腕に注射を受けました。"
+    "alt": "診察台のそばで腕を出した人が横を向き、医師が注射器を持っているイラスト。",
+    "caption": "医療機関などで注射を受けることが have an injection「注射を受ける」です。"
   },
   "meet-up-after-work": {
     "src": "images/vocabulary/new/meet-up-after-work.svg",
@@ -4045,8 +4044,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "natural-resources": {
     "src": "images/vocabulary/new/natural-resources.svg",
-    "alt": "「natural resources」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「natural resources」＝天然資源。その国は天然資源が豊かだ。"
+    "alt": "山と森、川が広がり、地面の断面にも鉱石が見える風景のイラスト。",
+    "caption": "木材や水、鉱石のように、自然の中にあって人が利用できるものが natural resources「天然資源」です。"
   },
   "put-away-the-dishes": {
     "src": "images/vocabulary/new/put-away-the-dishes.svg",
@@ -4055,8 +4054,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "mash-the-potatoes": {
     "src": "images/vocabulary/new/mash-the-potatoes.svg",
-    "alt": "「mash the potatoes」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「mash the potatoes」＝じゃがいもをつぶす。じゃがいもを少しのバターと一緒につぶしてください。"
+    "alt": "ボウルのじゃがいもをマッシャーで押し、バターとともにつぶしているイラスト。",
+    "caption": "ゆでたじゃがいもを押しつぶしてなめらかにすることが mash the potatoes「じゃがいもをつぶす」です。"
   },
   "save-money": {
     "src": "images/vocabulary/new/save-money.svg",
@@ -4100,8 +4099,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "wipe-the-counter": {
     "src": "images/vocabulary/new/wipe-the-counter.svg",
-    "alt": "「wipe the counter」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「wipe the counter」＝カウンターを拭く。彼は料理の後にカウンターを拭いた。"
+    "alt": "調理台でふきんを滑らせ、パンくずや水滴を端へ拭き寄せるイラスト。",
+    "caption": "調理台やカウンターの汚れをふきんで拭くことが wipe the counter「カウンターを拭く」です。"
   },
   "roast-the-vegetables": {
     "src": "images/vocabulary/new/roast-the-vegetables.svg",
@@ -4170,8 +4169,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "remove-the-stain": {
     "src": "images/vocabulary/new/remove-the-stain.svg",
-    "alt": "「remove the stain」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「remove the stain」＝染みを取る。この石鹸は染みを簡単に取ります。"
+    "alt": "石けんで洗う前の染みが付いた布と、洗ったあとに染みが消えた布が並ぶイラスト。",
+    "caption": "衣服などに付いた染みを落とすことが remove the stain「染みを取る」です。"
   },
   "pick-up-a-language": {
     "src": "images/vocabulary/new/pick-up-a-language.svg",
@@ -4195,8 +4194,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "green-fields": {
     "src": "images/vocabulary/new/green-fields.svg",
-    "alt": "「green fields」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「green fields」＝緑の野原。緑の野原が地平線まで広がる。"
+    "alt": "なだらかな緑の野原が何重にも重なり、地平線まで見渡せるイラスト。",
+    "caption": "一面の緑が遠くまで広がる green fields は「緑の野原」です。"
   },
   "walk-the-dog": {
     "src": "images/vocabulary/new/walk-the-dog.svg",
@@ -4205,8 +4204,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "green-beans": {
     "src": "images/vocabulary/new/green-beans.svg",
-    "alt": "「green beans」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「green beans」＝いんげん豆。フライパンにいんげん豆を加えてください。"
+    "alt": "細長い緑色のいんげん豆を、数本まとめてフライパンに加えるイラスト。",
+    "caption": "細長い緑のさやごと食べる野菜が green beans「いんげん豆」です。"
   },
   "borrow-money": {
     "src": "images/vocabulary/new/borrow-money.svg",
@@ -4215,8 +4214,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "railway-station": {
     "src": "images/vocabulary/new/railway-station.svg",
-    "alt": "「railway station」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「railway station」＝鉄道駅。古い鉄道駅は美しいです。"
+    "alt": "時計の付いた古い駅舎のホームで、線路に入ってきた電車を乗客が待つイラスト。",
+    "caption": "列車が停まり、乗客が乗り降りする場所が railway station「鉄道駅」です。"
   },
   "get-the-stain-out": {
     "src": "images/vocabulary/new/get-the-stain-out.svg",
@@ -4255,8 +4254,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-fresh-salad": {
     "src": "images/vocabulary/new/a-fresh-salad.svg",
-    "alt": "「a fresh salad」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a fresh salad」＝新鮮なサラダ。私たちはまず新鮮なサラダを分けて食べました。"
+    "alt": "水滴の付いたみずみずしい葉野菜とトマトのサラダを、食卓で二人分の小皿に取り分けるイラスト。",
+    "caption": "みずみずしい葉野菜やトマトを使った a fresh salad は「新鮮なサラダ」です。"
   },
   "lend-money": {
     "src": "images/vocabulary/new/lend-money.svg",
@@ -4285,8 +4284,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "care-to-join-us": {
     "src": "images/vocabulary/new/care-to-join-us.svg",
-    "alt": "「care to join us」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「care to join us」＝ご一緒にいかがですか。お茶にご一緒にいかがですか。"
+    "alt": "お茶を飲んでいる二人のうち一人が空いている椅子を示し、通りかかった人を席に誘うイラスト。",
+    "caption": "「お茶にご一緒にいかがですか」と声をかけるように、care to join us は「ご一緒にいかがですか」です。"
   },
   "play-a-match": {
     "src": "images/vocabulary/new/play-a-match.svg",
@@ -4355,8 +4354,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "add-some-salt": {
     "src": "images/vocabulary/new/add-some-salt.svg",
-    "alt": "「add some salt」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「add some salt」＝塩を少し加える。沸騰した湯に塩を少し加えてください。"
+    "alt": "小さなスプーンにのせた白い塩を、泡が立つ沸騰した鍋の湯に加えるイラスト。",
+    "caption": "沸騰した湯などに塩を少し入れることが add some salt「塩を少し加える」です。"
   },
   "make-money": {
     "src": "images/vocabulary/new/make-money.svg",
@@ -4385,18 +4384,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "how-does-that-sound": {
     "src": "images/vocabulary/new/how-does-that-sound.svg",
-    "alt": "「how does that sound」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「how does that sound」＝いかがですか。7時に夕食、いかがですか。"
+    "alt": "時計と二人分の夕食を示して、提案した時間でよいか相手に尋ねるイラスト。",
+    "caption": "「7時に夕食はいかがですか」のように、提案への感想を尋ねる言い方が how does that sound「いかがですか」です。"
   },
   "beat-a-record": {
     "src": "images/vocabulary/new/beat-a-record.svg",
-    "alt": "「beat a record」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「beat a record」＝記録を破る。彼女は数秒差で古い記録を破りました。"
+    "alt": "走者がゴールのテープを切り、並んだストップウォッチでわずかに短くなった新記録を示すイラスト。",
+    "caption": "今までの最高記録を上回ることが beat a record「記録を破る」です。"
   },
   "sandy-beach": {
     "src": "images/vocabulary/new/sandy-beach.svg",
-    "alt": "「sandy beach」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「sandy beach」＝砂浜。子どもたちは砂浜で遊んだ。"
+    "alt": "波が寄せる広い砂浜で、子どもたちが砂の城を作るイラスト。",
+    "caption": "砂が広がる浜辺が sandy beach「砂浜」です。"
   },
   "feed-the-fish": {
     "src": "images/vocabulary/new/feed-the-fish.svg",
@@ -4405,13 +4404,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-pinch-of-salt": {
     "src": "images/vocabulary/new/a-pinch-of-salt.svg",
-    "alt": "「a pinch of salt」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a pinch of salt」＝塩ひとつまみ。スープに塩ひとつまみを加えてください。"
+    "alt": "親指と人差し指でつまんだ少量の塩が、スープに落ちていくイラスト。",
+    "caption": "指先で軽くつまめる分量の塩が a pinch of salt「塩ひとつまみ」です。"
   },
   "earn-a-living": {
     "src": "images/vocabulary/new/earn-a-living.svg",
-    "alt": "「earn a living」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「earn a living」＝生計を立てる。彼女はパン屋で生計を立てています。"
+    "alt": "パン職人が焼いたパンを店で客に渡し、受け取った代金で日々の食費や住まいをまかなう様子を描いたイラスト。",
+    "caption": "パン職人として収入を得て暮らすように、earn a living は「生計を立てる」です。"
   },
   "get-off-the-bus": {
     "src": "images/vocabulary/new/get-off-the-bus.svg",
@@ -4420,8 +4419,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "use-fabric-softener": {
     "src": "images/vocabulary/new/use-fabric-softener.svg",
-    "alt": "「use fabric softener」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「use fabric softener」＝柔軟剤を使う。彼女はいつも柔軟剤を使います。"
+    "alt": "花のマークのボトルからキャップに取った柔軟剤を洗濯機の投入口に注ぐイラスト。",
+    "caption": "洗濯物をふんわり仕上げるため柔軟剤を入れることが use fabric softener「柔軟剤を使う」です。"
   },
   "work-out-a-problem": {
     "src": "images/vocabulary/new/work-out-a-problem.svg",
@@ -4435,8 +4434,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "are-you-free-on": {
     "src": "images/vocabulary/new/are-you-free-on.svg",
-    "alt": "「are you free on」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「are you free on」＝〜は空いてますか。土曜の午後は空いてますか。"
+    "alt": "週の予定表の空いている午後を指し、友人にその日の都合を尋ねるイラスト。",
+    "caption": "are you free on は「〜は空いていますか」です。「土曜日の午後は空いていますか」のように、曜日や日付を続けて都合を尋ねます。"
   },
   "run-a-marathon": {
     "src": "images/vocabulary/new/run-a-marathon.svg",
@@ -4455,18 +4454,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-dash-of-pepper": {
     "src": "images/vocabulary/new/a-dash-of-pepper.svg",
-    "alt": "「a dash of pepper」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a dash of pepper」＝コショウ少々。卵にコショウ少々をかけてください。"
+    "alt": "ふりかけ容器を傾け、目玉焼きの上に少量の黒コショウが散るイラスト。",
+    "caption": "料理の上にさっと振りかける程度のコショウが a dash of pepper「コショウ少々」です。"
   },
   "tight-budget": {
     "src": "images/vocabulary/new/tight-budget.svg",
-    "alt": "「tight budget」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「tight budget」＝厳しい予算。私たちは厳しい予算でやっています。"
+    "alt": "少ないコインを持つ人が、食料品を買い物かごに入れ、ほかの商品を棚に戻すイラスト。",
+    "caption": "使えるお金が少なく優先する出費を選ぶような tight budget は「厳しい予算」です。"
   },
   "bus-stop": {
     "src": "images/vocabulary/new/bus-stop.svg",
-    "alt": "「bus stop」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「bus stop」＝バス停。バス停は通りの向かい側です。"
+    "alt": "道路沿いのバスの標識と待合所で乗客が待ち、車道をバスが近づいてくるイラスト。",
+    "caption": "路線バスを待って乗り降りする場所が bus stop「バス停」です。"
   },
   "iron-the-shirt": {
     "src": "images/vocabulary/new/iron-the-shirt.svg",
@@ -4495,8 +4494,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "high-tide": {
     "src": "images/vocabulary/new/high-tide.svg",
-    "alt": "「high tide」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「high tide」＝満潮。満潮時は浜辺が狭い。"
+    "alt": "海水が桟橋の柱と岩の高い位置まで達し、浜辺の砂が細く残る満潮のイラスト。",
+    "caption": "潮が満ちて海面が高くなり、砂浜が狭くなるときが high tide「満潮」です。"
   },
   "pack-a-lunch": {
     "src": "images/vocabulary/new/pack-a-lunch.svg",
@@ -4505,18 +4504,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "grind-some-pepper": {
     "src": "images/vocabulary/new/grind-some-pepper.svg",
-    "alt": "「grind some pepper」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「grind some pepper」＝コショウをひく。パスタの上にコショウをひいてください。"
+    "alt": "パスタの上で両手でペッパーミルをひねり、ひいた黒コショウが落ちるイラスト。",
+    "caption": "ミルで粒のコショウを砕くことが grind some pepper「コショウをひく」です。"
   },
   "on-a-budget": {
     "src": "images/vocabulary/new/on-a-budget.svg",
-    "alt": "「on a budget」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「on a budget」＝限られた予算で。私たちは低予算で旅行します。"
+    "alt": "旅行かばんの横で、財布にあるコインを数えながら、高い乗り物と安いバスを見比べてバスを選ぶイラスト。",
+    "caption": "旅行に使えるお金を決めて手頃な交通手段を選ぶように、on a budget は「限られた予算で」。"
   },
   "bus-station": {
     "src": "images/vocabulary/new/bus-station.svg",
-    "alt": "「bus station」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「bus station」＝バスターミナル。バスターミナルはモールの隣です。"
+    "alt": "大きな屋根とバスの案内標識がある建物の乗り場に、行き先の異なるバスが止まり、旅行者が待つイラスト。",
+    "caption": "何台ものバスが発着する大きな乗り場が bus station「バスターミナル」です。"
   },
   "iron-the-clothes": {
     "src": "images/vocabulary/new/iron-the-clothes.svg",
@@ -4545,18 +4544,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "low-tide": {
     "src": "images/vocabulary/new/low-tide.svg",
-    "alt": "「low tide」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「low tide」＝干潮。干潮時に貝殻を見つけた。"
+    "alt": "海が引いて水位の跡が残る桟橋の柱や岩が露出し、浅い潮だまりのそばで貝殻を拾うイラスト。",
+    "caption": "潮が引いて海面が低くなる low tide は「干潮」。水が引いた浜では貝殻を見つけやすくなります。"
   },
   "grab-ones-keys": {
     "src": "images/vocabulary/new/grab-ones-keys.svg",
-    "alt": "「grab one's keys」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「grab one's keys」＝鍵をつかむ、鍵を持つ。彼は鍵をつかんで出かけた。"
+    "alt": "開いた玄関ドアの横で、壁に掛かった鍵の輪に手を伸ばしてつかむイラスト。",
+    "caption": "出かけるときに鍵をさっと手に取る動作が grab one's keys「鍵をつかむ」です。"
   },
   "pour-in-the-sauce": {
     "src": "images/vocabulary/new/pour-in-the-sauce.svg",
-    "alt": "「pour in the sauce」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「pour in the sauce」＝ソースを注ぎ入れる。ソースを注ぎ入れてやさしくかき混ぜてください。"
+    "alt": "小鍋を傾け、とろみのある赤いソースを、具材の入ったフライパンに注ぎ入れるイラスト。",
+    "caption": "具材を入れた鍋などにソースを流し入れるときの pour in the sauce は「ソースを注ぎ入れる」です。"
   },
   "cheap-and-cheerful": {
     "src": "images/vocabulary/new/cheap-and-cheerful.svg",
@@ -4565,8 +4564,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "bus-fare": {
     "src": "images/vocabulary/new/bus-fare.svg",
-    "alt": "「bus fare」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「bus fare」＝バス代。バス代はいくらですか。"
+    "alt": "バスの入口で、乗客が硬貨を運賃箱の投入口に落とすイラスト。",
+    "caption": "バスに乗るために支払うお金が bus fare「バス代」です。"
   },
   "hang-up-the-clothes": {
     "src": "images/vocabulary/new/hang-up-the-clothes.svg",
@@ -4605,8 +4604,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-spoonful-of-sugar": {
     "src": "images/vocabulary/new/a-spoonful-of-sugar.svg",
-    "alt": "「a spoonful of sugar」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a spoonful of sugar」＝スプーン一杯の砂糖。紅茶にスプーン一杯の砂糖を加えてください。"
+    "alt": "ふちいっぱいに白い砂糖をのせたスプーンを、紅茶のカップの上にかざすイラスト。",
+    "caption": "スプーンにすくった砂糖一杯分が a spoonful of sugar「スプーン一杯の砂糖」です。"
   },
   "good-value-for-money": {
     "src": "images/vocabulary/new/good-value-for-money.svg",
@@ -4615,8 +4614,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "bus-pass": {
     "src": "images/vocabulary/new/bus-pass.svg",
-    "alt": "「bus pass」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「bus pass」＝定期券。私は1か月のバス定期を買いました。"
+    "alt": "バスの絵が付いた定期券を車内の読み取り機にかざし、そばに何日も使えることを示す月間カレンダーがあるイラスト。",
+    "caption": "決められた期間などにバスへ繰り返し乗れる券が bus pass「バスの定期券」です。"
   },
   "take-in-the-laundry": {
     "src": "images/vocabulary/new/take-in-the-laundry.svg",
@@ -4665,8 +4664,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "shuttle-bus": {
     "src": "images/vocabulary/new/shuttle-bus.svg",
-    "alt": "「shuttle bus」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「shuttle bus」＝シャトルバス。シャトルバスはホテルへ行きます。"
+    "alt": "飛行機の見える空港とスーツケース置き場のあるホテルの間を、同じ小型バスが往復するイラスト。",
+    "caption": "空港とホテルのような決まった区間を往復するバスが shuttle bus「シャトルバス」です。"
   },
   "take-down-the-laundry": {
     "src": "images/vocabulary/new/take-down-the-laundry.svg",
@@ -4705,13 +4704,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-squeeze-of-lemon": {
     "src": "images/vocabulary/new/a-squeeze-of-lemon.svg",
-    "alt": "「a squeeze of lemon」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a squeeze of lemon」＝レモンひと絞り。ソースにレモンひと絞りを加えてください。"
+    "alt": "手で押し絞ったレモンのくし切りから、小鍋のソースに黄色い果汁が数滴落ちるイラスト。",
+    "caption": "レモンを手で一度絞って出る少しの果汁が a squeeze of lemon「レモンひと絞り」です。"
   },
   "worth-every-penny": {
     "src": "images/vocabulary/new/worth-every-penny.svg",
-    "alt": "「worth every penny」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「worth every penny」＝一銭も惜しくない。その旅行は一銭も惜しくありませんでした。"
+    "alt": "コインを払って出かけた旅先で、二人が朝日に照らされた山と湖を見て歓声を上げるイラスト。",
+    "caption": "お金をかけた旅がその分だけ素晴らしかったときの worth every penny は「一銭も惜しくない」です。"
   },
   "night-bus": {
     "src": "images/vocabulary/new/night-bus.svg",
@@ -4765,8 +4764,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "double-decker-bus": {
     "src": "images/vocabulary/new/double-decker-bus.svg",
-    "alt": "「double-decker bus」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「double-decker bus」＝2階建てバス。私たちはロンドンで2階建てバスに乗りました。"
+    "alt": "時計塔のある街を、窓が上下二段に並んだ赤いバスが走るイラスト。",
+    "caption": "乗客が座る階が上下二つあるバスが double-decker bus「2階建てバス」です。"
   },
   "wash-the-towels": {
     "src": "images/vocabulary/new/wash-the-towels.svg",
@@ -4815,8 +4814,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "bus-route": {
     "src": "images/vocabulary/new/bus-route.svg",
-    "alt": "「bus route」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「bus route」＝バス路線。このバス路線はとても遅いです。"
+    "alt": "街の地図にバスが通る道筋を太い線で描き、その上に出発地から終点までの停留所を丸印で示したイラスト。",
+    "caption": "バスがどの道を通り、どの停留所に寄るかを示す道筋が bus route「バス路線」です。"
   },
   "dry-the-clothes": {
     "src": "images/vocabulary/new/dry-the-clothes.svg",
@@ -4825,8 +4824,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "improve-your-pronunciation": {
     "src": "images/vocabulary/new/improve-your-pronunciation.svg",
-    "alt": "「improve your pronunciation」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「improve your pronunciation」＝発音を改善する。練習は発音の改善に役立つ。"
+    "alt": "イヤホンで見本の音を聴きながらマイクに向かって発音し、練習後の音の波形が見本に近づくイラスト。",
+    "caption": "見本を聴いて声に出す練習などで発音を良くすることが improve your pronunciation「発音を改善する」です。"
   },
   "get-a-prescription": {
     "src": "images/vocabulary/new/get-a-prescription.svg",
@@ -4885,18 +4884,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "watch-a-movie-together": {
     "src": "images/vocabulary/new/watch-a-movie-together.svg",
-    "alt": "「watch a movie together」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「watch a movie together」＝一緒に映画を見る。一緒に映画を見ない?"
+    "alt": "二人がソファに並んで座り、ポップコーンを挟んで、スクリーンの映画を一緒に見るイラスト。",
+    "caption": "友人などと同じ場所で映画を見るのが watch a movie together「一緒に映画を見る」です。"
   },
   "be-in-the-lead": {
     "src": "images/vocabulary/new/be-in-the-lead.svg",
-    "alt": "「be in the lead」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be in the lead」＝リードしている。私たちのチームは今リードしています。"
+    "alt": "試合が続くコートの上の得点板で、緑のチームの得点を示す丸が相手より多く並ぶイラスト。",
+    "caption": "試合が進んでいる時点で得点などが相手より上なら、be in the lead「リードしている」と言えます。"
   },
   "green-leaves": {
     "src": "images/vocabulary/new/green-leaves.svg",
-    "alt": "「green leaves」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「green leaves」＝緑の葉。木々にまた緑の葉がついた。"
+    "alt": "木の枝いっぱいに明るい緑と深い緑の葉が茂り、手前の葉には葉脈が見えるイラスト。",
+    "caption": "枝に茂るみずみずしい葉のように、green leaves は「緑の葉」です。"
   },
   "rush-out": {
     "src": "images/vocabulary/new/rush-out.svg",
@@ -4915,18 +4914,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "change-buses": {
     "src": "images/vocabulary/new/change-buses.svg",
-    "alt": "「change buses」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「change buses」＝バスを乗り換える。市内中心部でバスを乗り換える必要があります。"
+    "alt": "青いバスを降りた旅行者が、荷物を引きながら、次の赤いバスの開いたドアへ向かうイラスト。",
+    "caption": "最初のバスを降りて別のバスに乗ることが change buses「バスを乗り換える」です。"
   },
   "check-the-pockets": {
     "src": "images/vocabulary/new/check-the-pockets.svg",
-    "alt": "「check the pockets」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「check the pockets」＝ポケットを確認する。洗う前に必ずポケットを確認してください。"
+    "alt": "洗濯機の前でズボンのポケットを裏返し、中に残っていた硬貨を取り出すイラスト。",
+    "caption": "洗濯の前などにポケットの中に物が残っていないか調べる check the pockets は「ポケットを確認する」です。"
   },
   "develop-a-habit": {
     "src": "images/vocabulary/new/develop-a-habit.svg",
-    "alt": "「develop a habit」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「develop a habit」＝習慣を身につける。彼女は読書の習慣を身につけた。"
+    "alt": "毎晩ベッドで本を読む人のそばに、読書を続けた日が印されたカレンダーがあるイラスト。",
+    "caption": "毎晩の読書のように、何度も続けて自然にするようになることが develop a habit「習慣を身につける」です。"
   },
   "take-medicine-for-a-cold": {
     "src": "images/vocabulary/new/take-medicine-for-a-cold.svg",
@@ -4955,8 +4954,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "preheat-the-oven": {
     "src": "images/vocabulary/new/preheat-the-oven.svg",
-    "alt": "「preheat the oven」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「preheat the oven」＝オーブンを予熱する。オーブンを二百度に予熱してください。"
+    "alt": "材料を載せた天板をオーブンの外に置き、食材が入っていない庫内を先に温めるイラスト。",
+    "caption": "食材を入れる前にオーブンを温めておくことが preheat the oven「オーブンを予熱する」です。"
   },
   "break-the-bank": {
     "src": "images/vocabulary/new/break-the-bank.svg",
@@ -4985,8 +4984,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "throw-a-party": {
     "src": "images/vocabulary/new/throw-a-party.svg",
-    "alt": "「throw a party」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「throw a party」＝パーティーを開く。彼らは彼女の誕生日にパーティーを開いた。"
+    "alt": "風船と旗で飾り付けた部屋で、主催者がケーキや飲み物を用意し、訪ねてきた友人たちを迎えるイラスト。",
+    "caption": "人を招いてお祝いの場を用意することが throw a party「パーティーを開く」です。"
   },
   "win-by-a-point": {
     "src": "images/vocabulary/new/win-by-a-point.svg",
@@ -5015,8 +5014,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-delayed": {
     "src": "images/vocabulary/new/be-delayed.svg",
-    "alt": "「be delayed」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be delayed」＝遅れる。私たちの電車は1時間遅れました。"
+    "alt": "電車がまだ来ないホームで乗客が時計を見上げ、発車予定の時刻と遅れた時刻が並ぶイラスト。",
+    "caption": "予定していた時刻より遅れることが be delayed「遅れる」です。電車や飛行機の遅れを伝えるときにも使います。"
   },
   "turn-off-the-iron": {
     "src": "images/vocabulary/new/turn-off-the-iron.svg",
@@ -5025,8 +5024,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "get-distracted": {
     "src": "images/vocabulary/new/get-distracted.svg",
-    "alt": "「get distracted」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get distracted」＝気が散る。私は携帯に気を取られる。"
+    "alt": "机で勉強していた人が、光って振動するスマートフォンに目を向け、開いた本から注意がそれるイラスト。",
+    "caption": "勉強中に携帯の通知が気になるように、注意が別のものにそれることが get distracted「気が散る」です。"
   },
   "have-surgery": {
     "src": "images/vocabulary/new/have-surgery.svg",
@@ -5040,13 +5039,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "level-the-score": {
     "src": "images/vocabulary/new/level-the-score.svg",
-    "alt": "「level the score」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「level the score」＝同点にする。彼は試合終盤に同点にしました。"
+    "alt": "シュートがゴールに入り、得点板の下段に丸が一つ増えて、両チームの丸の数が同じになるイラスト。",
+    "caption": "得点を加えて相手と同じ点数にすることが level the score「同点にする」です。"
   },
   "protect-the-environment": {
     "src": "images/vocabulary/new/protect-the-environment.svg",
-    "alt": "「protect the environment」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「protect the environment」＝環境を守る。私たちは子どものために環境を守るべきだ。"
+    "alt": "大人と子どもが川辺のごみを拾い、鳥や草木がある水辺をきれいに保つイラスト。",
+    "caption": "川や森、生き物が暮らす場所を汚さないように行動することが protect the environment「環境を守る」です。"
   },
   "run-late": {
     "src": "images/vocabulary/new/run-late.svg",
@@ -5055,8 +5054,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "pour-the-batter": {
     "src": "images/vocabulary/new/pour-the-batter.svg",
-    "alt": "「pour the batter」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「pour the batter」＝生地を流し入れる。焼き型に生地を流し入れてください。"
+    "alt": "泡立て器を置いた台で、ボウルのなめらかな生地を空のケーキ型に流し入れるイラスト。",
+    "caption": "焼く前のどろっとした生地を型などに注ぐことが pour the batter「生地を流し入れる」です。"
   },
   "for-sale": {
     "src": "images/vocabulary/new/for-sale.svg",
@@ -5070,8 +5069,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "brush-your-teeth": {
     "src": "images/vocabulary/new/brush-your-teeth.svg",
-    "alt": "「brush your teeth」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「brush your teeth」＝歯を磨く。朝食後に歯を磨きなさい。"
+    "alt": "口を開いた人が泡の付いた歯ブラシを前歯に当て、歯を磨くイラスト。",
+    "caption": "食事のあとなどに歯ブラシで歯をきれいにすることが brush your teeth「歯を磨く」です。"
   },
   "put-off-studying": {
     "src": "images/vocabulary/new/put-off-studying.svg",
@@ -5095,8 +5094,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "save-the-planet": {
     "src": "images/vocabulary/new/save-the-planet.svg",
-    "alt": "「save the planet」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「save the planet」＝地球を守る。小さな行動が地球を守れる。"
+    "alt": "地球のまわりに、自転車に乗る人、資源を分別する箱、灯りのスイッチを切る手を並べたイラスト。",
+    "caption": "自転車で移動したり資源を分別したりする小さな行動も、save the planet「地球を守る」ことにつながります。"
   },
   "be-late-for-work": {
     "src": "images/vocabulary/new/be-late-for-work.svg",
@@ -5105,8 +5104,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-slice-of-cake": {
     "src": "images/vocabulary/new/a-slice-of-cake.svg",
-    "alt": "「a slice of cake」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a slice of cake」＝ケーキ一切れ。彼は私のためにケーキを一切れ取っておきました。"
+    "alt": "二段のスポンジとクリームが見える三角形のケーキ一切れが皿に載り、奥には切り分けた残りのケーキがあるイラスト。",
+    "caption": "丸いケーキから切り分けた一切れが a slice of cake「ケーキ一切れ」です。"
   },
   "half-price": {
     "src": "images/vocabulary/new/half-price.svg",
@@ -5115,8 +5114,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "platform-announcement": {
     "src": "images/vocabulary/new/platform-announcement.svg",
-    "alt": "「platform announcement」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「platform announcement」＝ホームのアナウンス。ホームのアナウンスは聞き取りにくかったです。"
+    "alt": "電車のそばのホームで、天井に取り付けたスピーカーから音が流れ、旅行者が耳に手を当てるイラスト。",
+    "caption": "駅のホームで乗客に向けて流れる放送が platform announcement「ホームのアナウンス」です。"
   },
   "wash-your-face": {
     "src": "images/vocabulary/new/wash-your-face.svg",
@@ -5130,8 +5129,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "get-well-soon": {
     "src": "images/vocabulary/new/get-well-soon.svg",
-    "alt": "「get well soon」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get well soon」＝早く良くなる。早く良くなるといいですね。"
+    "alt": "ベッドで休む人の枕元で、見舞いに来た人が花とハートのカードを差し出すイラスト。",
+    "caption": "病気やけがで休んでいる人に「早く良くなってね」と回復を願うときは get well soon と言います。"
   },
   "pick-someone-up": {
     "src": "images/vocabulary/new/pick-someone-up.svg",
@@ -5140,8 +5139,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "pass-to-a-teammate": {
     "src": "images/vocabulary/new/pass-to-a-teammate.svg",
-    "alt": "「pass to a teammate」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「pass to a teammate」＝味方にパスする。彼はゴール近くの味方にパスしました。"
+    "alt": "ゴール前のサッカー場で、緑のユニフォームの選手が、相手選手をよけて同じ色の味方へボールを送るイラスト。",
+    "caption": "同じチームの別の選手へボールを送ることが pass to a teammate「味方にパスする」です。"
   },
   "cut-down-trees": {
     "src": "images/vocabulary/new/cut-down-trees.svg",
@@ -5155,8 +5154,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-scoop-of-ice-cream": {
     "src": "images/vocabulary/new/a-scoop-of-ice-cream.svg",
-    "alt": "「a scoop of ice cream」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a scoop of ice cream」＝アイスクリーム一杯。上にアイスクリームを一杯のせてください。"
+    "alt": "丸くすくったアイスクリーム一玉を、アイス用のスクープから器の上にのせるイラスト。",
+    "caption": "スクープですくった一玉分のアイスクリームが a scoop of ice cream「アイスクリーム一杯」です。"
   },
   "full-price": {
     "src": "images/vocabulary/new/full-price.svg",
@@ -5185,8 +5184,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "meet-at-the-entrance": {
     "src": "images/vocabulary/new/meet-at-the-entrance.svg",
-    "alt": "「meet at the entrance」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「meet at the entrance」＝入口で待ち合わせる。6時に入口で待ち合わせよう。"
+    "alt": "大きく開いた建物の入口の前で、左右からやってきた友人二人が手を上げて会うイラスト。",
+    "caption": "建物や会場の入口を待ち合わせ場所にすることが meet at the entrance「入口で待ち合わせる」です。"
   },
   "shoot-at-the-goal": {
     "src": "images/vocabulary/new/shoot-at-the-goal.svg",
@@ -5200,13 +5199,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "catch-the-bus": {
     "src": "images/vocabulary/new/catch-the-bus.svg",
-    "alt": "「catch the bus」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「catch the bus」＝バスに乗る、間に合う。私は7時にバスに乗る。"
+    "alt": "バス停の時計のそばで、出発前のバスへかばんを抱えた乗客が駆けていくイラスト。",
+    "caption": "乗りたいバスに間に合って乗ることが catch the bus「バスに乗る、バスに間に合う」です。"
   },
   "serve-dessert": {
     "src": "images/vocabulary/new/serve-dessert.svg",
-    "alt": "「serve dessert」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「serve dessert」＝デザートを出す。彼らは毎回の夕食後にデザートを出します。"
+    "alt": "食べ終えた夕食の皿がある食卓に、店員がプリンを載せた皿を運んでくるイラスト。",
+    "caption": "食後などに甘い一品を食卓へ運び、食べる人に出すことが serve dessert「デザートを出す」です。"
   },
   "special-offer": {
     "src": "images/vocabulary/new/special-offer.svg",
@@ -5220,8 +5219,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "flush-the-toilet": {
     "src": "images/vocabulary/new/flush-the-toilet.svg",
-    "alt": "「flush the toilet」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「flush the toilet」＝トイレを流す。使用後はトイレを流してください。"
+    "alt": "便器の横のレバーを押すと、便器の中で青い水が渦を巻きながら流れるイラスト。",
+    "caption": "レバーやボタンを使って便器に水を流すことが flush the toilet「トイレを流す」です。"
   },
   "leave-work-early": {
     "src": "images/vocabulary/new/leave-work-early.svg",
@@ -5230,8 +5229,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-back-on-your-feet": {
     "src": "images/vocabulary/new/be-back-on-your-feet.svg",
-    "alt": "「be back on your feet」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be back on your feet」＝回復する。彼女はまた元気になりました。"
+    "alt": "ベッドで休んでいた人が、回復して起き上がり、日差しの中を自分の足で歩くイラスト。",
+    "caption": "病気やけがから回復して、また活動できるようになることが be back on your feet「回復する」です。"
   },
   "bring-a-friend-along": {
     "src": "images/vocabulary/new/bring-a-friend-along.svg",
@@ -5255,8 +5254,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-sweet-treat": {
     "src": "images/vocabulary/new/a-sweet-treat.svg",
-    "alt": "「a sweet treat」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a sweet treat」＝甘いお菓子。私たちはパン屋で甘いお菓子を買いました。"
+    "alt": "パン屋のショーケースに並んだ甘い焼き菓子からカップケーキを選び、店員が差し出すイラスト。",
+    "caption": "楽しみやご褒美に食べる甘いお菓子が a sweet treat「甘いお菓子」です。"
   },
   "buy-one-get-one-free": {
     "src": "images/vocabulary/new/buy-one-get-one-free.svg",
@@ -5270,8 +5269,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "change-the-toilet-paper": {
     "src": "images/vocabulary/new/change-the-toilet-paper.svg",
-    "alt": "「change the toilet paper」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「change the toilet paper」＝トイレットペーパーを替える。トイレットペーパーを替えてくれますか。"
+    "alt": "洗面所のホルダーに新しい白いトイレットペーパーを取り付け、使い切った茶色い芯は脇に置くイラスト。",
+    "caption": "使い切ったロールを外し、新しいロールを付けることが change the toilet paper「トイレットペーパーを替える」です。"
   },
   "work-overtime": {
     "src": "images/vocabulary/new/work-overtime.svg",
@@ -5285,8 +5284,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "count-me-in": {
     "src": "images/vocabulary/new/count-me-in.svg",
-    "alt": "「count me in」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「count me in」＝私も入れて。旅行、私も入れて!"
+    "alt": "旅行の地図と荷物がある机を囲み、一人が自分を指して仲間に加わりたいと伝えるイラスト。",
+    "caption": "誘いや計画に自分も参加したいと伝えるときの count me in は「私も入れて」です。"
   },
   "block-a-shot": {
     "src": "images/vocabulary/new/block-a-shot.svg",
@@ -5305,8 +5304,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "cool-on-a-rack": {
     "src": "images/vocabulary/new/cool-on-a-rack.svg",
-    "alt": "「cool on a rack」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cool on a rack」＝ラックの上で冷ます。ラックの上で十分間冷ましてください。"
+    "alt": "焼き上がったクッキーを網状のラックに並べ、湯気を逃がしながら冷ますイラスト。",
+    "caption": "焼いたものを網にのせ、底にも空気が通るようにして冷ますことが cool on a rack「ラックの上で冷ます」です。"
   },
   "big-discount": {
     "src": "images/vocabulary/new/big-discount.svg",
@@ -5315,8 +5314,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "get-a-seat": {
     "src": "images/vocabulary/new/get-a-seat.svg",
-    "alt": "「get a seat」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get a seat」＝席を確保する。私たちはドアの近くの席を確保しました。"
+    "alt": "電車のドアのすぐそばの空席に乗客が座り、隣の座席には別の乗客が並ぶイラスト。",
+    "caption": "車内などで空いている場所を見つけ、座る場所を確保することが get a seat「席を確保する」です。"
   },
   "hang-the-towels": {
     "src": "images/vocabulary/new/hang-the-towels.svg",
@@ -5330,8 +5329,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-on-the-mend": {
     "src": "images/vocabulary/new/be-on-the-mend.svg",
-    "alt": "「be on the mend」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be on the mend」＝回復しつつある。母は回復しつつあります。"
+    "alt": "ベッドでぐったりしていた人が、まだ毛布をかけながらも、座って温かい飲み物を口にできるようになるイラスト。",
+    "caption": "少しずつ体調が良くなっている途中なら、be on the mend「回復しつつある」と言えます。"
   },
   "sounds-like-a-good-idea": {
     "src": "images/vocabulary/new/sounds-like-a-good-idea.svg",
@@ -5345,8 +5344,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "blossom-in-spring": {
     "src": "images/vocabulary/new/blossom-in-spring.svg",
-    "alt": "「blossom in spring」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「blossom in spring」＝春に咲く。これらの木は早春に咲く。"
+    "alt": "春の日差しの下で、木の枝に並ぶ濃い色のつぼみがほころび、淡い花が開くイラスト。",
+    "caption": "つぼみが春に開いて花になることが blossom in spring「春に咲く」です。"
   },
   "take-the-train": {
     "src": "images/vocabulary/new/take-the-train.svg",
@@ -5380,13 +5379,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-check-up": {
     "src": "images/vocabulary/new/a-check-up.svg",
-    "alt": "「a check-up」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a check-up」＝健康診断。毎年健康診断を受けています。"
+    "alt": "診察室で医師が聴診器を当てて体の状態を確認し、そばのカレンダーに健診の日が付いているイラスト。",
+    "caption": "体の状態を定期的に調べてもらうことが a check-up「健康診断」です。"
   },
   "that-sounds-great": {
     "src": "images/vocabulary/new/that-sounds-great.svg",
-    "alt": "「that sounds great」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「that sounds great」＝それはいいね。それはいいね、8時に会おう。"
+    "alt": "会う時間を時計の吹き出しで提案された人が、笑顔で親指を立てて賛成するイラスト。",
+    "caption": "相手の提案に喜んで賛成するときの that sounds great は「それはいいね」です。"
   },
   "get-injured": {
     "src": "images/vocabulary/new/get-injured.svg",
@@ -5395,8 +5394,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "in-the-open-air": {
     "src": "images/vocabulary/new/in-the-open-air.svg",
-    "alt": "「in the open air」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in the open air」＝屋外で。コンサートは屋外で開かれた。"
+    "alt": "木々と青空の下、屋根のない舞台で演奏する人たちを、芝生に座った観客が楽しむイラスト。",
+    "caption": "コンサートなどを建物の外で開くときの in the open air は「屋外で」です。"
   },
   "get-on-the-bus": {
     "src": "images/vocabulary/new/get-on-the-bus.svg",
@@ -5415,8 +5414,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "hop-on-a-bus": {
     "src": "images/vocabulary/new/hop-on-a-bus.svg",
-    "alt": "「hop on a bus」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「hop on a bus」＝バスにさっと乗る。私たちはビーチ行きのバスにさっと乗りました。"
+    "alt": "海辺に向かう人が、開いたバスのドアにつかまり、片足をステップにかけて乗り込むイラスト。",
+    "caption": "近距離の移動などで気軽にバスへさっと乗ることが hop on a bus「バスにさっと乗る」です。"
   },
   "pay-the-rent": {
     "src": "images/vocabulary/new/pay-the-rent.svg",
@@ -5430,8 +5429,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "have-a-check-up": {
     "src": "images/vocabulary/new/have-a-check-up.svg",
-    "alt": "「have a check-up」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a check-up」＝健康診断を受ける。彼は先週健康診断を受けました。"
+    "alt": "診察室で患者が腕に測定用の帯を巻き、医師が血圧計を見ているイラスト。",
+    "caption": "身体の状態を医師に診てもらうことが have a check-up「健康診断を受ける」です。"
   },
   "id-love-to": {
     "src": "images/vocabulary/new/id-love-to.svg",
@@ -5440,13 +5439,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "recover-from-an-injury": {
     "src": "images/vocabulary/new/recover-from-an-injury.svg",
-    "alt": "「recover from an injury」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「recover from an injury」＝けがから回復する。彼女はひざのけがから回復しています。"
+    "alt": "ひざに包帯を巻いて松葉づえを使っていた人が、手すりにつかまって脚を曲げ伸ばしするイラスト。",
+    "caption": "けがが治って少しずつ動けるようになることが recover from an injury「けがから回復する」です。"
   },
   "under-the-stars": {
     "src": "images/vocabulary/new/under-the-stars.svg",
-    "alt": "「under the stars」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「under the stars」＝星空の下で。昨夜は星空の下で眠った。"
+    "alt": "いくつもの星が輝く夜空の下で、二人が寝袋に入って眠っているイラスト。",
+    "caption": "星がよく見える夜の屋外にいるとき、under the stars は「星空の下で」という意味で使います。"
   },
   "get-off-the-train": {
     "src": "images/vocabulary/new/get-off-the-train.svg",
@@ -5465,8 +5464,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "ride-the-bus": {
     "src": "images/vocabulary/new/ride-the-bus.svg",
-    "alt": "「ride the bus」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「ride the bus」＝バスに乗る。子どもたちはバスで学校へ行きます。"
+    "alt": "かばんを持った子どもたちが、バスの座席に座って学校へ向かうイラスト。",
+    "caption": "乗客としてバスに乗って移動することを ride the bus「バスに乗る」といいます。"
   },
   "pay-the-bills": {
     "src": "images/vocabulary/new/pay-the-bills.svg",
@@ -5480,8 +5479,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "medical-insurance": {
     "src": "images/vocabulary/new/medical-insurance.svg",
-    "alt": "「medical insurance」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「medical insurance」＝医療保険。医療保険に入っていますか。"
+    "alt": "医療費の明細を、医療のしるしとチェックマークが付いた盾が覆っているイラスト。",
+    "caption": "病気やけがの治療にかかる費用に備える保険が medical insurance「医療保険」です。"
   },
   "id-be-happy-to": {
     "src": "images/vocabulary/new/id-be-happy-to.svg",
@@ -5535,8 +5534,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "im-in": {
     "src": "images/vocabulary/new/im-in.svg",
-    "alt": "「i'm in」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i'm in」＝参加するよ。日曜のピクニック、参加するよ。"
+    "alt": "ピクニックの相談をしている二人に向かって、もう一人が手を挙げて参加を伝えるイラスト。",
+    "caption": "ピクニックなどに自分も加わると答えるときの i'm in は「参加するよ」です。"
   },
   "play-the-piano": {
     "src": "images/vocabulary/new/play-the-piano.svg",
@@ -5595,8 +5594,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "on-the-beach": {
     "src": "images/vocabulary/new/on-the-beach.svg",
-    "alt": "「on the beach」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「on the beach」＝浜辺で。私たちは浜辺でバレーボールをした。"
+    "alt": "打ち寄せる波の手前の砂浜で、二人がネットをはさんでバレーボールをするイラスト。",
+    "caption": "海のそばの砂浜で過ごす場面で、on the beach は「浜辺で」という意味です。"
   },
   "walk-to-school": {
     "src": "images/vocabulary/new/walk-to-school.svg",
@@ -5605,8 +5604,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "stir-in-sugar": {
     "src": "images/vocabulary/new/stir-in-sugar.svg",
-    "alt": "「stir in sugar」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「stir in sugar」＝砂糖を混ぜ入れる。砂糖が溶けるまで混ぜ入れてください。"
+    "alt": "砂糖の粒を入れたカップの紅茶を、細いスプーンでかき混ぜているイラスト。",
+    "caption": "飲み物などに砂糖を加え、溶けるように混ぜることが stir in sugar「砂糖を混ぜ入れる」です。"
   },
   "fair-price": {
     "src": "images/vocabulary/new/fair-price.svg",
@@ -5615,8 +5614,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "leave-the-station": {
     "src": "images/vocabulary/new/leave-the-station.svg",
-    "alt": "「leave the station」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「leave the station」＝駅を出発する。バスは8時に駅を出発します。"
+    "alt": "時計のあるバスターミナルから、乗客を乗せたバスが道路に出ていくイラスト。",
+    "caption": "バスや列車が乗り場を離れて出発することが leave the station「駅を出発する」です。"
   },
   "move-into-a-new-house": {
     "src": "images/vocabulary/new/move-into-a-new-house.svg",
@@ -5635,8 +5634,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "sure-why-not": {
     "src": "images/vocabulary/new/sure-why-not.svg",
-    "alt": "「sure, why not」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「sure, why not」＝いいね、そうしよう。いいね、散歩に行こうか。"
+    "alt": "散歩に誘われた人が笑顔でうなずき、二人で公園の遊歩道へ向かうイラスト。",
+    "caption": "散歩などの提案に気軽に賛成するときの sure, why not は「いいね、そうしよう」です。"
   },
   "play-the-violin": {
     "src": "images/vocabulary/new/play-the-violin.svg",
@@ -5645,8 +5644,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "outdoor-activity": {
     "src": "images/vocabulary/new/outdoor-activity.svg",
-    "alt": "「outdoor activity」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「outdoor activity」＝屋外活動。キャンプは人気の屋外活動だ。"
+    "alt": "木々と山に囲まれた場所で、二人がテントを張り、手前にザックを置いているイラスト。",
+    "caption": "キャンプのように自然の中など屋外で行う活動を outdoor activity「屋外活動」といいます。"
   },
   "ride-a-bike": {
     "src": "images/vocabulary/new/ride-a-bike.svg",
@@ -5665,8 +5664,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "arrive-at-the-station": {
     "src": "images/vocabulary/new/arrive-at-the-station.svg",
-    "alt": "「arrive at the station」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「arrive at the station」＝駅に着く。私たちは早く駅に着きました。"
+    "alt": "駅舎の前の線路に、正面のライトを点けた列車がホームへ入ってくるイラスト。",
+    "caption": "乗り物や人が駅に到着することが arrive at the station「駅に着く」です。"
   },
   "move-house": {
     "src": "images/vocabulary/new/move-house.svg",
@@ -5675,8 +5674,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "change-jobs": {
     "src": "images/vocabulary/new/change-jobs.svg",
-    "alt": "「change jobs」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「change jobs」＝転職する。彼女は給料を上げるため転職した。"
+    "alt": "作業用のエプロンを着ていた人が、新しい職場の机でパソコンを使って働くイラスト。",
+    "caption": "働く先や仕事を替えることが change jobs「転職する」です。"
   },
   "ask-for-a-second-opinion": {
     "src": "images/vocabulary/new/ask-for-a-second-opinion.svg",
@@ -5695,18 +5694,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "environment-friendly-products": {
     "src": "images/vocabulary/new/environment-friendly-products.svg",
-    "alt": "「environment-friendly products」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「environment-friendly products」＝環境に優しい。環境に優しい製品を買うべきだ。"
+    "alt": "店の棚で、洗剤を補充できるボトルや、葉のしるしが付いた繰り返し使える容器を選ぶイラスト。",
+    "caption": "ごみを減らしたり資源を節約したりする製品が environment-friendly products「環境に優しい製品」です。"
   },
   "sit-in-traffic": {
     "src": "images/vocabulary/new/sit-in-traffic.svg",
-    "alt": "「sit in traffic」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「sit in traffic」＝渋滞にはまる。私たちは1時間渋滞にはまった。"
+    "alt": "運転席から前を見た人が、停止した車の列と時間が過ぎたことを示す時計を見ているイラスト。",
+    "caption": "渋滞で車が進まず、車内で待たされることが sit in traffic「渋滞にはまる」です。"
   },
   "a-glass-of-water": {
     "src": "images/vocabulary/new/a-glass-of-water.svg",
-    "alt": "「a glass of water」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a glass of water」＝水一杯。水を一杯持ってきてください。"
+    "alt": "透明なコップに注いだ水の表面がゆれ、ガラスに光が反射しているイラスト。",
+    "caption": "コップ一杯の水を頼むときなどに使う a glass of water は「水一杯」です。"
   },
   "total-cost": {
     "src": "images/vocabulary/new/total-cost.svg",
@@ -5755,13 +5754,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-bottle-of-water": {
     "src": "images/vocabulary/new/a-bottle-of-water.svg",
-    "alt": "「a bottle of water」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a bottle of water」＝水のボトル一本。私は水のボトルを一本買いました。"
+    "alt": "ふたを閉めた透明なボトルに水が入っていて、中央の帯に水滴の絵が付いたイラスト。",
+    "caption": "持ち歩ける容器に入った水を一本頼むときなどに a bottle of water「水のボトル一本」といいます。"
   },
   "extra-charge": {
     "src": "images/vocabulary/new/extra-charge.svg",
-    "alt": "「extra charge」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「extra charge」＝追加料金。配送には追加料金があります。"
+    "alt": "買い物の明細の合計に、配送トラックの絵が付いた料金が追加されるイラスト。",
+    "caption": "商品代などに別の費用が加わるとき、その費用は extra charge「追加料金」です。"
   },
   "metro-card": {
     "src": "images/vocabulary/new/metro-card.svg",
@@ -5790,8 +5789,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "take-piano-lessons": {
     "src": "images/vocabulary/new/take-piano-lessons.svg",
-    "alt": "「take piano lessons」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take piano lessons」＝ピアノのレッスンを受ける。彼女は毎週ピアノのレッスンを受けます。"
+    "alt": "鍵盤の前で先生が弾くところを指さし、生徒が楽譜を見ながら練習するイラスト。",
+    "caption": "先生からピアノの弾き方を教わることが take piano lessons「ピアノのレッスンを受ける」です。"
   },
   "at-midnight": {
     "src": "images/vocabulary/new/at-midnight.svg",
@@ -5800,18 +5799,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "check-the-schedule": {
     "src": "images/vocabulary/new/check-the-schedule.svg",
-    "alt": "「check the schedule」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「check the schedule」＝予定を確認する。彼はスマホで予定を確認した。"
+    "alt": "スマートフォンに表示された色付きの予定表を指で確かめるイラスト。",
+    "caption": "今後いつ何があるかを予定表などで確かめることが check the schedule「予定を確認する」です。"
   },
   "a-can-of-soda": {
     "src": "images/vocabulary/new/a-can-of-soda.svg",
-    "alt": "「a can of soda」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a can of soda」＝炭酸飲料の缶一本。彼は炭酸飲料の缶を一本開けました。"
+    "alt": "プルタブを起こした缶の口から、炭酸の泡が小さくはじけているイラスト。",
+    "caption": "缶に入った炭酸飲料を一本頼むときなどの a can of soda は「炭酸飲料の缶一本」です。"
   },
   "free-of-charge": {
     "src": "images/vocabulary/new/free-of-charge.svg",
-    "alt": "「free of charge」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「free of charge」＝無料で。配送は無料です。"
+    "alt": "配達員が玄関先に荷物を届け、配送を表す吹き出しの中に料金がかからないことを示すマークがあるイラスト。",
+    "caption": "代金や手数料を払わずに利用できることが free of charge「無料で」です。"
   },
   "travel-by-train": {
     "src": "images/vocabulary/new/travel-by-train.svg",
@@ -5820,8 +5819,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "sign-a-lease": {
     "src": "images/vocabulary/new/sign-a-lease.svg",
-    "alt": "「sign a lease」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「sign a lease」＝賃貸契約を結ぶ。私たちは二年の賃貸契約を結びました。"
+    "alt": "部屋の間取り図と鍵が置かれた机の上で、借り手が契約書にペンで署名するイラスト。",
+    "caption": "部屋などを借りる契約書に署名することが sign a lease「賃貸契約を結ぶ」です。"
   },
   "work-as-a-team": {
     "src": "images/vocabulary/new/work-as-a-team.svg",
@@ -5835,13 +5834,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "i-have-nothing-planned": {
     "src": "images/vocabulary/new/i-have-nothing-planned.svg",
-    "alt": "「i have nothing planned」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i have nothing planned」＝予定は何もない。日曜は何も予定がない。"
+    "alt": "日曜日を示す列の予定欄が空白のカレンダーを、家でくつろぐ人が眺めているイラスト。",
+    "caption": "予定が一つも入っていないと伝えるときの i have nothing planned は「予定は何もない」です。"
   },
   "form-a-band": {
     "src": "images/vocabulary/new/form-a-band.svg",
-    "alt": "「form a band」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「form a band」＝バンドを組む。彼らは大学でバンドを組みました。"
+    "alt": "大学の部屋で、ギターとドラムとマイクを持ち寄った三人が初めて演奏を合わせるイラスト。",
+    "caption": "仲間を集めて新しくバンドを作ることを form a band「バンドを組む」といいます。"
   },
   "at-sunrise": {
     "src": "images/vocabulary/new/at-sunrise.svg",
@@ -5860,13 +5859,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "hidden-costs": {
     "src": "images/vocabulary/new/hidden-costs.svg",
-    "alt": "「hidden costs」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「hidden costs」＝隠れた費用。隠れた費用に気をつけて。"
+    "alt": "表の料金札をめくった陰に、別の費用を表す小さな明細とコインが隠れているイラスト。",
+    "caption": "最初に見えた金額からは分かりにくい追加の費用が hidden costs「隠れた費用」です。"
   },
   "fill-up-the-tank": {
     "src": "images/vocabulary/new/fill-up-the-tank.svg",
-    "alt": "「fill up the tank」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「fill up the tank」＝ガソリンを満タンにする。私たちはガソリンを満タンにする必要があります。"
+    "alt": "給油機のノズルを車に差し込み、燃料計の針が満タンの位置まで上がるイラスト。",
+    "caption": "車の燃料タンクを燃料でいっぱいにすることが fill up the tank「ガソリンを満タンにする」です。"
   },
   "share-a-flat": {
     "src": "images/vocabulary/new/share-a-flat.svg",
@@ -5885,13 +5884,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "lets-do-it": {
     "src": "images/vocabulary/new/lets-do-it.svg",
-    "alt": "「let's do it」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「let's do it」＝やろう。今度の日曜に一緒にやろう。"
+    "alt": "日曜に飛ばすたこを机に広げ、二人がこぶしを合わせて一緒にやろうと決めるイラスト。",
+    "caption": "提案を受けて一緒に始めようと強く賛成する言い方が let's do it「やろう」です。"
   },
   "join-a-band": {
     "src": "images/vocabulary/new/join-a-band.svg",
-    "alt": "「join a band」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「join a band」＝バンドに加入する。彼は先月バンドに加入しました。"
+    "alt": "すでに演奏している三人のバンドに、ギターを抱えた新しいメンバーが迎え入れられるイラスト。",
+    "caption": "活動しているバンドの一員になることが join a band「バンドに加入する」です。"
   },
   "at-sunset": {
     "src": "images/vocabulary/new/at-sunset.svg",
@@ -5905,13 +5904,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "squeeze-an-orange": {
     "src": "images/vocabulary/new/squeeze-an-orange.svg",
-    "alt": "「squeeze an orange」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「squeeze an orange」＝オレンジを搾る。新鮮なジュース用にオレンジを搾ってください。"
+    "alt": "半分に切ったオレンジを手で搾り、果汁が下の容器に流れ落ちるイラスト。",
+    "caption": "オレンジを押して果汁を取り出すことが squeeze an orange「オレンジを搾る」です。"
   },
   "small-change": {
     "src": "images/vocabulary/new/small-change.svg",
-    "alt": "「small change」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「small change」＝小銭。小銭はありますか。"
+    "alt": "レジのトレーに、大きな紙幣と区別して何枚かの硬貨を置く手のイラスト。",
+    "caption": "少額の硬貨を指して small change「小銭」といいます。"
   },
   "run-out-of-petrol": {
     "src": "images/vocabulary/new/run-out-of-petrol.svg",
@@ -5995,8 +5994,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "at-dusk": {
     "src": "images/vocabulary/new/at-dusk.svg",
-    "alt": "「at dusk」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「at dusk」＝夕暮れに。公園は夕暮れに閉まる。"
+    "alt": "日が地平線にかかる公園で、街灯がともり、門を閉める人がいるイラスト。",
+    "caption": "日没のころ、外が暗くなり始める時間に使う at dusk は「夕暮れに」です。"
   },
   "stop-by-the-store": {
     "src": "images/vocabulary/new/stop-by-the-store.svg",
@@ -6010,8 +6009,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "loose-change": {
     "src": "images/vocabulary/new/loose-change.svg",
-    "alt": "「loose change」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「loose change」＝小銭。ここに小銭が少しあります。"
+    "alt": "ズボンのポケットから落ちた硬貨が、ソファの座面のすき間に散らばっているイラスト。",
+    "caption": "財布や小銭入れにまとまっていない硬貨を loose change「小銭」と呼びます。"
   },
   "park-the-car": {
     "src": "images/vocabulary/new/park-the-car.svg",
@@ -6035,8 +6034,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "see-you-there": {
     "src": "images/vocabulary/new/see-you-there.svg",
-    "alt": "「see you there」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「see you there」＝そこで会おう。いいね、6時にそこで会おう。"
+    "alt": "地図の待ち合わせ場所をスマートフォンで示しながら、二人が会う時刻を確かめるイラスト。",
+    "caption": "場所を決めた相手に「そこで会おう」と伝える言い方が see you there です。"
   },
   "live-music": {
     "src": "images/vocabulary/new/live-music.svg",
@@ -6055,8 +6054,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "add-some-ice": {
     "src": "images/vocabulary/new/add-some-ice.svg",
-    "alt": "「add some ice」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「add some ice」＝氷を少し加える。レモネードに氷を少し加えてください。"
+    "alt": "トングでつまんだ氷がレモネードの入ったグラスに落ちるイラスト。",
+    "caption": "飲み物などに氷を足すことが add some ice「氷を少し加える」です。"
   },
   "in-cash": {
     "src": "images/vocabulary/new/in-cash.svg",
@@ -6070,8 +6069,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "next-door-to": {
     "src": "images/vocabulary/new/next-door-to.svg",
-    "alt": "「next door to」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「next door to」＝の隣に。友人が私たちの隣に住んでいます。"
+    "alt": "二軒の家の玄関がすぐ隣に並び、それぞれの家から出た人が垣根越しに挨拶するイラスト。",
+    "caption": "建物などのすぐ隣を指すとき、next door to は「〜の隣に」という意味です。"
   },
   "make-an-appointment": {
     "src": "images/vocabulary/new/make-an-appointment.svg",
@@ -6085,8 +6084,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "you-can-count-on-me": {
     "src": "images/vocabulary/new/you-can-count-on-me.svg",
-    "alt": "「you can count on me」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「you can count on me」＝私に任せて。片付けなら私に任せて。"
+    "alt": "片付けを相談している相手に胸を指して応じ、掃除道具を引き受ける人のイラスト。",
+    "caption": "相手に自分を頼っていいと伝える表現が you can count on me「私に任せて」です。"
   },
   "music-festival": {
     "src": "images/vocabulary/new/music-festival.svg",
@@ -6110,8 +6109,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "by-instalments": {
     "src": "images/vocabulary/new/by-instalments.svg",
-    "alt": "「by instalments」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「by instalments」＝分割払いで。分割払いができます。"
+    "alt": "商品代を一度に払う代わりに、三つのカレンダーに同じ枚数ずつ硬貨を分けるイラスト。",
+    "caption": "代金を複数回に分けて支払うときの by instalments は「分割払いで」です。"
   },
   "parking-lot": {
     "src": "images/vocabulary/new/parking-lot.svg",
@@ -6120,8 +6119,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "on-the-ground-floor": {
     "src": "images/vocabulary/new/on-the-ground-floor.svg",
-    "alt": "「on the ground floor」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「on the ground floor」＝一階に。私たちのアパートは一階にあります。"
+    "alt": "三階建ての建物の一番下の部屋が色で示され、歩道から階段なしで玄関に入れるイラスト。",
+    "caption": "建物で地面と同じ高さの階を指す on the ground floor は「一階に」という意味です。"
   },
   "keep-an-appointment": {
     "src": "images/vocabulary/new/keep-an-appointment.svg",
@@ -6130,8 +6129,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "in-a-bad-mood": {
     "src": "images/vocabulary/new/in-a-bad-mood.svg",
-    "alt": "「in a bad mood」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in a bad mood」＝機嫌が悪い。彼女は今機嫌が悪いです。"
+    "alt": "居間で一人が腕を組んで顔をしかめ、隣の人が心配そうに様子を見るイラスト。",
+    "caption": "いらいらしたり何をしても気が乗らなかったりする状態を in a bad mood「機嫌が悪い」といいます。"
   },
   "im-all-for-it": {
     "src": "images/vocabulary/new/im-all-for-it.svg",
@@ -6185,18 +6184,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "thats-a-great-plan": {
     "src": "images/vocabulary/new/thats-a-great-plan.svg",
-    "alt": "「that's a great plan」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「that's a great plan」＝いい計画ですね。川辺のピクニック、いい計画ですね。"
+    "alt": "川辺のピクニックに行く計画を地図に描いた人に、相手が笑顔で親指を立てるイラスト。",
+    "caption": "計画の内容を気に入ったときに使う that's a great plan は「いい計画ですね」です。"
   },
   "in-tune": {
     "src": "images/vocabulary/new/in-tune.svg",
-    "alt": "「in tune」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in tune」＝音程が合って。合唱団は完璧に音程が合っていました。"
+    "alt": "三人の合唱団員が楽譜を持って声を出し、同じ高さに並ぶ音符の横にチェックマークがあるイラスト。",
+    "caption": "歌や演奏の音の高さが合っている状態は in tune「音程が合って」と表せます。"
   },
   "all-night-long": {
     "src": "images/vocabulary/new/all-night-long.svg",
-    "alt": "「all night long」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「all night long」＝一晩中。赤ちゃんは一晩中泣いた。"
+    "alt": "月が出た夜から空が明るくなる朝まで、抱かれた赤ちゃんが泣き続ける様子を並べたイラスト。",
+    "caption": "夜の間、朝まで続くことを表す all night long は「一晩中」です。"
   },
   "clock-in": {
     "src": "images/vocabulary/new/clock-in.svg",
@@ -6205,18 +6204,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "book-a-table": {
     "src": "images/vocabulary/new/book-a-table.svg",
-    "alt": "「book a table」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「book a table」＝席を予約する。私は四人用の席を予約しました。"
+    "alt": "レストランの四人掛けのテーブルを、電話を受けた店員が予約済みとして記録するイラスト。",
+    "caption": "レストランの席を前もって取っておくことが book a table「席を予約する」です。"
   },
   "no-interest": {
     "src": "images/vocabulary/new/no-interest.svg",
-    "alt": "「no interest」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「no interest」＝無利息。彼らは6か月間無利息を提供しています。"
+    "alt": "分割払いの予定表のそばで、元の代金に加わる利息の硬貨に斜線が引かれたイラスト。",
+    "caption": "元の代金や借りた金額に利息が加わらないことを no interest「無利息」といいます。"
   },
   "traffic-jam": {
     "src": "images/vocabulary/new/traffic-jam.svg",
-    "alt": "「traffic jam」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「traffic jam」＝渋滞。私たちは1時間渋滞の中にいました。"
+    "alt": "信号が青に変わっても、道路の三車線を埋めた車がブレーキランプを点けて止まり、詰まった列が奥まで続くイラスト。",
+    "caption": "道路で車が詰まってほとんど進まない状態を traffic jam「渋滞」といいます。"
   },
   "the-living-room": {
     "src": "images/vocabulary/new/the-living-room.svg",
@@ -6235,13 +6234,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "i-was-hoping-youd-ask": {
     "src": "images/vocabulary/new/i-was-hoping-youd-ask.svg",
-    "alt": "「i was hoping you'd ask」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i was hoping you'd ask」＝誘ってほしいと思ってた。コンサートのことを誘ってほしいと思ってた。"
+    "alt": "コンサートに行きたいとひそかに思っていた人が、相手から二枚のチケットを差し出されて喜ぶイラスト。",
+    "caption": "誘われる前から声をかけてほしかったと伝える i was hoping you'd ask は「誘ってほしいと思ってた」です。"
   },
   "out-of-tune": {
     "src": "images/vocabulary/new/out-of-tune.svg",
-    "alt": "「out of tune」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「out of tune」＝音程が外れて。彼のギターは音程が外れていました。"
+    "alt": "ギターの弦をつま弾くそばで、チューナーの針が中央の目印から赤い方へ外れているイラスト。",
+    "caption": "楽器や歌の音の高さが合っていない状態は out of tune「音程が外れて」と表せます。"
   },
   "all-week-long": {
     "src": "images/vocabulary/new/all-week-long.svg",
@@ -6255,8 +6254,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "make-a-reservation": {
     "src": "images/vocabulary/new/make-a-reservation.svg",
-    "alt": "「make a reservation」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「make a reservation」＝予約をする。私たちは七時に予約をしました。"
+    "alt": "カレンダーと七時を指す時計を見ながら、店員が電話で受けた予約を台帳に書き込むイラスト。",
+    "caption": "時間を指定して前もって利用の約束をすることが make a reservation「予約をする」です。"
   },
   "money-order": {
     "src": "images/vocabulary/new/money-order.svg",
@@ -6265,8 +6264,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "heavy-traffic": {
     "src": "images/vocabulary/new/heavy-traffic.svg",
-    "alt": "「heavy traffic」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「heavy traffic」＝交通量の多さ。今朝は交通量が多かったです。"
+    "alt": "朝日が出る街で、いくつもの車線を途切れずに車が流れていくイラスト。",
+    "caption": "道路を行き交う車の量が多いことが heavy traffic「交通量の多さ」です。"
   },
   "move-the-sofa": {
     "src": "images/vocabulary/new/move-the-sofa.svg",
@@ -6305,8 +6304,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "reserve-a-table": {
     "src": "images/vocabulary/new/reserve-a-table.svg",
-    "alt": "「reserve a table」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「reserve a table」＝席を確保する。彼女は窓際の席を確保しました。"
+    "alt": "電話で予約日時を選び、窓際のテーブルが確保されるイラスト。",
+    "caption": "窓際の席を前もって押さえるように、reserve a table は「テーブルを予約する、席を確保する」です。"
   },
   "bank-transfer": {
     "src": "images/vocabulary/new/bank-transfer.svg",
@@ -6315,8 +6314,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "get-stuck-in-traffic": {
     "src": "images/vocabulary/new/get-stuck-in-traffic.svg",
-    "alt": "「get stuck in traffic」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get stuck in traffic」＝渋滞で動けなくなる。私たちは何時間も渋滞で動けませんでした。"
+    "alt": "運転席の向こうに車の列が詰まり、時計の針だけが進んでいくイラスト。",
+    "caption": "車列に囲まれて長く前へ進めないとき、get stuck in traffic は「渋滞で動けなくなる」です。"
   },
   "rearrange-the-furniture": {
     "src": "images/vocabulary/new/rearrange-the-furniture.svg",
@@ -6330,13 +6329,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "on-cloud-nine": {
     "src": "images/vocabulary/new/on-cloud-nine.svg",
-    "alt": "「on cloud nine」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「on cloud nine」＝有頂天で。彼女は一日中有頂天でした。"
+    "alt": "うれしい知らせのそばで、雲の上へ飛び上がるほど喜ぶ人のイラスト。",
+    "caption": "うれしくて天にも昇る気持ちになるほど、「有頂天で」を表すのが on cloud nine です。"
   },
   "that-suits-me-fine": {
     "src": "images/vocabulary/new/that-suits-me-fine.svg",
-    "alt": "「that suits me fine」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「that suits me fine」＝それで構いません。土曜の朝で構いません。"
+    "alt": "土曜の朝を示すカレンダーと時計を見て、片方が親指を立てて了承するイラスト。",
+    "caption": "提案された時間で都合がよいとき、that suits me fine で「それで構いません」と伝えられます。"
   },
   "number-one-hit": {
     "src": "images/vocabulary/new/number-one-hit.svg",
@@ -6365,8 +6364,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "traffic-lights": {
     "src": "images/vocabulary/new/traffic-lights.svg",
-    "alt": "「traffic lights」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「traffic lights」＝信号。信号を左に曲がってください。"
+    "alt": "交差点の横断歩道の上に、赤・黄・緑のランプが並ぶ信号機のイラスト。",
+    "caption": "交差点で車や歩行者の通行を指示する「信号機」を traffic lights といいます。"
   },
   "put-up-a-shelf": {
     "src": "images/vocabulary/new/put-up-a-shelf.svg",
@@ -6385,28 +6384,28 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "let-me-check-my-schedule": {
     "src": "images/vocabulary/new/let-me-check-my-schedule.svg",
-    "alt": "「let me check my schedule」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「let me check my schedule」＝予定を確認させて。まず予定を確認させてください。"
+    "alt": "片手で少し待つよう合図しながら、スマホのカレンダーを確かめる二人のイラスト。",
+    "caption": "返事の前に自分の空き時間を見たいとき、let me check my schedule は「予定を確認させて」です。"
   },
   "release-an-album": {
     "src": "images/vocabulary/new/release-an-album.svg",
-    "alt": "「release an album」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「release an album」＝アルバムをリリースする。彼らはまもなくアルバムをリリースします。"
+    "alt": "レコードジャケットの図柄が、再生ボタンの付いた配信画面にも並ぶイラスト。",
+    "caption": "新作をレコードや配信で聴けるようにすることが、release an album「アルバムをリリースする」です。"
   },
   "in-a-minute": {
     "src": "images/vocabulary/new/in-a-minute.svg",
-    "alt": "「in a minute」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in a minute」＝すぐに。すぐ戻るね。"
+    "alt": "ドアを少し開けて合図する人と、針がわずかに進んだストップウォッチのイラスト。",
+    "caption": "わずかな時間で戻ると伝えるような in a minute は「すぐに」です。"
   },
   "read-the-news": {
     "src": "images/vocabulary/new/read-the-news.svg",
-    "alt": "「read the news」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「read the news」＝ニュースを読む。私は朝食をとりながらニュースを読む。"
+    "alt": "朝食のカップとパンをそばに置いて、新聞の紙面に目を通す人のイラスト。",
+    "caption": "朝食をとりながら新聞などで報道に目を通すことが、read the news「ニュースを読む」です。"
   },
   "under-the-name-of": {
     "src": "images/vocabulary/new/under-the-name-of.svg",
-    "alt": "「under the name of」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「under the name of」＝～の名前で。予約は田中という名前で入っています。"
+    "alt": "受付で利用者が名乗り、係員が予約一覧から印の一致する一行を指すイラスト。",
+    "caption": "予約が田中さんなど特定の人にひも付いているとき、under the name of は「〜の名前で」です。"
   },
   "bargain-hunter": {
     "src": "images/vocabulary/new/bargain-hunter.svg",
@@ -6435,8 +6434,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "ill-be-there": {
     "src": "images/vocabulary/new/ill-be-there.svg",
-    "alt": "「i'll be there」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i'll be there」＝行きます。ありがとう、7時までに行きます。"
+    "alt": "到着時刻を知らせるように合図して、約束の店へ向かう人のイラスト。",
+    "caption": "約束の場所へ向かうと伝えるとき、i'll be there は「行きます、そこに着きます」です。"
   },
   "go-on-tour": {
     "src": "images/vocabulary/new/go-on-tour.svg",
@@ -6445,8 +6444,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "in-a-moment": {
     "src": "images/vocabulary/new/in-a-moment.svg",
-    "alt": "「in a moment」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in a moment」＝すぐに。夕食はすぐにできるよ。"
+    "alt": "まもなく食卓に出す温かい料理のふたに手をかけ、そばの時計に短い時間が示されるイラスト。",
+    "caption": "夕食の支度があと少しで終わるようなとき、in a moment は「すぐに、間もなく」です。"
   },
   "make-a-to-do-list": {
     "src": "images/vocabulary/new/make-a-to-do-list.svg",
@@ -6465,8 +6464,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "speed-limit": {
     "src": "images/vocabulary/new/speed-limit.svg",
-    "alt": "「speed limit」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「speed limit」＝制限速度。ここの制限速度は50です。"
+    "alt": "道路脇の標識と、上限を赤い目盛りで示した拡大図のイラスト。",
+    "caption": "道路で出してよい速度の上限が、speed limit「制限速度」です。"
   },
   "paint-the-walls": {
     "src": "images/vocabulary/new/paint-the-walls.svg",
@@ -6485,8 +6484,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "no-problem-at-all": {
     "src": "images/vocabulary/new/no-problem-at-all.svg",
-    "alt": "「no problem at all」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「no problem at all」＝まったく問題ないです。月曜に変更するのはまったく問題ないです。"
+    "alt": "予定を別の日へ移す案を示され、カレンダーを指して笑顔で了承する人のイラスト。",
+    "caption": "予定の変更を気にしなくてよいと伝える no problem at all は「まったく問題ないです」です。"
   },
   "music-lover": {
     "src": "images/vocabulary/new/music-lover.svg",
@@ -6495,8 +6494,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "in-a-while": {
     "src": "images/vocabulary/new/in-a-while.svg",
-    "alt": "「in a while」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in a while」＝しばらくして。バスはしばらくして来る。"
+    "alt": "バス停で待つ人の前へバスが近づき、二つの時計が間の時間を示すイラスト。",
+    "caption": "少し時間がたってからバスが来るようなとき、in a while は「しばらくして」です。"
   },
   "plan-the-day": {
     "src": "images/vocabulary/new/plan-the-day.svg",
@@ -6505,13 +6504,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "fully-booked": {
     "src": "images/vocabulary/new/fully-booked.svg",
-    "alt": "「fully booked」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「fully booked」＝満席の。そのレストランは今夜満席です。"
+    "alt": "レストランのテーブル一覧で全席に予約済みの印が付き、空席がないイラスト。",
+    "caption": "すべての席がすでに予約で埋まっている状態が、fully booked「予約で満席の」です。"
   },
   "make-a-deal": {
     "src": "images/vocabulary/new/make-a-deal.svg",
-    "alt": "「make a deal」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「make a deal」＝取引する。取引しましょう。"
+    "alt": "中古の自転車と代金を確認し、売り手と買い手が握手するイラスト。",
+    "caption": "売るものや値段について合意するように、make a deal は「取引する、取り決めをする」です。"
   },
   "driving-licence": {
     "src": "images/vocabulary/new/driving-licence.svg",
@@ -6520,8 +6519,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "change-the-light-bulb": {
     "src": "images/vocabulary/new/change-the-light-bulb.svg",
-    "alt": "「change the light bulb」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「change the light bulb」＝電球を替える。電球を替えてくれますか。"
+    "alt": "切れた電球のそばで、新しい電球を照明のソケットに回し入れる手のイラスト。",
+    "caption": "古い電球を外して新しい電球を取り付けることが、change the light bulb「電球を替える」です。"
   },
   "hold-on-a-moment": {
     "src": "images/vocabulary/new/hold-on-a-moment.svg",
@@ -6535,8 +6534,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "that-would-be-lovely": {
     "src": "images/vocabulary/new/that-would-be-lovely.svg",
-    "alt": "「that would be lovely」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「that would be lovely」＝それは素敵ですね。それは素敵ですね、本当にありがとう。"
+    "alt": "お茶に誘われた人が微笑み、胸に手を添えて喜ぶイラスト。",
+    "caption": "うれしい申し出を丁寧に受けるとき、that would be lovely で「それは素敵ですね」と伝えます。"
   },
   "classical-music": {
     "src": "images/vocabulary/new/classical-music.svg",
@@ -6560,8 +6559,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "close-a-deal": {
     "src": "images/vocabulary/new/close-a-deal.svg",
-    "alt": "「close a deal」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「close a deal」＝契約をまとめる。彼らは昨日契約をまとめました。"
+    "alt": "二人が条件をまとめ、署名がそろった契約書を中央に置くイラスト。",
+    "caption": "交渉を終えて最終的に合意することが、close a deal「契約をまとめる」です。"
   },
   "change-a-tyre": {
     "src": "images/vocabulary/new/change-a-tyre.svg",
@@ -6585,8 +6584,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "im-afraid-i-cant": {
     "src": "images/vocabulary/new/im-afraid-i-cant.svg",
-    "alt": "「i'm afraid i can't」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i'm afraid i can't」＝残念ながらできません。残念ながら今夜は行けません。"
+    "alt": "夜の誘いを受けた人が、困った表情と手の合図で行けないことを示すイラスト。",
+    "caption": "今夜は参加できないなど、相手の期待に添えないことを丁寧に伝える i'm afraid i can't は「残念ながらできません」です。"
   },
   "pop-music": {
     "src": "images/vocabulary/new/pop-music.svg",
@@ -6600,13 +6599,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "have-a-snack": {
     "src": "images/vocabulary/new/have-a-snack.svg",
-    "alt": "「have a snack」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a snack」＝軽食をとる。私は3時に軽食をとった。"
+    "alt": "午後の時計のそばで、果物やクッキーを少し口にする人のイラスト。",
+    "caption": "食事の間にクッキーや果物などを少し食べることが、have a snack「軽食をとる」です。"
   },
   "a-waiting-list": {
     "src": "images/vocabulary/new/a-waiting-list.svg",
-    "alt": "「a waiting list」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a waiting list」＝キャンセル待ちリスト。彼らは私たちをキャンセル待ちリストに入れました。"
+    "alt": "満席の店で、空きが出るのを待つ客が一覧の末尾に追加されるイラスト。",
+    "caption": "席が空いたら順番に案内してもらうための名簿が、a waiting list「キャンセル待ちリスト」です。"
   },
   "best-before-date": {
     "src": "images/vocabulary/new/best-before-date.svg",
@@ -6615,8 +6614,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "give-way": {
     "src": "images/vocabulary/new/give-way.svg",
-    "alt": "「give way」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「give way」＝道を譲る。ここでは自転車に道を譲らなければなりません。"
+    "alt": "車が手前の停止線で止まり、自転車が先に横切るイラスト。",
+    "caption": "他の車や自転車を先に通すときの give way は「道を譲る」です。"
   },
   "call-a-plumber": {
     "src": "images/vocabulary/new/call-a-plumber.svg",
@@ -6655,13 +6654,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "cancel-a-reservation": {
     "src": "images/vocabulary/new/cancel-a-reservation.svg",
-    "alt": "「cancel a reservation」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cancel a reservation」＝予約をキャンセルする。予約をキャンセルする必要があります。"
+    "alt": "スマホで取り消しを伝え、店の予約帳で該当する予定に取り消し線が引かれるイラスト。",
+    "caption": "すでに取っていた席や日時を取り消すことが、cancel a reservation「予約をキャンセルする」です。"
   },
   "use-by-date": {
     "src": "images/vocabulary/new/use-by-date.svg",
-    "alt": "「use by date」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「use by date」＝消費期限。消費期限が過ぎています。"
+    "alt": "生鮮食品のラベルをカレンダーと見比べ、食べられる期限を過ぎたことに気づくイラスト。",
+    "caption": "安全に食べられる期限を示す use by date は「消費期限」です。"
   },
   "overtake-a-car": {
     "src": "images/vocabulary/new/overtake-a-car.svg",
@@ -6680,8 +6679,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "feel-excited": {
     "src": "images/vocabulary/new/feel-excited.svg",
-    "alt": "「feel excited」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「feel excited」＝わくわくする。旅行にわくわくしています。"
+    "alt": "旅行かばんと地図を前にして、両手を上げてわくわくする人のイラスト。",
+    "caption": "これからの旅行などを考えて気持ちが高ぶるとき、feel excited は「わくわくする」です。"
   },
   "maybe-next-time": {
     "src": "images/vocabulary/new/maybe-next-time.svg",
@@ -6705,28 +6704,28 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-table-by-the-window": {
     "src": "images/vocabulary/new/a-table-by-the-window.svg",
-    "alt": "「a table by the window」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a table by the window」＝窓際の席。私たちは窓際の席を頼みました。"
+    "alt": "店内に複数の席があり、大きな窓のすぐそばのテーブルが示されたイラスト。",
+    "caption": "窓をすぐ横にして食事ができる席が、a table by the window「窓際の席」です。"
   },
   "sell-by-date": {
     "src": "images/vocabulary/new/sell-by-date.svg",
-    "alt": "「sell by date」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「sell by date」＝販売期限。販売期限を見てください。"
+    "alt": "店員が陳列棚から商品を外し、パッケージに記された販売期限を確認するイラスト。",
+    "caption": "店が商品を売る期限として表示する日付が、sell by date「販売期限」です。"
   },
   "hit-the-brakes": {
     "src": "images/vocabulary/new/hit-the-brakes.svg",
-    "alt": "「hit the brakes」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「hit the brakes」＝ブレーキを踏む。彼女は突然ブレーキを踏みました。"
+    "alt": "運転席の足元で、幅の広いブレーキペダルを靴で強く踏み込むイラスト。",
+    "caption": "急いで車を減速させるためにペダルを踏むように、hit the brakes は「ブレーキを踏む」です。"
   },
   "a-leaky-faucet": {
     "src": "images/vocabulary/new/a-leaky-faucet.svg",
-    "alt": "「a leaky faucet」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a leaky faucet」＝水漏れする蛇口。水漏れする蛇口のせいで眠れません。"
+    "alt": "閉めた蛇口の先からしずくが落ち、流しに波紋が広がるイラスト。",
+    "caption": "閉めても水がぽたぽた漏れるものが、a leaky faucet「水漏れする蛇口」です。"
   },
   "take-responsibility": {
     "src": "images/vocabulary/new/take-responsibility.svg",
-    "alt": "「take responsibility」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take responsibility」＝責任を取る。彼女はその間違いの責任を取った。"
+    "alt": "間違いのある資料を引き寄せ、自分に責任があると胸を指す人のイラスト。",
+    "caption": "自分の間違いを認めて引き受けるようなとき、take responsibility は「責任を取る」です。"
   },
   "cant-wait": {
     "src": "images/vocabulary/new/cant-wait.svg",
@@ -6740,13 +6739,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "blow-your-own-trumpet": {
     "src": "images/vocabulary/new/blow-your-own-trumpet.svg",
-    "alt": "「blow your own trumpet」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「blow your own trumpet」＝自慢する。彼は自慢するのが好きです。"
+    "alt": "自分のメダルを話題にしながら、周りに向かってトランペットを吹く人物のイラスト。",
+    "caption": "自分の手柄を自分で吹聴するようなことを、blow your own trumpet「自慢する」といいます。"
   },
   "at-the-moment": {
     "src": "images/vocabulary/new/at-the-moment.svg",
-    "alt": "「at the moment」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「at the moment」＝今のところ。彼女は今のところ忙しい。"
+    "alt": "時計が示す今の時刻に、ノートやパソコンに追われている人のイラスト。",
+    "caption": "今この時点の忙しさなどを言う at the moment は「今のところ、今は」です。"
   },
   "go-out-for-lunch": {
     "src": "images/vocabulary/new/go-out-for-lunch.svg",
@@ -6755,13 +6754,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "sit-by-the-window": {
     "src": "images/vocabulary/new/sit-by-the-window.svg",
-    "alt": "「sit by the window」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「sit by the window」＝窓際に座る。窓際に座ってもいいですか。"
+    "alt": "乗り物の席に着いた人が、すぐ横の窓から外の風景を眺めるイラスト。",
+    "caption": "窓のすぐ隣に腰を下ろすことが、sit by the window「窓際に座る」です。"
   },
   "expiry-date": {
     "src": "images/vocabulary/new/expiry-date.svg",
-    "alt": "「expiry date」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「expiry date」＝有効期限。このカードの有効期限はいつですか。"
+    "alt": "決済カードに印字された箇所から、使用できる最後の日を示すカレンダーへ視線が向くイラスト。",
+    "caption": "カードなどがいつまで使えるかを示す日付が、expiry date「有効期限」です。"
   },
   "start-the-engine": {
     "src": "images/vocabulary/new/start-the-engine.svg",
@@ -6770,8 +6769,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-broken-window": {
     "src": "images/vocabulary/new/a-broken-window.svg",
-    "alt": "「a broken window」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a broken window」＝割れた窓。割れた窓から冷たい空気が入ります。"
+    "alt": "ひび割れて穴が開いた窓から、室内へ冷たい風が入り込むイラスト。",
+    "caption": "ガラスが割れて冷たい風が入るような窓が、a broken window「割れた窓」です。"
   },
   "take-charge-of": {
     "src": "images/vocabulary/new/take-charge-of.svg",
@@ -6780,8 +6779,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-proud-of": {
     "src": "images/vocabulary/new/be-proud-of.svg",
-    "alt": "「be proud of」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be proud of」＝〜を誇りに思う。娘を誇りに思っています。"
+    "alt": "賞状とメダルを受け取った娘を見て、うれしそうに祝う親のイラスト。",
+    "caption": "頑張った娘などを誇らしく思う気持ちは、be proud of「〜を誇りに思う」で表せます。"
   },
   "take-a-rain-check": {
     "src": "images/vocabulary/new/take-a-rain-check.svg",
@@ -6790,8 +6789,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "ring-a-bell": {
     "src": "images/vocabulary/new/ring-a-bell.svg",
-    "alt": "「ring a bell」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「ring a bell」＝聞き覚えがある。その名前は聞き覚えがあります。"
+    "alt": "名前を聞いて、うっすら見覚えのある名札と小さなベルを思い浮かべる人のイラスト。",
+    "caption": "名前にどこか聞き覚えがあるようなとき、ring a bell は「聞き覚えがある」です。"
   },
   "for-a-while": {
     "src": "images/vocabulary/new/for-a-while.svg",
@@ -6805,8 +6804,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "take-a-seat": {
     "src": "images/vocabulary/new/take-a-seat.svg",
-    "alt": "「take a seat」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take a seat」＝席に座る。あちらに座ってください。"
+    "alt": "案内する人が空いている椅子を指し、座るよう促すイラスト。",
+    "caption": "相手に椅子を勧めるときの take a seat は「席に座る、どうぞお座りください」です。"
   },
   "reduce-the-price": {
     "src": "images/vocabulary/new/reduce-the-price.svg",
@@ -6825,18 +6824,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-in-charge-of": {
     "src": "images/vocabulary/new/be-in-charge-of.svg",
-    "alt": "「be in charge of」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be in charge of」＝担当している。彼女は営業を担当している。"
+    "alt": "営業の成績を示すボードの前で、担当者がチームに指示を出すイラスト。",
+    "caption": "ある仕事や部署を任されているとき、be in charge of は「〜を担当している」です。"
   },
   "feel-proud": {
     "src": "images/vocabulary/new/feel-proud.svg",
-    "alt": "「feel proud」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「feel proud」＝誇りに感じる。彼は自分の仕事を誇りに感じました。"
+    "alt": "自分で作り上げた小さな家の模型を見ながら、胸を張る人のイラスト。",
+    "caption": "自分の仕事の出来を見て誇らしい気持ちになることが、feel proud「誇りに感じる」です。"
   },
   "i-have-other-plans": {
     "src": "images/vocabulary/new/i-have-other-plans.svg",
-    "alt": "「i have other plans」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i have other plans」＝別の予定がある。ごめん、その日は別の予定がある。"
+    "alt": "ピクニックに誘われた人が、同じ日に家族の予定が入ったカレンダーを示すイラスト。",
+    "caption": "誘われた日にすでに予定が入っていると伝える i have other plans は「別の予定がある」です。"
   },
   "sing-out-of-tune": {
     "src": "images/vocabulary/new/sing-out-of-tune.svg",
@@ -6855,8 +6854,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "follow-the-waiter": {
     "src": "images/vocabulary/new/follow-the-waiter.svg",
-    "alt": "「follow the waiter」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「follow the waiter」＝ウェイターについていく。ウェイターについて席へどうぞ。"
+    "alt": "客が、窓辺のテーブルを手で示しながら先を歩くウェイターについていくイラスト。",
+    "caption": "ウェイターの案内に従って歩くことが、follow the waiter「ウェイターについていく」です。"
   },
   "place-an-order": {
     "src": "images/vocabulary/new/place-an-order.svg",
@@ -6875,8 +6874,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "report-to-a-manager": {
     "src": "images/vocabulary/new/report-to-a-manager.svg",
-    "alt": "「report to a manager」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「report to a manager」＝上司に報告する。私は営業部長に報告する。"
+    "alt": "担当者が業務資料を示し、説明を聞く上司に報告するイラスト。",
+    "caption": "仕事の結果や状況を上司に伝えることが、report to a manager「上司に報告する」です。"
   },
   "be-pleased-with": {
     "src": "images/vocabulary/new/be-pleased-with.svg",
@@ -6905,13 +6904,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-corner-table": {
     "src": "images/vocabulary/new/a-corner-table.svg",
-    "alt": "「a corner table」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a corner table」＝角の席。案内係が私たちを角の席へ案内しました。"
+    "alt": "二つの壁が交わる店の奥にあるテーブルを、案内係が示すイラスト。",
+    "caption": "店内の隅に置いてあるテーブル席が、a corner table「角の席」です。"
   },
   "cancel-an-order": {
     "src": "images/vocabulary/new/cancel-an-order.svg",
-    "alt": "「cancel an order」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「cancel an order」＝注文をキャンセルする。注文をキャンセルできますか。"
+    "alt": "通販画面で取り消しを選び、注文した荷物に取消の印が付くイラスト。",
+    "caption": "買い物などで入れた注文を取り消すことが、cancel an order「注文をキャンセルする」です。"
   },
   "rent-a-car": {
     "src": "images/vocabulary/new/rent-a-car.svg",
@@ -6930,13 +6929,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "feel-relieved": {
     "src": "images/vocabulary/new/feel-relieved.svg",
-    "alt": "「feel relieved」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「feel relieved」＝ほっとする。試験の後ほっとしました。"
+    "alt": "答案を机に置き、肩の力を抜いて息を吐く受験者のイラスト。",
+    "caption": "試験が終わって緊張がほどけるように、feel relieved は「ほっとする」です。"
   },
   "i-cant-make-it": {
     "src": "images/vocabulary/new/i-cant-make-it.svg",
-    "alt": "「i can't make it」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i can't make it」＝行けません。ごめん、明日は行けません。"
+    "alt": "約束の日に取り消しの印をつけ、電話で行けないことを伝える人のイラスト。",
+    "caption": "会合などに都合がつかず出席できないとき、i can't make it は「行けません」です。"
   },
   "learn-to-play": {
     "src": "images/vocabulary/new/learn-to-play.svg",
@@ -6950,18 +6949,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "get-some-fresh-air": {
     "src": "images/vocabulary/new/get-some-fresh-air.svg",
-    "alt": "「get some fresh air」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get some fresh air」＝新鮮な空気を吸う。新鮮な空気を吸おう。"
+    "alt": "屋内から外へ出た人が、風の通る木々のそばで心地よく息を吸うイラスト。",
+    "caption": "窓辺や屋外で気分を変えるように、get some fresh air は「新鮮な空気を吸う」です。"
   },
   "outdoor-seating": {
     "src": "images/vocabulary/new/outdoor-seating.svg",
-    "alt": "「outdoor seating」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「outdoor seating」＝屋外席。夏は屋外席が利用できます。"
+    "alt": "夏の日差しの下、カフェの建物の外にパラソルとテーブル席が並ぶイラスト。",
+    "caption": "建物の外に設けられた飲食店の席が outdoor seating「屋外席」です。"
   },
   "track-your-order": {
     "src": "images/vocabulary/new/track-your-order.svg",
-    "alt": "「track your order」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「track your order」＝注文を追跡する。オンラインで注文を追跡できます。"
+    "alt": "スマートフォンの地図に、段ボール箱が配送経路の途中まで移動したことを示すイラスト。",
+    "caption": "注文した品がどこまで届いたかを確かめることが track your order「注文を追跡する」です。"
   },
   "pick-up-a-passenger": {
     "src": "images/vocabulary/new/pick-up-a-passenger.svg",
@@ -6970,8 +6969,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "patch-the-wall": {
     "src": "images/vocabulary/new/patch-the-wall.svg",
-    "alt": "「patch the wall」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「patch the wall」＝壁の穴を埋める。彼は石膏で壁の穴を埋めました。"
+    "alt": "壁の欠けた部分に、こてを押し当てて白い石膏を塗り広げるイラスト。",
+    "caption": "壁の穴や欠けた部分を石膏などで補修することが patch the wall「壁の穴を埋める」です。"
   },
   "give-advice": {
     "src": "images/vocabulary/new/give-advice.svg",
@@ -6980,8 +6979,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-sigh-of-relief": {
     "src": "images/vocabulary/new/a-sigh-of-relief.svg",
-    "alt": "「a sigh of relief」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a sigh of relief」＝安堵のため息。彼は安堵のため息をつきました。"
+    "alt": "探していた鍵を手に取った人が、肩の力を抜いてため息をつくイラスト。",
+    "caption": "心配事がなくなってほっとしたときにつくのが a sigh of relief「安堵のため息」です。"
   },
   "turn-someone-down": {
     "src": "images/vocabulary/new/turn-someone-down.svg",
@@ -7010,8 +7009,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "free-delivery": {
     "src": "images/vocabulary/new/free-delivery.svg",
-    "alt": "「free delivery」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「free delivery」＝送料無料。50ドル以上で送料無料です。"
+    "alt": "段ボール箱の購入明細の横で、配送トラックにかかる料金が取り消されているイラスト。",
+    "caption": "商品の購入額などが条件を満たすと、free delivery「送料無料」で届けてもらえることがあります。"
   },
   "drop-off-passengers": {
     "src": "images/vocabulary/new/drop-off-passengers.svg",
@@ -7020,8 +7019,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "fill-the-hole": {
     "src": "images/vocabulary/new/fill-the-hole.svg",
-    "alt": "「fill the hole」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「fill the hole」＝穴を埋める。塗る前に穴を埋めてください。"
+    "alt": "壁の丸い穴へへらでパテを押し込み、塗装用のローラーを脇に置くイラスト。",
+    "caption": "穴の中に材料を詰め、すき間をふさぐことが fill the hole「穴を埋める」です。"
   },
   "ask-for-advice": {
     "src": "images/vocabulary/new/ask-for-advice.svg",
@@ -7045,8 +7044,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "up-to-now": {
     "src": "images/vocabulary/new/up-to-now.svg",
-    "alt": "「up to now」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「up to now」＝今まで。今まで誰も文句を言っていない。"
+    "alt": "過去の日付から現在の時計まで、苦情がなかった日を示す印が並ぶイラスト。",
+    "caption": "過去のある時点から現在までを指す表現が up to now「今まで」です。"
   },
   "do-the-laundry": {
     "src": "images/vocabulary/new/do-the-laundry.svg",
@@ -7055,8 +7054,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "near-the-entrance": {
     "src": "images/vocabulary/new/near-the-entrance.svg",
-    "alt": "「near the entrance」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「near the entrance」＝入口の近く。私たちの席は入口の近くです。"
+    "alt": "レストランの開いた入口からすぐの場所に、皿を並べたテーブルがあるイラスト。",
+    "caption": "入口を入ってすぐの場所にあるものは near the entrance「入口の近く」です。"
   },
   "next-day-delivery": {
     "src": "images/vocabulary/new/next-day-delivery.svg",
@@ -7070,13 +7069,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "tighten-the-screw": {
     "src": "images/vocabulary/new/tighten-the-screw.svg",
-    "alt": "「tighten the screw」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「tighten the screw」＝ねじを締める。この道具でねじを締めてください。"
+    "alt": "ドライバーを時計回りに回し、ねじを木の板にしっかり入れるイラスト。",
+    "caption": "ゆるんだねじを回して固定することが tighten the screw「ねじを締める」です。"
   },
   "make-a-suggestion": {
     "src": "images/vocabulary/new/make-a-suggestion.svg",
-    "alt": "「make a suggestion」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「make a suggestion」＝提案する。彼女は今日役立つ提案をした。"
+    "alt": "打ち合わせで、雨の日の屋外イベントを屋内に変更しようと一人が提案するイラスト。",
+    "caption": "こうしてはどうかという案を相手に伝えることが make a suggestion「提案する」です。"
   },
   "feel-grateful": {
     "src": "images/vocabulary/new/feel-grateful.svg",
@@ -7090,13 +7089,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "listen-to-a-podcast": {
     "src": "images/vocabulary/new/listen-to-a-podcast.svg",
-    "alt": "「listen to a podcast」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「listen to a podcast」＝ポッドキャストを聴く。彼は走りながらポッドキャストを聴きます。"
+    "alt": "公園を走る人がイヤホンを着け、スマートフォンで声の番組を再生しているイラスト。",
+    "caption": "録音されたトーク番組などを聴くことが listen to a podcast「ポッドキャストを聴く」です。"
   },
   "by-now": {
     "src": "images/vocabulary/new/by-now.svg",
-    "alt": "「by now」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「by now」＝今ごろは。彼は今ごろ家にいるはずだ。"
+    "alt": "出発後に時間がたち、今ごろ家に着いているだろうと時計を見て考えるイラスト。",
+    "caption": "今の時点ではすでにそうなっているだろうと見込むときに使う by now は「今ごろは」です。"
   },
   "hang-up-the-laundry": {
     "src": "images/vocabulary/new/hang-up-the-laundry.svg",
@@ -7105,13 +7104,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "seat-four-people": {
     "src": "images/vocabulary/new/seat-four-people.svg",
-    "alt": "「seat four people」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「seat four people」＝四人掛けである。このテーブルは四人掛けです。"
+    "alt": "丸い食卓を囲んだ四つのいすに、それぞれ人が座っているイラスト。",
+    "caption": "一つのテーブルに四人が座れることを表す seat four people は「四人掛けである」です。"
   },
   "delivery-charge": {
     "src": "images/vocabulary/new/delivery-charge.svg",
-    "alt": "「delivery charge」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「delivery charge」＝配送料。配送料はかかりますか。"
+    "alt": "配送料の項目を示すトラックの印と硬貨が、注文の明細に載っているイラスト。",
+    "caption": "商品を届けてもらうために支払う料金が delivery charge「配送料」です。"
   },
   "dead-end": {
     "src": "images/vocabulary/new/dead-end.svg",
@@ -7120,13 +7119,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "loosen-the-screw": {
     "src": "images/vocabulary/new/loosen-the-screw.svg",
-    "alt": "「loosen the screw」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「loosen the screw」＝ねじを緩める。ねじを少し緩めてください。"
+    "alt": "ドライバーを反時計回りに回し、ねじが板から少し浮いたイラスト。",
+    "caption": "締まっているねじを少し外す方向に回すことが loosen the screw「ねじを緩める」です。"
   },
   "share-an-idea": {
     "src": "images/vocabulary/new/share-an-idea.svg",
-    "alt": "「share an idea」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「share an idea」＝アイデアを共有する。アイデアを一つ共有させてください。"
+    "alt": "描いたアイデアのスケッチをテーブルに広げ、二人の仲間に見せているイラスト。",
+    "caption": "考えたことを相手にも分かるように伝えることが share an idea「アイデアを共有する」です。"
   },
   "be-thankful-for": {
     "src": "images/vocabulary/new/be-thankful-for.svg",
@@ -7135,8 +7134,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "not-really-my-thing": {
     "src": "images/vocabulary/new/not-really-my-thing.svg",
-    "alt": "「not really my thing」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「not really my thing」＝あまり得意じゃない。カラオケはあまり得意じゃないんだ。"
+    "alt": "カラオケのマイクを差し出された人が、苦笑いして手を振るイラスト。",
+    "caption": "カラオケなどがあまり得意でない、あるいは好みでないと控えめに伝える表現が not really my thing「あまり得意じゃない」です。"
   },
   "dance-to-music": {
     "src": "images/vocabulary/new/dance-to-music.svg",
@@ -7145,8 +7144,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "from-now-on": {
     "src": "images/vocabulary/new/from-now-on.svg",
-    "alt": "「from now on」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「from now on」＝これからは。これからは歩いて仕事に行く。"
+    "alt": "今という区切りから先の予定に、毎日歩いて出勤する印を付けるイラスト。",
+    "caption": "今を区切りとして先のことを表す from now on は「これからは」です。"
   },
   "fold-the-clothes": {
     "src": "images/vocabulary/new/fold-the-clothes.svg",
@@ -7165,13 +7164,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "make-a-u-turn": {
     "src": "images/vocabulary/new/make-a-u-turn.svg",
-    "alt": "「make a u-turn」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「make a u-turn」＝Uターンする。彼は角でUターンしました。"
+    "alt": "道路の角で車が弧を描いて回り、来た方向へ戻るイラスト。",
+    "caption": "車の向きを反対へ変えて、来た方向に戻ることが make a u-turn「Uターンする」です。"
   },
   "use-a-screwdriver": {
     "src": "images/vocabulary/new/use-a-screwdriver.svg",
-    "alt": "「use a screwdriver」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「use a screwdriver」＝ドライバーを使う。ドライバーを使う必要があります。"
+    "alt": "手でドライバーの柄を握り、棚を組み立てる金具のねじに先端を当てるイラスト。",
+    "caption": "ねじの頭に先端を合わせてドライバーを使うことを use a screwdriver「ドライバーを使う」と表します。"
   },
   "solve-a-problem-at-work": {
     "src": "images/vocabulary/new/solve-a-problem-at-work.svg",
@@ -7195,8 +7194,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "from-then-on": {
     "src": "images/vocabulary/new/from-then-on.svg",
-    "alt": "「from then on」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「from then on」＝それ以来。それ以来彼らは友達になった。"
+    "alt": "二人が出会った日を起点に、後の日付にも並んで友達として過ごすイラスト。",
+    "caption": "過去のある時点からその後ずっと、という意味が from then on「それ以来」です。"
   },
   "iron-a-shirt": {
     "src": "images/vocabulary/new/iron-a-shirt.svg",
@@ -7215,13 +7214,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "one-way-street": {
     "src": "images/vocabulary/new/one-way-street.svg",
-    "alt": "「one-way street」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「one-way street」＝一方通行の道。ここは一方通行の道です。"
+    "alt": "左右に建物が並ぶ道路で、標識の矢印と同じ方向に車が進むイラスト。",
+    "caption": "車が決められた一方向にだけ進める道路が one-way street「一方通行の道」です。"
   },
   "hammer-a-nail": {
     "src": "images/vocabulary/new/hammer-a-nail.svg",
-    "alt": "「hammer a nail」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「hammer a nail」＝くぎを打つ。彼は壁にくぎを打ちました。"
+    "alt": "手にした金づちの頭が、壁に立てたくぎを打つイラスト。",
+    "caption": "金づちでくぎを打ち込むことが hammer a nail「くぎを打つ」です。"
   },
   "find-a-solution": {
     "src": "images/vocabulary/new/find-a-solution.svg",
@@ -7235,8 +7234,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "im-not-interested": {
     "src": "images/vocabulary/new/im-not-interested.svg",
-    "alt": "「i'm not interested」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i'm not interested」＝興味ありません。ごめん、興味ないです、ありがとう。"
+    "alt": "売り物の腕時計を勧められた人が、手のひらを見せて丁寧に断るイラスト。",
+    "caption": "勧められた物や話題に関心がないと伝える表現が i'm not interested「興味ありません」です。"
   },
   "tap-your-foot": {
     "src": "images/vocabulary/new/tap-your-foot.svg",
@@ -7255,18 +7254,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "order-from-the-menu": {
     "src": "images/vocabulary/new/order-from-the-menu.svg",
-    "alt": "「order from the menu」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「order from the menu」＝メニューから注文する。いつでもメニューから注文できます。"
+    "alt": "レストランで客が開いたメニューの料理を指さし、店員が注文をメモするイラスト。",
+    "caption": "メニューに載っている料理から選んで頼むことが order from the menu「メニューから注文する」です。"
   },
   "add-to-cart": {
     "src": "images/vocabulary/new/add-to-cart.svg",
-    "alt": "「add to cart」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「add to cart」＝カートに入れる。カートに入れるにはここをクリック。"
+    "alt": "通販の画面で商品をタップすると、買い物かごに品物が一つ加わるイラスト。",
+    "caption": "通販で選んだ品を買い物かごに追加する操作が add to cart「カートに入れる」です。"
   },
   "side-street": {
     "src": "images/vocabulary/new/side-street.svg",
-    "alt": "「side street」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「side street」＝脇道。私たちは脇道に駐車しました。"
+    "alt": "広い通りから横に伸びる細い道に、車を止めているイラスト。",
+    "caption": "広い通りから分かれた比較的小さな道が side street「脇道」です。"
   },
   "put-together-the-furniture": {
     "src": "images/vocabulary/new/put-together-the-furniture.svg",
@@ -7290,8 +7289,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "on-stage": {
     "src": "images/vocabulary/new/on-stage.svg",
-    "alt": "「on stage」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「on stage」＝舞台の上で。歌手が舞台に上がりました。"
+    "alt": "幕と照明のある舞台へ歩み出た歌手が、客席の前でマイクを手にするイラスト。",
+    "caption": "歌手や役者が観客の前に出る舞台の上を on stage「舞台の上で」と表します。"
   },
   "every-now-and-then": {
     "src": "images/vocabulary/new/every-now-and-then.svg",
@@ -7365,13 +7364,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "country-road": {
     "src": "images/vocabulary/new/country-road.svg",
-    "alt": "「country road」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「country road」＝田舎道。私たちは田舎道を走りました。"
+    "alt": "畑や木立に囲まれた細い道を、一台の車が走るイラスト。",
+    "caption": "田畑や集落の間を通るような道が country road「田舎道」です。"
   },
   "replace-the-battery": {
     "src": "images/vocabulary/new/replace-the-battery.svg",
-    "alt": "「replace the battery」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「replace the battery」＝電池を交換する。時計の電池を交換してください。"
+    "alt": "裏ぶたを開けた時計から取り外した電池の横で、新しい電池を差し込むイラスト。",
+    "caption": "古い電池を外し、新しいものを入れることが replace the battery「電池を交換する」です。"
   },
   "deal-with-a-problem": {
     "src": "images/vocabulary/new/deal-with-a-problem.svg",
@@ -7380,13 +7379,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-crazy-about": {
     "src": "images/vocabulary/new/be-crazy-about.svg",
-    "alt": "「be crazy about」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be crazy about」＝〜に夢中だ。彼は野球に夢中です。"
+    "alt": "野球帽をかぶったファンが、野球道具やチームの飾りでいっぱいの部屋で大喜びするイラスト。",
+    "caption": "野球などに熱中していることが be crazy about「〜に夢中だ」です。"
   },
   "ill-have-to-say-no": {
     "src": "images/vocabulary/new/ill-have-to-say-no.svg",
-    "alt": "「i'll have to say no」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i'll have to say no」＝お断りしなければ。今回はお断りしなければなりません。"
+    "alt": "招待状を受け取った人が、予定の重なったカレンダーを見て申し訳なさそうに断るイラスト。",
+    "caption": "事情があり申し出を丁寧に断るときに使う表現が i'll have to say no「お断りしなければ」です。"
   },
   "turn-up-the-volume": {
     "src": "images/vocabulary/new/turn-up-the-volume.svg",
@@ -7420,18 +7419,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "oil-the-hinges": {
     "src": "images/vocabulary/new/oil-the-hinges.svg",
-    "alt": "「oil the hinges」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「oil the hinges」＝ちょうつがいに油を差す。音を止めるためにちょうつがいに油を差してください。"
+    "alt": "油差しの細いノズルから、ドアのちょうつがいの軸へ油を一滴落とすイラスト。",
+    "caption": "きしむドアなどのちょうつがいに油を差すことが oil the hinges「ちょうつがいに油を差す」です。"
   },
   "handle-a-complaint": {
     "src": "images/vocabulary/new/handle-a-complaint.svg",
-    "alt": "「handle a complaint」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「handle a complaint」＝苦情を処理する。彼は苦情を丁寧に処理した。"
+    "alt": "返品したい客の話を店員が聞き、破れた箱を見ながら交換の手続きをするイラスト。",
+    "caption": "客の困り事を聞き取り、解決に向けて対応することが handle a complaint「苦情を処理する」です。"
   },
   "have-a-crush-on": {
     "src": "images/vocabulary/new/have-a-crush-on.svg",
-    "alt": "「have a crush on」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a crush on」＝〜に片思いしている。彼女は先生に片思いしています。"
+    "alt": "授業を聞く人が、教壇の先生をそっと見つめて心の中で小さなハートを浮かべるイラスト。",
+    "caption": "心の中で相手を好きになっている状態を表す have a crush on は「〜に片思いしている」です。"
   },
   "thanks-but-no-thanks": {
     "src": "images/vocabulary/new/thanks-but-no-thanks.svg",
@@ -7455,8 +7454,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "order-the-steak": {
     "src": "images/vocabulary/new/order-the-steak.svg",
-    "alt": "「order the steak」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「order the steak」＝ステーキを注文する。彼はサラダ付きのステーキを注文しました。"
+    "alt": "客がメニューのステーキを指し、サラダを添えた一皿を店員に注文するイラスト。",
+    "caption": "レストランでステーキを選んで頼むことが order the steak「ステーキを注文する」です。"
   },
   "set-up-an-account": {
     "src": "images/vocabulary/new/set-up-an-account.svg",
@@ -7475,8 +7474,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "keep-a-record": {
     "src": "images/vocabulary/new/keep-a-record.svg",
-    "alt": "「keep a record」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「keep a record」＝記録を残す。私たちは売上の記録を残している。"
+    "alt": "店員が売上の明細を帳簿の新しい行に書き、その日の硬貨とレシートを脇に置くイラスト。",
+    "caption": "売上などの情報を書き留め、あとで見返せる形にすることが keep a record「記録を残す」です。"
   },
   "enjoy-every-minute": {
     "src": "images/vocabulary/new/enjoy-every-minute.svg",
@@ -7495,8 +7494,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "in-the-beginning": {
     "src": "images/vocabulary/new/in-the-beginning.svg",
-    "alt": "「in the beginning」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in the beginning」＝初めは。初めはその仕事は大変だった。"
+    "alt": "仕事を始めた頃は荷造りに苦戦していた人が、慣れて荷物を素早くまとめるイラスト。",
+    "caption": "仕事などを始めた当初について話すときに使う in the beginning は「初めは」です。"
   },
   "vacuum-the-carpet": {
     "src": "images/vocabulary/new/vacuum-the-carpet.svg",
@@ -7505,8 +7504,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "take-my-order": {
     "src": "images/vocabulary/new/take-my-order.svg",
-    "alt": "「take my order」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take my order」＝注文を取る。ウェイターが私の注文を取りに来ました。"
+    "alt": "ウェイターが客のテーブルのそばで、聞き取った注文を手元のメモに書くイラスト。",
+    "caption": "店員が客の注文を聞いて控えることが take my order「私の注文を取る」です。"
   },
   "sign-up-for": {
     "src": "images/vocabulary/new/sign-up-for.svg",
@@ -7515,8 +7514,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "petrol-station": {
     "src": "images/vocabulary/new/petrol-station.svg",
-    "alt": "「petrol station」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「petrol station」＝ガソリンスタンド。次のガソリンスタンドに止まってください。"
+    "alt": "道路沿いにあるガソリンスタンドの屋根と給油機へ、車が近づくイラスト。",
+    "caption": "車に燃料を入れるガソリンスタンドをイギリス英語で petrol station「ガソリンスタンド」と呼びます。"
   },
   "tape-it-up": {
     "src": "images/vocabulary/new/tape-it-up.svg",
@@ -7525,13 +7524,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "sign-a-contract": {
     "src": "images/vocabulary/new/sign-a-contract.svg",
-    "alt": "「sign a contract」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「sign a contract」＝契約書に署名する。彼らは先週契約書に署名した。"
+    "alt": "二人が書類に署名し、ペンを置いたあと握手するイラスト。",
+    "caption": "契約の内容に同意して契約書に署名することが sign a contract「契約書に署名する」です。"
   },
   "be-in-high-spirits": {
     "src": "images/vocabulary/new/be-in-high-spirits.svg",
-    "alt": "「be in high spirits」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be in high spirits」＝上機嫌だ。チームは上機嫌でした。"
+    "alt": "試合を終えたチームの選手たちが、笑顔で腕を上げて喜ぶイラスト。",
+    "caption": "気持ちが明るく、元気で陽気な様子が be in high spirits「上機嫌だ」です。"
   },
   "i-have-to-work-late": {
     "src": "images/vocabulary/new/i-have-to-work-late.svg",
@@ -7545,18 +7544,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "at-the-beginning-of": {
     "src": "images/vocabulary/new/at-the-beginning-of.svg",
-    "alt": "「at the beginning of」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「at the beginning of」＝〜の初めに。私たちは5月初めに会った。"
+    "alt": "月間カレンダーの最初の日付に印が付き、花の咲く頃に二人が会うイラスト。",
+    "caption": "月や行事が始まって間もない時期を示す at the beginning of は「〜の初めに」です。"
   },
   "mop-the-floor": {
     "src": "images/vocabulary/new/mop-the-floor.svg",
-    "alt": "「mop the floor」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「mop the floor」＝床を水拭きする。彼女は今朝床を水拭きした。"
+    "alt": "水を含ませたモップを床のタイルの上で動かし、バケツをそばに置くイラスト。",
+    "caption": "モップで床を水拭きすることが mop the floor「床を水拭きする」です。"
   },
   "ready-to-order": {
     "src": "images/vocabulary/new/ready-to-order.svg",
-    "alt": "「ready to order」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「ready to order」＝注文の準備ができて。もう注文の準備はできましたか。"
+    "alt": "メニューを閉じた客が手を上げ、店員に注文できることを知らせるイラスト。",
+    "caption": "料理を選び終えて店員に注文できる状態が ready to order「注文の準備ができて」です。"
   },
   "fill-in-the-form": {
     "src": "images/vocabulary/new/fill-in-the-form.svg",
@@ -7565,8 +7564,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "gas-station": {
     "src": "images/vocabulary/new/gas-station.svg",
-    "alt": "「gas station」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「gas station」＝ガソリンスタンド。この近くにガソリンスタンドはありますか。"
+    "alt": "道を尋ねられた人が、地図に給油機のマークのある場所を指さすイラスト。",
+    "caption": "車にガソリンを入れる場所をアメリカ英語で gas station「ガソリンスタンド」と呼びます。"
   },
   "fix-it-up": {
     "src": "images/vocabulary/new/fix-it-up.svg",
@@ -7580,8 +7579,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "lift-someones-spirits": {
     "src": "images/vocabulary/new/lift-someones-spirits.svg",
-    "alt": "「lift someone's spirits」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「lift someone's spirits」＝誰かを元気づける。音楽はいつも私を元気づけます。"
+    "alt": "落ち込んでいた人が音楽を聴いて、表情を明るくするイラスト。",
+    "caption": "落ち込んでいる人の気分を明るくすることが lift someone's spirits「誰かを元気づける」です。"
   },
   "im-feeling-under-the-weather": {
     "src": "images/vocabulary/new/im-feeling-under-the-weather.svg",
@@ -7610,8 +7609,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "enter-your-details": {
     "src": "images/vocabulary/new/enter-your-details.svg",
-    "alt": "「enter your details」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「enter your details」＝詳細を入力する。このページに詳細を入力してください。"
+    "alt": "氏名や連絡先を示すアイコンが並ぶ入力画面に、キーボードで情報を入れるイラスト。",
+    "caption": "フォームの項目に氏名や連絡先などを入力することが enter your details「詳細を入力する」です。"
   },
   "jump-in-the-car": {
     "src": "images/vocabulary/new/jump-in-the-car.svg",
@@ -7620,23 +7619,23 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "do-it-yourself": {
     "src": "images/vocabulary/new/do-it-yourself.svg",
-    "alt": "「do it yourself」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「do it yourself」＝自分でやる。自分でやればお金が節約できます。"
+    "alt": "家で木の棚を自分で組み立てる人が、板やねじを床に並べるイラスト。",
+    "caption": "誰かに頼まず、作ったり直したりすることが do it yourself「自分でやる」です。"
   },
   "get-a-raise": {
     "src": "images/vocabulary/new/get-a-raise.svg",
-    "alt": "「get a raise」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get a raise」＝昇給する。彼は今年昇給した。"
+    "alt": "受け取った給与明細の上で、同じ仕事の前回より今回の硬貨が多くなるイラスト。",
+    "caption": "仕事の給料が上がることが get a raise「昇給する」です。"
   },
   "a-breath-of-fresh-air": {
     "src": "images/vocabulary/new/a-breath-of-fresh-air.svg",
-    "alt": "「a breath of fresh air」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a breath of fresh air」＝気分を一新させるもの。散歩は気分を一新させてくれました。"
+    "alt": "緑の丘の小道で、散歩中の人が目を閉じて両腕を広げ、そよ風を受けているイラスト。",
+    "caption": "散歩に出て気持ちが晴れるように、a breath of fresh air は「気分を一新させるもの」を表します。"
   },
   "im-not-feeling-well": {
     "src": "images/vocabulary/new/im-not-feeling-well.svg",
-    "alt": "「i'm not feeling well」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i'm not feeling well」＝気分がよくない。今朝は気分がよくない。"
+    "alt": "朝日が差す寝室で、気分が悪そうな人が布団を掛けたまま、片手を額に当てているイラスト。",
+    "caption": "朝から体の調子が悪いと伝えるとき、i'm not feeling well は「気分がよくない」と言う表現です。"
   },
   "read-music": {
     "src": "images/vocabulary/new/read-music.svg",
@@ -7655,13 +7654,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-set-menu": {
     "src": "images/vocabulary/new/a-set-menu.svg",
-    "alt": "「a set menu」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a set menu」＝セットメニュー。セットメニューにはスープとデザートが含まれます。"
+    "alt": "一枚のトレーにメイン料理、スープ、デザートが並び、そばのメニューにも同じ三品が載っているイラスト。",
+    "caption": "メイン料理にスープやデザートが組み合わさった a set menu は「セットメニュー」です。"
   },
   "confirm-the-order": {
     "src": "images/vocabulary/new/confirm-the-order.svg",
-    "alt": "「confirm the order」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「confirm the order」＝注文を確定する。メールで注文を確定してください。"
+    "alt": "ノートパソコンの注文内容にチェックを入れ、箱の印が付いた確認メールを送るイラスト。",
+    "caption": "内容が正しいことを確認して注文を成立させるとき、confirm the order は「注文を確定する」です。"
   },
   "drive-carefully": {
     "src": "images/vocabulary/new/drive-carefully.svg",
@@ -7675,18 +7674,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "get-a-promotion": {
     "src": "images/vocabulary/new/get-a-promotion.svg",
-    "alt": "「get a promotion」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get a promotion」＝昇進する。彼女は4月に昇進した。"
+    "alt": "仕事机の横の階段を上がった会社員が、新しい役職を表すバッジに手を伸ばすイラスト。",
+    "caption": "職場で今より上の役職に就くことが get a promotion「昇進する」です。"
   },
   "feel-alive": {
     "src": "images/vocabulary/new/feel-alive.svg",
-    "alt": "「feel alive」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「feel alive」＝生き生きと感じる。踊ると生き生きと感じます。"
+    "alt": "音楽に合わせて踊る人が、笑顔で両腕を伸ばし、片脚を跳ね上げているイラスト。",
+    "caption": "踊るときのように、心も体も弾んで活力がわくことが feel alive「生き生きと感じる」です。"
   },
   "im-on-a-tight-schedule": {
     "src": "images/vocabulary/new/im-on-a-tight-schedule.svg",
-    "alt": "「i'm on a tight schedule」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i'm on a tight schedule」＝予定が詰まっている。今日は予定が詰まっている。"
+    "alt": "予定の札が隙間なく並ぶ一日の予定表の前で、人が書類を抱えながら腕時計を見ているイラスト。",
+    "caption": "時間にほとんど余裕がないほど予定が続くとき、i'm on a tight schedule は「予定が詰まっている」という意味です。"
   },
   "sheet-music": {
     "src": "images/vocabulary/new/sheet-music.svg",
@@ -7695,8 +7694,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "during-the-holidays": {
     "src": "images/vocabulary/new/during-the-holidays.svg",
-    "alt": "「during the holidays」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「during the holidays」＝休暇中に。休暇中に家族を訪ねる。"
+    "alt": "休暇の日に印が付いたカレンダーの横で、旅行かばんを持った人が、飾りと雪のある家の戸口で家族に迎えられるイラスト。",
+    "caption": "休暇の期間に家族を訪ねるときのように、during the holidays は「休暇中に」です。"
   },
   "pick-up-the-toys": {
     "src": "images/vocabulary/new/pick-up-the-toys.svg",
@@ -7705,8 +7704,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "without-onions": {
     "src": "images/vocabulary/new/without-onions.svg",
-    "alt": "「without onions」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「without onions」＝玉ねぎ抜きで。これを玉ねぎ抜きでお願いします。"
+    "alt": "皿に盛ったバーガーの横で、別皿の玉ねぎの輪切りが赤い斜線で除かれているイラスト。",
+    "caption": "料理に玉ねぎを入れないように頼むときに、without onions は「玉ねぎ抜きで」という意味で使います。"
   },
   "return-shipping": {
     "src": "images/vocabulary/new/return-shipping.svg",
@@ -7735,8 +7734,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "i-have-a-prior-engagement": {
     "src": "images/vocabulary/new/i-have-a-prior-engagement.svg",
-    "alt": "「i have a prior engagement」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i have a prior engagement」＝先約がある。その夜は先約があります。"
+    "alt": "夜のパーティーに誘われた人が、先に別の予定を入れたカレンダーの枠を示しているイラスト。",
+    "caption": "誘いを受けた日や時間にすでに別の約束があるとき、i have a prior engagement は「先約がある」と伝える表現です。"
   },
   "music-school": {
     "src": "images/vocabulary/new/music-school.svg",
@@ -7745,8 +7744,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "after-a-while": {
     "src": "images/vocabulary/new/after-a-while.svg",
-    "alt": "「after a while」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「after a while」＝しばらくして。しばらくして痛みが消えた。"
+    "alt": "時計の針が進む間に、頭を押さえていた人が痛みから解放され、笑顔になるイラスト。",
+    "caption": "少し時間がたって痛みが引いたときのように、after a while は「しばらくして」です。"
   },
   "put-away-the-groceries": {
     "src": "images/vocabulary/new/put-away-the-groceries.svg",
@@ -7755,18 +7754,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "no-dairy-products": {
     "src": "images/vocabulary/new/no-dairy-products.svg",
-    "alt": "「no dairy products」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「no dairy products」＝乳製品なし。彼女は乳製品なしでと頼みました。"
+    "alt": "牛乳パック、チーズ、バターが赤い斜線で除かれ、横に野菜料理が用意されているイラスト。",
+    "caption": "牛乳やチーズ、バターを入れないように頼むとき、no dairy products は「乳製品なし」と伝える表現です。"
   },
   "damaged-goods": {
     "src": "images/vocabulary/new/damaged-goods.svg",
-    "alt": "「damaged goods」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「damaged goods」＝破損品。破損品は交換されました。"
+    "alt": "角がつぶれた配送箱の中に、ひびが入って欠けた皿が収まっているイラスト。",
+    "caption": "輸送などで壊れたり傷が付いたりした商品が damaged goods「破損品」です。"
   },
   "follow-the-road": {
     "src": "images/vocabulary/new/follow-the-road.svg",
-    "alt": "「follow the road」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「follow the road」＝道なりに進む。道なりに2マイル進んでください。"
+    "alt": "丘や木の間を曲がる一本道を、車がカーブに沿って進んでいくイラスト。",
+    "caption": "分かれ道へそれず、見えている道の続きに沿って進む follow the road は「道なりに進む」です。"
   },
   "put-back-the-drawer": {
     "src": "images/vocabulary/new/put-back-the-drawer.svg",
@@ -7810,13 +7809,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "faulty-item": {
     "src": "images/vocabulary/new/faulty-item.svg",
-    "alt": "「faulty item」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「faulty item」＝不良品。これは明らかに不良品です。"
+    "alt": "買ったばかりの卓上ランプをコンセントにつないでスイッチを押しても、電球が灯らず消えたままのイラスト。",
+    "caption": "外見がきれいでも、故障や欠陥があって正常に使えない商品は faulty item「不良品」です。"
   },
   "at-the-roundabout": {
     "src": "images/vocabulary/new/at-the-roundabout.svg",
-    "alt": "「at the roundabout」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「at the roundabout」＝ロータリーで。ロータリーの2番目の出口へ進んでください。"
+    "alt": "車が複数の出口のある円形の交差点に入り、中央の島を回っているイラスト。",
+    "caption": "at the roundabout は「ロータリーで」。円形の交差点を回り、目的の出口へ進むときに使います。"
   },
   "put-up-the-picture": {
     "src": "images/vocabulary/new/put-up-the-picture.svg",
@@ -7830,8 +7829,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "feel-down": {
     "src": "images/vocabulary/new/feel-down.svg",
-    "alt": "「feel down」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「feel down」＝落ち込んでいる。今日は落ち込んでいます。"
+    "alt": "人がバス停のベンチでうなだれ、手に持った書類を見つめて落ち込んでいるイラスト。",
+    "caption": "物事がうまくいかず、気持ちが沈む日に使う feel down は「落ち込んでいる」です。"
   },
   "thats-not-for-me": {
     "src": "images/vocabulary/new/thats-not-for-me.svg",
@@ -7845,8 +7844,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "step-by-step": {
     "src": "images/vocabulary/new/step-by-step.svg",
-    "alt": "「step by step」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「step by step」＝一歩ずつ。規則を一歩ずつ覚えよう。"
+    "alt": "組み立て図を見ながら、積み木を下から二段、三段と順番に積んでいくイラスト。",
+    "caption": "新しいことを順序どおり一段階ずつ進める step by step は「一歩ずつ」です。"
   },
   "turn-on-the-light": {
     "src": "images/vocabulary/new/turn-on-the-light.svg",
@@ -7860,13 +7859,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "under-warranty": {
     "src": "images/vocabulary/new/under-warranty.svg",
-    "alt": "「under warranty」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「under warranty」＝保証期間中で。その携帯はまだ保証期間中です。"
+    "alt": "スマートフォンのそばに保証書があり、カレンダーの現在の位置が保証の期限より手前にあるイラスト。",
+    "caption": "買った品物に対する保証がまだ有効なことが under warranty「保証期間中で」です。"
   },
   "at-the-crossroads": {
     "src": "images/vocabulary/new/at-the-crossroads.svg",
-    "alt": "「at the crossroads」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「at the crossroads」＝交差点で。交差点を右に曲がってください。"
+    "alt": "四方向に道路が伸びる交差点で、車が右に曲がる進路を矢印で示したイラスト。",
+    "caption": "四方向に道が交わる場所で曲がるときなどに使う at the crossroads は「交差点で」です。"
   },
   "take-down-the-picture": {
     "src": "images/vocabulary/new/take-down-the-picture.svg",
@@ -7880,13 +7879,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "feel-blue": {
     "src": "images/vocabulary/new/feel-blue.svg",
-    "alt": "「feel blue」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「feel blue」＝憂うつだ。彼は冬に憂うつになります。"
+    "alt": "雪が降る窓辺で、マグカップを手にした人が目を伏せ、静かに外を眺めているイラスト。",
+    "caption": "冬の日に気分が沈むときなどの feel blue は「憂うつだ」という意味です。"
   },
   "im-afraid-not": {
     "src": "images/vocabulary/new/im-afraid-not.svg",
-    "alt": "「i'm afraid not」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i'm afraid not」＝残念ながら無理です。残念ながら無理です、別の予定があります。"
+    "alt": "映画の券を差し出した友人に、別の予定が入ったカレンダーを見せ、申し訳なさそうに断る人のイラスト。",
+    "caption": "誘いを受けられないときに、i'm afraid not は「残念ながら無理です」とやわらかく断る表現です。"
   },
   "catchy-tune": {
     "src": "images/vocabulary/new/catchy-tune.svg",
@@ -7910,8 +7909,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "complain-about": {
     "src": "images/vocabulary/new/complain-about.svg",
-    "alt": "「complain about」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「complain about」＝〜について苦情を言う。彼女はサービスについて苦情を言いました。"
+    "alt": "レストランの客が、長く待っても料理が来ないことを空の皿と腕時計を示しながら店員に訴えるイラスト。",
+    "caption": "サービスなど不満を感じたことについて苦情を伝える complain about は「〜について苦情を言う」です。"
   },
   "stop-sign": {
     "src": "images/vocabulary/new/stop-sign.svg",
@@ -7935,18 +7934,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "unfortunately-i-cant": {
     "src": "images/vocabulary/new/unfortunately-i-cant.svg",
-    "alt": "「unfortunately i can't」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「unfortunately i can't」＝あいにくできません。あいにく会議に出席できません。"
+    "alt": "会議の招待が表示された画面の前で、人が申し訳なさそうに手のひらを出し、すでに埋まった予定を示すイラスト。",
+    "caption": "都合がつかず、会議などに出られないときに、unfortunately i can't は「あいにくできません」と伝える表現です。"
   },
   "top-the-charts": {
     "src": "images/vocabulary/new/top-the-charts.svg",
-    "alt": "「top the charts」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「top the charts」＝チャートの首位に立つ。彼女の新曲がチャートの首位に立ちました。"
+    "alt": "新曲を表すレコードがランキングの一番高い段に載り、金色の冠がその上に輝いているイラスト。",
+    "caption": "曲などがランキングで一位になることが top the charts「チャートの首位に立つ」です。"
   },
   "one-by-one": {
     "src": "images/vocabulary/new/one-by-one.svg",
-    "alt": "「one by one」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「one by one」＝一つずつ。生徒たちは一人ずつ帰った。"
+    "alt": "教室の扉から、生徒が間隔を空け、一人ずつ列になって廊下へ出ていくイラスト。",
+    "caption": "人や物をまとめず順に一つずつ扱う one by one は「一つずつ」「一人ずつ」です。"
   },
   "switch-on-the-television": {
     "src": "images/vocabulary/new/switch-on-the-television.svg",
@@ -7955,8 +7954,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "well-done": {
     "src": "images/vocabulary/new/well-done.svg",
-    "alt": "「well done」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「well done」＝よく焼きで。ステーキはよく焼きでお願いします。"
+    "alt": "皿の上のステーキが切り分けられ、断面まで均一な茶色に焼けているイラスト。",
+    "caption": "ステーキを中心までしっかり焼いてほしいとき、well done は「よく焼きで」です。"
   },
   "speak-to-the-manager": {
     "src": "images/vocabulary/new/speak-to-the-manager.svg",
@@ -7980,13 +7979,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-in-low-spirits": {
     "src": "images/vocabulary/new/be-in-low-spirits.svg",
-    "alt": "「be in low spirits」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be in low spirits」＝元気がない。彼は昨日元気がありませんでした。"
+    "alt": "人が食卓で頬杖をつき、手付かずの朝食の前で肩を落としているイラスト。",
+    "caption": "気持ちが沈み、いつもの元気が出ない状態を表す be in low spirits は「元気がない」です。"
   },
   "i-wish-i-could": {
     "src": "images/vocabulary/new/i-wish-i-could.svg",
-    "alt": "「i wish i could」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i wish i could」＝できればそうしたい。できればそうしたいけど、無理なんだ。"
+    "alt": "山歩きに誘われた人が山の景色を思い浮かべながら、包帯を巻いた足を示しているイラスト。",
+    "caption": "できれば応じたい気持ちはあるものの、事情があってできないときの i wish i could は「できればそうしたい」です。"
   },
   "music-career": {
     "src": "images/vocabulary/new/music-career.svg",
@@ -7995,8 +7994,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "little-by-little": {
     "src": "images/vocabulary/new/little-by-little.svg",
-    "alt": "「little by little」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「little by little」＝少しずつ。空が少しずつ明るくなった。"
+    "alt": "同じ山並みの空が、深い青から薄紫、朝焼けへと順に明るくなっていくイラスト。",
+    "caption": "夜明けの空の色が徐々に変わるように、little by little は「少しずつ」という意味です。"
   },
   "switch-off-the-television": {
     "src": "images/vocabulary/new/switch-off-the-television.svg",
@@ -8005,13 +8004,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "medium-rare-steak": {
     "src": "images/vocabulary/new/medium-rare-steak.svg",
-    "alt": "「medium-rare steak」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「medium-rare steak」＝ミディアムレアのステーキ。彼女はミディアムレアのステーキを注文しました。"
+    "alt": "外側に焼き色が付いた厚切りのステーキを切り、中心が赤みを帯びた断面を見せているイラスト。",
+    "caption": "表面には焼き色が付き、中心に赤みが残る焼き加減のステーキが medium-rare steak「ミディアムレアのステーキ」です。"
   },
   "make-a-complaint": {
     "src": "images/vocabulary/new/make-a-complaint.svg",
-    "alt": "「make a complaint」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「make a complaint」＝苦情を言う。彼は書面で苦情を言いました。"
+    "alt": "壊れた品物を机の脇に置き、起きた問題についての苦情を用紙に書いているイラスト。",
+    "caption": "商品やサービスの問題を正式に伝える make a complaint は「苦情を言う」です。書面で伝える場合にも使います。"
   },
   "driving-test": {
     "src": "images/vocabulary/new/driving-test.svg",
@@ -8020,13 +8019,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "the-power-goes-out": {
     "src": "images/vocabulary/new/the-power-goes-out.svg",
-    "alt": "「the power goes out」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「the power goes out」＝停電する。嵐のときは停電します。"
+    "alt": "嵐の中で稲妻が光り、明かりが点いていた建物の窓が一斉に暗くなるイラスト。",
+    "caption": "電気の供給が途切れて灯りなどが消えることを、the power goes out は「停電する」と表します。"
   },
   "reach-an-agreement": {
     "src": "images/vocabulary/new/reach-an-agreement.svg",
-    "alt": "「reach an agreement」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「reach an agreement」＝合意に達する。私たちは昼食後に合意に達した。"
+    "alt": "確認の印が入った取り決めの書類の上で、向かい合う二人が握手しているイラスト。",
+    "caption": "話し合った結果、双方が同じ条件に同意することが reach an agreement「合意に達する」です。"
   },
   "cry-your-eyes-out": {
     "src": "images/vocabulary/new/cry-your-eyes-out.svg",
@@ -8040,13 +8039,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "fan-base": {
     "src": "images/vocabulary/new/fan-base.svg",
-    "alt": "「fan base」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「fan base」＝ファン層。その歌手は巨大なファン層がいます。"
+    "alt": "ステージの歌手に向けて、大勢のファンが同じ星の印を掲げて応援しているイラスト。",
+    "caption": "歌手を好きで応援し続ける人たちの集まりが fan base「ファン層」です。"
   },
   "bit-by-bit": {
     "src": "images/vocabulary/new/bit-by-bit.svg",
-    "alt": "「bit by bit」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「bit by bit」＝少しずつ。彼は少しずつ話をした。"
+    "alt": "話し手のそばの三つの吹き出しで、家、木、そこへ向かう人が順に増え、聞き手が話に耳を傾けるイラスト。",
+    "caption": "話の内容を小さく区切ってだんだん明かすように、bit by bit は「少しずつ」です。"
   },
   "turn-up-the-heat": {
     "src": "images/vocabulary/new/turn-up-the-heat.svg",
@@ -8055,8 +8054,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "no-added-sugar": {
     "src": "images/vocabulary/new/no-added-sugar.svg",
-    "alt": "「no added sugar」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「no added sugar」＝砂糖不使用。この飲み物は砂糖不使用です。"
+    "alt": "オレンジが付いた飲み物のボトルの横に、砂糖を注ぎ足さないことを示す赤い斜線があるイラスト。",
+    "caption": "もとの材料に含まれる甘みとは別に砂糖を加えていないことを示す no added sugar は「砂糖不使用」です。"
   },
   "swap-for-another": {
     "src": "images/vocabulary/new/swap-for-another.svg",
@@ -8065,8 +8064,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "back-seat": {
     "src": "images/vocabulary/new/back-seat.svg",
-    "alt": "「back seat」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「back seat」＝後部座席。子どもたちは後部座席に座りました。"
+    "alt": "横から車内を見た図で、運転席の後ろにある後部座席に子ども二人が座っているイラスト。",
+    "caption": "車の前の席より後ろにある back seat は「後部座席」です。"
   },
   "turn-on-the-tap": {
     "src": "images/vocabulary/new/turn-on-the-tap.svg",
@@ -8085,13 +8084,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "im-booked-up": {
     "src": "images/vocabulary/new/im-booked-up.svg",
-    "alt": "「i'm booked up」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i'm booked up」＝予定が埋まっている。金曜まで予定が埋まっている。"
+    "alt": "電話に出た人が、数日先まで予約の枠がすべて埋まった予定表を指しているイラスト。",
+    "caption": "予約や予定で空きがなく、別の予定を入れられない状態を i'm booked up は「予定が埋まっている」と表します。"
   },
   "street-performer": {
     "src": "images/vocabulary/new/street-performer.svg",
-    "alt": "「street performer」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「street performer」＝大道芸人。大道芸人が私たちに歌を歌いました。"
+    "alt": "屋外の広場でギターを弾きながら歌う人を通行人が取り囲み、足元のケースに硬貨が入っているイラスト。",
+    "caption": "路上や広場で音楽や芸を披露する人が street performer「大道芸人」です。"
   },
   "time-after-time": {
     "src": "images/vocabulary/new/time-after-time.svg",
@@ -8105,8 +8104,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "an-allergy-to-nuts": {
     "src": "images/vocabulary/new/an-allergy-to-nuts.svg",
-    "alt": "「an allergy to nuts」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「an allergy to nuts」＝ナッツアレルギー。彼にはナッツアレルギーがあります。"
+    "alt": "菓子の袋に描かれたナッツを見て手を止めた人のそばに、ナッツを避ける印が示されているイラスト。",
+    "caption": "ナッツ類を食べるとアレルギー反応が起きることを an allergy to nuts「ナッツアレルギー」といいます。"
   },
   "refund-the-money": {
     "src": "images/vocabulary/new/refund-the-money.svg",
@@ -8145,18 +8144,18 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "again-and-again": {
     "src": "images/vocabulary/new/again-and-again.svg",
-    "alt": "「again and again」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「again and again」＝何度も。彼は何度も手紙を読んだ。"
+    "alt": "同じ手紙を何度も開くように、手にした一通の手紙の周りを何本もの矢印が回っているイラスト。",
+    "caption": "同じ手紙をくり返し読むように、again and again は「何度も」です。"
   },
   "open-the-window": {
     "src": "images/vocabulary/new/open-the-window.svg",
-    "alt": "「open the window」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「open the window」＝窓を開ける。彼女は新鮮な空気のため窓を開けた。"
+    "alt": "晴れた日に窓の取っ手を持って窓を開け、外から風が入り込むイラスト。",
+    "caption": "部屋に風を通したいときなどの open the window は「窓を開ける」です。"
   },
   "hold-the-salt": {
     "src": "images/vocabulary/new/hold-the-salt.svg",
-    "alt": "「hold the salt」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「hold the salt」＝塩を控えめにする。塩を控えめにしていただけますか。"
+    "alt": "料理を出す人がソルトシェーカーを持ち上げると、客が手を差し出して塩を足さないように頼むイラスト。",
+    "caption": "料理に塩を加えないようお願いするときの hold the salt は「塩を控えめにする」といった意味で使われます。"
   },
   "store-credit": {
     "src": "images/vocabulary/new/store-credit.svg",
@@ -8165,8 +8164,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "check-the-oil": {
     "src": "images/vocabulary/new/check-the-oil.svg",
-    "alt": "「check the oil」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「check the oil」＝オイルを点検する。オイルは定期的に点検すべきです。"
+    "alt": "ボンネットを開けた車のエンジンのそばで、人が引き抜いたオイルゲージを目で確認しているイラスト。",
+    "caption": "車のエンジンオイルの量や状態を確認するとき、check the oil は「オイルを点検する」です。"
   },
   "turn-on-the-lights": {
     "src": "images/vocabulary/new/turn-on-the-lights.svg",
@@ -8195,13 +8194,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "over-and-over-again": {
     "src": "images/vocabulary/new/over-and-over-again.svg",
-    "alt": "「over and over again」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「over and over again」＝何度も繰り返し。彼らは何度も歌を練習した。"
+    "alt": "楽譜を広げた歌い手たちが、同じ短い節をくり返し歌う様子を循環する音符で表したイラスト。",
+    "caption": "歌の練習などで同じことを繰り返し行う over and over again は「何度も繰り返し」です。"
   },
   "close-the-window": {
     "src": "images/vocabulary/new/close-the-window.svg",
-    "alt": "「close the window」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「close the window」＝窓を閉める。夜は窓を閉めてください。"
+    "alt": "月が見える夜に、開いていた窓の取っ手を引き寄せ、枠に窓を閉じ合わせるイラスト。",
+    "caption": "夜になって部屋の窓を閉じるときなどの close the window は「窓を閉める」です。"
   },
   "enjoy-your-meal": {
     "src": "images/vocabulary/new/enjoy-your-meal.svg",
@@ -8230,8 +8229,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "feel-hurt": {
     "src": "images/vocabulary/new/feel-hurt.svg",
-    "alt": "「feel hurt」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「feel hurt」＝傷ついた気持ちになる。彼の言葉に傷つきました。"
+    "alt": "きつい言葉を受けて胸に手を当て、目を伏せた人のそばに、ひびの入ったハートが浮かぶイラスト。",
+    "caption": "人の言葉や振る舞いで心が傷つくとき、feel hurt は「傷ついた気持ちになる」です。"
   },
   "id-rather-not": {
     "src": "images/vocabulary/new/id-rather-not.svg",
@@ -8240,13 +8239,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "watch-a-film": {
     "src": "images/vocabulary/new/watch-a-film.svg",
-    "alt": "「watch a film」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「watch a film」＝映画を観る。昨夜映画を観ました。"
+    "alt": "映画館の客席から、丘と自転車が映る大きなスクリーンを二人が見つめているイラスト。",
+    "caption": "映画館や家で映画を楽しむ watch a film は「映画を観る」です。"
   },
   "on-and-on": {
     "src": "images/vocabulary/new/on-and-on.svg",
-    "alt": "「on and on」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「on and on」＝延々と。会議は延々と続いた。"
+    "alt": "時計の針が何度も進んでも会議の話が続き、出席者が疲れた顔で聞いているイラスト。",
+    "caption": "話や会議などがいつまでも長く続くことを、on and on は「延々と」と表します。"
   },
   "lock-up-the-house": {
     "src": "images/vocabulary/new/lock-up-the-house.svg",
@@ -8260,8 +8259,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "spend-a-fortune": {
     "src": "images/vocabulary/new/spend-a-fortune.svg",
-    "alt": "「spend a fortune」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「spend a fortune」＝大金を使う。私たちは家具に大金を使いました。"
+    "alt": "家具売り場のテーブルに札束と硬貨がいくつも積まれ、奥にソファと照明が並ぶイラスト。",
+    "caption": "家具をそろえるのに多額のお金を払うように、spend a fortune は「大金を使う」です。"
   },
   "give-me-a-lift": {
     "src": "images/vocabulary/new/give-me-a-lift.svg",
@@ -8300,8 +8299,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "adjust-the-thermostat": {
     "src": "images/vocabulary/new/adjust-the-thermostat.svg",
-    "alt": "「adjust the thermostat」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「adjust the thermostat」＝サーモスタットを調整する。彼女は寝る前にサーモスタットを調整した。"
+    "alt": "窓の外に月が見える部屋で、壁のサーモスタットのつまみを手で回すイラスト。",
+    "caption": "寝る前に暖房の設定温度を変えるように、adjust the thermostat は「サーモスタットを調整する」です。"
   },
   "take-a-bite": {
     "src": "images/vocabulary/new/take-a-bite.svg",
@@ -8315,8 +8314,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "take-the-wheel": {
     "src": "images/vocabulary/new/take-the-wheel.svg",
-    "alt": "「take the wheel」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take the wheel」＝ハンドルを握る。しばらく私がハンドルを握ります。"
+    "alt": "車の運転席から、両手でハンドルを握り、フロントガラス越しに道を見ているイラスト。",
+    "caption": "運転席でハンドルを握り、運転を引き受けることが take the wheel「ハンドルを握る、運転を代わる」です。"
   },
   "switch-off-the-tv": {
     "src": "images/vocabulary/new/switch-off-the-tv.svg",
@@ -8390,13 +8389,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "watch-tv": {
     "src": "images/vocabulary/new/watch-tv.svg",
-    "alt": "「watch TV」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「watch TV」＝テレビを見る。夕食後にテレビを見ます。"
+    "alt": "夕食後の居間で、ソファからリモコンをテレビに向けて画面を見ているイラスト。",
+    "caption": "居間でテレビの画面を見て番組を楽しむことが watch TV「テレビを見る」です。"
   },
   "in-the-short-term": {
     "src": "images/vocabulary/new/in-the-short-term.svg",
-    "alt": "「in the short term」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in the short term」＝短期的には。短期的には値段が上がるかもしれない。"
+    "alt": "カレンダーの初めの数日だけが枠で囲まれ、その期間に店の商品の値札が上がることを示すイラスト。",
+    "caption": "近いうちの短い期間に値段が上がる、といった見通しを話すときに in the short term「短期的には」を使います。"
   },
   "plug-in-the-charger": {
     "src": "images/vocabulary/new/plug-in-the-charger.svg",
@@ -8405,8 +8404,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "taste-delicious": {
     "src": "images/vocabulary/new/taste-delicious.svg",
-    "alt": "「taste delicious」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「taste delicious」＝おいしい味がする。このスープはおいしい味がします。"
+    "alt": "湯気の立つスープをスプーンで味見した人が、目を細めて笑顔になるイラスト。",
+    "caption": "スープをひと口味見しておいしいと感じるように、taste delicious は「おいしい味がする」です。"
   },
   "shell-out": {
     "src": "images/vocabulary/new/shell-out.svg",
@@ -8415,8 +8414,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "traffic-accident": {
     "src": "images/vocabulary/new/traffic-accident.svg",
-    "alt": "「traffic accident」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「traffic accident」＝交通事故。ここで交通事故がありました。"
+    "alt": "交差点で青い車とオレンジ色の車がぶつかり、前部がへこんでいるイラスト。",
+    "caption": "道路で車などが衝突する事故が traffic accident「交通事故」です。"
   },
   "unplug-the-iron": {
     "src": "images/vocabulary/new/unplug-the-iron.svg",
@@ -8425,8 +8424,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "sit-at-a-desk": {
     "src": "images/vocabulary/new/sit-at-a-desk.svg",
-    "alt": "「sit at a desk」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「sit at a desk」＝机に座る。彼女は一日中机に座っている。"
+    "alt": "机の前のいすに腰掛けた人が、開いたノートにペンで書き込むイラスト。",
+    "caption": "sit at a desk は「机に向かって座る」です。いすに腰掛けて、机で書いたり作業したりする場面で使います。"
   },
   "lose-your-temper": {
     "src": "images/vocabulary/new/lose-your-temper.svg",
@@ -8440,8 +8439,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "tv-series": {
     "src": "images/vocabulary/new/tv-series.svg",
-    "alt": "「TV series」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「TV series」＝テレビドラマシリーズ。彼女は新しいテレビシリーズを観ています。"
+    "alt": "テレビに映った同じ登場人物の場面が三つの回として並び、続きを示しているイラスト。",
+    "caption": "同じ登場人物の物語を複数回に分けて放送する番組が TV series「テレビドラマシリーズ」です。"
   },
   "all-of-a-sudden": {
     "src": "images/vocabulary/new/all-of-a-sudden.svg",
@@ -8470,8 +8469,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "leave-the-keys": {
     "src": "images/vocabulary/new/leave-the-keys.svg",
-    "alt": "「leave the keys」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「leave the keys」＝鍵を置いていく。鍵を外に置いていかないで。"
+    "alt": "玄関の机の上に鍵を置き、かばんを持って室内から出ようとする人のイラスト。",
+    "caption": "鍵を持たずにある場所に残して出ることが leave the keys「鍵を置いていく」です。"
   },
   "turn-on-the-computer": {
     "src": "images/vocabulary/new/turn-on-the-computer.svg",
@@ -8490,8 +8489,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "tv-show": {
     "src": "images/vocabulary/new/tv-show.svg",
-    "alt": "「TV show」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「TV show」＝テレビ番組。このテレビ番組はとても人気です。"
+    "alt": "テレビの画面の中で、司会者が照明を浴びてマイクを持ち、観客に話しているイラスト。",
+    "caption": "司会者が進行するバラエティー番組など、テレビで放送される番組が TV show「テレビ番組」です。"
   },
   "out-of-the-blue": {
     "src": "images/vocabulary/new/out-of-the-blue.svg",
@@ -8505,8 +8504,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "have-seconds": {
     "src": "images/vocabulary/new/have-seconds.svg",
-    "alt": "「have seconds」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have seconds」＝おかわりをする。彼はカレーをおかわりしました。"
+    "alt": "食べ終えた皿にカレーをもう一度よそう人のイラスト。",
+    "caption": "食べ終わったあと、カレーなどの料理をもう一度取ることが have seconds「おかわりをする」です。"
   },
   "cut-back-on": {
     "src": "images/vocabulary/new/cut-back-on.svg",
@@ -8530,23 +8529,23 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-fed-up-with": {
     "src": "images/vocabulary/new/be-fed-up-with.svg",
-    "alt": "「be fed up with」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be fed up with」＝〜にうんざりしている。この騒音にはうんざりです。"
+    "alt": "窓の外の工事音が続き、部屋の人が両手で耳をふさいでうんざりした顔をするイラスト。",
+    "caption": "騒音が何度も続いてもう耐えられない、と感じるように、be fed up with は「〜にうんざりしている」です。"
   },
   "you-shouldnt-have": {
     "src": "images/vocabulary/new/you-shouldnt-have.svg",
-    "alt": "「you shouldn't have」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「you shouldn't have」＝気を使わなくていいのに。プレゼントなんて、気を使わせてしまいました。"
+    "alt": "リボンの付いたプレゼントを差し出され、受け取る人が驚いて手を胸に当てるイラスト。",
+    "caption": "思いがけない贈り物に感謝しながら「気を使わなくていいのに」と言う表現が you shouldn't have です。"
   },
   "reality-show": {
     "src": "images/vocabulary/new/reality-show.svg",
-    "alt": "「reality show」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「reality show」＝リアリティ番組。友達はリアリティ番組が大好きです。"
+    "alt": "テレビの中で出場者たちが野外の障害物に挑み、その様子をカメラが撮影しているイラスト。",
+    "caption": "実在の参加者が課題に挑戦する様子などを映すテレビ番組が reality show「リアリティ番組」です。"
   },
   "in-a-row": {
     "src": "images/vocabulary/new/in-a-row.svg",
-    "alt": "「in a row」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in a row」＝続けて。彼は3試合続けて勝った。"
+    "alt": "同じチームの三試合が順に並び、三つすべてに勝利を示すトロフィーが添えられているイラスト。",
+    "caption": "三試合を一つも落とさず勝つように、同じことが途切れず起きるときに in a row「続けて」を使います。"
   },
   "put-on-pajamas": {
     "src": "images/vocabulary/new/put-on-pajamas.svg",
@@ -8555,8 +8554,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-second-helping": {
     "src": "images/vocabulary/new/a-second-helping.svg",
-    "alt": "「a second helping」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a second helping」＝おかわり。彼女はおかわりを頼みました。"
+    "alt": "食卓の人が空の皿を差し出し、もう一人が鍋から新しい一皿分をよそっているイラスト。",
+    "caption": "最初の一皿を食べたあとに追加でもらう料理一皿分が a second helping「おかわり」です。"
   },
   "save-up-for": {
     "src": "images/vocabulary/new/save-up-for.svg",
@@ -8570,8 +8569,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "keep-a-spare-key": {
     "src": "images/vocabulary/new/keep-a-spare-key.svg",
-    "alt": "「keep a spare key」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「keep a spare key」＝合鍵を取っておく。私たちは合鍵を外に置いています。"
+    "alt": "玄関の棚に予備の鍵を保管し、外出する人が別の鍵を持って扉へ向かうイラスト。",
+    "caption": "普段使う鍵とは別に、なくしたときに備えて鍵を取っておくことが keep a spare key「合鍵を取っておく」です。"
   },
   "make-copies": {
     "src": "images/vocabulary/new/make-copies.svg",
@@ -8585,8 +8584,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "dont-mention-it": {
     "src": "images/vocabulary/new/dont-mention-it.svg",
-    "alt": "「don't mention it」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「don't mention it」＝どういたしまして。どういたしまして、大したことないよ。"
+    "alt": "落とした手袋を拾って渡す人が、礼を言う相手に笑顔で軽く手を振るイラスト。",
+    "caption": "ちょっとした手助けにお礼を言われたとき、don't mention it は「どういたしまして、大したことないよ」という返事です。"
   },
   "video-game": {
     "src": "images/vocabulary/new/video-game.svg",
@@ -8625,8 +8624,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "use-the-printer": {
     "src": "images/vocabulary/new/use-the-printer.svg",
-    "alt": "「use the printer」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「use the printer」＝プリンターを使う。今プリンターを使ってもいいですか。"
+    "alt": "プリンターのボタンを押した手のそばで、印刷された用紙が排紙口から出てくるイラスト。",
+    "caption": "紙に資料を印刷するときのように、use the printer は「プリンターを使う」です。"
   },
   "drive-someone-crazy": {
     "src": "images/vocabulary/new/drive-someone-crazy.svg",
@@ -8635,8 +8634,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "no-worries": {
     "src": "images/vocabulary/new/no-worries.svg",
-    "alt": "「no worries」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「no worries」＝大丈夫だよ。大丈夫だよ、待てるよ。"
+    "alt": "待ち合わせに遅れて息を切らす人に、ベンチで待っていた人が笑顔で手を上げるイラスト。",
+    "caption": "少し待つことになっても相手を安心させたいとき、no worries は「大丈夫だよ、気にしないで」です。"
   },
   "play-a-game": {
     "src": "images/vocabulary/new/play-a-game.svg",
@@ -8660,8 +8659,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "make-ends-meet": {
     "src": "images/vocabulary/new/make-ends-meet.svg",
-    "alt": "「make ends meet」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「make ends meet」＝収支を合わせる。彼らは収支を合わせるのに苦労しています。"
+    "alt": "食卓で家計を見直す二人の間に、給料と生活費を同じ重さで受け止める天びんがあるイラスト。",
+    "caption": "家賃や食費などを限られた収入の範囲でまかなうことが make ends meet「収支を合わせる」です。"
   },
   "turn-right": {
     "src": "images/vocabulary/new/turn-right.svg",
@@ -8680,13 +8679,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "get-on-someones-nerves": {
     "src": "images/vocabulary/new/get-on-someones-nerves.svg",
-    "alt": "「get on someone's nerves」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「get on someone's nerves」＝誰かをイライラさせる。彼が机を叩くのがイライラさせます。"
+    "alt": "机を指で何度もこつこつ叩く人の隣で、別の人が眉をひそめるイラスト。",
+    "caption": "繰り返す物音などで相手をイライラさせることを get on someone's nerves「誰かをイライラさせる」と言います。"
   },
   "not-at-all": {
     "src": "images/vocabulary/new/not-at-all.svg",
-    "alt": "「not at all」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「not at all」＝どういたしまして。どういたしまして、喜んでお手伝いしました。"
+    "alt": "重い本の束を運び終えた人が、お礼を言う相手に笑顔で手のひらを見せるイラスト。",
+    "caption": "手伝いのお礼を言われて「どういたしまして」と返すときに not at all が使えます。"
   },
   "board-game": {
     "src": "images/vocabulary/new/board-game.svg",
@@ -8710,8 +8709,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "in-the-red": {
     "src": "images/vocabulary/new/in-the-red.svg",
-    "alt": "「in the red」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in the red」＝赤字で。その会社は赤字です。"
+    "alt": "会社の帳簿で、収入より支出の硬貨が多く並び、残高を示す欄が赤く描かれたイラスト。",
+    "caption": "事業の支出が収入を上回り、赤字になっていることが in the red「赤字で」です。"
   },
   "go-straight-ahead": {
     "src": "images/vocabulary/new/go-straight-ahead.svg",
@@ -8730,13 +8729,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "have-a-short-temper": {
     "src": "images/vocabulary/new/have-a-short-temper.svg",
-    "alt": "「have a short temper」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「have a short temper」＝短気だ。叔父は短気です。"
+    "alt": "鉛筆が一本転がり落ちただけで、机の前の人が顔をしかめてこぶしを握るイラスト。",
+    "caption": "ささいなことでたちまち怒る性格を表す have a short temper は「短気だ」です。"
   },
   "it-was-my-pleasure": {
     "src": "images/vocabulary/new/it-was-my-pleasure.svg",
-    "alt": "「it was my pleasure」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「it was my pleasure」＝こちらこそ光栄でした。お手伝いできて光栄でした。"
+    "alt": "受付で荷物を預かった人が、礼を言う相手に手を胸に当てて軽く会釈するイラスト。",
+    "caption": "相手の役に立てたことをうれしく思うと、it was my pleasure「こちらこそ光栄でした」と丁寧に返せます。"
   },
   "card-game": {
     "src": "images/vocabulary/new/card-game.svg",
@@ -8755,13 +8754,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "a-wrong-order": {
     "src": "images/vocabulary/new/a-wrong-order.svg",
-    "alt": "「a wrong order」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「a wrong order」＝間違った注文。ウェイターが間違った注文を持ってきました。"
+    "alt": "魚料理を注文した客に、ウェイターが間違って肉料理の皿を届けるイラスト。",
+    "caption": "頼んだ料理とは別の料理が運ばれてくるように、a wrong order は「間違った注文、注文と違う品」です。"
   },
   "in-the-black": {
     "src": "images/vocabulary/new/in-the-black.svg",
-    "alt": "「in the black」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in the black」＝黒字で。私たちはついに黒字です。"
+    "alt": "会社の帳簿で、支出より収入の硬貨が多く並び、差し引きの残高がプラスになっているイラスト。",
+    "caption": "事業の収入が支出を上回り、黒字になっていることが in the black「黒字で」です。"
   },
   "go-straight-on": {
     "src": "images/vocabulary/new/go-straight-on.svg",
@@ -8775,13 +8774,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "organize-files": {
     "src": "images/vocabulary/new/organize-files.svg",
-    "alt": "「organize files」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「organize files」＝ファイルを整理する。彼はファイルを日付で整理した。"
+    "alt": "引き出しの中の書類フォルダーを、日付を示すカレンダーの順に並べ直すイラスト。",
+    "caption": "書類を日付や種類ごとに分け、探しやすくすることが organize files「ファイルを整理する」です。"
   },
   "make-a-scene": {
     "src": "images/vocabulary/new/make-a-scene.svg",
-    "alt": "「make a scene」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「make a scene」＝騒ぎを起こす。騒ぎを起こさないでください。"
+    "alt": "店のカウンターで客が声を荒らげて身を乗り出し、周りの人たちが振り向くイラスト。",
+    "caption": "人前で声を荒らげ、周囲を巻き込むような騒ぎを起こすことが make a scene「騒ぎを起こす」です。"
   },
   "happy-to-help": {
     "src": "images/vocabulary/new/happy-to-help.svg",
@@ -8790,8 +8789,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "theme-park": {
     "src": "images/vocabulary/new/theme-park.svg",
-    "alt": "「theme park」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「theme park」＝テーマパーク。テーマパークは混んでいました。"
+    "alt": "観覧車やジェットコースターがあるゲートを通り、何人もの来園者が入っていくイラスト。",
+    "caption": "観覧車などの乗り物やショーを楽しめる施設が theme park「テーマパーク」です。"
   },
   "after-dark": {
     "src": "images/vocabulary/new/after-dark.svg",
@@ -8825,8 +8824,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "take-the-elevator": {
     "src": "images/vocabulary/new/take-the-elevator.svg",
-    "alt": "「take the elevator」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「take the elevator」＝エレベーターに乗る。3階までエレベーターに乗って。"
+    "alt": "開いたエレベーターに人が乗り込み、横の階数ボタンを押そうとしているイラスト。",
+    "caption": "エレベーターに乗って別の階へ移動することが take the elevator「エレベーターに乗る」です。"
   },
   "feel-nervous": {
     "src": "images/vocabulary/new/feel-nervous.svg",
@@ -8845,8 +8844,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "before-long": {
     "src": "images/vocabulary/new/before-long.svg",
-    "alt": "「before long」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「before long」＝まもなく。まもなく春が来る。"
+    "alt": "雪が少し残る庭のつぼみから、すぐ先に咲く花へ短い矢印が伸びるイラスト。",
+    "caption": "雪どけが始まり、春がすぐに来るように、before long は「まもなく、そのうち」です。"
   },
   "stay-awake": {
     "src": "images/vocabulary/new/stay-awake.svg",
@@ -8855,8 +8854,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "too-salty": {
     "src": "images/vocabulary/new/too-salty.svg",
-    "alt": "「too salty」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「too salty」＝塩辛すぎる。そのスープは私には塩辛すぎます。"
+    "alt": "スープを味見した人が顔をしかめ、皿の近くに塩の瓶とこぼれた塩があるイラスト。",
+    "caption": "料理に塩が利きすぎておいしく食べられないとき、too salty は「塩辛すぎる」です。"
   },
   "go-halves": {
     "src": "images/vocabulary/new/go-halves.svg",
@@ -8875,8 +8874,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "use-the-stairs": {
     "src": "images/vocabulary/new/use-the-stairs.svg",
-    "alt": "「use the stairs」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「use the stairs」＝階段を使う。代わりに階段を使おう。"
+    "alt": "建物の階段を、人が手すりに沿って自分の足で上っていくイラスト。",
+    "caption": "エレベーターに乗らず自分の足で階を移動することが use the stairs「階段を使う」です。"
   },
   "be-anxious-about": {
     "src": "images/vocabulary/new/be-anxious-about.svg",
@@ -8895,8 +8894,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "in-the-old-days": {
     "src": "images/vocabulary/new/in-the-old-days.svg",
-    "alt": "「in the old days」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「in the old days」＝昔は。昔は人はどこへでも歩いた。"
+    "alt": "セピア色の昔の街並みに長い道が伸び、人々が荷物を持って歩いているイラスト。",
+    "caption": "人々がどこへ行くにも歩いた時代のように、ずっと以前のことを話すときに in the old days「昔は」を使います。"
   },
   "go-to-sleep-early": {
     "src": "images/vocabulary/new/go-to-sleep-early.svg",
@@ -8910,8 +8909,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "pick-up-the-bill": {
     "src": "images/vocabulary/new/pick-up-the-bill.svg",
-    "alt": "「pick up the bill」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「pick up the bill」＝勘定を持つ。父が勘定を持ちました。"
+    "alt": "食事を終えた家族のテーブルで、父親が店員にカードを渡して会計を引き受けるイラスト。",
+    "caption": "一緒に食事をした人たちの分までまとめて払うことが pick up the bill「勘定を持つ」です。"
   },
   "on-your-left": {
     "src": "images/vocabulary/new/on-your-left.svg",
@@ -8935,8 +8934,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "i-owe-you-an-apology": {
     "src": "images/vocabulary/new/i-owe-you-an-apology.svg",
-    "alt": "「i owe you an apology」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i owe you an apology」＝謝らなければならない。昨日のことは謝らなければなりません。"
+    "alt": "割ってしまったカップを前に、片方の人がもう一人に向かって頭を下げるイラスト。",
+    "caption": "自分がしてしまったことについて相手に謝る必要があるとき、i owe you an apology は「謝らなければならない」です。"
   },
   "stay-in": {
     "src": "images/vocabulary/new/stay-in.svg",
@@ -9000,8 +8999,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "read-a-book": {
     "src": "images/vocabulary/new/read-a-book.svg",
-    "alt": "「read a book」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「read a book」＝本を読む。彼はベッドで本を読んだ。"
+    "alt": "ベッドにもたれた人が、読書灯の下で開いた本のページを目で追っているイラスト。",
+    "caption": "開いた本の文章を目で追うことが read a book「本を読む」です。"
   },
   "ask-for-a-replacement": {
     "src": "images/vocabulary/new/ask-for-a-replacement.svg",
@@ -9030,8 +9029,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-afraid-of": {
     "src": "images/vocabulary/new/be-afraid-of.svg",
-    "alt": "「be afraid of」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be afraid of」＝〜を恐れている。彼女は犬が怖いです。"
+    "alt": "散歩中の犬が近づくと、反対側の人がおびえた表情で一歩後ずさりするイラスト。",
+    "caption": "犬が近づくと怖くて身を引くように、be afraid of は「〜を恐れている、〜が怖い」です。"
   },
   "im-so-sorry-about": {
     "src": "images/vocabulary/new/im-so-sorry-about.svg",
@@ -9050,8 +9049,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "watch-television": {
     "src": "images/vocabulary/new/watch-television.svg",
-    "alt": "「watch television」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「watch television」＝テレビを見る。私たちは夕食後にテレビを見る。"
+    "alt": "居間のソファに二人が並んで座り、テレビの天気予報を見ているイラスト。",
+    "caption": "夕食のあとなどにテレビをつけて番組を見ることを watch television「テレビを見る」と言います。"
   },
   "call-the-manager": {
     "src": "images/vocabulary/new/call-the-manager.svg",
@@ -9070,8 +9069,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "do-your-bit": {
     "src": "images/vocabulary/new/do-your-bit.svg",
-    "alt": "「do your bit」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「do your bit」＝自分の役割を果たす。誰もが自分の役割を果たすべきです。"
+    "alt": "公園の清掃で、一人が落ち葉を掃き、別の人がごみ袋を持ち、子どもが落ち葉を集めるイラスト。",
+    "caption": "みんなで取り組む仕事の中で、自分にできる分を受け持つことが do your bit「自分の役割を果たす」です。"
   },
   "set-up-a-desk": {
     "src": "images/vocabulary/new/set-up-a-desk.svg",
@@ -9080,13 +9079,13 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "be-terrified-of": {
     "src": "images/vocabulary/new/be-terrified-of.svg",
-    "alt": "「be terrified of」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「be terrified of」＝〜をとても恐れている。彼は高所がとても怖いです。"
+    "alt": "高い展望台から小さく見える建物を見下ろした人が、青ざめて手すりを強く握るイラスト。",
+    "caption": "高い場所に立つだけですくむほど強く怖がるように、be terrified of は「〜をとても恐れている」です。"
   },
   "thats-my-fault": {
     "src": "images/vocabulary/new/thats-my-fault.svg",
-    "alt": "「that's my fault」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「that's my fault」＝私のせいです。私のせいです、あなたじゃない。"
+    "alt": "テーブルに飲み物をこぼした人が、まわりにいる相手を見て自分の胸を指すイラスト。",
+    "caption": "こぼしたのは自分だと認めるように、that's my fault は「私のせいです」と責任を引き受ける表現です。"
   },
   "leisure-time": {
     "src": "images/vocabulary/new/leisure-time.svg",
@@ -9100,8 +9099,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "watch-a-movie": {
     "src": "images/vocabulary/new/watch-a-movie.svg",
-    "alt": "「watch a movie」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「watch a movie」＝映画を見る。彼らは昨夜映画を見た。"
+    "alt": "暗い映画館で二人が並び、大きなスクリーンに映る冒険映画を観ているイラスト。",
+    "caption": "映画館などで映画の映像と物語を楽しむことが watch a movie「映画を見る」です。"
   },
   "a-long-wait": {
     "src": "images/vocabulary/new/a-long-wait.svg",
@@ -9115,8 +9114,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "next-to-the-station": {
     "src": "images/vocabulary/new/next-to-the-station.svg",
-    "alt": "「next to the station」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「next to the station」＝駅の隣に。そのホテルは駅の隣にあります。"
+    "alt": "線路とホームのある駅舎にすぐ接して、旅行かばんの目印を付けたホテルが建つイラスト。",
+    "caption": "ホテルが駅舎のすぐ横にあるように、next to the station は「駅の隣に」です。"
   },
   "many-hands-make-light-work": {
     "src": "images/vocabulary/new/many-hands-make-light-work.svg",
@@ -9135,8 +9134,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "i-didnt-mean-to": {
     "src": "images/vocabulary/new/i-didnt-mean-to.svg",
-    "alt": "「i didn't mean to」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「i didn't mean to」＝そうするつもりじゃなかった。あなたを傷つけるつもりじゃなかった。"
+    "alt": "棚の本を取ろうとした人のひじが隣の箱に当たり、落ちかけた箱に二人が驚くイラスト。",
+    "caption": "意図せず相手を困らせたり傷つけたりしたとき、i didn't mean to は「そうするつもりじゃなかった」と伝える言い方です。"
   },
   "favourite-pastime": {
     "src": "images/vocabulary/new/favourite-pastime.svg",
@@ -9155,8 +9154,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "complain-about-the-service": {
     "src": "images/vocabulary/new/complain-about-the-service.svg",
-    "alt": "「complain about the service」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「complain about the service」＝サービスについて苦情を言う。彼はサービスについて苦情を言いました。"
+    "alt": "長く待たされたレストランの客が時計を指し、店員に不満を伝えるイラスト。",
+    "caption": "待ち時間や店員の対応など、受けたサービスへの不満を伝えることが complain about the service「サービスについて苦情を言う」です。"
   },
   "spare-cash": {
     "src": "images/vocabulary/new/spare-cash.svg",
@@ -9175,8 +9174,8 @@ export const newVocabularyIllustrations: Readonly<Record<string, NewVocabularyIl
   },
   "share-a-desk": {
     "src": "images/vocabulary/new/share-a-desk.svg",
-    "alt": "「share a desk」を表すシーン。カードと矢印で、ことばの意味を表した場面。",
-    "caption": "「share a desk」＝机を共有する。二人の社員が机を共有している。"
+    "alt": "二人の社員が同じ長机の左右に座り、中央の書類やペン立てを一緒に使うイラスト。",
+    "caption": "一台の机を二人以上で使うことが share a desk「机を共有する」です。"
   },
   "shake-with-fear": {
     "src": "images/vocabulary/new/shake-with-fear.svg",

@@ -1,0 +1,19 @@
+<rect x="73" y="76" width="454" height="255" rx="39" class="goldp"/>
+<ellipse cx="300" cy="323" rx="184" ry="15" fill="#e9ce9d"/>
+<path d="M283 117h33v187h-33z" fill="#c39c72" class="o"/>
+<path d="M227 303h145l15 21H212z" fill="#b08a62" class="o"/>
+<path d="M153 137h295l-1 13H154z" class="teal o"/>
+<circle cx="300" cy="144" r="21" class="tealp o"/>
+<path d="M297 149l3-16 4 16z" class="coral o"/>
+<path d="M165 153l-66 96m67-96 61 96m204-96-66 96m67-96 64 96" fill="none" stroke="#687b87" stroke-width="3"/>
+<path d="M92 247h145q-7 28-71 31-65-2-74-31zm266 0h145q-7 28-72 31-64-2-73-31z" class="tealp o"/>
+<path d="M128 209q0-28 35-29 34-1 36 28" fill="none" stroke="#2f4055" stroke-width="7" stroke-linecap="round"/>
+<path d="M125 199h76l16 43-6 6h-99l-4-6z" class="coral o"/>
+<path d="M125 200q0 19 38 21 34-1 39-21" class="coralp o"/>
+<path d="M159 216h12v15h-12z" class="goldp o"/>
+<path d="M397 214h68l13 33h-95z" fill="#647b8d" class="o"/>
+<path d="M417 215v-16q0-13 14-13 15 0 15 13v16" fill="none" stroke="#2f4055" stroke-width="9"/>
+<path d="M418 213v-14q0-12 13-12 13 0 13 12v14" fill="none" stroke="#9bb1c0" stroke-width="4"/>
+<path d="M398 238l7-15h46" fill="none" stroke="#b4c5d3" stroke-width="3" stroke-linecap="round"/>
+<path d="M415 175l-8-11m25 5v-14m16 19 10-10" class="golds"/>
+<path d="M268 143h-23m86 0h25" fill="none" stroke="#f0fff7" stroke-width="3" stroke-linecap="round"/>

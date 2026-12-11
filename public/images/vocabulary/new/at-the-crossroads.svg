@@ -1,6 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「at the crossroads」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#4e86c6" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="四方向に道路が伸びる交差点で、車が右に曲がる進路を矢印で示したイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="43" y="42" width="514" height="316" rx="27" class="greenp"/>
+<path d="M295 44v312M45 198h511" class="a" style="stroke-width:100;stroke-linecap:butt"/>
+<path d="M295 44v312M45 198h511" class="a" style="stroke-width:93;stroke:#4e86c6;stroke-linecap:butt"/>
+<path d="M295 49v94m0 111v96M49 198h187m115 0h201" class="a" style="stroke:#fffefd;stroke-dasharray:12 12"/>
+<path d="M258 135v24m0 80v24M232 163h-22m147 0h22" class="a" style="stroke:#fffefd;stroke-width:5"/>
+<path d="M282 135v24m0 80v24M232 186h-22m147 0h22" class="a" style="stroke:#fffefd;stroke-width:5"/>
+<path d="M306 135v24m0 80v24M232 209h-22m147 0h22" class="a" style="stroke:#fffefd;stroke-width:5"/>
+<path d="M330 135v24m0 80v24M232 232h-22m147 0h22" class="a" style="stroke:#fffefd;stroke-width:5"/>
+<rect x="65" y="72" width="94" height="60" rx="5" class="paper"/>
+<path d="M55 78l58-26 57 26Z" class="coral o"/>
+<rect x="425" y="270" width="89" height="59" rx="5" class="goldp o"/>
+<path d="M415 275l56-27 54 27Z" class="teal o"/>
+<g transform="translate(458 97) rotate(0) scale(0.67)">
+<path d="M-5-5h10v60H-5Z" class="o" fill="#b08a62"/>
+<circle cx="-23" cy="-9" r="22" class="green o"/>
+<circle cx="22" cy="-8" r="23" class="green o"/>
+<circle cx="0" cy="-27" r="29" class="green o"/>
+</g>
+<g transform="translate(112 286) rotate(0) scale(0.64)">
+<path d="M-5-5h10v60H-5Z" class="o" fill="#b08a62"/>
+<circle cx="-23" cy="-9" r="22" class="green o"/>
+<circle cx="22" cy="-8" r="23" class="green o"/>
+<circle cx="0" cy="-27" r="29" class="green o"/>
+</g>
+<g transform="translate(319 307) rotate(-2) scale(0.91)">
+<rect x="-17" y="-28" width="34" height="56" rx="8" class="coral o"/>
+<rect x="-11" y="-16" width="22" height="11" rx="2" class="bluep o"/>
+<rect x="-11" y="5" width="22" height="10" rx="2" class="bluep o"/>
+<rect x="-19" y="-17" width="5" height="12" rx="2" class="ink"/>
+<rect x="14" y="-17" width="5" height="12" rx="2" class="ink"/>
+<rect x="-19" y="11" width="5" height="12" rx="2" class="ink"/>
+<rect x="14" y="11" width="5" height="12" rx="2" class="ink"/>
+<circle cx="-9" cy="-24" r="2.5" class="goldp"/>
+<circle cx="9" cy="-24" r="2.5" class="goldp"/>
+</g>
+<path d="M318 273v-26q2-25 31-26h104" class="a" style="stroke:#fff0c5;stroke-width:7"/>
+<path d="M457 221l-20-11v22Z" class="goldp"/>
+<path d="M478 222h16m-8 -8v16" class="golds"/>
 </svg>

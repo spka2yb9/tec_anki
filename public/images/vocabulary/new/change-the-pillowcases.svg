@@ -1,6 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「change the pillowcases」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#238b83" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="ベッドの上で、枕に新しいカバーをかぶせ、外したカバーを脇に置いたイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M77 105q105-57 247-39 137-9 198 45v216H74z" class="bluep" />
+<path d="M118 162q0-26 27-26h302q36 2 39 31l18 132H97z" class="goldd o" />
+<path d="M101 250l36-68h327l43 68v73H95z" class="paper" />
+<path d="M96 271q86-44 153-22 111 26 257-13v87H96z" class="violetp o" />
+<g transform="translate(282 215) rotate(-9) scale(1.08)">
+<path d="M-103-41q18-16 41-11 71 16 131-2 18-6 35 7-7 23-5 45-3 27 4 43-13 14-34 9-63-17-131 0-26 5-42-8 10-22 8-42 3-22-7-41z" class="paper" />
+<path d="M-86-34q17 7 25 17m-25 51q18-4 27-14m142-55q-17 5-25 15m25 49q-13-4-24-14" class="muted" />
+</g>
+<g transform="translate(319 208) rotate(-9)">
+<path d="M-17-50q53 2 107-5 19 3 21 15-9 33-3 81-19 12-40 8-38-4-84 6l3-28-6-43z" class="teal o" />
+<path d="M-12-50q-12 49 0 79l-3 23m18-88q40 7 73-4M5 33q39-8 72 0" class="teals" />
+</g>
+<path d="M162 265l61 2 16 21-65 15-51-18z" class="coral o" />
+<path d="M168 275l53 4m-56 14 53-11" class="corals" />
+<path d="M500 143q-34-1-58 12l-29 11 7 22 46-10 43-15z" class="blued o" />
+<g transform="translate(416 176) rotate(-64) scale(0.89)">
+<path d="M-9 13l5-10-5-9q-3-6 1-8 3-1 7 3l5 4 12-12q5-3 7 1l-1 4-9 11 8-3q5-1 5 3 0 4-6 7L5 19z" class="o" fill="#f3c7a5" />
+<path d="M3-3q3 3 3 7" class="a" />
+</g>
+<path d="M488 285l-36-19-41-15-11 18 42 25 50 22z" class="blued o" />
+<g transform="translate(412 260) rotate(225) scale(0.89)">
+<path d="M-9 13l5-10-5-9q-3-6 1-8 3-1 7 3l5 4 12-12q5-3 7 1l-1 4-9 11 8-3q5-1 5 3 0 4-6 7L5 19z" class="o" fill="#f3c7a5" />
+<path d="M3-3q3 3 3 7" class="a" />
+</g>
+<path d="M436 117q-53-21-99-1" class="teals" />
+<path d="M344 106l-15 13 20 2z" class="teal" />
+<g transform="translate(375 131) scale(0.76)">
+<path d="M0-15L3-4l11 4-11 4-3 11-4-11-11-4 11-4z" class="gold" />
+</g>
 </svg>

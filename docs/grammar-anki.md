@@ -1,6 +1,6 @@
 # Grammar Anki 実装記録
 
-初期実装時の調査と検証の記録。後続のレビューは [教材レビュー（2026-12-06）](./grammar-anki-review-2026-12-06.md)、最新の枚数と確認範囲は [教材拡充と確認記録](./grammar-anki-expansion.md) を参照。
+初期実装時の調査と検証の記録。後続のレビューは [教材レビュー（2026-12-06）](./grammar-anki-review-2026-12-06.md)、1,992枚までの拡充は [教材拡充と確認記録](./grammar-anki-expansion.md)、実践・応用カード540枚を加えた最新の枚数（2,532枚）と確認範囲は [実践・応用カード拡充の作業記録](./grammar-anki-practice-expansion.md) を参照。
 
 ## 既存アプリの調査
 

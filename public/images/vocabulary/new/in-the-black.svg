@@ -1,6 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「in the black」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#4e86c6" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#d99a2b"/><path d="M0 -11l3.2 6.8 7.4 1-5.4 5.2 1.3 7.4L0 5.9l-6.5 3.5 1.3-7.4L-10.6 -3.2l7.4-1z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="会社の帳簿で、支出より収入の硬貨が多く並び、差し引きの残高がプラスになっているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="43" y="49" width="514" height="302" rx="23" class="tealp"/>
+<path d="M43 289q83-10 151 1 118 17 204-4 92-21 159 0v42q0 23-23 23H66q-23 0-23-23z" class="ground"/>
+<rect x="76" y="141" width="95" height="133" rx="5" class="blued o"/>
+<path d="M69 141l57-40 55 40Z" class="blue o"/>
+<rect x="85" y="157" width="16" height="21" rx="1" class="goldp o"/>
+<rect x="110" y="157" width="16" height="21" rx="1" class="goldp o"/>
+<rect x="135" y="157" width="16" height="21" rx="1" class="goldp o"/>
+<rect x="85" y="190" width="16" height="21" rx="1" class="goldp o"/>
+<rect x="110" y="190" width="16" height="21" rx="1" class="goldp o"/>
+<rect x="135" y="190" width="16" height="21" rx="1" class="goldp o"/>
+<rect x="85" y="223" width="16" height="21" rx="1" class="goldp o"/>
+<rect x="110" y="223" width="16" height="21" rx="1" class="goldp o"/>
+<rect x="135" y="223" width="16" height="21" rx="1" class="goldp o"/>
+<rect x="110" y="239" width="26" height="36" rx="3" class="tealp o"/>
+<g transform="translate(186 74) rotate(0) scale(0.99 0.99)">
+<rect x="0" y="0" width="315" height="220" rx="12" class="paper"/>
+<rect x="8" y="9" width="299" height="32" rx="6" class="blued o"/>
+<path d="M156 58v89m-132-83h128m13 0h126m-267 36h267m-267 39h267" class="muted"/>
+<g transform="translate(82 80) rotate(0) scale(0.48 0.48)">
+<rect x="-43" y="-23" width="86" height="49" rx="5" class="tealp o"/>
+<path d="M-40-19 0 11 40-19M-41 22l25-24m57 24L16-2" class="a"/>
+</g>
+<g transform="translate(231 80) rotate(0) scale(0.45 0.45)">
+<rect x="-30" y="-37" width="65" height="82" rx="4" class="bluep o"/>
+<rect x="-38" y="-43" width="65" height="82" rx="3" class="paper"/>
+<path d="M-27-23h42m-42 15h35m-35 15h42m-42 15h21" class="corals"/>
+</g>
+<path d="M24 149h267v53H24Z" class="tealp o"/>
+<g transform="translate(53 118) rotate(0) scale(0.75 0.75)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp"/>
+<path d="M-4 0h8" class="golds"/>
+</g>
+<g transform="translate(83 118) rotate(0) scale(0.75 0.75)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp"/>
+<path d="M-4 0h8" class="golds"/>
+</g>
+<g transform="translate(113 118) rotate(0) scale(0.75 0.75)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp"/>
+<path d="M-4 0h8" class="golds"/>
+</g>
+<g transform="translate(143 118) rotate(0) scale(0.75 0.75)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp"/>
+<path d="M-4 0h8" class="golds"/>
+</g>
+<g transform="translate(189 118) rotate(0) scale(0.75 0.75)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp"/>
+<path d="M-4 0h8" class="golds"/>
+</g>
+<g transform="translate(217 118) rotate(0) scale(0.75 0.75)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp"/>
+<path d="M-4 0h8" class="golds"/>
+</g>
+<path d="M67 175h45m-23-20v40" class="a" style="stroke-width:5"/>
+<path d="M138 184l34-10 25 7 25-12 36-7" class="teals"/>
+</g>
+<path d="M501 285h14m-7 -7v14" class="teals"/>
+<g transform="translate(149 296) rotate(0) scale(0.77 0.77)">
+<ellipse cx="0" cy="0" rx="21" ry="8" class="gold o"/>
+<ellipse cx="0" cy="-6" rx="21" ry="8" class="gold o"/>
+<ellipse cx="0" cy="-12" rx="21" ry="8" class="gold o"/>
+<ellipse cx="0" cy="-18" rx="21" ry="8" class="gold o"/>
+<ellipse cx="0" cy="-24" rx="21" ry="8" class="gold o"/>
+<ellipse cx="0" cy="-30" rx="21" ry="8" class="gold o"/>
+<ellipse cx="0" cy="-30" rx="16" ry="4" class="goldp"/>
+</g>
+<g transform="translate(129 306) rotate(0) scale(0.75 0.75)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp"/>
+<path d="M-4 0h8" class="golds"/>
+</g>
+<path d="M88 320h430" class="muted"/>
 </svg>

@@ -1,0 +1,41 @@
+<rect x="53" y="50" width="494" height="300" rx="26" class="bluep"/>
+<path d="M53 299Q299 274 547 299V324Q547 350 521 350H79Q53 350 53 324Z" class="greenp"/>
+<g transform="translate(454 101) rotate(0) scale(0.88 0.88)">
+<circle cx="0" cy="0" r="16" class="goldp o"/>
+<path d="M0-25v-6M0 25v6M-25 0h-6M25 0h6M-18-18l-4-4M18-18l4-4M-18 18l-4 4M18 18l4 4" class="golds"/>
+</g>
+<path d="M69 238q107-108 211-47q92-78 252 26v101H69Z" class="green o"/>
+<path d="M82 270q91-54 192-25m-177 50q66-48 185-35m71 9q74-28 168-35m-180 58q62-16 185-31" class="golds"/>
+<path d="M347 179q-12 24-81 38q-63 15-43 41l128 67h-152l-36-36q-46-48 71-81l83-29Z" class="goldp o"/>
+<path d="M319 189l-68 20q-82 26-55 60l63 56" class="muted"/>
+<g transform="translate(239 275) rotate(127) scale(1.07 1.07)">
+<rect x="-17" y="-34" width="34" height="68" rx="12" class="coral o"/>
+<path d="M-12-15h24v22h-24Z" class="bluep o"/>
+<path d="M-11-22h22m-22 36h22" class="a"/>
+<rect x="-20" y="-19" width="5" height="12" rx="2" class="ink"/>
+<rect x="15" y="-19" width="5" height="12" rx="2" class="ink"/>
+<rect x="-20" y="14" width="5" height="12" rx="2" class="ink"/>
+<rect x="15" y="14" width="5" height="12" rx="2" class="ink"/>
+</g>
+<g transform="translate(382 175) rotate(0) scale(0.67 0.67)">
+<path d="M-63-11l63-49l64 49Z" class="coral o"/>
+<rect x="-49" y="-10" width="98" height="72" rx="4" class="coralp o"/>
+<rect x="-35" y="5" width="23" height="24" rx="2" class="bluep o"/>
+<path d="M-24 6v22m-11-11h22" class="a"/>
+<rect x="10" y="13" width="24" height="49" rx="3" class="teal o"/>
+<circle cx="16" cy="44" r="2.5" class="ink"/>
+</g>
+<g transform="translate(453 228) rotate(0) scale(1 1)">
+<path d="M-4 6h8v51h-8Z" class="o" fill="#b08a62"/>
+<circle cx="-16" cy="-4" r="19" class="greenp o"/>
+<circle cx="12" cy="0" r="21" class="green o"/>
+<circle cx="-2" cy="-20" r="22" class="green o"/>
+<path d="M0 22v19m0-9l10-9" class="a"/>
+</g>
+<g transform="translate(132 228) rotate(0) scale(0.89 0.89)">
+<path d="M-4 6h8v51h-8Z" class="o" fill="#b08a62"/>
+<circle cx="-16" cy="-4" r="19" class="greenp o"/>
+<circle cx="12" cy="0" r="21" class="green o"/>
+<circle cx="-2" cy="-20" r="22" class="green o"/>
+<path d="M0 22v19m0-9l10-9" class="a"/>
+</g>

@@ -1,0 +1,37 @@
+<rect x="43" y="42" width="514" height="316" rx="27" class="violetp"/>
+<rect x="120" y="61" width="355" height="263" rx="8" class="paper"/>
+<rect x="135" y="76" width="325" height="232" rx="2" class="blued o"/>
+<path d="M390 102q-12 28 14 40-27 10-35-8-7-16 21-32Z" class="goldp"/>
+<circle cx="326" cy="112" r="3" class="goldp"/>
+<circle cx="357" cy="142" r="3" class="goldp"/>
+<circle cx="430" cy="100" r="3" class="goldp"/>
+<circle cx="447" cy="152" r="3" class="goldp"/>
+<path d="M136 243q90-37 159-14 74 24 164-24v103H136Z" class="violetd"/>
+<g transform="translate(410 231) rotate(0) scale(0.69)">
+<path d="M-5-5h10v60H-5Z" class="o" fill="#b08a62"/>
+<circle cx="-23" cy="-9" r="22" class="teal o"/>
+<circle cx="22" cy="-8" r="23" class="teal o"/>
+<circle cx="0" cy="-27" r="29" class="teal o"/>
+</g>
+<g transform="translate(356 252) rotate(0) scale(0.51)">
+<path d="M-5-5h10v60H-5Z" class="o" fill="#b08a62"/>
+<circle cx="-23" cy="-9" r="22" class="teald o"/>
+<circle cx="22" cy="-8" r="23" class="teald o"/>
+<circle cx="0" cy="-27" r="29" class="teald o"/>
+</g>
+<path d="M111 310h383v22H111Z" class="bluep o"/>
+<rect x="144" y="86" width="138" height="214" rx="3" class="bluep o"/>
+<path d="M146 90h133v208H146Z" class="blued"/>
+<path d="M218 89v208m-73-104h134" class="blues"/>
+<circle cx="240" cy="126" r="8" class="goldp"/>
+<circle cx="177" cy="139" r="3" class="goldp"/>
+<circle cx="255" cy="165" r="3" class="goldp"/>
+<path d="M459 87l-135 20v169l135 22Z" class="bluep o"/>
+<path d="M446 104l-107 17v144l107 17Z" class="violetp o"/>
+<path d="M389 112v163m-49-84 105 2" class="blues"/>
+<rect x="333" y="182" width="12" height="23" rx="4" class="blued o"/>
+<path d="M523 262l-117-56-59-22-9 18 59 39 108 52Z" class="coral o"/>
+<path d="M348 182q-13-7-26-6-11 1-11 7 0 7 12 8l11 2-10 5q-5 6 1 9 6 4 21-5Z" class="o" fill="#ba7a59"/>
+<path d="M407 83q-37-34-104 3" class="teals" style="stroke-width:4.5"/>
+<path d="M302 87l10-15 7 12Z" class="teal"/>
+<path d="M480 120h14m-7 -7v14" class="golds"/>

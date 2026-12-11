@@ -1,0 +1,35 @@
+<rect x="42" y="52" width="516" height="296" rx="23" class="violetp" />
+<rect x="66" y="262" width="465" height="67" rx="7" class="goldp o" />
+<rect x="84" y="89" width="137" height="108" rx="8" class="paper" />
+<path d="M98 172h102m-95-11 22-18 17 10 26-35 24 7" class="blues" />
+<g transform="translate(162 239.54) scale(0.81 0.81)">
+<path d="M-18 0q14 10 31 0 32 2 39 24l5 62H-59l7-60Q-48 4-18 0Z" class="blue o" /><path d="M-34 38l-4 48m74-48 4 48" class="a" />
+</g><g transform="translate(162 212) scale(0.81 0.81)">
+<path d="M-3-44q-33 4-33 41v29q7 13 30 5l24-15 16-36q-11-26-37-24Z" class="o" fill="#354457"/>
+<path d="M-22 17v26q12 16 31 0V22Z" class="o" fill="#c48a67"/>
+<path d="M-27-18q28-26 54 0l3 16 12 12-12 4v13q-6 16-25 14l-22-8q-21-11-18-31Z" class="o" fill="#c48a67"/>
+<path d="M-37 4q-11-31 9-46 18-15 41-4 18 6 22 26Q7-19-5-34-13-18-26-12l-4 21Z" class="o" fill="#354457"/>
+<path d="M-29 2q-12-5-12 5 1 10 12 12" class="o" fill="#c48a67"/>
+<path d="M9 20q9 13 19 1" class="a" />
+<circle cx="17" cy="-1" r="2.9" class="ink" />
+</g>
+<g transform="translate(463 225.92000000000002) scale(-0.88 0.88)">
+<path d="M-18 0q14 10 31 0 32 2 39 24l5 62H-59l7-60Q-48 4-18 0Z" class="teal o" /><path d="M-34 38l-4 48m74-48 4 48" class="a" />
+</g><g transform="translate(463 196) scale(-0.88 0.88)">
+<path d="M-3-44q-33 4-33 41v29q7 13 30 5l24-15 16-36q-11-26-37-24Z" class="o" fill="#354457"/>
+<path d="M-22 17v26q12 16 31 0V22Z" class="o" fill="#eeb58e"/>
+<path d="M-27-18q28-26 54 0l3 16 12 12-12 4v13q-6 16-25 14l-22-8q-21-11-18-31Z" class="o" fill="#eeb58e"/>
+<path d="M-37 4q-11-31 9-46 18-15 41-4 18 6 22 26Q7-19-5-34-13-18-26-12l-4 21Z" class="o" fill="#354457"/>
+<path d="M-29 2q-12-5-12 5 1 10 12 12" class="o" fill="#eeb58e"/>
+<path d="M9 20q9 13 19 1" class="a" />
+<circle cx="17" cy="-1" r="2.9" class="ink" />
+</g>
+<path d="M454 220l8 17 11-16-6 33-10 1Z" class="bluep o" />
+<path d="M461 236l-5 12 6 12 5-12-4-12Z" class="coral o" />
+<path d="M235 184l103 21 41 83-126-15Z" class="paper" />
+<path d="M251 203l76 14m-69 0 78 16m-72-2 77 15" class="blues" />
+<path d="M274 250l16-7 22 12 21-6 19 11" class="teals" />
+<path d="M185 251l39-13 35 18-9 16-56 9Z" class="blue o" /><path d="M250 254l22-8q8-1 9 6-1 7-14 9l-14 9Z" class="o" fill="#c48a67"/>
+<path d="M435 243l-37 4-42 20 5 17 47-12 40-4Z" class="teal o" /><path d="M361 266l-26 1q-8 4-5 9 6 5 17 3l15 7Z" class="o" fill="#efbc98"/>
+<path d="M465 291h39m-45 13h39" class="blues" />
+<path d="M362 166h16m-8-8v16" class="golds" />

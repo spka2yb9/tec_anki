@@ -48,7 +48,9 @@ const deck: StudyDeck = {
       ),
       hint: teaching && (!stored || isNew(stored))
         ? '答えを開いて、説明と例文を読んでください。'
-        : '答えを思い出してから表示してください。',
+        : content.kind === 'composition'
+          ? '自分で英文を作ってから表示してください。模範解答と違っても、意味と文法が合っていれば正解です。'
+          : '答えを思い出してから表示してください。',
       audio: face.examples[0]?.english,
       back: (
         <>

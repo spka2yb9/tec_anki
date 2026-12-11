@@ -1,0 +1,57 @@
+<rect x="53" y="50" width="494" height="300" rx="26" class="goldp"/>
+<path d="M53 299Q299 274 547 299V324Q547 350 521 350H79Q53 350 53 324Z" class="ground"/>
+<rect x="96" y="95" width="121" height="99" rx="8" class="bluep o"/>
+<path d="M157 96v98m-61-50h121" class="a"/>
+<path d="M356 142h29v178h-29Zm112 0h22v178h-22Z" class="gold o"/>
+<path d="M356 145l27-15h107v22H382Z" class="goldp o"/>
+<path d="M382 201h107v20H382Zm0 52h107v20H382Z" class="goldp o"/>
+<g transform="translate(262 223) rotate(0) scale(1.13 1.13)">
+<path d="M-13 21h27v28h-27Z" class="o" fill="#be886a"/>
+<path d="M-52 111l4-41q3-30 34-30h26q34 0 42 32l6 39Z" class="teal o"/>
+<path d="M-14 41q15 15 30 0M-28 81v30m58-30v30" class="a"/>
+</g>
+<g transform="translate(262 223) rotate(0) scale(1.13 1.13)">
+<path d="M-28-19Q-28-40-10-43Q17-48 28-28L27-11L37 0L28 5Q30 30 9 34Q-10 35-23 19Q-30 9-28-19Z" class="o" fill="#be886a"/>
+<path d="M-26 5Q-39-6-35-27Q-33-47-10-49Q19-55 28-27L26-16Q13-17 4-31Q-4-18-24-15Z" class="o" fill="#344050"/>
+<path d="M-25-4Q-34-9-35 1Q-33 10-24 12" class="o" fill="#be886a"/>
+<circle cx="18" cy="-5" r="2.5" class="ink"/>
+<path d="M12 18q7 8 14-1" class="a"/>
+</g>
+<g transform="translate(326 253) rotate(-28) scale(1.13 1.13)">
+<path d="M-61-13h43v27h-43Z" class="teal o"/>
+<path d="M-18-12L4-16Q12-18 15-11L17-2Q17 5 10 8L-2 10L-17 13Z" class="o" fill="#be886a"/>
+<path d="M5-9l6 3" class="a"/>
+</g>
+<g transform="translate(344 242) rotate(-12) scale(0.58 0.58)">
+<path d="M-7-10H71l14 6v8l-14 6H-7Z" class="bluep o"/>
+<rect x="-58" y="-15" width="57" height="30" rx="10" class="coral o"/>
+<path d="M-47-5h32m-32 10h32" class="a"/>
+</g>
+<path d="M95 318l93-15l17 15l-93 15Z" class="goldp o"/>
+<g transform="translate(452 306) rotate(-70) scale(0.38 0.38)">
+<path d="M-12 9h24v49L0 74-12 58Z" class="bluep o"/>
+<path d="M-12 20l24-5m-24 15l24-5m-24 15l24-5m-24 15l24-5m-24 15l24-5" class="a"/>
+<ellipse cx="0" cy="4" rx="22" ry="10" class="paper"/>
+<path d="M-9 4H9" class="a"/>
+</g>
+<g transform="translate(478 304) rotate(-72) scale(0.37 0.37)">
+<path d="M-12 9h24v49L0 74-12 58Z" class="bluep o"/>
+<path d="M-12 20l24-5m-24 15l24-5m-24 15l24-5m-24 15l24-5m-24 15l24-5" class="a"/>
+<ellipse cx="0" cy="4" rx="22" ry="10" class="paper"/>
+<path d="M-9 4H9" class="a"/>
+</g>
+<g transform="translate(141 266) rotate(0) scale(0.67 0.67)">
+<circle cx="0" cy="0" r="14" class="gold o"/>
+<circle cx="0" cy="0" r="9" class="goldp"/>
+<path d="M-3 0H3" class="golds"/>
+</g>
+<g transform="translate(164 274) rotate(0) scale(0.75 0.75)">
+<circle cx="0" cy="0" r="14" class="gold o"/>
+<circle cx="0" cy="0" r="9" class="goldp"/>
+<path d="M-3 0H3" class="golds"/>
+</g>
+<g transform="translate(187 265) rotate(0) scale(0.58 0.58)">
+<circle cx="0" cy="0" r="17" class="tealp o"/>
+<path d="M-8 0l6 6L9-7" class="teals"/>
+</g>
+<path d="M433 113h18m-9 -9v18" class="golds"/>

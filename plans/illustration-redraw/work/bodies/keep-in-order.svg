@@ -1,0 +1,50 @@
+<path d="M74 102q88-42 229-25 123-18 224 44v211H74z" class="tealp" />
+<path d="M91 254h410l18 47H73z" class="goldp o" />
+<rect x="73" y="296" width="448" height="30" rx="5" class="gold o" />
+<rect x="113" y="160" width="377" height="137" rx="10" class="blued o" />
+<rect x="127" y="171" width="347" height="112" rx="6" class="bluep o" />
+<g transform="translate(159 223) scale(1)">
+<path d="M-23-52h16l6 8h26v82h-48z" class="teal o" />
+<rect x="-15" y="-31" width="35" height="17" rx="3" class="paper" />
+<path d="M-10-24h21m-21 5h15" class="blues" />
+</g>
+<g transform="translate(217 223) scale(1)">
+<path d="M-23-52h16l6 8h26v82h-48z" class="blue o" />
+<rect x="-15" y="-31" width="35" height="17" rx="3" class="paper" />
+<path d="M-10-24h21m-21 5h15" class="blues" />
+</g>
+<g transform="translate(278 223) scale(1)">
+<path d="M-23-52h16l6 8h26v82h-48z" class="violet o" />
+<rect x="-15" y="-31" width="35" height="17" rx="3" class="paper" />
+<path d="M-10-24h21m-21 5h15" class="blues" />
+</g>
+<g transform="translate(404 223) scale(1)">
+<path d="M-23-52h16l6 8h26v82h-48z" class="gold o" />
+<rect x="-15" y="-31" width="35" height="17" rx="3" class="paper" />
+<path d="M-10-24h21m-21 5h15" class="blues" />
+</g>
+<g transform="translate(451 226) scale(0.91)">
+<path d="M-23-52h16l6 8h26v82h-48z" class="coral o" />
+<rect x="-15" y="-31" width="35" height="17" rx="3" class="paper" />
+<path d="M-10-24h21m-21 5h15" class="blues" />
+</g>
+<rect x="131" y="254" width="334" height="33" rx="4" class="blued o" />
+<path d="M138 272h325" class="blues" />
+<rect x="315" y="175" width="52" height="76" rx="3" class="muted" />
+<g transform="translate(339 117) rotate(-14)">
+<g transform="translate(0 0) scale(1.09)">
+<path d="M-23-52h16l6 8h26v82h-48z" class="green o" />
+<rect x="-15" y="-31" width="35" height="17" rx="3" class="paper" />
+<path d="M-10-24h21m-21 5h15" class="blues" />
+</g>
+</g>
+<path d="M497 93l-47-1-48 15 10 24 65-9 30-5z" class="teal o" />
+<path d="M414 108l-23 1-32 12q-8 5-3 10 2 3 8 1l15-4-17 10q-5 4-2 8 4 4 9 1l26-10 24-9z" class="o" fill="#deb08c" />
+<path d="M346 166v26" class="teals" />
+<path d="M338 188l8 13 8-13z" class="teal" />
+<g transform="translate(102 132) scale(0.78)">
+<path d="M0-15L3-4l11 4-11 4-3 11-4-11-11-4 11-4z" class="gold" />
+</g>
+<g transform="translate(480 143) scale(0.53)">
+<path d="M0-15L3-4l11 4-11 4-3 11-4-11-11-4 11-4z" class="gold" />
+</g>

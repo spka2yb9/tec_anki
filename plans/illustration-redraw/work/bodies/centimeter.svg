@@ -1,0 +1,16 @@
+<path d="M93 86h414v245H93z" class="bluep"/>
+<path d="M114 101l392 26-13 188-392-26z" class="paper"/>
+<path d="M135 151l345 23m-349 18 345 23m-347 18 345 23m-347 18 345 23" fill="none" stroke="#e6eaf0" stroke-width="2"/>
+<path d="M158 188h285" fill="none" stroke="#b74338" stroke-width="6" stroke-linecap="round"/>
+<circle cx="158" cy="188" r="5" class="coral o"/><circle cx="443" cy="188" r="5" class="coral o"/>
+<path d="M158 195v26m285-26v26" class="muted"/>
+<rect x="130" y="213" width="341" height="62" rx="6" fill="#f8ce72" class="o"/>
+<path d="M158 214v27m28.5-27v27m28.5-27v27m28.5-27v27m28.5-27v27m28.5-27v27m28.5-27v27m28.5-27v27m28.5-27v27m28.5-27v27m28.5-27v27" class="a"/>
+<path d="M172 215v16m28.5-16v16m28.5-16v16m28.5-16v16m28.5-16v16m28.5-16v16m28.5-16v16m28.5-16v16m28.5-16v16m28.5-16v16M164 215v10m16-10v10m13-10v10m16-10v10m13-10v10m16-10v10m13-10v10m16-10v10m13-10v10m16-10v10m12-10v10m16-10v10m13-10v10m16-10v10m13-10v10m16-10v10m13-10v10m16-10v10m13-10v10m16-10v10" fill="none" stroke="#76592e" stroke-width="2" stroke-linecap="round"/>
+<path d="M143 256h315" fill="none" stroke="#fff0c5" stroke-width="3" stroke-linecap="round"/>
+<path d="M151 138l-7-13m-6 23-14-5m325 14 12-12" class="corals"/>
+<g transform="translate(426 119) rotate(-20)">
+  <path d="M-47 0l22-10h109v20H-25z" fill="#e86452" class="o"/>
+  <path d="M-47 0l22-10v20z" fill="#eac497" class="o"/><path d="M-47 0l7-3v6z" class="ink"/>
+  <path d="M-18-3h91" fill="none" stroke="#fde9e3" stroke-width="3"/>
+</g>

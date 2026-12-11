@@ -1,6 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「that's my fault」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#238b83" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#d99a2b"/><path d="M0 -11l3.2 6.8 7.4 1-5.4 5.2 1.3 7.4L0 5.9l-6.5 3.5 1.3-7.4L-10.6 -3.2l7.4-1z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="テーブルに飲み物をこぼした人が、まわりにいる相手を見て自分の胸を指すイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="43" y="49" width="514" height="302" rx="23" class="goldp"/>
+<path d="M43 289q83-10 151 1 118 17 204-4 92-21 159 0v42q0 23-23 23H66q-23 0-23-23z" class="ground"/>
+<g transform="translate(395 78) rotate(0) scale(0.95 0.95)">
+<rect x="0" y="0" width="120" height="96" rx="5" class="blued o"/>
+<rect x="6" y="6" width="108" height="84" rx="3" class="bluep"/>
+<g transform="translate(73 25) rotate(0) scale(0.45 0.45)">
+<circle cx="0" cy="0" r="14" class="gold o"/>
+<path d="M0-26v5m0 42v5m-26-26h5m42 0h5m-44-18 4 4m28 28 4 4m-36 0 4-4m28-28 4-4" class="golds"/>
+</g>
+<path d="M6 67q32-22 57 2 18-18 51 1v20H6Z" class="green"/>
+<path d="M60 6v83M6 47h108" class="a"/>
+</g>
+<g transform="translate(184 164) rotate(0) scale(1.09 1.09)">
+<path d="M-49 103l6-42q4-18 28-25l22-3 17 4q24 8 26 28l5 38Z" class="blue o"/>
+<path d="M-31 69l-5 34m68-34 5 34" class="a"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M-29-27q15-20 44-13 12 2 16 22L33-4l9 12-10 5v8q-3 13-15 16l-19 0-6 10h-19l3-22q-10-9-10-23Z" fill="#d69d78" class="o"/>
+<path d="M-35 5q-10-8-5-21-8-14 7-19 0-13 15-13 9-11 23-5 17-7 24 6 15 2 10 19-13-4-20-11Q7-20-23-15-24-1-35 5Z" fill="#354457" class="o"/>
+<path d="M-26 0q-14-6-14 5 1 10 13 12" fill="#d69d78" class="o"/>
+<path d="M8-3l9-4" class="a"/>
+<path d="M13 22q7-11 17-3" class="a"/>
+</g>
+<path d="M-18 43q13 13 28-2" class="a"/>
+</g>
+<g transform="translate(435 172) rotate(0) scale(-1.04 1.04)">
+<path d="M-49 103l6-42q4-18 28-25l22-3 17 4q24 8 26 28l5 38Z" class="teal o"/>
+<path d="M-31 69l-5 34m68-34 5 34" class="a"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M-32-37q-21 9-22-9-3-16 12-19 14-4 18 12Z" fill="#354457" class="o"/>
+<path d="M-29-27q15-20 44-13 12 2 16 22L33-4l9 12-10 5v8q-3 13-15 16l-19 0-6 10h-19l3-22q-10-9-10-23Z" fill="#efbd97" class="o"/>
+<path d="M-35 0q-15-23 2-40 20-17 43-13 17 6 27 24Q13-29 4-39-9-25-26-17l-3 17Z" fill="#354457" class="o"/>
+<path d="M-26 0q-14-6-14 5 1 10 13 12" fill="#efbd97" class="o"/>
+<path d="M9-1h6" class="a"/>
+<path d="M15 20q7 5 14-1" class="a"/>
+<circle cx="16" cy="0" r="2" class="ink"/>
+</g>
+<path d="M-18 43q13 13 28-2" class="a"/>
+</g>
+<path d="M76 265l58-23h337l57 23v45H76Z" class="goldp o"/>
+<path d="M76 265h451" class="a"/>
+<path d="M261 276q19-17 38-7 21-7 41 5 15 8 11 17-9 11-36 7-15 5-39-3-18 0-15-19Z" class="bluep o"/>
+<g transform="translate(283 250) rotate(72) scale(0.92 0.92)">
+<path d="M-25-23h47l-6 42h-35Z" class="coral o"/>
+<ellipse cx="-2" cy="-24" rx="24" ry="8" class="paper"/>
+<path d="M19-14q20-6 18 10-1 9-17 9" class="a"/>
+</g>
+<path d="M210 218L237 245L202 213" fill="none" stroke="#2f4055" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210 218L237 245L202 213" class="blues" style="stroke-width:18"/>
+<g transform="translate(202 213) rotate(-137.56377021146503) scale(0.85 0.85)">
+<path d="M-8-9H2l8-4q4-1 4 3L8-5h12q8 1 7 6 0 6-8 7H-8Z" fill="#d69d78" class="o"/>
+</g>
+<path d="M193 208l7 6-6 8m-10-15-7-12" class="golds"/>
+<path d="M408 228L391 252L378 264" fill="none" stroke="#2f4055" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M408 228L391 252L378 264" class="teals" style="stroke-width:18"/>
+<g transform="translate(378 264) rotate(137.29061004263855) scale(0.85 0.85)">
+<path d="M-8-9H2l8-4q4-1 4 3L8-5h12q8 1 7 6 0 6-8 7H-8Z" fill="#efbd97" class="o"/>
+</g>
+<rect x="370" y="270" width="50" height="15" rx="4" class="paper"/>
+<path d="M384 272l17 8" class="a"/>
+<path d="M302 238q14-10 17 2-5 9-12 8Zm25 10q15-6 15 7-5 7-14 4Z" class="blue o"/>
 </svg>

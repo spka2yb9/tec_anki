@@ -1,0 +1,37 @@
+<rect x="43" y="42" width="514" height="316" rx="27" class="violetp"/>
+<path d="M44 298Q300 273 556 298v30q0 29-27 29H71q-27 0-27-29Z" class="bluep"/>
+<rect x="82" y="74" width="142" height="115" rx="5" class="bluep o"/>
+<circle cx="200" cy="98" r="10" class="gold"/>
+<path d="M83 154.5l44.02 -15 36.92 10 59.64 -12v51.5h-141Z" class="greenp"/>
+<path d="M153 74v115M82 131.5h142" class="a"/>
+<rect x="363" y="168" width="104" height="149" rx="16" class="blued o"/>
+<g transform="translate(340 232) scale(-1.28 1.28)">
+<path d="M-12-18h25v25q-15 10-25 0Z" class="o" fill="#b57658"/>
+<path d="M-13 1Q-46 5-51 34l-6 47H55l-6-47Q45 7 14 1 0 17-13 1Z" class="violet o"/>
+<path d="M-36 43l4 37m66-37-3 37" class="a"/>
+</g>
+<g transform="translate(331 195) rotate(-16) scale(-1.29 1.29)">
+
+<path d="M-29-15q4-23 25-24 26-4 30 17l3 21 9 10-10 4q-4 22-22 24Q-25 36-29 14Z" class="o" fill="#b57658"/>
+<path d="M-28 6q-8-10-5-25 4-22 24-24 27-7 38 15l1 17Q19-12 12-23q-14 16-32 14l-2 15Z" class="o" fill="#394455"/>
+<ellipse cx="-24" cy="4" rx="5" ry="6.5" fill="#b57658" class="o"/>
+<circle cx="16" cy="5" r="2.6" class="ink"/>
+<path d="M9 0q6 0 11-5" class="a"/>
+<path d="M10 24q6-7 13-3" class="a"/>
+</g>
+<path d="M116 295h372l42 39H73Z" class="goldp o"/>
+<path d="M74 335h456v17H74Z" class="goldd o"/>
+<path d="M305 247l-25 38h-32l2 17 54 2q11-1 16-10l24-30" class="violet o"/>
+<path d="M246 299q-9-2-12-8-4-7 4-11 8 0 14 6Z" class="o" fill="#b57658"/>
+<path d="M377 269l-21 30q-7 12-21 4l-14-9-16-62 16-6 22 48 14-24" class="violet o"/>
+<path d="M305 238q-10-10-10-23 1-9 7-7l7 9 3-11q3-6 8-2 4 5 1 14l2 11-6 9Z" class="o" fill="#b57658"/>
+<ellipse cx="171" cy="302" rx="64" ry="18" class="paper"/>
+<path d="M130 292q-14-11 2-20 16-8 46 1 20-2 22 10 1 12-11 14h-52Z" class="gold o"/>
+<path d="M136 288q-5-7 8-10l38 1q15 4 9 11Z" class="goldp o"/>
+<g transform="translate(449 290) rotate(0) scale(0.66)">
+<path d="M30-19h10q23 1 22 18-1 17-28 17v-10q17-1 17-7t-15-8Z" class="teal o"/>
+<path d="M-36-25h71v38Q33 33 14 35h-28q-21-2-22-21Z" class="teal o"/>
+<ellipse cx="0" cy="-25" rx="36" ry="10" class="paper"/>
+<ellipse cx="0" cy="-24" rx="27" ry="6" class="goldd"/>
+</g>
+<path d="M286 210q-16 10-29 2m27 13q-14 8-24 2" class="blues"/>

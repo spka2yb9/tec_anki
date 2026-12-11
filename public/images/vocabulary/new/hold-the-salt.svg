@@ -1,6 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「hold the salt」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#238b83" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#d99a2b"/><path d="M0 -11l3.2 6.8 7.4 1-5.4 5.2 1.3 7.4L0 5.9l-6.5 3.5 1.3-7.4L-10.6 -3.2l7.4-1z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="料理を出す人がソルトシェーカーを持ち上げると、客が手を差し出して塩を足さないように頼むイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="43" y="42" width="514" height="316" rx="27" class="goldp"/>
+<path d="M44 298Q300 273 556 298v30q0 29-27 29H71q-27 0-27-29Z" class="tealp"/>
+<g transform="translate(160 250.32) scale(1.08 1.08)">
+<path d="M-12-18h25v25q-15 10-25 0Z" class="o" fill="#bd7c60"/>
+<path d="M-13 1Q-46 5-51 34l-6 47H55l-6-47Q45 7 14 1 0 17-13 1Z" class="violet o"/>
+<path d="M-36 43l4 37m66-37-3 37" class="a"/>
+</g>
+<g transform="translate(160 219) rotate(0) scale(1.08 1.08)">
+
+<path d="M-29-15q4-23 25-24 26-4 30 17l3 21 9 10-10 4q-4 22-22 24Q-25 36-29 14Z" class="o" fill="#bd7c60"/>
+<path d="M-28 6q-11-7-7-16-8-10 2-18-1-16 14-17 8-8 23-2 17-2 21 10 13 2 11 12-2 6-11 1Q9-19-3-23q-5 10-18 8L-22 4Z" class="o" fill="#394455"/>
+<ellipse cx="-24" cy="4" rx="5" ry="6.5" fill="#bd7c60" class="o"/>
+<circle cx="16" cy="3" r="2.6" class="ink"/>
+<ellipse cx="20" cy="22" rx="5.5" ry="4.7" class="ink"/>
+</g>
+<g transform="translate(453 232.32) scale(-1.08 1.08)">
+<path d="M-12-18h25v25q-15 10-25 0Z" class="o" fill="#efbd99"/>
+<path d="M-13 1Q-46 5-51 34l-6 47H55l-6-47Q45 7 14 1 0 17-13 1Z" class="teal o"/>
+<path d="M-36 43l4 37m66-37-3 37" class="a"/>
+</g>
+<g transform="translate(453 201) rotate(0) scale(-1.08 1.08)">
+<path d="M-32 9q-7-27 8-43 17-16 40-5 23 7 16 40l3 35q-20 14-53 3l-13-8Z" class="o" fill="#394455"/>
+<path d="M-29-15q4-23 25-24 26-4 30 17l3 21 9 10-10 4q-4 22-22 24Q-25 36-29 14Z" class="o" fill="#efbd99"/>
+<path d="M-29 7q-10-19-3-32 10-23 34-19 21 2 27 21 2 5-2 16Q14-12 8-24q-8 15-27 15l-3 15Z" class="o" fill="#394455"/>
+<ellipse cx="-24" cy="4" rx="5" ry="6.5" fill="#efbd99" class="o"/>
+<circle cx="16" cy="3" r="2.6" class="ink"/>
+<path d="M10 19q7 7 13 0" class="a"/>
+</g>
+<path d="M225 67h150q11 0 11 11v55q0 11-11 11H256l-22 15v-15h-9q-11 0-11-11v-55q0-11 11-11Z" class="paper"/>
+<g transform="translate(299 104) rotate(0) scale(0.76)">
+<path d="M-16-17h34l4 39h-42Z" class="paper"/>
+<path d="M-16-17q-2-16 15-18 18 0 18 18Z" class="blued o"/>
+<circle cx="-5" cy="-27" r="2.2" class="goldp"/>
+<circle cx="4" cy="-26" r="2.2" class="goldp"/>
+</g>
+<circle cx="298" cy="102" r="31" class="corals" style="stroke-width:5"/>
+<path d="M276.3 123.7l43.4 -43.4" class="corals" style="stroke-width:5"/>
+<ellipse cx="288" cy="311" rx="177" ry="43" class="goldd o"/>
+<ellipse cx="288" cy="302" rx="171" ry="33" class="goldp o"/>
+<ellipse cx="309" cy="296" rx="73" ry="27" class="paper"/>
+<g transform="translate(291 293) rotate(17) scale(0.5)">
+<path d="M-28 13Q-30-15 23-15 28 14-28 13Z" class="green o"/>
+<path d="M-29 20Q-10 5 13-7" class="greens"/>
+</g>
+<g transform="translate(322 298) rotate(-11) scale(0.51)">
+<path d="M-28 13Q-30-15 23-15 28 14-28 13Z" class="green o"/>
+<path d="M-29 20Q-10 5 13-7" class="greens"/>
+</g>
+<circle cx="314" cy="291" r="9" class="coral o"/>
+<path d="M421 226l-47 15-18 8 9 17 25-5 41-10" class="teal o"/>
+<g transform="translate(352 237) rotate(-48) scale(0.83)">
+<path d="M-14-15h33l6 45h-45Z" class="paper"/>
+<path d="M-14-15q0-18 16-17 17 0 17 17Z" class="blued o"/>
+<circle cx="-3" cy="-23" r="2.2" class="goldp"/>
+<circle cx="5" cy="-25" r="2.2" class="goldp"/>
+</g>
+<path d="M362 241q11-2 16 3 4 6-3 12l-11 4-7-11Z" class="o" fill="#efbd99"/>
+<path d="M189 248l29 17 33-34 13 10-33 46q-6 7-17 3l-40-23" class="violet o"/>
+<path d="M247 235q2-13 7-19l8-16q4-5 8-2 3 3-1 8l-5 10 12-6q7-4 9 1 4 4-2 8l-12 10 10-1q6 0 6 5 0 4-7 5l-18 4Z" class="o" fill="#bd7c60"/>
 </svg>

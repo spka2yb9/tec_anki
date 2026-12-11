@@ -1,0 +1,23 @@
+<rect x="79" y="77" width="442" height="248" rx="24" class="goldp" />
+<rect x="171" y="86" width="258" height="219" rx="10" class="o" fill="#d5b393"/><rect x="182" y="97" width="236" height="197" rx="5" class="bluep o" />
+<circle cx="323" cy="142" r="24" class="gold" />
+<g transform="translate(197 166) scale(0.6)"><path d="M2 42Q-9 25 10 14q8-5 19-3Q34-11 56-9q16 1 26 21 14-9 27 2 18 11 11 28Z" class="paper" /></g>
+<g transform="translate(330 166) scale(0.57)"><path d="M2 42Q-9 25 10 14q8-5 19-3Q34-11 56-9q16 1 26 21 14-9 27 2 18 11 11 28Z" class="paper" /></g>
+<path d="M183 203q70-30 130-5 62-18 104-4v101H183Z" class="greenp" />
+<path d="M300 100v194M183 183h234" fill="none" stroke="#fffefd" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 92h380" class="a" />
+<circle cx="111" cy="92" r="6" class="gold o" />
+<circle cx="489" cy="92" r="6" class="gold o" />
+<path d="M128 96h110q-6 53-38 115 4 28 14 91h-82q16-64 10-96-9-40-14-110Zm343 0H361q6 53 38 115-4 28-14 91h82q-16-64-10-96 9-40 14-110Z" class="coral o" />
+<path d="M153 103q4 68 21 102l-10 90m36-192q-10 62-25 102m271-102q-4 68-21 102l10 90m-36-192q10 62 25 102" fill="none" stroke="#f3a495" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M231 178L199 178" fill="none" stroke="#a66b15" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M199 178L214.45 170.91L214.45 185.09Z" fill="#a66b15"/>
+<path d="M369 178L401 178" fill="none" stroke="#a66b15" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M401 178L385.55 185.09L385.55 170.91Z" fill="#a66b15"/>
+<path d="M264 179l-33 113h141l-48-113Z" class="goldp" opacity=".54"/>
+<path d="M254 330v-38q13-34 45-34 39 0 45 34v38Z" class="teal o" />
+<path d="M267 284q-42-22-61-68" fill="none" stroke="#2f4055" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><path d="M267 284q-42-22-61-68" fill="none" stroke="#238b83" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="203" cy="213" rx="11" ry="8" class="o" fill="#f3c7a5" transform="rotate(-57 203 213)"/>
+<path d="M330 284q43-22 62-68" fill="none" stroke="#2f4055" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><path d="M330 284q43-22 62-68" fill="none" stroke="#238b83" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="395" cy="213" rx="11" ry="8" class="o" fill="#f3c7a5" transform="rotate(-43 395 213)"/>
+<circle cx="300" cy="240" r="35" class="o" fill="#f3c7a5"/>
+<path d="M266 243q-9-18 5-33 9-13 29-13 26 0 34 20 4 10 1 21l-11 22q-24 8-50-6Z" class="o" fill="#463d52"/>
+<path d="M313 155h18m-9 -9v18" class="golds" />

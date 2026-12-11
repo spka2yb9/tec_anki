@@ -1,0 +1,28 @@
+<rect x="81" y="74" width="438" height="252" rx="22" class="blued" />
+<path d="M81 254q100-13 170 8 123-28 268-8v49q0 23-23 23H105q-24 0-24-24Z" class="violetp" />
+<g transform="translate(87 112) scale(1.06)"><path d="M0 60Q6 28 48 32 56 5 95 7 109-9 147 1 167 6 183 27 219 15 242 48 280 39 294 66v13H0Z" class="violetd" /></g>
+<g transform="translate(224 109) scale(0.98)"><path d="M0 60Q6 28 48 32 56 5 95 7 109-9 147 1 167 6 183 27 219 15 242 48 280 39 294 66v13H0Z" class="ink" /></g>
+<g transform="translate(88 132) scale(0.88)"><path d="M0 60Q6 28 48 32 56 5 95 7 109-9 147 1 167 6 183 27 219 15 242 48 280 39 294 66v13H0Z" class="ink" /></g>
+<g transform="translate(174 150) scale(0.89)"><path d="M0 60Q6 28 48 32 56 5 95 7 109-9 147 1 167 6 183 27 219 15 242 48 280 39 294 66v13H0Z" class="violetd" /></g>
+<path d="M101 230q45 3 77-5m194-9q55 7 109-4" fill="none" stroke="#727a93" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(99 242) scale(0.74)"><rect x="0" y="24" width="78" height="70" rx="1" class="paper" />
+<path d="M-7 30l45-30 47 30Z" class="violetd o" />
+<rect x="14" y="43" width="18" height="17" rx="2" class="bluep o" />
+<rect x="48" y="53" width="16" height="40" rx="2" class="blued o" /></g>
+<g transform="translate(187 257) scale(0.63)"><rect x="0" y="24" width="78" height="70" rx="1" class="paper" />
+<path d="M-7 30l45-30 47 30Z" class="blued o" />
+<rect x="14" y="43" width="18" height="17" rx="2" class="bluep o" />
+<rect x="48" y="53" width="16" height="40" rx="2" class="blued o" /></g>
+<g transform="translate(263 231) scale(0.88)"><rect x="0" y="24" width="78" height="70" rx="1" class="paper" />
+<path d="M-7 30l45-30 47 30Z" class="corald o" />
+<rect x="14" y="43" width="18" height="17" rx="2" class="bluep o" />
+<rect x="48" y="53" width="16" height="40" rx="2" class="blued o" /></g>
+<g transform="translate(360 255) scale(0.65)"><rect x="0" y="24" width="78" height="70" rx="1" class="paper" />
+<path d="M-7 30l45-30 47 30Z" class="violetd o" />
+<rect x="14" y="43" width="18" height="17" rx="2" class="bluep o" />
+<rect x="48" y="53" width="16" height="40" rx="2" class="blued o" /></g>
+<g transform="translate(429 238) scale(0.8)"><rect x="0" y="24" width="78" height="70" rx="1" class="paper" />
+<path d="M-7 30l45-30 47 30Z" class="blued o" />
+<rect x="14" y="43" width="18" height="17" rx="2" class="bluep o" />
+<rect x="48" y="53" width="16" height="40" rx="2" class="blued o" /></g>
+<path d="M95 317h412" fill="none" stroke="#bcaec9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

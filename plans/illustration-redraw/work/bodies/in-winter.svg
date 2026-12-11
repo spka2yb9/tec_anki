@@ -1,0 +1,28 @@
+<rect x="54" y="76" width="492" height="252" rx="30" class="bluep" />
+<path d="M56 257q112-73 252-12t237-26v73q0 35-34 35H84q-28 0-28-30z" class="paper" />
+<path d="M58 304q114-38 207-20t276-28" class="blues" style="stroke:#9cb6d0"/>
+<path d="M104 226l56-84 53 84h-37l34 39-106 3 35-41z" class="teal o" />
+<path d="M110 226l51-82 23 40-24-7-16 30zm22 30 35-16 18 13-15-1-22 13z" class="paper" />
+<path d="M360 206l60-55 70 55v64H360z" class="o" fill="#bf9476"/>
+<path d="M352 207l67-66 79 65-27-7-51-44-44 50z" class="paper" />
+<rect x="397" y="220" width="35" height="50" rx="3" class="teal o" />
+<rect x="450" y="216" width="24" height="26" rx="4" class="goldp o" />
+<g transform="translate(278 204) scale(0.85)">
+  <path d="M-14 26h26v35h-26z" class="o" fill="#f3c7a5"/><path d="M-15 49-47 64Q-58 73-61 94l-5 33H67l-5-35Q59 74 44 66L13 48Q4 64-15 49Z" class="violet o" /><path d="M-45 3q-5-56 40-61Q44-62 48-16L53 31Q24 43-40 29z" class="o" fill="#394155"/><path d="M47-9L56 3 45 8 43 19Q36 43 7 45-27 45-34 16-50 15-49 1q0-12 12-10-1-29 22-39Q15-62 38-40 48-30 47-9Z" class="o" fill="#f3c7a5"/><path d="M-40 8Q-59-34-30-52-5-69 23-53 46-44 46-18 19-26 9-39-11-10-40 8Z" class="o" fill="#394155"/><circle cx="32" cy="-3" r="2.5" class="ink" /><path d="M23 18q6 5 13-1" class="a" stroke-width="2"/>
+</g>
+<path d="M239 196q-4-28 20-42 28-11 47 12l8 25q-43-15-75 5z" class="coral o" />
+<circle cx="276" cy="154" r="13" class="coral o" />
+<path d="M243 186q38-13 64-6l6 11q-42-7-71 7z" class="corald o" />
+<path d="M240 239q36 20 67 3l-6 22-12 1 8 40h-19l-7-38-25-13z" class="gold o" />
+<circle cx="84" cy="138" r="4" class="paper" />
+<circle cx="141" cy="110" r="5" class="paper" />
+<circle cx="218" cy="140" r="5" class="paper" />
+<circle cx="328" cy="111" r="7" class="paper" />
+<circle cx="355" cy="154" r="5" class="paper" />
+<circle cx="381" cy="104" r="4" class="paper" />
+<circle cx="510" cy="128" r="5" class="paper" />
+<circle cx="494" cy="176" r="4" class="paper" />
+<circle cx="329" cy="234" r="3" class="paper" />
+<circle cx="93" cy="191" r="4" class="paper" />
+<circle cx="202" cy="267" r="3" class="paper" />
+<path d="M77 311l26-7m408-8 22-9" class="blues" />

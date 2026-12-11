@@ -1,0 +1,16 @@
+<path d="M87 92h424v228H87z" class="goldp"/>
+<path d="M87 291h424v41H87z" class="ground"/>
+<path d="M339 91h151v26H339z" fill="#b88b60" class="o"/>
+<path d="M337 158h155v25H337z" fill="#b88b60" class="o"/>
+<path d="M472 118v40m-109 25v32m-2-24 22-8m87 0v100" class="a"/>
+<path d="M367 126h51v30h-51z" class="tealp o"/><path d="M381 127v29m24-29v29" class="a"/>
+<path d="M432 122h34v36h-34z" class="coral o"/><path d="M440 139h18" class="a"/>
+<path d="M142 312q17-61 36-82 25-26 69-26l43 29-29 88H138z" class="blue o"/>
+<path d="M211 222l18-28 46 9-16 36z" fill="#f3c7a5" class="o"/>
+<path d="M238 204q-31-13-27-47 4-28 24-38 22-9 52-2 29 6 43 33l-2 16 13 14-13 7-5 20q-5 18-33 16z" fill="#f3c7a5" class="o"/>
+<path d="M218 193q-27-25-11-61 17-35 61-30 44 1 58 40-26-4-46-20-15 25-40 22l1 37z" fill="#4e4354" class="o"/>
+<path d="M242 171q-11-8-17 0-5 12 13 19m55-14 15 6m-8-13 1 12m3 19q-7-8-15-3" class="a"/>
+<path d="M242 235q35 3 49 31l29 10 30-36q8-11 17-4 8 6 1 17l-34 53q-6 10-20 6l-72-31z" class="blue o"/>
+<path d="M347 245l9-24q3-9 11-6 6 2 4 10l-4 16" fill="#f3c7a5" class="o"/>
+<path d="M323 152l-12-24 18 9 9-17 5 22 19-4-18 16 17 15-23-2-7 19-3-21-18-6z" fill="#ffcf68" class="o"/>
+<path d="M159 184q5-25 23-44m-7 53q5-19 15-27" class="corals"/>

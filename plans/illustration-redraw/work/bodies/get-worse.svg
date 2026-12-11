@@ -1,0 +1,32 @@
+<rect x="79" y="75" width="443" height="247" rx="24" class="violetp" />
+<rect x="407" y="97" width="85" height="99" rx="9" class="paper" /><rect x="415" y="105" width="69" height="83" rx="3" class="blued" /><path d="M463.95 117.78999999999999a14 14 0 1 0 12 22q-19 0-12-22Z" class="goldp" /><circle cx="438.45" cy="125.71" r="2" class="goldp" /><path d="M416 161.35000000000002l30.599999999999998 -16 22.1 11 20.4 -10v26.65h-67Z" class="violetd" /><path d="M449.5 104V189M414 150.46H485" fill="none" stroke="#fffefd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="299" cy="319" rx="206" ry="17" class="ground" />
+<rect x="101" y="181" width="103" height="102" rx="12" class="paper" />
+<g transform="translate(147 216) scale(0.5 0.5) rotate(0)"><path d="M-13 29q-2 13-22 17-22 7-25 26l-5 43H59l-5-44q-5-20-30-26-13-4-15-14Z" class="violet o" /><path d="M-13 31l-2 16q12 16 28-1l-2-16Z" class="o" fill="#b78065"/><path d="M-43 77l-3 35m86-35 4 35" fill="none" stroke="#2f4055" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-32-11Q-32-38 0-39q28 0 33 22l2 12 10 11-11 5q-1 20-17 27-19 6-34-7-12-9-15-25Z" class="o" fill="#b78065"/>
+<path d="M-29 10Q-46-5-38-26q4-11 16-13 4-13 22-9 10-7 23 4 13 0 16 13 5 14-6 23l-5-14q-14 6-28-2-18 14-29 10Z" class="o" fill="#463d52"/>
+<path d="M-29-2q-16-6-14 9 2 10 15 11" class="o" fill="#b78065"/>
+<path d="M-34 8q4-4 7 2" fill="none" stroke="#a4715f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 -2q4-5 9 0" fill="none" stroke="#2f4055" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="23" cy="21" rx="5" ry="3" class="ink" />
+
+</g>
+<g transform="translate(166 207) scale(0.4)"><path d="M0 15l12-13M4 25l19-3m-18 12 13 5" fill="none" stroke="#d99a2b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M215 235L275 235" fill="none" stroke="#b74338" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M275 235L259.55 242.09L259.55 227.91Z" fill="#b74338"/>
+<g transform="translate(343 194) scale(1.07 1.07) rotate(10)"><path d="M-13 29q-2 13-22 17-22 7-25 26l-5 43H59l-5-44q-5-20-30-26-13-4-15-14Z" class="violet o" /><path d="M-13 31l-2 16q12 16 28-1l-2-16Z" class="o" fill="#b78065"/><path d="M-43 77l-3 35m86-35 4 35" fill="none" stroke="#2f4055" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-32-11Q-32-38 0-39q28 0 33 22l2 12 10 11-11 5q-1 20-17 27-19 6-34-7-12-9-15-25Z" class="o" fill="#b78065"/>
+<path d="M-29 10Q-46-5-38-26q4-11 16-13 4-13 22-9 10-7 23 4 13 0 16 13 5 14-6 23l-5-14q-14 6-28-2-18 14-29 10Z" class="o" fill="#463d52"/>
+<path d="M-29-2q-16-6-14 9 2 10 15 11" class="o" fill="#b78065"/>
+<path d="M-34 8q4-4 7 2" fill="none" stroke="#a4715f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 -2q4-5 9 0" fill="none" stroke="#2f4055" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="23" cy="21" rx="5" ry="3" class="ink" />
+
+</g>
+<path d="M362 283q35-17 36-53" fill="none" stroke="#2f4055" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/><path d="M362 283q35-17 36-53" fill="none" stroke="#816eb2" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="398" cy="229" rx="12" ry="7" class="o" fill="#b78065" transform="rotate(-56 398 229)"/>
+<g transform="translate(389 209) scale(0.88)"><path d="M0 15l12-13M4 25l19-3m-18 12 13 5" fill="none" stroke="#b74338" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(431 221) scale(0.9)"><path d="M0 15l12-13M4 25l19-3m-18 12 13 5" fill="none" stroke="#e86452" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M343 139l-2-15m18 14 8-13" class="corals" />
+<path d="M472 269q26-4 19 17-4 8-18 6" class="a" /><path d="M438 261h38l-3 35q-2 7-16 7t-16-7Z" class="blue o" /><ellipse cx="457" cy="261" rx="19" ry="5" class="paper" />
+<path d="M426 309h78" fill="none" stroke="#b08a62" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="174" cy="198" r="6" class="goldp" />

@@ -1,0 +1,38 @@
+<rect x="43" y="42" width="514" height="316" rx="27" class="tealp"/>
+<path d="M44 298Q300 273 556 298v30q0 29-27 29H71q-27 0-27-29Z" class="bluep"/>
+<path d="M87 248l29-31 87-6 39-27h54l58 26 39 36-15 58H84Z" class="blue o"/>
+<path d="M111 240h249l26 39H91Z" class="blued o"/>
+<path d="M121 218l13-93 47-33 180 89-22 32-95-23-17 30Z" class="bluep o"/>
+<path d="M141 138l23-17 134 73m-166 10 35-62" class="blues"/>
+<path d="M175 226l44-27 53 2 43 26Z" class="ink"/>
+<rect x="183" y="224" width="88" height="39" rx="6" class="violet o"/>
+<path d="M191 233h70m-70 9h70m-70 9h70" class="blues"/>
+<rect x="283" y="232" width="33" height="31" rx="6" class="teal o"/>
+<circle cx="307" cy="243" r="5" class="gold o"/>
+<rect x="89" y="276" width="81" height="20" rx="7" class="goldp o"/>
+<rect x="286" y="276" width="87" height="20" rx="7" class="goldp o"/>
+<path d="M180 286h100m-96 9h91" class="blues"/>
+<g transform="translate(451 236.03) scale(-1.07 1.07)">
+<path d="M-12-18h25v25q-15 10-25 0Z" class="o" fill="#c58161"/>
+<path d="M-13 1Q-46 5-51 34l-6 47H55l-6-47Q45 7 14 1 0 17-13 1Z" class="violet o"/>
+<path d="M-36 43l4 37m66-37-3 37" class="a"/>
+</g>
+<g transform="translate(451 205) rotate(0) scale(-1.07 1.07)">
+
+<path d="M-29-15q4-23 25-24 26-4 30 17l3 21 9 10-10 4q-4 22-22 24Q-25 36-29 14Z" class="o" fill="#c58161"/>
+<path d="M-28 6q-11-7-7-16-8-10 2-18-1-16 14-17 8-8 23-2 17-2 21 10 13 2 11 12-2 6-11 1Q9-19-3-23q-5 10-18 8L-22 4Z" class="o" fill="#394455"/>
+<ellipse cx="-24" cy="4" rx="5" ry="6.5" fill="#c58161" class="o"/>
+<path d="M9 2q6 6 12 0" class="a"/>
+<path d="M10 19q7 7 13 0" class="a"/>
+</g>
+<path d="M431 225l-52-9-21-25-12 10 20 32q5 6 13 7l47 13" class="violet o"/>
+<path d="M345 201q-11-4-16-11-4-7 4-11 3-1 8 6 9-5 14 0l7 10Z" class="o" fill="#c58161"/>
+<path d="M336 188l-65 38" class="a" style="stroke-width:4"/>
+<path d="M286 219l-15 9" class="golds" style="stroke-width:6"/>
+<g transform="translate(369 112) rotate(0) scale(0.86)">
+<circle cx="0" cy="0" r="34" class="paper"/>
+<path d="M-17 16 17-14" class="a" style="stroke-width:5"/>
+<path d="M-16 15l12-11" class="golds" style="stroke-width:8"/>
+<path d="M-7 11l-4-5m13-4-4-5" class="a"/>
+</g>
+<path d="M406 106h14m-7 -7v14" class="golds"/>

@@ -11,7 +11,6 @@
     "validate:content": "vitest run src/content/content.test.ts src/content/grammar",
     "preview": "vite preview",
     "build:vocab": "node scripts/build-new-vocab.mjs",
-    "build:illustrations": "node scripts/build-new-illustrations.mjs",
     "icons": "node scripts/make-icons.mjs"
   },
   "dependencies": {

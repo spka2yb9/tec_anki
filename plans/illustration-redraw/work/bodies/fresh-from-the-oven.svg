@@ -1,0 +1,23 @@
+<rect x="81" y="75" width="438" height="247" rx="24" class="goldp" />
+<rect x="101" y="92" width="252" height="203" rx="11" class="blued o" />
+<rect x="111" y="103" width="232" height="36" rx="7" class="blue o" />
+<circle cx="140" cy="119" r="8" class="paper" />
+<circle cx="178" cy="119" r="8" class="paper" />
+<rect x="258" y="109" width="64" height="18" rx="4" class="ink" />
+<rect x="117" y="145" width="218" height="120" rx="11" class="ink" />
+<path d="M128 231h194m-163-27h145" fill="none" stroke="#aab7c5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M116 260h224l-8 50H129Z" class="blue o" />
+<path d="M139 279h182" fill="none" stroke="#c8d6e2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M218 237l217-1 52 18-15 20H236Z" class="ink" />
+<path d="M224 229h225l37 20-245 13Z" class="blue o" />
+<path d="M242 232h191l25 14-212 9Z" class="paper" />
+<g transform="translate(277 234)"><path d="M-25 9q-7-6-4-16 6-18 30-20 25-2 32 17 5 12-3 18Z" class="o" fill="#dfab61"/>
+<path d="M-17-8q6-9 14-10m4 8q6-9 13-8" fill="none" stroke="#fff2d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(341 225)"><path d="M-25 9q-7-6-4-16 6-18 30-20 25-2 32 17 5 12-3 18Z" class="o" fill="#dfab61"/>
+<path d="M-17-8q6-9 14-10m4 8q6-9 13-8" fill="none" stroke="#fff2d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(403 232)"><path d="M-25 9q-7-6-4-16 6-18 30-20 25-2 32 17 5 12-3 18Z" class="o" fill="#dfab61"/>
+<path d="M-17-8q6-9 14-10m4 8q6-9 13-8" fill="none" stroke="#fff2d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M283 197q-13-12-1-22 10-12-2-26m56 43q-12-15-1-30 7-9-3-22m65 58q-12-12-3-22 10-9 1-20" fill="none" stroke="#fffefd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M498 249l-30-17q-15-7-30 0l-13 7q-8 4-3 10 4 6 16 1-10 8-4 18 5 10 18 11l48-8Z" class="coral o" />
+<path d="M490 244l-8 29m4-23 11 3m-14 5 13 3" fill="none" stroke="#fde9e3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M405 131h16m-8 -8v16" class="golds" />

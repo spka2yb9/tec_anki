@@ -14,6 +14,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a1-word-order', 'a1-coordination', 'a1-noun-groups',
         'a1-objects-or-no-object', 'a1-place-time-order', 'a1-explicit-subjects',
         'a1-sentence-transfer', 'a1-introductions-and-references',
+        // 実践・応用
+        'a1-compose-self-and-daily-life', 'a1-error-or-unnatural', 'a1-spoken-missing-words',
       ],
     },
     {
@@ -30,6 +32,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
       topicIds: [
         'a1-present', 'a1-third-person', 'a1-have-got',
         'a1-like-ing', 'a1-present-habits-and-facts', 'a1-agreement-transfer',
+        // 実践・応用
+        'a1-choose-like-forms', 'a1-error-verb-forms',
       ],
     },
     {
@@ -39,6 +43,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a1-subject-pronouns', 'a1-nouns', 'a1-articles',
         'a1-possessives', 'a1-demonstratives', 'a1-objects',
         'a1-determiner-choices', 'a1-ordering-food',
+        // 実践・応用
+        'a1-error-nouns-and-articles',
       ],
     },
     {
@@ -47,6 +53,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
       topicIds: [
         'a1-be-questions', 'a1-do-questions', 'a1-wh-questions',
         'a1-past-questions', 'a1-quantity-questions', 'a1-dialogue-answering',
+        // 実践・応用
+        'a1-error-questions-and-answers', 'a1-spoken-short-replies',
       ],
     },
     {
@@ -63,6 +71,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
       topicIds: [
         'a1-adjectives', 'a1-place', 'a1-time',
         'a1-frequency', 'a1-intensity', 'a1-prepositions-around-us', 'a1-signs-and-where',
+        // 実践・応用
+        'a1-error-direct-translation',
       ],
     },
     {
@@ -71,6 +81,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
       topicIds: [
         'a1-can', 'a1-imperative', 'a1-there',
         'a1-would-like', 'a1-let-us', 'a1-can-requests', 'a1-short-help',
+        // 実践・応用
+        'a1-choose-ability-habit-now', 'a1-choose-have-there-be', 'a1-nuance-direct-or-polite',
       ],
     },
   ],
@@ -83,6 +95,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a2-past-verb-forms', 'a2-past-be-or-did', 'a2-past-events-in-order',
         'a2-past-progressive-overlap', 'a2-past-progressive-interruption', 'a2-past-habit-questions',
         'a2-past-there-was', 'a2-past-followup-conversation', 'a2-past-spoken-endings',
+        // 実践・応用
+        'a2-choose-used-to-or-past',
       ],
     },
     {
@@ -93,6 +107,9 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a2-future-going-to-form', 'a2-future-will-commitment', 'a2-future-timetable',
         'a2-future-meeting-questions', 'a2-future-prediction-clues', 'a2-future-time-distance',
         'a2-future-calendar-time', 'a2-future-following-plan',
+        // 実践・応用
+        'a2-choose-future-form-in-talk', 'a2-compose-plans-and-conditions', 'a2-spoken-gonna-wanna',
+        'a2-nuance-how-sure',
       ],
     },
     {
@@ -104,6 +121,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a2-perfect-experience-followup', 'a2-perfect-recent-events', 'a2-perfect-finished-period',
         'a2-perfect-present-checklist', 'a2-perfect-how-long-context', 'a2-perfect-move-between-times',
         'a2-time-at-the-information-desk',
+        // 実践・応用
+        'a2-compose-experiences', 'a2-error-duration-and-tense', 'a2-spoken-contracted-s',
       ],
     },
     {
@@ -114,6 +133,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a2-superlative', 'a2-determiners', 'a2-compare-amount-practice',
         'a2-compare-quantity-sufficiency', 'a2-compare-form-practice', 'a2-compare-same-level',
         'a2-superlative-range', 'a2-compare-group-scope', 'a2-superlative-form-and-choice',
+        // 実践・応用
+        'a2-choose-few-or-a-few', 'a2-error-comparisons',
       ],
     },
     {
@@ -125,6 +146,9 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a2-modal-may-might-possibility', 'a2-modal-obligation-practice', 'a2-modal-prohibition-or-choice',
         'a2-modal-advice-practice', 'a2-modal-suggestions', 'a2-modal-offers',
         'a2-modal-permission-alternatives', 'a2-modal-ask-and-reply', 'a2-modal-notes-and-rules', 'a2-requests-in-conversation',
+        // 実践・応用
+        'a2-choose-must-or-have-to', 'a2-compose-shopping-and-requests', 'a2-error-negative-questions',
+        'a2-spoken-shortened-questions', 'a2-nuance-requests-and-refusals',
       ],
     },
     {
@@ -136,6 +160,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a2-verb-gerund-choices', 'a2-verb-ing-after-preposition', 'a2-verb-purpose-or-use',
         'a2-verb-infinitive-after-noun', 'a2-verb-recipient-benefit', 'a2-verb-say-and-tell',
         'a2-verb-look-and-listen', 'a2-verb-be-ready',
+        // 実践・応用
+        'a2-error-verb-patterns',
       ],
     },
     {
@@ -148,6 +174,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a2-noun-other-choices', 'a2-noun-adjective-and-adverb', 'a2-noun-place-path',
         'a2-noun-duration-and-deadline', 'a2-noun-possessive-context', 'a2-noun-noun-compounds',
         'a2-managing-shared-supplies',
+        // 実践・応用
+        'a2-error-uncountable-nouns', 'a2-error-check-mixed',
       ],
     },
     {
@@ -159,6 +187,9 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a2-subject-questions', 'a2-passive-present-how', 'a2-passive-past-focus',
         'a2-relative-clauses-scope', 'a2-conditional-everyday', 'a2-conditional-pattern-or-prediction',
         'a2-linking-ideas-practice', 'a2-clauses-before-after-time', 'a2-clause-that-basic-reports',
+        // 実践・応用
+        'a2-choose-when-or-if', 'a2-spoken-so-and-not-replies', 'a2-parse-subject-and-verb',
+        'a2-parse-notices-and-messages',
       ],
     },
   ],
@@ -173,6 +204,9 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-past-deadline', 'b1-perfect-short-answers', 'b1-time-distance',
         'b1-prior-deadline-then-now',
         'b1-perfect-in-context', 'b1-past-anchors-in-context',
+        // 実践・応用
+        'b1-choose-waiting-or-been-waiting', 'b1-compose-past-and-now', 'b1-error-time-and-duration',
+        'b1-spoken-dropped-auxiliaries',
       ],
     },
     {
@@ -184,6 +218,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-future-choices', 'b1-time-clause-order', 'b1-imminent-and-scheduled',
         'b1-future-possibility', 'b1-scheduled-vs-expected', 'b1-prior-temporary-habit',
         'b1-tenses-in-conversation', 'b1-plans-and-timing-in-context',
+        // 実践・応用
+        'b1-choose-was-going-to', 'b1-compose-work-and-study', 'b1-parse-story-order',
       ],
     },
     {
@@ -195,6 +231,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-passive-and-states', 'b1-passive-instructions', 'b1-passive-report-recipient',
         'b1-causative-permission-forms',
         'b1-passive-in-context', 'b1-causative-in-context',
+        // 実践・応用
+        'b1-compose-travel-problems', 'b1-error-passive-and-subjects',
       ],
     },
     {
@@ -206,6 +244,10 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-relative-ending-preposition', 'b1-participial-adjectives', 'b1-participial-modifiers',
         'b1-participial-choices', 'b1-relative-adverb-alternatives', 'b1-noun-with-side-information',
         'b1-relative-in-context', 'b1-modifiers-in-context',
+        // 実践・応用
+        'b1-choose-articles-general-or-specific', 'b1-choose-countable-meaning', 'b1-compose-descriptions',
+        'b1-error-meaning-check', 'b1-spoken-fronting-and-fragments', 'b1-parse-long-subjects',
+        'b1-parse-modifier-targets',
       ],
     },
     {
@@ -217,6 +259,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-infinitive-not-to', 'b1-infinitive-after-nouns', 'b1-need-means',
         'b1-seem-and-appear', 'b1-verb-infinitive-decisions', 'b1-evaluation-with-it',
         'b1-verb-patterns-in-context', 'b1-nonfinite-in-context',
+        // 実践・応用
+        'b1-nuance-softening-opinions',
       ],
     },
     {
@@ -228,6 +272,10 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-question-tags', 'b1-answer-tags', 'b1-asking-without-question-mark',
         'b1-report-request-or-statement', 'b1-softening-questions', 'b1-reporting-modals',
         'b1-reporting-in-context', 'b1-questions-in-context',
+        // 実践・応用
+        'b1-choose-say-tell-ask', 'b1-compose-reporting-messages', 'b1-error-reporting-and-questions',
+        'b1-spoken-reply-questions', 'b1-spoken-right-and-statement-questions', 'b1-parse-who-said-what',
+        'b1-nuance-polite-requests',
       ],
     },
     {
@@ -240,6 +288,9 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-wish-present', 'b1-wish-current-ability', 'b1-negative-condition-result',
         'b1-not-allowed-or-uncertain',
         'b1-modals-in-context', 'b1-conditions-in-context',
+        // 実践・応用
+        'b1-choose-possibility-can-could-may-might', 'b1-compose-conditions-and-plans', 'b1-parse-instructions-and-conditions',
+        'b1-nuance-advice-strength', 'b1-nuance-certainty-scale',
       ],
     },
     {
@@ -254,6 +305,9 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-degree-and-result', 'b1-short-agreement', 'b1-also-too-either',
         'b1-degree-adverb-position', 'b1-verbs-and-prepositions',
         'b1-phrasal-in-context', 'b1-connectors-in-context',
+        // 実践・応用
+        'b1-choose-some-any-no', 'b1-choose-as-or-like', 'b1-compose-reasons-and-opinions',
+        'b1-error-verbs-and-prepositions', 'b1-spoken-rephrasing',
       ],
     },
   ],
@@ -271,6 +325,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b2-future-time-or-question', 'b2-retelling-an-expected-plan', 'b2-past-progress-evidence',
         'b2-past-before-and-after-narration', 'b2-progressive-repeated-reaction', 'b2-news-time-scope',
         'b2-time-in-short-reports',
+        // 実践・応用
+        'b2-choose-be-or-being', 'b2-compose-work-progress', 'b2-compose-plans-with-uncertainty',
       ],
     },
     {
@@ -285,6 +341,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b2-counterfactual-past-facts', 'b2-past-condition-next-day', 'b2-current-trait-with-previous-choice',
         'b2-indirect-condition-to-explicit', 'b2-supposing-scenario-planning', 'b2-it-is-time',
         'b2-wish-or-hope-in-context', 'b2-preference-versus-frustration', 'b2-conditions-on-paper-and-in-talk',
+        // 実践・応用
+        'b2-compose-hindsight',
       ],
     },
     {
@@ -300,6 +358,9 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b2-unnecessary-work-vs-prevented-work', 'b2-negative-advice-versus-action', 'b2-modal-perfect-passive-evidence',
         'b2-progressive-deductions-with-duration', 'b2-ability-not-taken-or-past-success', 'b2-duties-up-to-now-or-back-then',
         'b2-scaled-past-possibilities', 'b2-modal-perfect-negation-focus',
+        // 実践・応用
+        'b2-choose-modal-perfect-by-evidence', 'b2-choose-should-could-would-have', 'b2-choose-present-certainty',
+        'b2-compose-expectations-and-evidence', 'b2-error-modals-and-hypotheticals', 'b2-nuance-criticism-and-regret',
       ],
     },
     {
@@ -313,6 +374,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b2-infinitive-time-and-continuity', 'b2-perfect-infinitive-negation', 'b2-infinitive-choice-on-taking-action',
         'b2-gerund-who-did-what', 'b2-gerund-time-in-apology', 'b2-to-infinitive-unexpected-return',
         'b2-participle-time-retain-connectors', 'b2-participle-which-actor-matters', 'b2-participle-cause-effect-writing',
+        // 実践・応用
+        'b2-parse-reduced-clauses',
       ],
     },
     {
@@ -326,6 +389,9 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b2-relative-precision', 'b2-relative-share-and-exceptions', 'b2-relative-time-and-reason-formal',
         'b2-apposition-for-readers', 'b2-noun-reference-across-sentences', 'b2-content-holder-and-fact',
         'b2-what-versus-which-choice', 'b2-attachment-proofreading', 'b2-noun-agreement-after-quantifiers',
+        // 実践・応用
+        'b2-choose-articles-in-reports', 'b2-compose-describing-people', 'b2-parse-news-main-verb',
+        'b2-parse-insertions-and-apposition', 'b2-parse-noun-clause-subjects', 'b2-parse-technical-attachment',
       ],
     },
     {
@@ -340,6 +406,9 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b2-unplanned-get-passive', 'b2-report-accusation-and-credit', 'b2-report-recommendation-patterns',
         'b2-particle-roles-in-reports', 'b2-passive-information-flow', 'b2-report-without-changing-force',
         'b2-multi-source-report',
+        // 実践・応用
+        'b2-compose-processes', 'b2-compose-reporting-others', 'b2-error-passive-and-reporting',
+        'b2-error-causatives-and-patterns', 'b2-nuance-passive-responsibility',
       ],
     },
     {
@@ -353,6 +422,9 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b2-ellipsis-fit-the-auxiliary', 'b2-one-and-some-substitutes', 'b2-so-not-and-speaker-attitude',
         'b2-substitute-to-compare-like-with-like', 'b2-focus-scope-in-speech', 'b2-cleft-correct-the-misunderstanding',
         'b2-parallel-structure-in-briefings',
+        // 実践・応用
+        'b2-error-or-unnatural', 'b2-spoken-modal-replies', 'b2-spoken-tags-advanced',
+        'b2-spoken-discourse-markers', 'b2-parse-parallel-structures',
       ],
     },
     {
@@ -370,6 +442,12 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b2-edit-the-link-between-ideas', 'b2-amounts-in-a-fair-comparison', 'b2-adverb-scope-in-numbers',
         'b2-what-a-report-can-claim', 'b2-disagree-and-offer-an-option', 'b2-reference-in-a-short-paragraph',
         'b2-negation-with-quantities',
+        // 実践・応用
+        'b2-choose-quantifiers-in-reports', 'b2-choose-unless-or-if-not', 'b2-choose-as-if-real-or-unreal',
+        'b2-compose-opinions-and-concessions', 'b2-compose-polite-emails', 'b2-spoken-casual-to-written',
+        'b2-spoken-speech-vs-writing', 'b2-parse-negation-scope', 'b2-parse-paragraph-logic',
+        'b2-parse-business-sentences', 'b2-nuance-suggestions-in-meetings', 'b2-nuance-email-register',
+        'b2-nuance-tentative-opinions',
       ],
     },
   ],

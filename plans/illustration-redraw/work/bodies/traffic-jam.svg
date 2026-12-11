@@ -1,0 +1,43 @@
+<defs>
+<g id="traffic-jam-car">
+  <path d="M-45 29h16v11h-16Zm75 0h16v11H30Z" class="ink"/>
+  <path d="M-52 1l12-25q4-12 18-12h44q14 0 18 12L53 1v31H-52Z" class="o"/>
+  <path d="M-42-2l9-19q3-7 13-7h40q10 0 13 7l9 19Z" class="bluep o"/>
+  <path d="M-42 3h84m-28 24h-28" class="a"/>
+  <rect x="-48" y="8" width="18" height="11" rx="3" class="coral o"/>
+  <rect x="30" y="8" width="18" height="11" rx="3" class="coral o"/>
+  <path d="M-44 13h10m68 0h10" class="a" style="stroke:#fff0c5;stroke-width:4"/>
+</g>
+</defs>
+<rect x="48" y="47" width="504" height="306" rx="27" class="bluep"/>
+<path d="M48 154v-33h24V99h40v22h27V84h56v36h31v22h151v-18h31v-20h41v20h26v-17h44v31h33v56H48Z" class="tealp"/>
+<path d="M49 200l191-94h119l193 93v124a30 30 0 0 1-30 30H78a30 30 0 0 1-29-30Z" class="violetp"/>
+<path d="M60 322l180-217h120l180 217q0 31-28 31H88q-28 0-28-31Z" class="blued"/>
+<path d="M241 108L76 326m283-218 165 218" class="a" style="stroke:#fff0c5"/>
+<path d="M278 110l-60 237m104-237 62 237" class="muted" style="stroke:#fffefd;stroke-opacity:.72"/>
+<path d="M411 151v-47q0-23-18-23h-33" class="a" style="stroke-width:5"/>
+<rect x="347" y="64" width="26" height="62" rx="7" class="ink"/>
+<circle cx="360" cy="77" r="5" fill="#70474b"/>
+<circle cx="360" cy="95" r="5" fill="#685536"/>
+<circle cx="360" cy="113" r="7" fill="#96e282" class="o"/>
+<path d="M376 115l9 2m-14 9 7 6" class="teals"/>
+<path d="M95 333h82m-73 7h65m101-4h63m88 1h73m-66 8h59" class="corals" style="opacity:.55;stroke-width:5"/>
+<use href="#traffic-jam-car" transform="translate(265 110) scale(0.23)" class="violet"/>
+<use href="#traffic-jam-car" transform="translate(300 107) scale(0.23)" class="coral"/>
+<use href="#traffic-jam-car" transform="translate(332 110) scale(0.23)" class="teal"/>
+<use href="#traffic-jam-car" transform="translate(253 135) scale(0.34)" class="blue"/>
+<use href="#traffic-jam-car" transform="translate(301 132) scale(0.34)" class="gold"/>
+<use href="#traffic-jam-car" transform="translate(348 135) scale(0.34)" class="coral"/>
+<use href="#traffic-jam-car" transform="translate(234 166) scale(0.44)" class="teal"/>
+<use href="#traffic-jam-car" transform="translate(299 162) scale(0.44)" class="violet"/>
+<use href="#traffic-jam-car" transform="translate(367 171) scale(0.44)" class="gold"/>
+<use href="#traffic-jam-car" transform="translate(211 207) scale(0.57)" class="gold"/>
+<use href="#traffic-jam-car" transform="translate(303 204) scale(0.57)" class="blue"/>
+<use href="#traffic-jam-car" transform="translate(395 209) scale(0.57)" class="teal"/>
+<use href="#traffic-jam-car" transform="translate(184 251) scale(0.68)" class="violet"/>
+<use href="#traffic-jam-car" transform="translate(300 249) scale(0.68)" class="coral"/>
+<use href="#traffic-jam-car" transform="translate(419 255) scale(0.68)" class="blue"/>
+<use href="#traffic-jam-car" transform="translate(147 301) scale(0.83)" class="gold"/>
+<use href="#traffic-jam-car" transform="translate(295 301) scale(0.83)" class="teal"/>
+<use href="#traffic-jam-car" transform="translate(457 305) scale(0.83)" class="violet"/>
+<path d="M105 311l-12-3m9 12-10 3m410-12 12-3m-10 12 10 4" class="corals"/>

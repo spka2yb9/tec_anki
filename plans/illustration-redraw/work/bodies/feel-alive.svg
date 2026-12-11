@@ -1,0 +1,33 @@
+<rect x="43" y="42" width="514" height="316" rx="27" class="coralp"/>
+<path d="M75 301q225-30 451 0v30q-1 25-27 25H99q-24 0-24-25Z" class="goldp"/>
+<ellipse cx="305" cy="333" rx="108" ry="13" class="ground"/>
+<path d="M287 264q-12 34-51 44l-54 8 3 19 67-6q49-11 71-49m9-39q21 33 61 28l62-19-5-18-59 11q-32-1-47-23" class="blued o"/>
+<path d="M185 312l-22 2q-14 7 1 18l25 1m261-104 22-11q11-5 15 3 2 7-9 13l-26 12" class="paper"/>
+<path d="M275 169l-49-23-54-42-11 16 49 55 55 28m57-33 47-36 25-59 17 7-17 71-57 52" class="coral o"/>
+<path d="M168 106q-7-11-9-21-1-6-7-3-4 3 1 13l-9-8q-6-4-7 2-4 5 8 16l13 15Zm228-28q2-14 10-23 4-5 9 0 2 4-5 13l9-7q6-3 8 3 0 5-11 14l-8 11Z" class="o" fill="#b77856"/>
+<path d="M280 156q-25 14-26 41l17 68q36 14 78-9l-13-64q-3-29-27-36Z" class="coral o"/>
+<g transform="translate(297 138) rotate(12) scale(1.02 1.02)">
+
+<path d="M-29-15q4-23 25-24 26-4 30 17l3 21 9 10-10 4q-4 22-22 24Q-25 36-29 14Z" class="o" fill="#b77856"/>
+<path d="M-28 6q-11-7-7-16-8-10 2-18-1-16 14-17 8-8 23-2 17-2 21 10 13 2 11 12-2 6-11 1Q9-19-3-23q-5 10-18 8L-22 4Z" class="o" fill="#394455"/>
+<ellipse cx="-24" cy="4" rx="5" ry="6.5" fill="#b77856" class="o"/>
+<path d="M9 2q6 6 12 0" class="a"/>
+<path d="M10 19q7 7 13 0" class="a"/>
+</g>
+<g transform="translate(104 205) rotate(0) scale(1.15)">
+<ellipse cx="-11" cy="8" rx="8" ry="5" class="teal o"/>
+<path d="M-4 8V-24l24-5v30m-24-19 24-5" class="a"/>
+<ellipse cx="13" cy="1" rx="8" ry="5" class="teal o"/>
+</g>
+<g transform="translate(462 137) rotate(0) scale(0.88)">
+<ellipse cx="-11" cy="8" rx="8" ry="5" class="violet o"/>
+<path d="M-4 8V-24l24-5v30m-24-19 24-5" class="a"/>
+<ellipse cx="13" cy="1" rx="8" ry="5" class="violet o"/>
+</g>
+<g transform="translate(425 299) rotate(0) scale(0.7)">
+<ellipse cx="-11" cy="8" rx="8" ry="5" class="teal o"/>
+<path d="M-4 8V-24l24-5v30m-24-19 24-5" class="a"/>
+<ellipse cx="13" cy="1" rx="8" ry="5" class="teal o"/>
+</g>
+<path d="M132 243q28 36 57 35M375 66q-22-13-52-10m51 24q-21-11-44-10" class="corals"/>
+<path d="M452 184h20m-10 -10v20" class="golds"/>

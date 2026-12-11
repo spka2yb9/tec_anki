@@ -1,0 +1,21 @@
+<path d="M69 73h461v254H69z" class="violetp"/>
+<path d="M232 100h132l155 230H75z" fill="#efd095" class="o"/>
+<path d="M232 100h132l-28-18h-74z" fill="#85664c" class="o"/>
+<path d="M246 104L129 330m133-226-77 226m98-226-40 226m85-226 62 226m-43-226 109 226" fill="none" stroke="#c69b63" stroke-width="2.5"/>
+<path d="M232 100 75 330h30l139-230zm132 0 155 230h-30L352 100z" fill="#a484b8" class="o"/>
+<path d="M170 304q49-21 116-24" class="muted"/>
+<g>
+  <path d="M-7-54c-12-8-10-25 7-25 16 0 19 17 7 25l-1 17q18 10 18 26 0 11-9 13h-30q-9-2-9-13 0-16 18-26z" transform="translate(293 166) scale(.8)" class="paper"/>
+  <path d="M-9-49h18m-18 8h18" transform="translate(293 166) scale(.8)" fill="none" stroke="#e86452" stroke-width="5"/>
+  <path d="M-7-54c-12-8-10-25 7-25 16 0 19 17 7 25l-1 17q18 10 18 26 0 11-9 13h-30q-9-2-9-13 0-16 18-26z" transform="translate(333 172) rotate(10)" class="paper"/>
+  <path d="M-8-49h16m-17 8h18" transform="translate(333 172) rotate(10)" fill="none" stroke="#e86452" stroke-width="5"/>
+  <path d="M-7-54c-12-8-10-25 7-25 16 0 19 17 7 25l-1 17q18 10 18 26 0 11-9 13h-30q-9-2-9-13 0-16 18-26z" transform="translate(277 187) rotate(-45)" class="paper"/>
+  <path d="M-8-49h16m-17 8h18" transform="translate(277 187) rotate(-45)" fill="none" stroke="#e86452" stroke-width="5"/>
+  <path d="M-7-54c-12-8-10-25 7-25 16 0 19 17 7 25l-1 17q18 10 18 26 0 11-9 13h-30q-9-2-9-13 0-16 18-26z" transform="translate(353 186) rotate(57)" class="paper"/>
+  <path d="M-8-49h16m-17 8h18" transform="translate(353 186) rotate(57)" fill="none" stroke="#e86452" stroke-width="5"/>
+</g>
+<path d="M226 108l-16-13m13 29-26-5m226-5 20-8m-17 25 24 2" class="golds"/>
+<circle cx="304" cy="229" r="48" class="violetd o"/>
+<path d="M275 216q11-24 31-25" fill="none" stroke="#aa97d3" stroke-width="5" stroke-linecap="round"/>
+<circle cx="313" cy="206" r="6" fill="#3f315f"/><circle cx="328" cy="213" r="6" fill="#3f315f"/><circle cx="318" cy="227" r="7" fill="#3f315f"/>
+<path d="M211 273l41-16m-22 33 41-20m-12 30 29-16" class="violets"/>

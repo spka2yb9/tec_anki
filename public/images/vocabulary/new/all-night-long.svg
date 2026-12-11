@@ -1,6 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「all night long」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#816eb2" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="月が出た夜から空が明るくなる朝まで、抱かれた赤ちゃんが泣き続ける様子を並べたイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="48" y="47" width="504" height="306" rx="27" class="bluep"/>
+<rect x="65" y="73" width="152" height="233" rx="13" class="blued o"/>
+<rect x="224" y="73" width="152" height="233" rx="13" class="violetd o"/>
+<rect x="383" y="73" width="152" height="233" rx="13" class="coralp o"/>
+<g transform="translate(109 116) rotate(0) scale(0.81 0.81)">
+<path d="M4-23q-9 25 17 32-11 20-30 8-21-12-10-30 7-10 23-10Z" class="goldp o"/>
+</g>
+<g transform="translate(305 105) rotate(0) scale(0.62 0.62)">
+<path d="M4-23q-9 25 17 32-11 20-30 8-21-12-10-30 7-10 23-10Z" class="goldp o"/>
+</g>
+<g transform="translate(471 107) rotate(0) scale(0.68 0.68)">
+<circle cx="0" cy="0" r="19" class="goldp o"/>
+<path d="M0-28v-8m0 64v8m28-36h8m-64 0h-8m55-20 6-5m-6 44 6 6m-45-6-6 6m6-45-6-5" class="golds"/>
+</g>
+<path d="M173 109h16M181 101v16" class="golds"/>
+<path d="M252 128h16M260 120v16" class="golds"/>
+<g transform="translate(141 222) rotate(0) scale(0.82 0.82)">
+<g transform="translate(0 -2) rotate(0) scale(0.95 0.95)">
+<path d="M-49 76l5-35Q-40 17-22 14l11-5q14 8 25 0l13 5q18 4 22 24l4 38Z" class="violet o"/>
+<path d="M-14 14q11 21 29 1M-29 56v19" class="a"/>
+</g>
+<g transform="translate(0 -21) rotate(0) scale(0.95 0.95)">
+<circle cx="-25" cy="-23" r="13" fill="#394455" class="o"/>
+<path d="M-26-20q9-19 30-13 22 6 21 31l9 11-9 3q-3 22-22 25Q-21 34-26 10Z" fill="#d89670" class="o"/>
+<path d="M-27 4q-8-18 0-33 13-18 35-11 17 4 22 23 1 8-4 11-9-10-13-21Q4-14-20-9l-1 13Z" fill="#394455" class="o"/>
+<ellipse cx="-23" cy="5" rx="5.5" ry="7" fill="#d89670" class="o"/>
+<path d="M10 4q5 4 10 0" class="a"/>
+<path d="M12 22q6 3 12 0" class="a"/>
+</g>
+<path d="M-25 33q30-20 54 4l43-15q16 2 18 14-18 27-69 26-37-1-46-29Z" class="violet o"/>
+<g transform="translate(42 41) rotate(-11) scale(0.88 0.88)">
+<path d="M-37 5q13-22 40-17 32 10 34 33-29 18-54 12-15-5-20-28Z" class="bluep o"/>
+<circle cx="4" cy="-11" r="18" fill="#f3c7a5" class="o"/>
+<ellipse cx="9" cy="-5" rx="6" ry="5" class="ink"/>
+<path d="M-2-15l5-5m6 5 5-5m15 0 8-9m-7 17 11-4" class="corals"/>
+</g>
+</g>
+<g transform="translate(300 222) rotate(0) scale(0.82 0.82)">
+<g transform="translate(0 -2) rotate(0) scale(0.95 0.95)">
+<path d="M-49 76l5-35Q-40 17-22 14l11-5q14 8 25 0l13 5q18 4 22 24l4 38Z" class="violet o"/>
+<path d="M-14 14q11 21 29 1M-29 56v19" class="a"/>
+</g>
+<g transform="translate(0 -21) rotate(0) scale(0.95 0.95)">
+<circle cx="-25" cy="-23" r="13" fill="#394455" class="o"/>
+<path d="M-26-20q9-19 30-13 22 6 21 31l9 11-9 3q-3 22-22 25Q-21 34-26 10Z" fill="#d89670" class="o"/>
+<path d="M-27 4q-8-18 0-33 13-18 35-11 17 4 22 23 1 8-4 11-9-10-13-21Q4-14-20-9l-1 13Z" fill="#394455" class="o"/>
+<ellipse cx="-23" cy="5" rx="5.5" ry="7" fill="#d89670" class="o"/>
+<path d="M10 4q5 4 10 0" class="a"/>
+<path d="M12 22q6 3 12 0" class="a"/>
+</g>
+<path d="M-25 33q30-20 54 4l43-15q16 2 18 14-18 27-69 26-37-1-46-29Z" class="violet o"/>
+<g transform="translate(42 41) rotate(-11) scale(0.88 0.88)">
+<path d="M-37 5q13-22 40-17 32 10 34 33-29 18-54 12-15-5-20-28Z" class="bluep o"/>
+<circle cx="4" cy="-11" r="18" fill="#f3c7a5" class="o"/>
+<ellipse cx="9" cy="-5" rx="6" ry="5" class="ink"/>
+<path d="M-2-15l5-5m6 5 5-5m15 0 8-9m-7 17 11-4" class="corals"/>
+</g>
+</g>
+<g transform="translate(460 222) rotate(0) scale(0.82 0.82)">
+<g transform="translate(0 -2) rotate(0) scale(0.95 0.95)">
+<path d="M-49 76l5-35Q-40 17-22 14l11-5q14 8 25 0l13 5q18 4 22 24l4 38Z" class="violet o"/>
+<path d="M-14 14q11 21 29 1M-29 56v19" class="a"/>
+</g>
+<g transform="translate(0 -21) rotate(0) scale(0.95 0.95)">
+<circle cx="-25" cy="-23" r="13" fill="#394455" class="o"/>
+<path d="M-26-20q9-19 30-13 22 6 21 31l9 11-9 3q-3 22-22 25Q-21 34-26 10Z" fill="#d89670" class="o"/>
+<path d="M-27 4q-8-18 0-33 13-18 35-11 17 4 22 23 1 8-4 11-9-10-13-21Q4-14-20-9l-1 13Z" fill="#394455" class="o"/>
+<ellipse cx="-23" cy="5" rx="5.5" ry="7" fill="#d89670" class="o"/>
+<circle cx="16" cy="2" r="2.6" class="ink"/>
+<path d="M12 23q5-5 12-2" class="a"/>
+<path d="M10-6l10 3" class="a"/>
+</g>
+<path d="M-25 33q30-20 54 4l43-15q16 2 18 14-18 27-69 26-37-1-46-29Z" class="violet o"/>
+<g transform="translate(42 41) rotate(-11) scale(0.88 0.88)">
+<path d="M-37 5q13-22 40-17 32 10 34 33-29 18-54 12-15-5-20-28Z" class="bluep o"/>
+<circle cx="4" cy="-11" r="18" fill="#f3c7a5" class="o"/>
+<ellipse cx="9" cy="-5" rx="6" ry="5" class="ink"/>
+<path d="M-2-15l5-5m6 5 5-5m15 0 8-9m-7 17 11-4" class="corals"/>
+</g>
+</g>
+<path d="M 172 330 L 424 330" class="teals"/>
+<g transform="translate(424 330) rotate(0) scale(1 1)">
+<path d="M0 0l-13-6v12Z" class="teal"/>
+</g>
+<g transform="translate(119 329) rotate(0) scale(0.64 0.64)">
+<circle cx="0" cy="0" r="31" class="paper"/>
+<path d="M0-25v5m25 20h-5M0 25v-5m-25-20h5" class="a"/>
+<path d="M-12 -7L0 0 0 -20" class="a"/>
+<circle cx="0" cy="0" r="2.6" class="ink"/>
+</g>
+<g transform="translate(477 329) rotate(0) scale(0.64 0.64)">
+<circle cx="0" cy="0" r="31" class="paper"/>
+<path d="M0-25v5m25 20h-5M0 25v-5m-25-20h5" class="a"/>
+<path d="M0 14L0 0 0 -20" class="a"/>
+<circle cx="0" cy="0" r="2.6" class="ink"/>
+</g>
 </svg>

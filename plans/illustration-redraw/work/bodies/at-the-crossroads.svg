@@ -1,0 +1,38 @@
+<rect x="43" y="42" width="514" height="316" rx="27" class="greenp"/>
+<path d="M295 44v312M45 198h511" class="a" style="stroke-width:100;stroke-linecap:butt"/>
+<path d="M295 44v312M45 198h511" class="a" style="stroke-width:93;stroke:#4e86c6;stroke-linecap:butt"/>
+<path d="M295 49v94m0 111v96M49 198h187m115 0h201" class="a" style="stroke:#fffefd;stroke-dasharray:12 12"/>
+<path d="M258 135v24m0 80v24M232 163h-22m147 0h22" class="a" style="stroke:#fffefd;stroke-width:5"/>
+<path d="M282 135v24m0 80v24M232 186h-22m147 0h22" class="a" style="stroke:#fffefd;stroke-width:5"/>
+<path d="M306 135v24m0 80v24M232 209h-22m147 0h22" class="a" style="stroke:#fffefd;stroke-width:5"/>
+<path d="M330 135v24m0 80v24M232 232h-22m147 0h22" class="a" style="stroke:#fffefd;stroke-width:5"/>
+<rect x="65" y="72" width="94" height="60" rx="5" class="paper"/>
+<path d="M55 78l58-26 57 26Z" class="coral o"/>
+<rect x="425" y="270" width="89" height="59" rx="5" class="goldp o"/>
+<path d="M415 275l56-27 54 27Z" class="teal o"/>
+<g transform="translate(458 97) rotate(0) scale(0.67)">
+<path d="M-5-5h10v60H-5Z" class="o" fill="#b08a62"/>
+<circle cx="-23" cy="-9" r="22" class="green o"/>
+<circle cx="22" cy="-8" r="23" class="green o"/>
+<circle cx="0" cy="-27" r="29" class="green o"/>
+</g>
+<g transform="translate(112 286) rotate(0) scale(0.64)">
+<path d="M-5-5h10v60H-5Z" class="o" fill="#b08a62"/>
+<circle cx="-23" cy="-9" r="22" class="green o"/>
+<circle cx="22" cy="-8" r="23" class="green o"/>
+<circle cx="0" cy="-27" r="29" class="green o"/>
+</g>
+<g transform="translate(319 307) rotate(-2) scale(0.91)">
+<rect x="-17" y="-28" width="34" height="56" rx="8" class="coral o"/>
+<rect x="-11" y="-16" width="22" height="11" rx="2" class="bluep o"/>
+<rect x="-11" y="5" width="22" height="10" rx="2" class="bluep o"/>
+<rect x="-19" y="-17" width="5" height="12" rx="2" class="ink"/>
+<rect x="14" y="-17" width="5" height="12" rx="2" class="ink"/>
+<rect x="-19" y="11" width="5" height="12" rx="2" class="ink"/>
+<rect x="14" y="11" width="5" height="12" rx="2" class="ink"/>
+<circle cx="-9" cy="-24" r="2.5" class="goldp"/>
+<circle cx="9" cy="-24" r="2.5" class="goldp"/>
+</g>
+<path d="M318 273v-26q2-25 31-26h104" class="a" style="stroke:#fff0c5;stroke-width:7"/>
+<path d="M457 221l-20-11v22Z" class="goldp"/>
+<path d="M478 222h16m-8 -8v16" class="golds"/>

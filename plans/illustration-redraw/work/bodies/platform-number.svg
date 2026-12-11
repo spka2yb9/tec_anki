@@ -1,0 +1,22 @@
+<rect x="58" y="75" width="484" height="253" rx="30" class="tealp" />
+<path d="M75 281h451v40H75z" class="bluep o" />
+<path d="M87 301h427" class="muted" />
+<rect x="95" y="101" width="391" height="132" rx="10" class="blued o" />
+<path d="M110 126h359m-248 5v88m128-88v88" class="a" style="stroke:#a2c3e7"/>
+<g transform="translate(163 172) scale(0.86)">
+  <rect x="-38" y="-39" width="76" height="54" rx="8" class="paper" /><path d="M-30 28v-13q3-11 14-12h32q12 1 14 12v13z" class="teal o" /><rect x="-16" y="10" width="32" height="12" rx="3" class="bluep o" /><path d="M-22 29l-7 10m50-10 8 10" class="a" /><circle cx="0" cy="-15" r="4" class="ink" />
+</g>
+<g transform="translate(284 172) scale(0.86)">
+  <rect x="-38" y="-39" width="76" height="54" rx="8" class="goldp o" /><path d="M-30 28v-13q3-11 14-12h32q12 1 14 12v13z" class="teal o" /><rect x="-16" y="10" width="32" height="12" rx="3" class="bluep o" /><path d="M-22 29l-7 10m50-10 8 10" class="a" /><circle cx="-10" cy="-15" r="4" class="ink" /><circle cx="10" cy="-15" r="4" class="ink" />
+</g>
+<g transform="translate(409 172) scale(0.86)">
+  <rect x="-38" y="-39" width="76" height="54" rx="8" class="paper" /><path d="M-30 28v-13q3-11 14-12h32q12 1 14 12v13z" class="teal o" /><rect x="-16" y="10" width="32" height="12" rx="3" class="bluep o" /><path d="M-22 29l-7 10m50-10 8 10" class="a" /><circle cx="-19" cy="-15" r="4" class="ink" /><circle cx="0" cy="-15" r="4" class="ink" /><circle cx="19" cy="-15" r="4" class="ink" />
+</g>
+<rect x="244" y="129" width="78" height="91" rx="8" class="a" style="stroke:#d99a2b;stroke-width:4"/>
+<path d="M136 254l112-21 9 51-112 20z" class="paper" />
+<circle cx="184" cy="267" r="5" class="ink" />
+<circle cx="202" cy="264" r="5" class="ink" />
+<path d="M156 283l86-16" class="muted" />
+<path d="M437 261l59 14-13 39-69-13-73-27 10-27z" class="violet o" />
+<path d="M358 248l-33-12-22-29q-6-10-12-7-5 3 0 11l15 28-15-8q-9-4-12 1-2 5 5 11l20 20 39 15z" class="o" fill="#f3c7a5"/>
+<path d="M322 101h14m-7-7v14" class="golds" />

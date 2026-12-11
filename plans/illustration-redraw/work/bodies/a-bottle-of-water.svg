@@ -1,0 +1,21 @@
+<rect x="48" y="47" width="504" height="306" rx="26" class="tealp"/>
+<path d="M66 291q222-21 467 2v38H66Z" class="teal" style="opacity:.14"/>
+<ellipse cx="301" cy="328" rx="136" ry="15" class="ground"/>
+<path d="M267 101h70v27q0 13 23 26 26 15 26 43v100q0 23-26 23H243q-25 0-25-23V197q0-28 26-43 23-13 23-26Z" class="paper"/>
+<path d="M225 200q70 16 154 0v94q0 17-20 17H246q-21 0-21-17Z" class="bluep o"/>
+<path d="M225 272q77 14 154 0m-154 18q77 14 154 0" class="blues"/>
+<rect x="259" y="73" width="86" height="35" rx="8" class="blued o"/>
+<path d="M272 83v17m12-17v17m13-17v17m14-17v17m13-17v17m10-17v17" class="blues"/>
+<path d="M219 220q90 13 166 0v55q-78 13-166 0Z" class="teal o"/>
+<g transform="translate(302 243) rotate(0) scale(1.45 1.45)">
+<path d="M0-11Q-12 3-5 9q5 4 10 0 7-6-5-20Z" class="tealp o"/>
+</g>
+<path d="M244 167q-15 15-15 30m6 89v13" class="a" style="stroke:#fffefd; stroke-width:5"/>
+<g transform="translate(439 204) rotate(0) scale(1.22 1.22)">
+<path d="M0-11Q-12 3-5 9q5 4 10 0 7-6-5-20Z" class="blue o"/>
+</g>
+<g transform="translate(188 245) rotate(0) scale(0.82 0.82)">
+<path d="M0-11Q-12 3-5 9q5 4 10 0 7-6-5-20Z" class="blue o"/>
+</g>
+<path d="M419 102h16M427 94v16" class="teals"/>
+<path d="M152 156h16M160 148v16" class="golds"/>

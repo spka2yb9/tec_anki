@@ -1,0 +1,46 @@
+<rect x="43" y="42" width="514" height="316" rx="27" class="violetp"/>
+<path d="M44 298Q300 273 556 298v30q0 29-27 29H71q-27 0-27-29Z" class="ground"/>
+<path d="M96 124v205h433" class="a"/>
+<path d="M125 179h399m-399 53h399m-399 52h399" class="muted"/>
+<rect x="139" y="241" width="96" height="87" rx="5" class="blue o"/>
+<rect x="262" y="169" width="98" height="159" rx="5" class="teal o"/>
+<rect x="388" y="207" width="99" height="121" rx="5" class="coral o"/>
+<g transform="translate(186 233) rotate(0) scale(0.81)">
+<circle cx="0" cy="0" r="39" class="blued o"/>
+<circle cx="0" cy="0" r="31" class="blued"/>
+<circle cx="0" cy="0" r="28" class="a" style="stroke:#fffefd;opacity:.6"/>
+<circle cx="0" cy="0" r="19" class="a" style="stroke:#fffefd;opacity:.6"/>
+<circle cx="0" cy="0" r="12" class="goldp o"/>
+<circle cx="0" cy="0" r="3" class="ink"/>
+</g>
+<g transform="translate(311 155) rotate(0) scale(1.16)">
+<circle cx="0" cy="0" r="39" class="blued o"/>
+<circle cx="0" cy="0" r="31" class="violet"/>
+<circle cx="0" cy="0" r="28" class="a" style="stroke:#fffefd;opacity:.6"/>
+<circle cx="0" cy="0" r="19" class="a" style="stroke:#fffefd;opacity:.6"/>
+<circle cx="0" cy="0" r="12" class="goldp o"/>
+<circle cx="0" cy="0" r="3" class="ink"/>
+</g>
+<g transform="translate(440 194) rotate(0) scale(0.89)">
+<circle cx="0" cy="0" r="39" class="blued o"/>
+<circle cx="0" cy="0" r="31" class="corald"/>
+<circle cx="0" cy="0" r="28" class="a" style="stroke:#fffefd;opacity:.6"/>
+<circle cx="0" cy="0" r="19" class="a" style="stroke:#fffefd;opacity:.6"/>
+<circle cx="0" cy="0" r="12" class="goldp o"/>
+<circle cx="0" cy="0" r="3" class="ink"/>
+</g>
+<path d="M270 81l-9-27 31 15 18-31 17 31 32-15-8 27Z" class="gold o"/>
+<rect x="273" y="81" width="76" height="9" rx="3" class="goldp o"/>
+<g transform="translate(105 135) rotate(0) scale(0.86)">
+<ellipse cx="-11" cy="8" rx="8" ry="5" class="teal o"/>
+<path d="M-4 8V-24l24-5v30m-24-19 24-5" class="a"/>
+<ellipse cx="13" cy="1" rx="8" ry="5" class="teal o"/>
+</g>
+<g transform="translate(466 129) rotate(0) scale(0.77)">
+<ellipse cx="-11" cy="8" rx="8" ry="5" class="violet o"/>
+<path d="M-4 8V-24l24-5v30m-24-19 24-5" class="a"/>
+<ellipse cx="13" cy="1" rx="8" ry="5" class="violet o"/>
+</g>
+<path d="M246 114h16m-8 -8v16" class="golds"/>
+<path d="M365 118h18m-9 -9v18" class="golds"/>
+<path d="M282 296h60" class="a" style="stroke:#dff4ef;stroke-width:5"/>

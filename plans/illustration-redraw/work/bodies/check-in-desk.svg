@@ -1,0 +1,26 @@
+<path d="M68 82h464v243H68z" class="bluep"/>
+<path d="M68 274h464v60H68z" class="ground"/>
+<rect x="85" y="98" width="143" height="133" rx="4" class="paper"/>
+<path d="M89 195q64-35 134 0v31H89z" class="tealp"/>
+<path d="M100 150l64-4 28-21 8 3-15 19 27 6-4 7-37 3-17 16-10 1 2-16-47-5-6-4z" class="blue o"/>
+<path d="M134 98v39m41-39v34m-41 39v60m41-51v51" fill="none" stroke="#a2b9cc" stroke-width="3"/>
+<rect x="304" y="91" width="156" height="37" rx="5" class="blued o"/>
+<path d="M323 112l38-2 14-9h7l-6 9 16 1v5l-20 1-11 6h-7l3-6-32-1z" fill="#fff"/>
+<path d="M246 217q11-37 60-37 53 0 59 47z" class="teal o"/>
+<path d="M288 178l15 20 16-20" class="paper"/>
+<path d="M279 159q-5-24 20-30 23-6 34 14 8 23-12 38-13 10-29 1-10-5-13-23z" fill="#e0a583" class="o"/>
+<path d="M279 155q-7-17 6-27 12-12 31-8 21 4 21 24-22-5-35-14-8 10-23 25z" fill="#4b4056" class="o"/>
+<circle cx="291" cy="161" r="2.5" class="ink"/><path d="M291 171q6 5 12 0" class="a"/>
+<path d="M349 201h48l-4 28h-47z" fill="#516c83" class="o"/><path d="M368 227v13m-15 0h28" class="a"/>
+<path d="M217 218h211l25 29H179z" fill="#b7d3e9" class="o"/>
+<path d="M179 247h274v70H179z" class="blue o"/><path d="M194 266h244v34H194z" class="bluep o"/>
+<path d="M124 257q-6-20 7-33 13-14 33-5 17 7 20 31l23 67h-94z" class="coral o"/>
+<path d="M129 216q-11-18-2-33 12-20 32-14 17 5 21 25l10 12-12 5q-9 18-26 17z" fill="#f3c7a5" class="o"/>
+<path d="M129 216q-19-25-3-46 13-17 33-12 15 4 22 23-19 0-28-5-9 16-20 19z" fill="#604557" class="o"/>
+<path d="M162 243q8-9 20-8l41 5 23-15 10 14-24 22q-5 5-13 5l-56-3" fill="#f3c7a5" class="o"/>
+<path d="M278 205q-17 0-25 11l-6 8q-4 6 1 9 4 3 9-2l14-12 13-1" fill="#e0a583" class="o"/>
+<path d="M233 224l38-9 10 25-31 8z" class="paper"/><path d="M245 228l17-4m-13 11 20-4" fill="none" stroke="#9eb4c3" stroke-width="2.5"/>
+<path d="M252 220q5-4 9 0l8 4q4 3 2 6-3 4-13-1" fill="#e0a583" class="o"/>
+<path d="M444 294h62l16 12v14h-86v-14z" fill="#91a8bc" class="o"/>
+<path d="M458 246v-21h20v21" class="a"/><rect x="450" y="244" width="41" height="62" rx="7" class="gold o"/>
+<path d="M459 252v46m11-46v46m11-46v46" fill="none" stroke="#fff0c5" stroke-width="3"/>

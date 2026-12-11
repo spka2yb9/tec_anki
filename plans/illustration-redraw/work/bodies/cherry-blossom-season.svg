@@ -1,0 +1,23 @@
+<defs><g id="cherry-blossom-season-blossom"><ellipse cx="0" cy="-11" rx="7.5" ry="11" transform="rotate(0)" class="coral o"/><ellipse cx="0" cy="-11" rx="7.5" ry="11" transform="rotate(72)" class="coral o"/><ellipse cx="0" cy="-11" rx="7.5" ry="11" transform="rotate(144)" class="coral o"/><ellipse cx="0" cy="-11" rx="7.5" ry="11" transform="rotate(216)" class="coral o"/><ellipse cx="0" cy="-11" rx="7.5" ry="11" transform="rotate(288)" class="coral o"/><circle cx="0" cy="0" r="6" class="goldp o" /></g></defs>
+<rect x="55" y="73" width="490" height="255" rx="30" class="bluep" />
+<path d="M55 263q113-38 247-12 124 24 243-1v50q0 28-26 28H83q-28 0-28-28z" class="greenp" />
+<path d="M124 328q93-84 256-89l8 12q-131 19-168 77z" class="paper" />
+<path d="M174 276q-4-69 29-129m-16 67-64-67m70 65 49-57m189 110q8-55-9-114m6 59 47-52m-59 24-38-38" class="a" style="stroke:#8f674f;stroke-width:11"/>
+<path d="M91 143q-17-29 11-43 11-23 40-11 26-24 57-6 25-14 42 11 41-8 52 22 10 30-23 43-16 22-56 12-18 15-43 9-44 5-59-21-16 3-26-13z" class="coralp o" />
+<path d="M341 135q-8-28 19-37 8-22 44-11 26-18 51 3 34-9 46 14 27 6 21 33-4 21-34 21-38 22-68 7-28 14-51-4-24 1-28-26z" class="coralp o" />
+<g transform="translate(112 132) scale(0.72)"><use href="#cherry-blossom-season-blossom"/></g>
+<g transform="translate(148 150) scale(0.74)"><use href="#cherry-blossom-season-blossom"/></g>
+<g transform="translate(163 110) scale(0.87)"><use href="#cherry-blossom-season-blossom"/></g>
+<g transform="translate(213 112) scale(0.81)"><use href="#cherry-blossom-season-blossom"/></g>
+<g transform="translate(257 139) scale(0.8)"><use href="#cherry-blossom-season-blossom"/></g>
+<g transform="translate(213 153) scale(0.67)"><use href="#cherry-blossom-season-blossom"/></g>
+<g transform="translate(362 132) scale(0.51)"><use href="#cherry-blossom-season-blossom"/></g>
+<g transform="translate(395 112) scale(0.71)"><use href="#cherry-blossom-season-blossom"/></g>
+<g transform="translate(430 146) scale(0.69)"><use href="#cherry-blossom-season-blossom"/></g>
+<g transform="translate(465 112) scale(0.64)"><use href="#cherry-blossom-season-blossom"/></g>
+<g transform="translate(489 137) scale(0.71)"><use href="#cherry-blossom-season-blossom"/></g>
+<path d="M259 203q18-9 23 9-18 6-23-9zm53 11q14-11 25-2-4 15-25 2zm-42 72q11-12 25-6-5 12-25 6zm97-46q11-12 26-5-4 12-26 5z" class="coral o" />
+<path d="M270 188q27 5 31 14m36 8q29-3 37-17" class="muted" />
+<g transform="translate(319 109) scale(0.56)">
+  <circle cx="0" cy="0" r="18" class="gold o" /><path d="M-29 0h-13m84 0H29M0-29v-13m0 84V29m-21-21-10-10m52 0 10-10m-10 52 10 10m-52 0-10 10" class="golds" />
+</g>

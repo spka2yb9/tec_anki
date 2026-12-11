@@ -1,0 +1,31 @@
+<rect x="43" y="42" width="514" height="316" rx="27" class="goldp"/>
+<path d="M75 140l401-27 53 172-412 46Z" class="coralp"/>
+<ellipse cx="296" cy="233" rx="198" ry="106" class="paper"/>
+<ellipse cx="296" cy="233" rx="168" ry="84" class="bluep o"/>
+<path d="M163 165q21-26 82-30 52-9 86 14 43 19 37 63-20 63-100 70-48 6-69-20-43-3-49-35-10-35 13-62Z" class="o" fill="#a76d42"/>
+<path d="M169 162q28-19 69-20 49-8 86 14 40 21 30 46-16 55-90 62-48 6-66-17-34-1-44-26-11-31 15-59Z" class="o" fill="#76513c"/>
+<path d="M183 213l53-63m-37 84 68-82m-35 95 68-85m-29 85 55-69m-128-8 106 64m-78-83 96 56" class="a" style="stroke:#442f26;stroke-width:6"/>
+<g transform="translate(373 235) rotate(-10) scale(1)">
+<path d="M-37-19q31-21 67-21l11 20q-18 38-54 45l-26-18Z" class="o" fill="#745040"/>
+<path d="M-39-14q31-20 69-24l10 19q-20 28-50 35l-28-13Z" class="o" fill="#ad8264"/>
+<path d="M-26-7q18-14 46-20m-42 28q20-8 36-20" class="a" style="stroke:#8a624b;stroke-width:3"/>
+</g>
+<g transform="translate(397 244) rotate(-10) scale(1)">
+<path d="M-37-19q31-21 67-21l11 20q-18 38-54 45l-26-18Z" class="o" fill="#745040"/>
+<path d="M-39-14q31-20 69-24l10 19q-20 28-50 35l-28-13Z" class="o" fill="#ad8264"/>
+<path d="M-26-7q18-14 46-20m-42 28q20-8 36-20" class="a" style="stroke:#8a624b;stroke-width:3"/>
+</g>
+<g transform="translate(421 253) rotate(-10) scale(1)">
+<path d="M-37-19q31-21 67-21l11 20q-18 38-54 45l-26-18Z" class="o" fill="#745040"/>
+<path d="M-39-14q31-20 69-24l10 19q-20 28-50 35l-28-13Z" class="o" fill="#ad8264"/>
+<path d="M-26-7q18-14 46-20m-42 28q20-8 36-20" class="a" style="stroke:#8a624b;stroke-width:3"/>
+</g>
+<g transform="translate(390 155) rotate(-19) scale(0.64)">
+<path d="M-28 13Q-30-15 23-15 28 14-28 13Z" class="green o"/>
+<path d="M-29 20Q-10 5 13-7" class="greens"/>
+</g>
+<g transform="translate(428 174) rotate(25) scale(0.55)">
+<path d="M-28 13Q-30-15 23-15 28 14-28 13Z" class="green o"/>
+<path d="M-29 20Q-10 5 13-7" class="greens"/>
+</g>
+<path d="M462 128h16m-8 -8v16" class="golds"/>

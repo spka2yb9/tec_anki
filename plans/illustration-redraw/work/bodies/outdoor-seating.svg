@@ -1,0 +1,35 @@
+<rect x="53" y="50" width="494" height="300" rx="26" class="bluep"/>
+<path d="M53 299Q299 274 547 299V324Q547 350 521 350H79Q53 350 53 324Z" class="ground"/>
+<rect x="80" y="119" width="187" height="163" class="goldp o"/>
+<g transform="translate(173 134) rotate(0) scale(0.58 0.58)">
+<path d="M-127-23H128l31 51q-15 22-33 4q-19 17-37 0q-18 17-36 0q-18 17-36 0q-18 17-36 0q-18 17-35 0q-20 17-37 0q-17 17-37 0q-17 17-31-4Z" class="coral o"/>
+<path d="M-96-23l-29 55m65-55-29 55m64-55-29 55m66-55-5 55m40-55 6 55m27-55 9 55m30-55 16 55" class="a"/>
+</g>
+<rect x="104" y="171" width="55" height="107" rx="3" class="tealp o"/>
+<rect x="178" y="175" width="64" height="53" rx="4" class="bluep o"/>
+<path d="M210 175v53m-32-27h64" class="a"/>
+<path d="M71 285h449m-432 31h417m-349-30l-13 57m124-57l-2 53m111-53l12 54" class="muted"/>
+<g transform="translate(492 95) rotate(0) scale(0.8 0.8)">
+<circle cx="0" cy="0" r="16" class="goldp o"/>
+<path d="M0-25v-6M0 25v6M-25 0h-6M25 0h6M-18-18l-4-4M18-18l4-4M-18 18l-4 4M18 18l4 4" class="golds"/>
+</g>
+<path d="M363 139v183" class="a"/>
+<path d="M262 168q20-60 103-64q69 6 109 64Z" class="teal o"/>
+<path d="M344 108q-38 19-46 58m46-58q53 3 92 58" class="a"/>
+<ellipse cx="369" cy="252" rx="75" ry="17" class="paper"/>
+<path d="M369 271v49m-22 0h46" class="a"/>
+<g transform="translate(355 230) rotate(0) scale(0.68 0.68)">
+<path d="M20-6q21-6 19 10q-2 12-18 11" class="a"/>
+<path d="M-23-13h46l-4 38q-19 12-38 0Z" class="coralp o"/>
+<ellipse cx="0" cy="-13" rx="23" ry="6" class="paper"/>
+<ellipse cx="0" cy="-12" rx="18" ry="2" class="gold"/>
+<path d="M-28 31h57" class="a"/>
+</g>
+<path d="M299 239v66h29m-22-17h34l4 29m88-78v66h-29m23-16h-34l-4 30" class="a"/>
+<g transform="translate(497 271) rotate(0) scale(0.65 0.65)">
+<path d="M-4 6h8v51h-8Z" class="o" fill="#b08a62"/>
+<circle cx="-16" cy="-4" r="19" class="greenp o"/>
+<circle cx="12" cy="0" r="21" class="green o"/>
+<circle cx="-2" cy="-20" r="22" class="green o"/>
+<path d="M0 22v19m0-9l10-9" class="a"/>
+</g>

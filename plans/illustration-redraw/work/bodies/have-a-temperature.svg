@@ -1,0 +1,11 @@
+<rect x="65" y="58" width="462" height="284" rx="21" class="coralp" /><rect x="88" y="82" width="110" height="94" rx="10" class="paper" /><path d="M143 81v94m-55-47h110" class="blues" /><g transform="translate(146 127) scale(0.57)">
+<circle cx="0" cy="0" r="24" class="gold o" /><path d="M0-42v9m0 66v9m-42-42h9m66 0h9m-72-30l7 7m46 46 7 7m0-60-7 7m-46 46-7 7" class="golds" />
+</g><rect x="97" y="259" width="332" height="82" rx="20" class="violetp o" /><rect x="96" y="234" width="333" height="69" rx="27" class="paper" /><rect x="123" y="189" width="111" height="65" rx="22" class="bluep o" /><circle cx="200" cy="219" r="42" class="o" fill="#f3c7a5"/><path d="M180 190q4-16 20-13-1 13 13 10m-32 34q6-5 12 0m12 0q6-5 12 0m-20 14q9-5 17 0" class="a" /><ellipse cx="172" cy="228" rx="8" ry="4" class="coral" /><ellipse cx="225" cy="229" rx="8" ry="4" class="coral" /><path d="M225 239q85-73 164 2v56H212z" class="teal o" /><path d="M230 254q65-56 144-13m-116 34q62-44 120-17" class="teals" /><g transform="translate(407 139) scale(-1 1)">
+<path d="M-58 86v-13q0-40 41-51h36q35 8 45 51v13z" class="violet o" /><path d="M-13 14v16q12 11 27 0V13z" class="o" fill="#f3c7a5"/><g transform="translate(0 0) scale(1 1)">
+<path d="M-33-4q1-37 31-37 34 0 38 33l5 32q-30 14-72 1z" class="ink" /><ellipse cx="-27" cy="4" rx="8" ry="10" class="o" fill="#f3c7a5"/><path d="M-27-10Q-25-36 0-35q27 0 30 31l7 12-8 4q-7 25-26 25-20-1-30-25z" class="o" fill="#f3c7a5"/><path d="M-31-1q-3-36 28-39 24-2 34 22Q15-17 4-28q-10 16-27 20l-4 20z" class="ink" /><circle cx="2" cy="0" r="2.4" class="ink" /><circle cx="21" cy="0" r="2.4" class="ink" /><path d="M7 22q7-7 14-2" class="a" />
+</g>
+</g><path d="M383 191q-20-3-35-3l-85 2-40-5q-13 0-16 10 2 9 14 10h45l93 8q19 1 30-7z" class="o" fill="#f3c7a5"/><path d="M363 181q28-8 44 22l-31 18-18-20z" class="violet o" /><g transform="translate(473 273) rotate(14)">
+<g transform="translate(0 0) scale(0.62)">
+<path d="M-13 37v-81a13 13 0 0 1 26 0v81q21 12 19 33a32 32 0 1 1-64 0q0-21 19-33Z" class="paper" /><path d="M0 59V-36" fill="none" stroke="#e86452" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="68" r="18" class="coral" /><path d="M15-26h13m-13 20h10m-10 20h13m-13 20h10" class="a" />
+</g>
+</g><path d="M500 243q10-9 6-20m9 14q8-10 7-17" class="corals" />

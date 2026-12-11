@@ -13,7 +13,22 @@ export const CARD_KINDS = {
   nuance: 'ニュアンス理解',
   situation: '使用場面',
   application: '応用',
+  composition: '英作文',
+  analysis: '構文解析',
+  judgment: '正誤判断',
 } as const
+
+/** 基礎を学んだ後に、使い分け・英作文・誤り・会話・読解・ニュアンスへ応用する文法事項の領域。 */
+export const PRACTICE_FOCUSES = {
+  contrast: '類似文法の使い分け',
+  composition: '複数の文法を組み合わせた英作文',
+  'l1-errors': '日本語話者が間違えやすい文法',
+  spoken: '口語・日常会話特有の文法',
+  parsing: '長文の構文解析',
+  nuance: '文法とニュアンス',
+} as const
+
+export type PracticeFocus = keyof typeof PRACTICE_FOCUSES
 
 export type GrammarExample = { english: string; japanese: string }
 
@@ -40,6 +55,8 @@ export type GrammarTopic = {
   level: GrammarLevel
   difficulty: number
   prerequisites: string[]
+  /** 実践・応用の文法事項だけが持つ領域。 */
+  focus?: PracticeFocus
   /** 教えるカードから練習カードへの順序。 */
   cards: GrammarCard[]
 }

@@ -1,0 +1,17 @@
+<ellipse cx="290" cy="246" rx="219" ry="105" class="bluep o"/>
+<ellipse cx="290" cy="246" rx="185" ry="82" fill="#fffefd" stroke="#9bb9da" stroke-width="2.5"/>
+<path d="M125 240q4-42 80-57 72-18 176-1t69 69q-34 47-151 50-156-6-174-61z" fill="#f6d17c" class="o"/>
+<g fill="none" stroke="#b78832" stroke-width="4" stroke-linecap="round">
+  <path d="M138 235q24-48 120-36t72 39q-26 20-52-4-19-14-43-3t-78 18"/>
+  <path d="M144 259q62-41 109-20t9 33q-57 20-86-5m-14-43q35-23 72-18m-31 70q72-22 104-5t106-22"/>
+  <path d="M199 191q52 20 96 1t117 23q27 23 4 43-38 26-103 24m-33-42q52-31 85-20t20 32q-16 15-42 0m-59 0q25 15 55 9t58 3"/>
+  <path d="M161 246q58-26 94 4m70-46q54-18 91 20m-197 63q20-11 44-4m123-50q18-3 29 6"/>
+</g>
+<path d="M234 199q-6-13 16-25 18-10 31-3 13 3 26-3 15-9 34 1 21 13 11 24-6 10-27 8-18-2-25 8-13 10-28 2-12-6-22-3-12 4-16-9z" fill="#ba482f" class="o"/>
+<path d="M250 190q19-14 31-3m22 7q16-10 32-8" fill="none" stroke="#e8815a" stroke-width="4" stroke-linecap="round"/>
+<path d="M285 193q-21-25 2-24 12 8 10 19 12-22 29-10-7 17-29 18z" class="green o"/>
+<g transform="translate(416 126) rotate(-28)">
+  <path d="M-69-15h35q14 0 26 10h105q15 0 15 8t-15 8H-7q-13 10-29 10h-32v-6h29V9h-30V3h30v-5h-30v-5h30v-2h-30z" fill="#c6d0d8" class="o"/>
+  <path d="M-64-12q-2-20 21-20 17-1 19 10 0 10-19 14t-17 13q4 10 23 6 18-3 20 8 1 7-13 12-17 7-17 32 0 14-12 21" fill="none" stroke="#d99a2b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M-53-11q19-9 24 1 5 9-13 14t-10 11q9 6 25 1" fill="none" stroke="#f9dc8a" stroke-width="4" stroke-linecap="round"/>
+</g>

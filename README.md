@@ -55,15 +55,11 @@ word|level|pos|meaningsJa(;)|example|exampleJa|collocations(;)|ipa(省略可)
 
 ### イラスト
 
-```sh
-npm run build:illustrations
-```
-
-`src/content/vocabulary/new/illustrations.ts` と `public/images/vocabulary/new/*.svg` を生成します。
-新規3,213件すべてに、既存イラストを流用しない**新規のフラットシーン**を描き起こします。
-日本語の意味と英語のキーワードから約45のシーン(決定・休憩・旅行・料理・掃除・会議・天気など)を選び、
-idのハッシュで色・位置・小物を変えて1件ずつ異なる構図にしています。
-既存8,800語の対応表は `baseIllustrations.ts` です。
+追加した3,213件のイラストは `public/images/vocabulary/new/` にあり、対応表は
+`src/content/vocabulary/new/illustrations.ts` です。語の意味に合わせて描き直した図と説明文は、
+`node plans/illustration-redraw/tools/assemble.mjs <バッチ番号>` で反映します。
+制作・確認の手順は [イラスト描き直し計画](plans/illustration-redraw/README.md) を参照してください。
+既存8,800語の対応表は `src/content/vocabulary/baseIllustrations.ts` です。
 
 ### PWAアイコン
 
@@ -78,8 +74,5 @@ Vite の `base` は `GITHUB_REPOSITORY` から自動で決まります。
 
 ## 補足
 
-- 新規に追加した単語・表現のイラストは、既存の手描きSVGを流用せず、共通プリミティブから
-  新しく生成した簡易フラット画です。意味に合うシーンが見つからない抽象表現は、共通の
-  「カードと矢印」のシーンになります(全体の約3分の1)。
 - 設定画面では、英単語と英文法の学習量を個別に変更できます。同期を設定すると、1つのGistに両方の進捗を保存します。
 - 文法教材の構成、検証結果、評価は [Grammar Anki 実装記録](docs/grammar-anki.md) を参照してください。

@@ -1,0 +1,40 @@
+<rect x="61" y="54" width="478" height="291" rx="25" class="tealp"/>
+<path d="M114 226l392-44 30 105-396 60z" class="coralp"/>
+<ellipse cx="295" cy="267" rx="174" ry="65" class="paper"/>
+<ellipse cx="294" cy="267" rx="144" ry="47" class="bluep o"/>
+<path d="M157 266q27-47 142-39 100 0 133 37-34 49-137 48-91 0-138-46z" class="goldp o"/>
+<path d="M180 269q28-18 66-13 42 5 60-6 16-10 62-6m-198 28q52 32 102 17 53-15 119-3m-195-23q29 28 75 9 60-21 115-9m-160 33q55 11 105-7 28-10 64-8m-119-42q27 7 40-7m17 71q36-3 52-10" class="golds" style="stroke:#a66b15;stroke-width:4"/>
+<g transform="translate(355 263) rotate(-20) scale(0.53)">
+<path d="M-26 5q9-39 55-23-6 39-46 30z" class="green o"/>
+<path d="M-19 10L17-12" class="greens"/>
+</g>
+<g transform="translate(376 273) rotate(47) scale(0.43)">
+<path d="M-26 5q9-39 55-23-6 39-46 30z" class="green o"/>
+<path d="M-19 10L17-12" class="greens"/>
+</g>
+<g transform="translate(292 132) rotate(7) scale(1)">
+<path d="M-21 17h42l-6 30 15 26v24h-60V73l16-26z" class="goldd o"/>
+<path d="M-28 78h57m-52-43h44m-33 15 12 22m16-22 10 17" class="golds"/>
+<path d="M-24 12v-13q0-22 24-26 24 3 24 26v13z" class="gold o"/>
+<rect x="-21" y="6" width="42" height="13" rx="4" class="tealp o"/>
+<circle cx="0" cy="-27" r="8" class="ink"/>
+</g>
+<path d="M450 93l-57-20-47 6-45 20q-10 4-7 13 5 7 19 2l17-3-15 12q-8 7-2 13 8 4 17-2l40-19 74 11z" class="o" fill="#e7b18d"/>
+<path d="M419 83l55 10 21 29-32 23-35-14z" class="blue o"/>
+<path d="M106 163l88-1 56-16 27-1q10 0 10 9-1 7-12 11l-11 4 16 1q11 3 9 11-2 8-16 6l-41 3-111 16z" class="o" fill="#a97153"/>
+<path d="M72 156l65 2 12 46-69 23z" class="violet o"/>
+<path d="M260 115q-9-25 19-38" class="teals"/>
+<g transform="translate(279 77) rotate(-25) scale(1)">
+<path d="M0 0l-15 7v-14z" class="teal"/>
+</g>
+<path d="M325 153q10 18-1 37" class="corals"/>
+<g transform="translate(324 190) rotate(117) scale(1)">
+<path d="M0 0l-15 7v-14z" class="coral"/>
+</g>
+<circle cx="283" cy="235" r="3" class="ink"/>
+<circle cx="298" cy="231" r="3" class="ink"/>
+<circle cx="290" cy="247" r="3" class="ink"/>
+<circle cx="298" cy="258" r="3.3" class="ink"/>
+<circle cx="275" cy="270" r="3" class="ink"/>
+<circle cx="318" cy="263" r="3.2" class="ink"/>
+<circle cx="337" cy="275" r="3" class="ink"/>

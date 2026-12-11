@@ -1,0 +1,37 @@
+<rect x="61" y="54" width="478" height="291" rx="25" class="bluep"/>
+<ellipse cx="297" cy="316" rx="208" ry="11" class="ground"/>
+<ellipse cx="169" cy="227" rx="89" ry="27" class="bluep o"/>
+<ellipse cx="436" cy="227" rx="89" ry="27" class="coralp o"/>
+<g transform="translate(161 209) rotate(11) scale(0.63)">
+<path d="M-21-43l-58 32 15 37 35-14v53h61V12l34 14 14-35-55-34-13 13h-21z" class="paper"/>
+<path d="M-21-43q4 23 22 23 18 0 24-23" class="a"/>
+</g>
+<g transform="translate(426 208) rotate(-23) scale(0.63)">
+<path d="M-21-43l-58 32 15 37 35-14v53h61V12l34 14 14-35-55-34-13 13h-21z" class="coral o"/>
+<path d="M-21-43q4 23 22 23 18 0 24-23" class="a"/>
+</g>
+<g transform="translate(468 213) rotate(15) scale(0.57)">
+<path d="M-21-43l-58 32 15 37 35-14v53h61V12l34 14 14-35-55-34-13 13h-21z" class="violet o"/>
+<path d="M-21-43q4 23 22 23 18 0 24-23" class="a"/>
+</g>
+<g transform="translate(388 219) rotate(-37) scale(0.56)">
+<path d="M-21-43l-58 32 15 37 35-14v53h61V12l34 14 14-35-55-34-13 13h-21z" class="gold o"/>
+<path d="M-21-43q4 23 22 23 18 0 24-23" class="a"/>
+</g>
+<path d="M81 227q80 39 177 0l-17 79H100Z" class="blue o"/>
+<path d="M348 227q80 39 177 0l-17 79H367Z" class="coral o"/>
+<path d="M112 254l13 41m12-39 7 41m19-38 3 38m26-38-3 38m28-41-8 41M386 254l13 41m12-39 7 41m19-38 3 38m26-38-3 38m28-41-8 41" class="a" style="stroke:#fffefd"/>
+<g transform="translate(275 129) rotate(22) scale(0.85)">
+<path d="M-21-43l-58 32 15 37 35-14v53h61V12l34 14 14-35-55-34-13 13h-21z" class="paper"/>
+<path d="M-21-43q4 23 22 23 18 0 24-23" class="a"/>
+</g>
+<path d="M425 92l-54-24-45 12q-8 0-22 13-7 7-1 13 5 5 13 1l15-7 39-4 47 21z" class="o" fill="#f3c7a5"/>
+<path d="M403 82l44 11 9 47-52-19z" class="violet o"/>
+<path d="M243 181q-26 18-39 35" class="teals"/>
+<g transform="translate(204 216) rotate(128) scale(1)">
+<path d="M0 0l-15 7v-14z" class="teal"/>
+</g>
+<path d="M298 211v100" class="muted"/>
+<g transform="translate(110 164) rotate(0) scale(1)">
+<path d="M-10 0H10M0-10V10" class="golds"/>
+</g>

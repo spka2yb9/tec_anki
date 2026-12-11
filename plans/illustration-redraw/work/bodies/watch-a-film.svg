@@ -1,0 +1,23 @@
+<rect x="43" y="42" width="514" height="316" rx="27" class="violetd"/>
+<path d="M68 294h464v44H68Z" class="blued o"/>
+<rect x="125" y="71" width="348" height="196" rx="11" class="ink"/>
+<rect x="138" y="84" width="323" height="169" rx="5" class="bluep o"/>
+<circle cx="394" cy="123" r="23" class="goldp"/>
+<path d="M139 194l76-67 74 70 60-50 111 47v57H139Z" class="blued"/>
+<path d="M139 220q128-25 321-3v35H139Z" class="teal"/>
+<g transform="translate(295 202) rotate(0) scale(0.85)">
+<circle cx="-26" cy="13" r="15" class="paper"/>
+<circle cx="26" cy="13" r="15" class="paper"/>
+<path d="M-26 13l16-25 17 25 19 0-14-25H-10m22 0-2-9h10m-27 9-4-9h-9" class="a"/>
+<circle cx="-4" cy="-36" r="7" class="gold o"/>
+<path d="M-7-29l-7 15 12 12m-3-24 16 5L5-5" class="corals"/>
+</g>
+<path d="M62 91h50v184H62Z" class="corald o"/>
+<path d="M487 91h51v184h-51Z" class="corald o"/>
+<path d="M65 91h46v21l-23 66v97H65Zm424 0h47v183h-25V177l-22-67Z" class="coral o"/>
+<ellipse cx="238" cy="290" rx="33" ry="35" class="blued o"/>
+<ellipse cx="353" cy="289" rx="32" ry="34" class="blued o"/>
+<path d="M206 289q-8-42 25-47 31-7 40 26v24q-42 10-65-3Zm115-1q-9-42 24-47 30-5 40 25v24q-38 13-64-2Z" class="ink"/>
+<rect x="153" y="304" width="155" height="46" rx="13" class="corald o"/>
+<rect x="302" y="304" width="155" height="46" rx="13" class="corald o"/>
+<path d="M165 324h129m20 0h129" class="corals"/>

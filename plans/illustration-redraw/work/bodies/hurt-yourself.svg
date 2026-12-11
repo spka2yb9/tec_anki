@@ -1,0 +1,29 @@
+<path d="M83 104q118-51 216-28 109-26 217 39v216H83z" class="coralp" />
+<ellipse cx="291" cy="327" rx="216" ry="26" class="ground" />
+<path d="M118 246h144v22H118zM131 267h15v59h-15zm101 0h15v59h-15z" class="gold o" />
+<path d="M141 285h99" class="golds" />
+<path d="M284 257q35-8 60 13l-36 21-30 34-42-2-7-15 32-25z" class="blue o" />
+<path d="M318 273l40 1 46 35-13 21-48-18-42-12z" class="blue o" />
+<path d="M238 314l-14-5-21 10 3 10 36 0zM379 322l11 13 34 0 3-11-27-13z" class="blued o" />
+<g transform="translate(348 220.9) scale(-1.03 1.03)">
+<path d="M-52 104l5-58q4-28 37-29l10 13 12-13q34 2 40 31l7 56z" class="teal o" />
+</g>
+<g transform="translate(348 190) scale(-1.03 1.03)">
+<path d="M-15 24l-2 17q15 15 28 0l-1-17z" class="o" fill="#c88968" />
+<path d="M-28-14q1-28 27-29 28-1 33 25l-1 11 8 11-11 6q-4 23-25 25-21 1-30-23-4-12-1-26z" class="o" fill="#c88968" />
+<path d="M-29 12q-10-9-9-27 1-25 27-32 29-8 44 17v13q-23-2-34-15-11 13-26 14v25z" class="o" fill="#4a4054" />
+<circle cx="20" cy="-4" r="2.5" class="ink" />
+<path d="M13 18q6-6 13-3" class="a" />
+</g>
+<path d="M324 229q-23 5-32 28l-29 22 11 15 39-18 31-34" class="teal o" />
+<g transform="translate(269 285) rotate(185) scale(0.7)">
+<path d="M-9 13l5-10-5-9q-3-6 1-8 3-1 7 3l5 4 12-12q5-3 7 1l-1 4-9 11 8-3q5-1 5 3 0 4-6 7L5 19z" class="o" fill="#c88968" />
+<path d="M3-3q3 3 3 7" class="a" />
+</g>
+<path d="M367 235q12 11 10 24l-5 23 13 16-11 11-26-12 5-44" class="teal o" />
+<g transform="translate(376 299) rotate(-30) scale(0.63)">
+<path d="M-9 13l5-10-5-9q-3-6 1-8 3-1 7 3l5 4 12-12q5-3 7 1l-1 4-9 11 8-3q5-1 5 3 0 4-6 7L5 19z" class="o" fill="#c88968" />
+<path d="M3-3q3 3 3 7" class="a" />
+</g>
+<path d="M263 286l-12-14-5 12-19-2 9 13-11 10 20 4 5 12 10-13 14 3-4-14 5-13z" class="gold o" />
+<path d="M111 220l-16-10m28-2-6-13m138 22 17 3m-10-16 16 9" class="corals" />

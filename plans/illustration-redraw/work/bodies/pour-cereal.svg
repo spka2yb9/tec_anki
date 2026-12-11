@@ -1,0 +1,27 @@
+<rect x="57" y="75" width="486" height="246" rx="30" class="violetp" />
+<path d="M79 266h443v52H79z" class="goldp o" />
+<ellipse cx="343" cy="303" rx="153" ry="12" class="ground" />
+<g transform="translate(349 239) scale(1.06)">
+  <path d="M-111-2Q-91 86-41 92h82Q91 80 111-2Z" class="teal o" /><ellipse cx="0" cy="0" rx="111" ry="32" class="paper" /><ellipse cx="0" cy="0" rx="99" ry="24" class="goldp" /><path d="M-90 34Q0 69 91 35" class="a" opacity=".34"/>
+</g>
+<path d="M103 119l100-26 59 43-93 55z" class="blue o" />
+<path d="M103 119l66 72 46-5-59-80z" class="teal o" />
+<path d="M156 106l47-13 59 43-54 26z" class="bluep o" />
+<path d="M208 162l54-26 29 21-56 29z" class="paper" />
+<path d="M215 170l44-23 17 11-42 22z" class="blued o" />
+<path d="M113 87l56-3 25 26-45 21-34-5z" class="coral o" />
+<path d="M177 94l29 6 9 10q6 9 0 12-6 2-12-6l-7-2 8 12q3 8-4 8-7 0-14-11l-18-19z" class="o" fill="#f3c7a5"/>
+<circle cx="269" cy="176" r="9" class="gold o" />
+<circle cx="288" cy="183" r="7" class="goldp o" />
+<circle cx="281" cy="203" r="8" class="goldp o" />
+<circle cx="315" cy="205" r="9" class="gold o" />
+<circle cx="301" cy="226" r="7" class="goldp o" />
+<circle cx="332" cy="224" r="9" class="goldp o" />
+<circle cx="354" cy="231" r="11" class="gold o" />
+<circle cx="367" cy="242" r="9" class="goldp o" />
+<circle cx="324" cy="248" r="11" class="goldp o" />
+<circle cx="292" cy="245" r="7" class="gold o" />
+<circle cx="394" cy="237" r="11" class="goldp o" />
+<circle cx="414" cy="247" r="7" class="goldp o" />
+<path d="M303 176q22 6 29 23m21-4 11 13m-95 13h13" class="golds" />
+<path d="M434 190h14m-7-7v14" class="golds" />

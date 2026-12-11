@@ -1,0 +1,36 @@
+<rect x="61" y="54" width="478" height="291" rx="25" class="coralp"/>
+<path d="M92 251l178-140 234 118-115 94z" class="goldp"/>
+<ellipse cx="300" cy="246" rx="220" ry="91" class="paper"/>
+<ellipse cx="300" cy="246" rx="185" ry="70" class="bluep o"/>
+<ellipse cx="306" cy="250" rx="157" ry="51" class="ground"/>
+<path d="M129 202q55-51 109-49 77 0 112 34l-64 74q-41 7-76 39-44 9-76-14-28-17-14-53z" class="corald o"/>
+<path d="M125 190q55-46 113-46 86-1 113 39-51 6-73 61-54 6-94 36-61 5-76-34-9-28 17-56z" class="coral o"/>
+<path d="M151 174l47 64m-25-77 48 57m-20-67 51 51m-20-53 38 37m-134 34 85-45m-67 62 93-53m-74 72 92-54" class="corals" style="stroke:#8e493d;stroke-width:4"/>
+<path d="M351 190q35 10 58 35l-26 41q-23 20-67 15l-28-22q32-54 63-69z" class="corald o"/>
+<path d="M357 165q39 13 63 38l-18 30q-27 18-69 16l-34-14q27-54 58-70Z" class="coral o"/>
+<path d="M303 235l25 21 61-15 20-17-8 24-19 17-55 6-34-17z" class="coralp o"/>
+<path d="M327 250q28 11 64-8m-52 35q13 6 30 1" class="corals"/>
+<g transform="translate(330 275) rotate(0) scale(0.47)">
+<path d="M0-14q-11 14-11 20a11 11 0 0 0 22 0q0-6-11-20Z" class="coral o"/>
+</g>
+<g transform="translate(375 286) rotate(0) scale(0.42)">
+<path d="M0-14q-11 14-11 20a11 11 0 0 0 22 0q0-6-11-20Z" class="coral o"/>
+</g>
+<g transform="translate(396 135) rotate(-32) scale(0.88)">
+<path d="M-56 15q44-14 95-12L-14 20l-42 17z" class="paper"/>
+<rect x="39" y="-4" width="112" height="15" rx="6" class="blued o"/>
+</g>
+<g transform="translate(430 176) rotate(-49) scale(0.9)">
+<path d="M-85-17h46q26 0 26 13L60-1a8 8 0 0 1 0 16l-73 4q-2 11-28 11h-44m0-34h57m-57 13h57m-57 13h57" class="a"/>
+</g>
+<g transform="translate(421 268) rotate(0) scale(1)">
+<path d="M-10 0H10M0-10V10" class="golds"/>
+</g>
+<g transform="translate(462 244) rotate(-20) scale(0.67)">
+<path d="M-26 5q9-39 55-23-6 39-46 30z" class="green o"/>
+<path d="M-19 10L17-12" class="greens"/>
+</g>
+<g transform="translate(477 261) rotate(34) scale(0.56)">
+<path d="M-26 5q9-39 55-23-6 39-46 30z" class="green o"/>
+<path d="M-19 10L17-12" class="greens"/>
+</g>

@@ -1,0 +1,24 @@
+<rect x="53" y="50" width="494" height="300" rx="26" class="goldp"/>
+<path d="M53 299Q299 274 547 299V324Q547 350 521 350H79Q53 350 53 324Z" class="ground"/>
+<path d="M364 103h82v206h-82Z" class="goldp o"/>
+<path d="M364 199h135v90H364Z" class="gold o"/>
+<path d="M365 201h134v38H365Z" class="goldp o"/>
+<path d="M341 125h27v110h100v18H341Z" class="bluep o"/>
+<circle cx="355" cy="155" r="7" class="paper"/>
+<circle cx="355" cy="210" r="7" class="paper"/>
+<circle cx="431" cy="245" r="6" class="paper"/>
+<path d="M350 156h10m-5-4v9" class="a"/>
+<g transform="translate(254 156) rotate(0) scale(1.17 1.17)">
+<path d="M-7-10H71l14 6v8l-14 6H-7Z" class="bluep o"/>
+<rect x="-58" y="-15" width="57" height="30" rx="10" class="teal o"/>
+<path d="M-47-5h32m-32 10h32" class="a"/>
+</g>
+<g transform="translate(218 151) rotate(10) scale(1.22 1.22)">
+<path d="M-61-13h43v27h-43Z" class="coral o"/>
+<path d="M-18-12L4-16Q12-18 15-11L17-2Q17 5 10 8L-2 10L-17 13Z" class="o" fill="#be886a"/>
+<path d="M5-9l6 3" class="a"/>
+</g>
+<path d="M218 211q33 33 75 20" class="teals"/>
+<polygon points="280,225 304,227 285,238" class="teal"/>
+<path d="M334 112h18m-9 -9v18" class="golds"/>
+<path d="M146 212h12m-6 -6v12" class="golds"/>

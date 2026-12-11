@@ -1,0 +1,46 @@
+<rect x="53" y="50" width="494" height="300" rx="26" class="bluep"/>
+<path d="M53 299Q299 274 547 299V324Q547 350 521 350H79Q53 350 53 324Z" class="ground"/>
+<path d="M111 254l94-71l267 2l47 76l-67 59H111Z" class="goldp o"/>
+<g transform="translate(297 233) rotate(-9) scale(1.21)">
+<path d="M-68-61q37-10 67 5q29-15 68-5v114q-41-8-68 7q-28-15-67-7Z" class="paper"/>
+<path d="M-1-55v114" class="a"/>
+<path d="M-59-42h50v82h-50Zm67 0h50v82h-50Z" class="bluep o"/>
+<path d="M-59-25h50m-50 17h50m-50 16h50m-50 16h50m-17-66v82m34-65h50m-50 17h50m-50 16h50m-50 16h50M38-42v82" class="blues"/>
+<path d="M14 17l5-4l5 2m19 1h9M15 0l6-6l5 2M15-16h13m15 0h9" class="teals"/>
+</g>
+
+<g transform="translate(147 185) rotate(-11) scale(0.67 0.67)">
+<rect x="-50" y="-65" width="100" height="130" rx="5" class="paper"/>
+<path d="M-34-42h63m-63 17h53m-53 17h62m-62 17h45m-45 17h58m-58 17h39" class="blues"/>
+</g>
+<g transform="translate(153 245) rotate(0) scale(0.9 0.9)">
+<circle cx="0" cy="0" r="14" class="gold o"/>
+<circle cx="0" cy="0" r="9" class="goldp"/>
+<path d="M-3 0H3" class="golds"/>
+</g>
+<g transform="translate(179 253) rotate(0) scale(0.8 0.8)">
+<circle cx="0" cy="0" r="14" class="gold o"/>
+<circle cx="0" cy="0" r="9" class="goldp"/>
+<path d="M-3 0H3" class="golds"/>
+</g>
+<g transform="translate(164 269) rotate(0) scale(0.72 0.72)">
+<circle cx="0" cy="0" r="14" class="gold o"/>
+<circle cx="0" cy="0" r="9" class="goldp"/>
+<path d="M-3 0H3" class="golds"/>
+</g>
+<g transform="translate(370 233) rotate(143) scale(0.94 0.94)">
+<path d="M-59-6h105l12 6l-12 6H-59Z" class="gold o"/>
+<path d="M46-6l12 6l-12 6Z" class="paper"/>
+<path d="M53-2l5 2l-5 2Z" class="ink"/>
+<rect x="-65" y="-6" width="15" height="12" rx="3" class="coral o"/>
+</g>
+<g transform="translate(407 213) rotate(152) scale(1.19 1.19)">
+<path d="M-61-13h43v27h-43Z" class="violet o"/>
+<path d="M-18-12L4-16Q12-18 15-11L17-2Q17 5 10 8L-2 10L-17 13Z" class="o" fill="#be886a"/>
+<path d="M5-9l6 3" class="a"/>
+</g>
+<g transform="translate(418 136) rotate(0) scale(0.8 0.8)">
+<circle cx="0" cy="0" r="17" class="tealp o"/>
+<path d="M-8 0l6 6L9-7" class="teals"/>
+</g>
+<path d="M460 183h16m-8 -8v16" class="golds"/>

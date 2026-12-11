@@ -1,0 +1,37 @@
+<rect x="53" y="50" width="494" height="300" rx="26" class="violetp"/>
+<path d="M53 299Q299 274 547 299V324Q547 350 521 350H79Q53 350 53 324Z" class="ground"/>
+<rect x="101" y="68" width="397" height="241" rx="12" class="blued o"/>
+<path d="M105 78h389v29q-67 36-137 0q-53 36-111 0q-60 36-141 0Z" class="coral o"/>
+<path d="M105 102h98l-56 169h-42Zm389 0h-94l54 169h40Z" class="coral o"/>
+<path d="M128 122l-7 133m64-133l-53 127m302-127l41 124m-12-124l17 125" class="corals"/>
+<polygon points="285,103 316,104 378,272 225,272" class="goldp"/>
+<path d="M130 261h340l35 37H93Z" class="gold o"/>
+<g transform="translate(301 170) rotate(0) scale(1.01 1.01)">
+<path d="M-13 21h27v28h-27Z" class="o" fill="#be886a"/>
+<path d="M-52 111l4-41q3-30 34-30h26q34 0 42 32l6 39Z" class="teal o"/>
+<path d="M-14 41q15 15 30 0M-28 81v30m58-30v30" class="a"/>
+</g>
+<g transform="translate(301 170) rotate(0) scale(1.01 1.01)">
+<path d="M-28-19Q-28-40-10-43Q17-48 28-28L27-11L37 0L28 5Q30 30 9 34Q-10 35-23 19Q-30 9-28-19Z" class="o" fill="#be886a"/>
+<path d="M-26 5Q-39-6-35-27Q-33-47-10-49Q19-55 28-27L26-16Q13-17 4-31Q-4-18-24-15Z" class="o" fill="#344050"/>
+<path d="M-25-4Q-34-9-35 1Q-33 10-24 12" class="o" fill="#be886a"/>
+<circle cx="18" cy="-5" r="2.5" class="ink"/>
+<ellipse cx="19" cy="18" rx="6" ry="3" class="ink"/>
+</g>
+<g transform="translate(337 201) rotate(-49) scale(0.77 0.77)">
+<path d="M-61-13h43v27h-43Z" class="teal o"/>
+<path d="M-18-12L4-16Q12-18 15-11L17-2Q17 5 10 8L-2 10L-17 13Z" class="o" fill="#be886a"/>
+<path d="M5-9l6 3" class="a"/>
+</g>
+<g transform="translate(352 178) rotate(27) scale(0.84 0.84)">
+<rect x="-6" y="-3" width="8" height="31" rx="3" class="violet o"/>
+<ellipse cx="-2" cy="-9" rx="10" ry="10" class="violetp o"/>
+</g>
+<g transform="translate(378 152) rotate(0) scale(0.85 0.85)">
+<ellipse cx="-5" cy="15" rx="9" ry="5" class="gold"/>
+<path d="M3 14v-27l16-5v8L3-5Z" class="gold"/>
+</g>
+<ellipse cx="112" cy="315" rx="17" ry="19" class="ink"/>
+<ellipse cx="173" cy="330" rx="17" ry="19" class="ink"/>
+<ellipse cx="432" cy="332" rx="17" ry="19" class="ink"/>
+<ellipse cx="483" cy="317" rx="17" ry="19" class="ink"/>

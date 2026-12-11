@@ -1,0 +1,38 @@
+<rect x="61" y="54" width="478" height="291" rx="25" class="tealp"/>
+<path d="M147 308l-.5-194 29-39h263l20 36 1 198z" class="blued o"/>
+<rect x="171" y="101" width="262" height="195" rx="18" class="blue o"/>
+<rect x="189" y="115" width="226" height="116" rx="12" class="ink"/>
+<rect x="203" y="128" width="199" height="88" rx="9" class="paper"/>
+<g transform="translate(245 174) rotate(0) scale(1.15)">
+<circle cx="0" cy="0" r="18" class="gold o"/>
+<circle cx="0" cy="0" r="11" class="goldp o"/>
+<path d="M-6 0h12m-6-6v12" class="golds"/>
+</g>
+<path d="M280 151h94m-94 22h76m-76 22h92" class="teals"/>
+<circle cx="352" cy="171" r="5" class="teal"/>
+<circle cx="366" cy="171" r="5" class="teal"/>
+<circle cx="379" cy="171" r="5" class="teal"/>
+<rect x="206" y="246" width="102" height="34" rx="7" class="bluep o"/>
+<path d="M221 257h12m11 0h12m11 0h12m-58 11h12m11 0h12m11 0h12" class="blues"/>
+<rect x="330" y="248" width="72" height="17" rx="4" class="ink"/>
+<g transform="translate(356 269) rotate(-12) scale(0.8)">
+<rect x="-26" y="-19" width="74" height="45" rx="6" class="coral o"/>
+<rect x="-14" y="-7" width="17" height="12" rx="2" class="gold o"/>
+<path d="M6 10h28" class="a"/>
+</g>
+<g transform="translate(116 195) rotate(0) scale(0.64)">
+<g transform="scale(1 1)">
+<path d="M-63 111l7-47Q-47 39-12 32h21q38 4 46 37l8 42Z" class="violet o"/>
+<path d="M-14 21v18q14 12 29 0V21z" class="o" fill="#a97153"/>
+<path d="M-33-11q3-30 34-31 30 2 34 29l1 12 10 12-11 5q-1 28-26 28-34 0-42-31z" class="o" fill="#a97153"/>
+<path d="M-35 19q-19-15-9-42 11-27 45-24 24 2 34 21Q18-29 8-35q-15 22-39 20l2 31z" class="ink"/>
+<ellipse cx="-29" cy="9" rx="7" ry="9" class="o" fill="#a97153"/>
+<circle cx="24" cy="1" r="2.6" class="ink"/>
+<path d="M18 24q7 7 15-1" class="a"/>
+</g>
+</g>
+<path d="M137 240q16-17 47-28l20 15q-24 21-52 37z" class="violet o"/>
+<path d="M185 212q9-13 21-17l18-4q9 0 8 7l-21 10q5 7-1 12l-11 10z" class="o" fill="#a97153"/>
+<g transform="translate(466 140) rotate(0) scale(1)">
+<path d="M-10 0H10M0-10V10" class="golds"/>
+</g>

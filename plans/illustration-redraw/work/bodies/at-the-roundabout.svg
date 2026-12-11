@@ -1,0 +1,74 @@
+<rect x="43" y="42" width="514" height="316" rx="27" class="tealp"/>
+<g transform="translate(138 114) rotate(0) scale(0.7)">
+<path d="M-5-5h10v60H-5Z" class="o" fill="#b08a62"/>
+<circle cx="-23" cy="-9" r="22" class="green o"/>
+<circle cx="22" cy="-8" r="23" class="green o"/>
+<circle cx="0" cy="-27" r="29" class="green o"/>
+</g>
+<g transform="translate(476 116) rotate(0) scale(0.72)">
+<path d="M-5-5h10v60H-5Z" class="o" fill="#b08a62"/>
+<circle cx="-23" cy="-9" r="22" class="green o"/>
+<circle cx="22" cy="-8" r="23" class="green o"/>
+<circle cx="0" cy="-27" r="29" class="green o"/>
+</g>
+<g transform="translate(459 303) rotate(0) scale(0.64)">
+<path d="M-5-5h10v60H-5Z" class="o" fill="#b08a62"/>
+<circle cx="-23" cy="-9" r="22" class="green o"/>
+<circle cx="22" cy="-8" r="23" class="green o"/>
+<circle cx="0" cy="-27" r="29" class="green o"/>
+</g>
+<g transform="translate(140 304) rotate(0) scale(0.7)">
+<path d="M-5-5h10v60H-5Z" class="o" fill="#b08a62"/>
+<circle cx="-23" cy="-9" r="22" class="green o"/>
+<circle cx="22" cy="-8" r="23" class="green o"/>
+<circle cx="0" cy="-27" r="29" class="green o"/>
+</g>
+<path d="M300 58v284M89 200h422" class="a" style="stroke-width:64"/>
+<path d="M300 58v284M89 200h422" class="a" style="stroke-width:58;stroke:#6783a3"/>
+<circle cx="300" cy="199" r="105" fill="#6783a3" stroke="#2f4055" stroke-width="3"/>
+<circle cx="300" cy="199" r="59" class="greenp o"/>
+<circle cx="300" cy="199" r="51" class="green"/>
+<ellipse cx="300" cy="212" rx="27" ry="17" class="ground"/>
+<g transform="translate(300 185) rotate(0) scale(0.56)">
+<path d="M-5-5h10v60H-5Z" class="o" fill="#b08a62"/>
+<circle cx="-23" cy="-9" r="22" class="green o"/>
+<circle cx="22" cy="-8" r="23" class="green o"/>
+<circle cx="0" cy="-27" r="29" class="green o"/>
+</g>
+<path d="M300 61v28m0 222v31m-211-142h95m232 0h95" class="a" style="stroke:#fffefd;stroke-dasharray:12 11"/>
+<path d="M243 249q-25-30-20-58 2-26 21-46m81-23q43 16 53 48m-3 61-13 22-22 15" class="a" style="stroke:#fffefd;stroke-width:4"/>
+<path d="M244 144l-2 17-13-10Zm134 28-14-11 15-5Zm-38 97 8-16 10 13Z" class="paper"/>
+<g transform="translate(241 243) rotate(-33) scale(0.72)">
+<rect x="-17" y="-28" width="34" height="56" rx="8" class="coral o"/>
+<rect x="-11" y="-16" width="22" height="11" rx="2" class="bluep o"/>
+<rect x="-11" y="5" width="22" height="10" rx="2" class="bluep o"/>
+<rect x="-19" y="-17" width="5" height="12" rx="2" class="ink"/>
+<rect x="14" y="-17" width="5" height="12" rx="2" class="ink"/>
+<rect x="-19" y="11" width="5" height="12" rx="2" class="ink"/>
+<rect x="14" y="11" width="5" height="12" rx="2" class="ink"/>
+<circle cx="-9" cy="-24" r="2.5" class="goldp"/>
+<circle cx="9" cy="-24" r="2.5" class="goldp"/>
+</g>
+<g transform="translate(371 169) rotate(145) scale(0.66)">
+<rect x="-17" y="-28" width="34" height="56" rx="8" class="gold o"/>
+<rect x="-11" y="-16" width="22" height="11" rx="2" class="bluep o"/>
+<rect x="-11" y="5" width="22" height="10" rx="2" class="bluep o"/>
+<rect x="-19" y="-17" width="5" height="12" rx="2" class="ink"/>
+<rect x="14" y="-17" width="5" height="12" rx="2" class="ink"/>
+<rect x="-19" y="11" width="5" height="12" rx="2" class="ink"/>
+<rect x="14" y="11" width="5" height="12" rx="2" class="ink"/>
+<circle cx="-9" cy="-24" r="2.5" class="goldp"/>
+<circle cx="9" cy="-24" r="2.5" class="goldp"/>
+</g>
+<g transform="translate(303 320) rotate(-2) scale(0.62)">
+<rect x="-17" y="-28" width="34" height="56" rx="8" class="teal o"/>
+<rect x="-11" y="-16" width="22" height="11" rx="2" class="bluep o"/>
+<rect x="-11" y="5" width="22" height="10" rx="2" class="bluep o"/>
+<rect x="-19" y="-17" width="5" height="12" rx="2" class="ink"/>
+<rect x="14" y="-17" width="5" height="12" rx="2" class="ink"/>
+<rect x="-19" y="11" width="5" height="12" rx="2" class="ink"/>
+<rect x="14" y="11" width="5" height="12" rx="2" class="ink"/>
+<circle cx="-9" cy="-24" r="2.5" class="goldp"/>
+<circle cx="9" cy="-24" r="2.5" class="goldp"/>
+</g>
+<circle cx="506" cy="200" r="4" class="goldp"/>

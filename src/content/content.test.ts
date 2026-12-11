@@ -50,8 +50,15 @@ describe('語彙データ', () => {
   })
 
   it('新規すべてにイラストがある', () => {
+    const files = new Set(
+      Object.keys(import.meta.glob('../../public/images/vocabulary/new/*.svg')).map((path) =>
+        path.replace('../../public/', ''),
+      ),
+    )
     for (const entry of newVocabularyData) {
-      expect(vocabularyIllustrations[entry.id], entry.word).toBeDefined()
+      const illustration = vocabularyIllustrations[entry.id]
+      expect(illustration, entry.word).toBeDefined()
+      expect(files.has(illustration.src), illustration.src).toBe(true)
     }
   })
 

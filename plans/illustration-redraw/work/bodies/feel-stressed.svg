@@ -1,0 +1,38 @@
+<path d="M78 107q94-67 237-51 145 8 204 56v223H80z" class="violetp" />
+<ellipse cx="303" cy="331" rx="225" ry="26" class="ground" />
+<g transform="translate(119 150) scale(1.1)">
+<circle cx="0" cy="0" r="29" class="paper" />
+<path d="M0-23v4M23 0h-4M0 23v-4M-23 0h4" class="a" />
+<g transform="rotate(108)">
+<path d="M0-16V0l12 7" class="a" />
+</g>
+<circle cx="0" cy="0" r="2.5" class="ink" />
+</g>
+<path d="M98 194q27 1 47 9m-32 11 10 6" class="violets" />
+<g transform="translate(263 210.1) scale(1.27 1.27)">
+<path d="M-52 104l5-58q4-28 37-29l10 13 12-13q34 2 40 31l7 56z" class="violet o" />
+</g>
+<g transform="translate(263 172) scale(1.27 1.27)">
+<path d="M-15 24l-2 17q15 15 28 0l-1-17z" class="o" fill="#c88968" />
+<path d="M-28-14q1-28 27-29 28-1 33 25l-1 11 8 11-11 6q-4 23-25 25-21 1-30-23-4-12-1-26z" class="o" fill="#c88968" />
+<path d="M-29 12q-10-9-9-27 1-25 27-32 29-8 44 17v13q-23-2-34-15-11 13-26 14v25z" class="o" fill="#4a4054" />
+<circle cx="20" cy="-4" r="2.5" class="ink" />
+<path d="M13 18q6-6 13-3" class="a" />
+</g>
+<path d="M221 243q-15 2-22-13-7-13 8-23l30-33 16 12-24 35 18 13" class="violet o"/>
+<path d="M235 176l10-17q4-6 11-8l17-5q7-1 8 4 0 4-6 6l-9 3 12-2q5 0 6 4 0 4-5 6l-14 3-13 16z" class="o" fill="#c88968"/>
+<path d="M257 159l-4 8" class="a"/>
+<path d="M166 290h352l-19 38H151z" class="goldp o" />
+<path d="M151 325h348v13H151z" class="gold o" />
+<path d="M220 289l56-30 74 24 63-24 51 35-91 18-49 4z" class="paper" />
+<path d="M351 283l-26 33m-70-25 26-15 43 13m-50 6 13-8 34 10m65-3 41-13m-57 21 46-14" class="blues" />
+<g transform="translate(441 199) rotate(-12) scale(0.89)">
+<path d="M-34-46h55l14 14v78h-69z" class="paper" />
+<path d="M21-45v15h14" class="a" />
+<path d="M-21 -19h41" class="blues" />
+<path d="M-21 -6h39" class="blues" />
+<path d="M-21 7h36" class="blues" />
+<path d="M-21 20h26" class="blues" />
+</g>
+<path d="M435 190l8 6 13-14m-21 27 8 6 13-14" class="corals" />
+<path d="M203 101l-21-17 5 20-17 4 23 12m103-17 21-20-3 18 17 4-25 12" class="corals" />

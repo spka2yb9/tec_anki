@@ -1,6 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「toss the salad」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#816eb2" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="木のサラダサーバーで野菜を持ち上げ、オリーブオイルを絡めるイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M81 116q107-53 228-43 149-7 211 76v182H80z" class="goldp" />
+<ellipse cx="300" cy="326" rx="204" ry="26" class="ground" />
+<g transform="translate(298 260) scale(1.07)">
+<path d="M-116 0q21 69 70 79h91q54-13 71-79z" class="violet o" />
+<ellipse cx="0" cy="0" rx="115" ry="34" class="paper" />
+<ellipse cx="0" cy="-2" rx="101" ry="26" class="greenp o" />
+<g transform="translate(-73 -3) rotate(28) scale(0.78)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="green o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<g transform="translate(-45 -15) rotate(10) scale(1)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="greenp o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<g transform="translate(2 -21) rotate(-14) scale(1)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="green o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<g transform="translate(42 -17) rotate(-20) scale(1)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="greenp o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<g transform="translate(69 -4) rotate(15) scale(0.9)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="green o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<g transform="translate(-33 -3) rotate(-17) scale(1.03)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="green o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<g transform="translate(13 -4) rotate(0) scale(1.15)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="greenp o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<path d="M-62 4q59 21 127 0" class="a" />
+<path d="M-40 55q37 13 83-2" class="teals" />
+</g>
+<path d="M194 128q-9-8 0-19 6-8 14 4l94 104q3 5-3 10-7 4-11 0z" class="o" fill="#b28961"/>
+<g transform="translate(359 172) rotate(39)">
+<rect x="-6" y="-62" width="12" height="106" rx="5" class="o" fill="#c09465"/>
+<ellipse cx="0" cy="43" rx="15" ry="25" class="o" fill="#c09465"/>
+<path d="M-5 33v22m10-22v22" class="a" />
+</g>
+<g transform="translate(218 173) rotate(-31) scale(1)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="green o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<g transform="translate(270 150) rotate(15) scale(0.92)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="greenp o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<g transform="translate(339 133) rotate(-17) scale(1.05)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="green o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<g transform="translate(374 189) rotate(30) scale(0.8)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="greenp o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<g transform="translate(308 163) rotate(38)">
+<ellipse cx="0" cy="0" rx="13" ry="9" class="coral o" />
+</g>
+<circle cx="256" cy="197" r="6.5" class="gold o" />
+<path d="M210 224q-31-30-1-57" class="teals" />
+<path d="M200 175l12-13 4 16z" class="teal" />
+<path d="M380 165q26 23 12 51" class="teals" />
+<path d="M387 205l4 17 12-12z" class="teal" />
+<g transform="translate(456 227) rotate(17) scale(0.78)">
+<rect x="-12" y="-76" width="24" height="15" rx="3" class="greend o" />
+<path d="M-10-62h20l3 26 15 13v68q0 10-10 11h-36q-10 0-10-11v-68l15-13z" class="paper" />
+<path d="M-24 9q25-9 48 1v32q0 9-9 9h-31q-8-2-8-9z" class="gold" />
+<rect x="-23" y="-12" width="45" height="39" rx="4" class="goldp o" />
+<g transform="translate(0 7) rotate(-17) scale(0.5)">
+<path d="M-22 8q-8-7-4-15 9 3 10-5 3-7 10-6 5 7 13 4 9-6 16 2 1 6 7 10-4 9-15 11-15-2-23 4-7 5-14-5z" class="green o" />
+<path d="M-15 7Q0-2 19-2M-3 1l-7-8m17 5 6-5" class="greens" />
+</g>
+<path d="M-19-28l8-7m-8 69v10" class="golds" />
+</g>
+<g transform="translate(444 142) scale(0.86)">
+<path d="M0-15L3-4l11 4-11 4-3 11-4-11-11-4 11-4z" class="gold" />
+</g>
 </svg>

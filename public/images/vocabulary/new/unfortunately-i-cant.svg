@@ -1,6 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「unfortunately i can't」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#238b83" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#d99a2b"/><path d="M0 -11l3.2 6.8 7.4 1-5.4 5.2 1.3 7.4L0 5.9l-6.5 3.5 1.3-7.4L-10.6 -3.2l7.4-1z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="会議の招待が表示された画面の前で、人が申し訳なさそうに手のひらを出し、すでに埋まった予定を示すイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="43" y="42" width="514" height="316" rx="27" class="bluep"/>
+<path d="M44 298Q300 273 556 298v30q0 29-27 29H71q-27 0-27-29Z" class="ground"/>
+<rect x="68" y="83" width="239" height="171" rx="11" class="blued o"/>
+<rect x="84" y="99" width="207" height="137" rx="6" class="paper"/>
+<rect x="92" y="108" width="90" height="56" rx="5" class="violetp"/>
+<rect x="188" y="108" width="94" height="56" rx="5" class="tealp"/>
+<rect x="92" y="173" width="90" height="55" rx="5" class="goldp"/>
+<rect x="188" y="173" width="94" height="55" rx="5" class="bluep"/>
+<g transform="translate(137 139)">
+<path d="M-17 22v-10q2-11 17-11t17 11v10Z" class="violet o"/>
+<circle cx="0" cy="-5" r="10" class="o" fill="#efbd99"/>
+<path d="M-10-6q-2-11 9-13 12 0 12 10l-6-1-4-4-4 5Z" class="ink"/>
+</g>
+<g transform="translate(232 139)">
+<path d="M-17 22v-10q2-11 17-11t17 11v10Z" class="teal o"/>
+<circle cx="0" cy="-5" r="10" class="o" fill="#b77958"/>
+<path d="M-10-6q-2-11 9-13 12 0 12 10l-6-1-4-4-4 5Z" class="ink"/>
+</g>
+<g transform="translate(137 204)">
+<path d="M-17 22v-10q2-11 17-11t17 11v10Z" class="gold o"/>
+<circle cx="0" cy="-5" r="10" class="o" fill="#c68761"/>
+<path d="M-10-6q-2-11 9-13 12 0 12 10l-6-1-4-4-4 5Z" class="ink"/>
+</g>
+<g transform="translate(232 204)">
+<path d="M-17 22v-10q2-11 17-11t17 11v10Z" class="blued o"/>
+<circle cx="0" cy="-5" r="10" class="o" fill="#efbd99"/>
+<path d="M-10-6q-2-11 9-13 12 0 12 10l-6-1-4-4-4 5Z" class="ink"/>
+</g>
+<path d="M150 255h75l12 22H134Z" class="blued o"/>
+<rect x="123" y="279" width="126" height="11" rx="4" class="blue o"/>
+<g transform="translate(419 79) rotate(0) scale(1.08)">
+<rect x="0" y="0" width="108" height="96" rx="9" class="paper"/>
+<path d="M0 22V11Q0 0 11 0h86q11 0 11 11v11Z" class="violet o"/>
+<path d="M25-8v18m58-18v18" class="a"/>
+<rect x="13" y="30" width="15" height="12" rx="2" class="bluep"/>
+<rect x="35" y="30" width="15" height="12" rx="2" class="coral o"/>
+<rect x="57" y="30" width="15" height="12" rx="2" class="bluep"/>
+<rect x="79" y="30" width="15" height="12" rx="2" class="bluep"/>
+<rect x="13" y="49" width="15" height="12" rx="2" class="coral o"/>
+<rect x="35" y="49" width="15" height="12" rx="2" class="bluep"/>
+<rect x="57" y="49" width="15" height="12" rx="2" class="coral o"/>
+<rect x="79" y="49" width="15" height="12" rx="2" class="coral o"/>
+<rect x="13" y="68" width="15" height="12" rx="2" class="bluep"/>
+<rect x="35" y="68" width="15" height="12" rx="2" class="coral o"/>
+<rect x="57" y="68" width="15" height="12" rx="2" class="bluep"/>
+<rect x="79" y="68" width="15" height="12" rx="2" class="bluep"/>
+</g>
+<circle cx="461" cy="132" r="29" class="corals" style="stroke-width:5"/>
+<path d="M440.7 152.3l40.599999999999994 -40.599999999999994" class="corals" style="stroke-width:5"/>
+<g transform="translate(432 268.16) scale(-1.04 1.04)">
+<path d="M-12-18h25v25q-15 10-25 0Z" class="o" fill="#d3946b"/>
+<path d="M-13 1Q-46 5-51 34l-6 47H55l-6-47Q45 7 14 1 0 17-13 1Z" class="coral o"/>
+<path d="M-36 43l4 37m66-37-3 37" class="a"/>
+</g>
+<g transform="translate(432 238) rotate(0) scale(-1.04 1.04)">
+
+<path d="M-29-15q4-23 25-24 26-4 30 17l3 21 9 10-10 4q-4 22-22 24Q-25 36-29 14Z" class="o" fill="#d3946b"/>
+<path d="M-28 6q-11-7-7-16-8-10 2-18-1-16 14-17 8-8 23-2 17-2 21 10 13 2 11 12-2 6-11 1Q9-19-3-23q-5 10-18 8L-22 4Z" class="o" fill="#394455"/>
+<ellipse cx="-24" cy="4" rx="5" ry="6.5" fill="#d3946b" class="o"/>
+<circle cx="16" cy="5" r="2.6" class="ink"/>
+<path d="M9 0q6 0 11-5" class="a"/>
+<path d="M10 24q6-7 13-3" class="a"/>
+</g>
+<path d="M405 269l-35-10-26-20-9 14 24 29 46 11" class="coral o"/>
+<path d="M336 257q-12-6-17-17l-5-14q-1-6 5-6l4 7-1-16q1-5 6-3l3 16 1-14q2-5 7-2l1 16 4-10q3-3 6 1 2 4-4 21Z" class="o" fill="#d3946b"/>
 </svg>

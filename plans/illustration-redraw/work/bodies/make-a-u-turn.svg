@@ -1,0 +1,42 @@
+<rect x="53" y="50" width="494" height="300" rx="26" class="greenp"/>
+<path d="M53 299Q299 274 547 299V324Q547 350 521 350H79Q53 350 53 324Z" class="ground"/>
+<path d="M105 100h240q122 0 122 103t-122 104H105v-79h241q40 0 40-25t-41-24H105Z" class="blued o"/>
+<path d="M109 140h231q83 0 83 62t-82 65H109" class="muted"/>
+<path d="M120 114h219q103 0 103 89t-101 90H120" class="a" stroke="#fffefd"/>
+<path d="M122 162h214q62 0 62 42t-60 43H219" class="golds"/>
+<polygon points="222,237 194,247 222,257" class="gold"/>
+<g transform="translate(321 151) rotate(0) scale(0.56 0.56)">
+<path d="M-65 8v-18l15-5 18-23h62l23 23 13 6v17Z" class="coral o"/>
+<path d="M-43-16l15-18h52l17 18Z" class="bluep o"/>
+<path d="M2-32v15" class="a"/>
+<circle cx="-38" cy="9" r="11" class="ink"/>
+<circle cx="39" cy="9" r="11" class="ink"/>
+<circle cx="-38" cy="9" r="4" class="paper"/>
+<circle cx="39" cy="9" r="4" class="paper"/>
+<rect x="54" y="-8" width="11" height="6" class="goldp"/>
+</g>
+<g transform="translate(174 258) rotate(0) scale(-0.65 0.65)">
+<path d="M-65 8v-18l15-5 18-23h62l23 23 13 6v17Z" class="coral o"/>
+<path d="M-43-16l15-18h52l17 18Z" class="bluep o"/>
+<path d="M2-32v15" class="a"/>
+<circle cx="-38" cy="9" r="11" class="ink"/>
+<circle cx="39" cy="9" r="11" class="ink"/>
+<circle cx="-38" cy="9" r="4" class="paper"/>
+<circle cx="39" cy="9" r="4" class="paper"/>
+<rect x="54" y="-8" width="11" height="6" class="goldp"/>
+</g>
+<g transform="translate(252 213) rotate(0) scale(0.47 0.47)">
+<path d="M-4 6h8v51h-8Z" class="o" fill="#b08a62"/>
+<circle cx="-16" cy="-4" r="19" class="greenp o"/>
+<circle cx="12" cy="0" r="21" class="green o"/>
+<circle cx="-2" cy="-20" r="22" class="green o"/>
+<path d="M0 22v19m0-9l10-9" class="a"/>
+</g>
+<g transform="translate(532 174) rotate(0) scale(0.57 0.57)">
+<path d="M-4 6h8v51h-8Z" class="o" fill="#b08a62"/>
+<circle cx="-16" cy="-4" r="19" class="greenp o"/>
+<circle cx="12" cy="0" r="21" class="green o"/>
+<circle cx="-2" cy="-20" r="22" class="green o"/>
+<path d="M0 22v19m0-9l10-9" class="a"/>
+</g>
+<path d="M453 113h14m-7 -7v14" class="golds"/>

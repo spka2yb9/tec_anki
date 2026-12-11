@@ -1,0 +1,16 @@
+<path d="M84 101q92-48 235-39 136-9 199 54v222H84z" class="coralp" />
+<ellipse cx="306" cy="320" rx="220" ry="26" class="ground" />
+<path d="M182 80h85l-3 95 23 39-84 30-26-86z" class="blued o" />
+<path d="M195 93l3 66 20 56m31-118-4 59" class="blues" />
+<path d="M186 206q40 12 75-16l72 36 107 6q35 6 39 34l-13 25-252 3q-38-4-39-28z" class="coral o" />
+<path d="M179 268l52 7 224-13 22 3-11 27-249 3q-35-5-38-27z" class="corald o" />
+<path d="M221 222l58-18 43 25-63 20z" class="coralp o" />
+<path d="M218 226l70-17m-55 25 66-18m-55 25 69-19" class="" fill="none" stroke="#fffefd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M344 238q36-5 59 5l39 1 15 7-7 9-22-1-21-2-29 1-28-9z" class="o" fill="#f3c7a5" />
+<path d="M429 248l3 9m8-8 4 10" class="corals" />
+<path d="M340 233q41-18 113 8" class="muted" />
+<path d="M430 180q21 13 15 42" class="corals" />
+<path d="M437 211l7 16 12-14z" class="coral" />
+<path d="M416 321q18-7 21-25" class="corals" />
+<path d="M427 304l10-13 7 15z" class="coral" />
+<path d="M499 220l16-11m-13 30 18-2" class="corals" />

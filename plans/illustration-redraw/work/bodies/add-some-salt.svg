@@ -1,0 +1,40 @@
+<rect x="61" y="54" width="478" height="291" rx="25" class="bluep"/>
+<rect x="113" y="247" width="374" height="70" rx="14" class="ink"/>
+<rect x="130" y="259" width="341" height="42" rx="7" class="violetd o"/>
+<circle cx="449" cy="281" r="8" class="coral o"/>
+<g transform="translate(288 225) rotate(0) scale(1.01)">
+<path d="M-126 5h-39v27h40m250-27h39v27h-40" class="teal o"/>
+<path d="M-130-4h260l-14 69q-3 21-24 21H-91q-21 0-26-21z" class="blue o"/>
+<ellipse cx="0" cy="-4" rx="130" ry="36" class="paper"/>
+<ellipse cx="0" cy="-4" rx="114" ry="25" class="bluep o"/>
+<path d="M-100 49q4 19 21 21h158" class="blues"/>
+</g>
+<circle cx="234" cy="224" r="7" class="paper"/>
+<circle cx="265" cy="237" r="4" class="paper"/>
+<circle cx="286" cy="224" r="8" class="paper"/>
+<circle cx="313" cy="233" r="7" class="paper"/>
+<circle cx="335" cy="228" r="7" class="paper"/>
+<circle cx="362" cy="220" r="4" class="paper"/>
+<circle cx="205" cy="230" r="5" class="paper"/>
+<g transform="translate(203 184) rotate(0) scale(0.8)">
+<path d="M0 33q-13-10 0-21t0-21m18 34q-12-8 0-18t0-17" class="muted"/>
+</g>
+<g transform="translate(376 181) rotate(0) scale(0.8)">
+<path d="M0 33q-13-10 0-21t0-21m18 34q-12-8 0-18t0-17" class="muted"/>
+</g>
+<g transform="translate(330 137) rotate(-24) scale(1)">
+<path d="M-61-13q38-10 51 5l127-9q7 0 8 7 1 7-6 9L-10 5q-21 13-51 4-14-6 0-22z" class="paper"/>
+<path d="M-66-10q8-7 14-5 4-8 15-8 10-1 14 8 10 1 12 8-35 6-55-3z" class="bluep o"/>
+</g>
+<path d="M484 80l-40 2-29 14q-11 5-6 13 3 6 14 3l14-4q-8 10-1 15 8 4 19-6l29-8 24-1z" class="o" fill="#e7b18d"/>
+<path d="M477 70l53 1 10 45-47 11z" class="teal o"/>
+<circle cx="275" cy="181" r="5" class="paper"/>
+<circle cx="285" cy="187" r="4" class="paper"/>
+<circle cx="273" cy="195" r="4" class="paper"/>
+<circle cx="285" cy="208" r="4" class="paper"/>
+<rect x="103" y="111" width="52" height="73" rx="12" class="paper"/>
+<rect x="106" y="101" width="45" height="20" rx="6" class="blue o"/>
+<path d="M117 111h4m7 0h4m7 0h4" class="a"/>
+<g transform="translate(334 176) rotate(0) scale(1)">
+<path d="M-10 0H10M0-10V10" class="golds"/>
+</g>

@@ -1,0 +1,17 @@
+<rect x="56" y="59" width="488" height="281" rx="21" class="bluep" /><rect x="79" y="132" width="441" height="183" rx="17" class="paper" /><rect x="93" y="147" width="415" height="148" rx="12" class="blue o" /><path d="M113 183q19-13 38 0t38 0t38 0t38 0t38 0t38 0t38 0t38 0t38 0M114 263q19-13 38 0t38 0t38 0t38 0t38 0t38 0t38 0t38 0t38 0" fill="none" stroke="#a4d7ed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M131 233q45-29 114-26l60 25q-52 25-162 15z" class="teal o" /><path d="M228 216l50-36q10-7 23 0l26 18-5 9-36-10-33 38z" class="o" fill="#f3c7a5"/><g transform="translate(322 220) rotate(8)">
+<g transform="translate(0 0) scale(0.74 0.74)">
+<ellipse cx="-27" cy="4" rx="8" ry="10" class="o" fill="#f3c7a5"/><path d="M-27-10Q-25-36 0-35q27 0 30 31l7 12-8 4q-7 25-26 25-20-1-30-25z" class="o" fill="#f3c7a5"/><path d="M-30-3q-3-32 21-37 34-9 43 22Q22-10 7-25-4-12-20-12l-5 17z" class="ink" /><circle cx="2" cy="0" r="2.4" class="ink" /><circle cx="21" cy="0" r="2.4" class="ink" /><path d="M8 18h12" class="a" />
+</g><path d="M-29-9q0-32 31-32 25 1 32 24l-26 10z" class="gold o" /><rect x="4" y="-6" width="28" height="11" rx="5" class="bluep o" />
+</g><path d="M124 246q69 17 137-2 33-9 72-1 25 8 53-2" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(366 199) scale(0.51)">
+<path d="M0-14Q-25 12 0 14 25 12 0-14Z" class="paper" />
+</g><g transform="translate(383 221) scale(0.63)">
+<path d="M0-14Q-25 12 0 14 25 12 0-14Z" class="paper" />
+</g><path d="M385 250q18 4 29-7m-18 19q15 5 32-6" class="blues" /><rect x="404" y="65" width="112" height="79" rx="9" class="paper" /><path d="M405 89h110m-88-24v13m66-13v13" class="a" /><g transform="translate(432 109) scale(0.4)">
+<circle cx="0" cy="0" r="22" class="teal o" /><path d="M-9 0l6 7 13-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g transform="translate(460 109) scale(0.4)">
+<circle cx="0" cy="0" r="22" class="teal o" /><path d="M-9 0l6 7 13-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g transform="translate(488 109) scale(0.4)">
+<circle cx="0" cy="0" r="22" class="teal o" /><path d="M-9 0l6 7 13-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g transform="translate(122 100) scale(0.66)">
+<path d="M0-9q-11-17-23-9-11 8-2 20L0 25 25 2q9-12-2-20-12-8-23 9z" class="coral o" />
+</g>
