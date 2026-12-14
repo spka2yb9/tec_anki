@@ -1,0 +1,40 @@
+<rect x="81" y="84" width="438" height="252" rx="24" class="coralp"/>
+<g transform="translate(191 139) scale(1.44)">
+<g transform="translate(0 0) scale(1)">
+<rect x="0" y="0" width="150" height="91" rx="8" class="goldp o"/>
+<rect x="8" y="9" width="17" height="16" rx="2" class="blue o"/>
+<rect x="31" y="9" width="17" height="16" rx="2" class="coral o"/>
+<rect x="54" y="9" width="17" height="16" rx="2" class="teal o"/>
+<rect x="77" y="9" width="17" height="16" rx="2" class="paper o"/>
+<rect x="100" y="9" width="17" height="16" rx="2" class="blue o"/>
+<rect x="123" y="9" width="17" height="16" rx="2" class="coral o"/>
+<rect x="8" y="33" width="17" height="16" rx="2" class="teal o"/>
+<rect x="31" y="33" width="17" height="16" rx="2" class="paper o"/>
+<rect x="54" y="33" width="17" height="16" rx="2" class="blue o"/>
+<rect x="77" y="33" width="17" height="16" rx="2" class="coral o"/>
+<rect x="100" y="33" width="17" height="16" rx="2" class="teal o"/>
+<rect x="123" y="33" width="17" height="16" rx="2" class="paper o"/>
+<rect x="8" y="57" width="17" height="16" rx="2" class="blue o"/>
+<rect x="31" y="57" width="17" height="16" rx="2" class="coral o"/>
+<rect x="54" y="57" width="17" height="16" rx="2" class="teal o"/>
+<rect x="77" y="57" width="17" height="16" rx="2" class="paper o"/>
+<rect x="100" y="57" width="17" height="16" rx="2" class="blue o"/>
+<rect x="123" y="57" width="17" height="16" rx="2" class="coral o"/>
+</g>
+</g>
+<g transform="translate(139 232) scale(0.77)">
+<rect x="0" y="0" width="55" height="55" rx="8" class="paper o"/>
+<circle cx="13" cy="13" r="4" class="ink o"/>
+<circle cx="28" cy="28" r="4" class="ink o"/>
+<circle cx="43" cy="43" r="4" class="ink o"/>
+</g>
+<g transform="translate(423 225) scale(0.77)">
+<rect x="0" y="0" width="55" height="55" rx="8" class="paper o"/>
+<circle cx="13" cy="13" r="4" class="ink o"/>
+<circle cx="28" cy="28" r="4" class="ink o"/>
+<circle cx="43" cy="43" r="4" class="ink o"/>
+</g>
+<path d="M242 230l8-28 8 28z" class="violet o"/>
+<circle cx="250" cy="202" r="7" class="violet o"/>
+<path d="M353 231l8-28 8 28z" class="teal o"/>
+<circle cx="361" cy="204" r="7" class="teal o"/>

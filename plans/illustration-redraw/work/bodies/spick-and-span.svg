@@ -1,0 +1,39 @@
+<rect x="43" y="53" width="514" height="293" rx="25" class="bluep"/>
+<path d="M43 288Q156 271 292 284T557 280v41q0 25-25 25H68q-25 0-25-25Z" class="ground"/>
+<path d="M64 99h471v99H64Z" class="paper"/>
+<path d="M64 130h471m-471 33h471M122 99v31m65-31v31m64-31v31m64-31v31m65-31v31m64-31v31m65-31v31m-415 0v33m65-33v33m64-33v33m65-33v33m64-33v33m64-33v33m64-33v33" class="blues" style="stroke:#b4cde3;stroke-width:1.7"/>
+<rect x="73" y="226" width="457" height="94" rx="4" class="teal o"/>
+<path d="M73 263h457M183 226v94m117-94v94m117-94v94" class="a"/>
+<rect x="66" y="198" width="471" height="31" rx="5" class="paper"/>
+<ellipse cx="240" cy="211" rx="81" ry="14" class="bluep o"/>
+<ellipse cx="240" cy="209" rx="66" ry="7" class="paper"/>
+<path d="M222 197v-39q0-21 20-21 23 0 23 21v6m0 5v5" class="teals" style="stroke-width:7"/>
+<rect x="95" y="176" width="61" height="17" rx="3" class="violetp o"/>
+<path d="M104 180h44m-42 6h39" class="a"/>
+<g transform="translate(430 203) rotate(0) scale(0.8)">
+<ellipse cx="0" cy="2" rx="49" ry="12" class="paper"/>
+<ellipse cx="0" cy="0" rx="34" ry="6" class="bluep"/>
+<ellipse cx="0" cy="-2" rx="14" ry="4" class="goldp"/>
+</g>
+<g transform="translate(469 169) rotate(0) scale(0.6)">
+<path d="M17-13q24-5 22 9-2 11-23 12" class="a"/>
+<path d="M-23-17h47l-4 27q-3 13-19 13T-18 11Z" class="blue o"/>
+<ellipse cx="0" cy="-17" rx="23" ry="6" class="paper"/>
+<ellipse cx="0" cy="-16" rx="17" ry="3" class="goldd"/>
+</g>
+<path d="M124 244h26m85 0h24m85 0h24m86 0h24" class="a"/>
+<g transform="translate(128 151) rotate(0) scale(1.15)">
+<path d="M0-16Q3-3 15 0Q3 3 0 16Q-3 3-15 0Q-3-3 0-16Z" class="goldp o"/>
+</g>
+<g transform="translate(293 182) rotate(0) scale(1.2)">
+<path d="M0-16Q3-3 15 0Q3 3 0 16Q-3 3-15 0Q-3-3 0-16Z" class="goldp o"/>
+</g>
+<g transform="translate(486 135) rotate(0) scale(1.2)">
+<path d="M0-16Q3-3 15 0Q3 3 0 16Q-3 3-15 0Q-3-3 0-16Z" class="goldp o"/>
+</g>
+<g transform="translate(349 285) rotate(0) scale(0.73)">
+<path d="M0-16Q3-3 15 0Q3 3 0 16Q-3 3-15 0Q-3-3 0-16Z" class="goldp o"/>
+</g>
+<g transform="translate(80 236) rotate(0) scale(0.63)">
+<path d="M0-16Q3-3 15 0Q3 3 0 16Q-3 3-15 0Q-3-3 0-16Z" class="goldp o"/>
+</g>

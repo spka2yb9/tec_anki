@@ -1,0 +1,41 @@
+<rect x="54" y="56" width="492" height="288" rx="24" class="coralp"/>
+<path d="M55 291C139 270 203 294 296 288S486 267 545 293V320Q545 344 521 344H79Q55 344 55 320Z" class="ground"/>
+<rect x="354" y="93" width="131" height="224" rx="8" class="paper"/>
+<rect x="371" y="111" width="99" height="133" rx="5" class="goldp o"/>
+<path d="M389 138h62m-62 15h39m-39 18h57" class="blues"/>
+<path d="M364 306h109" class="muted"/>
+<g transform="translate(233 155) rotate(0) scale(1.32 1.32)">
+<path d="M-55 103l5-37q5-22 30-27l18 5 18-6q29 6 35 29l5 36Z" class="blue o"/>
+<path d="M-29 65l-7 38m64-37 7 37m-45-62q10 10 22 1" class="a"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M-29-23Q-18-39 7-34 26-28 28-9l2 9 8 7-10 6v6q-2 12-15 15h-13l-4 10h-18l1-20q-10-9-10-21Z" class="o" fill="#a77252"/>
+<path d="M-32 3Q-46-18-35-29-40-41-26-43-21-54-8-47 0-57 10-46 25-49 27-36 41-30 30-16 25-20 18-26 1-16-24-16l-1 19Z" class="ink"/>
+<path d="M-26 1q-9-4-9 4 0 8 10 9" class="o" fill="#a77252"/>
+<circle cx="15" cy="0" r="2.8" class="ink"/>
+<path d="M11 19q7 7 14-2" class="a"/>
+
+</g>
+
+</g>
+<path d="M267 250L290 266L257 232" fill="none" stroke="#2f4055" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M267 250L290 266L257 232" fill="none" stroke="#4e86c6" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(257 232) rotate(-134.1449026037333) scale(1.263157894736842 1.263157894736842)">
+<path d="M-7-7H2l7-4q4-1 4 3L9-4h7q6 .4 6 5 0 6-7 6H-7Z" class="o" fill="#a77252"/>
+
+</g>
+<path d="M223 208l16 35 17-34" class="golds"/>
+<g transform="translate(240 244) rotate(0) scale(0.78 0.78)">
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M0-18L5-6l13 1-10 8 4 13L0 9l-12 7 4-13-10-8 13-1Z" class="gold o"/>
+
+</g>
+
+</g>
+<path d="M411 218l-11 47 18-11 17 10-9-46Z" class="coral o"/>
+<g transform="translate(418 207) rotate(0) scale(1.28 1.28)">
+<path d="M0-18L5-6l13 1-10 8 4 13L0 9l-12 7 4-13-10-8 13-1Z" class="gold o"/>
+
+</g>
+<path d="M146 117h18m-9 -9v18" class="golds"/>
+<path d="M294 123h20m-10 -10v20" class="golds"/>
+<path d="M493 211h16m-8 -8v16" class="golds"/>

@@ -1,0 +1,7 @@
+<rect x="55" y="52" width="490" height="296" rx="30" class="bluep"/>
+<rect x="68" y="66" width="464" height="264" rx="20" class="blued"/>
+<circle cx="380" cy="121" r="43" class="goldp o"/>
+<path d="M351 157L201 310H462L407 157Z" class="goldp"/>
+<path d="M105 267q88-75 162-38l-85 80h-77Zm350-34q30-20 64-2v80h-52Z" class="teal"/>
+<circle cx="191" cy="114" r="4" class="paper"/>
+<circle cx="266" cy="92" r="3" class="paper"/>

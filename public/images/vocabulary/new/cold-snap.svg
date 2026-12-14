@@ -1,6 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「cold snap」を表すシーン。雪の中で腕をさすり、震えている人。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><g transform="translate(430 90) scale(1)"><circle cx="-24" cy="0" r="17" fill="#eef2f4" stroke="#2f4055" stroke-width="2.5"/><circle cx="0" cy="-9" r="23" fill="#eef2f4" stroke="#2f4055" stroke-width="2.5"/><circle cx="24" cy="0" r="17" fill="#eef2f4" stroke="#2f4055" stroke-width="2.5"/><rect x="-38" y="-3" width="76" height="20" rx="10" fill="#eef2f4" stroke="none" stroke-width="0"/></g><path d="M406 112L400 134" fill="none" stroke="#4e86c6" stroke-width="3" stroke-linecap="round"/><path d="M430 112L424 134" fill="none" stroke="#4e86c6" stroke-width="3" stroke-linecap="round"/><path d="M454 112L448 134" fill="none" stroke="#4e86c6" stroke-width="3" stroke-linecap="round"/><g transform="translate(360 180) scale(1.1)"><path d="M-8 0L8 0" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M0 -8L0 8" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 -6L6 6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 6L6 -6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/></g><g transform="translate(500 210) scale(0.9)"><path d="M-8 0L8 0" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M0 -8L0 8" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 -6L6 6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 6L6 -6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/></g><g transform="translate(410 250) scale(0.7)"><path d="M-8 0L8 0" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M0 -8L0 8" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 -6L6 6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 6L6 -6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/></g><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#4e86c6" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-12 -70" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L12 -70" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><path d="M-11 -84L-4 -87" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/><path d="M4 -87L11 -84" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/><path d="M-6 -72Q0 -78 6 -72" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="急な冷え込みで氷が張り、若い苗がしおれる様子を描いたイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="35" y="43" width="530" height="312" rx="24" class="bluep"/><path d="M65 314h470" class="muted"/>
+<path d="M64 263q124-57 249-19t222 0v62H64z" class="paper"/>
+<g transform="translate(120 280) scale(1)">
+<path d="M0 0v-50" class="a"/>
+<path d="M0-25q-24-3-23-25 23 0 23 25q4-21 23-22 4 18-23 22" class="green o"/>
+</g>
+<g transform="translate(180 279) scale(1)">
+<path d="M0 0v-50" class="a"/>
+<path d="M0-25q-24-3-23-25 23 0 23 25q4-21 23-22 4 18-23 22" class="green o"/>
+</g>
+<path d="M224 234h93m-9-6 9 6-9 6" class="teals"/>
+<path d="M374 280l-15-53q-13-29-35-14 11 21 35 14m15 53h64l-12-54q-26-16-32-4 7 16 32 4" class="greens"/>
+<path d="M449 137v69m-30-51 60 32m0-32-60 32M125 143q70-40 113 8l91 30" class="blues"/>
+<path d="M277 129l51 52-19 1m19-1-6-19" class="blues"/>
 </svg>

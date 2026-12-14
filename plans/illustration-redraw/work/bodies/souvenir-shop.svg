@@ -1,0 +1,15 @@
+  <rect x="35" y="57" width="530" height="292" rx="27" class="bluep"/>
+  <rect x="109" y="146" width="381" height="167" rx="4" class="goldp o"/>
+  <path d="M81 154l39-45h365l35 45q-9 15-29 9q-17 12-35 0q-18 12-38 0q-18 12-36 0q-20 12-39 0q-20 12-38 0q-20 12-38 0q-20 12-38 0q-20 12-38 0q-21 12-40 0q-20 8-32-9Z" class="coral o"/>
+  <rect x="132" y="184" width="245" height="107" rx="8" class="paper"/>
+  <rect x="404" y="181" width="62" height="131" rx="8" class="teal o"/>
+  <circle cx="449" cy="248" r="4" class="gold o"/>
+  <path d="M150 264l39-62 44 62Z" class="green o"/>
+  <path d="M173 228l16-26 17 25-12-3-6 7Z" class="paper"/>
+  <g transform="translate(273 247) scale(0.38)">
+  <rect x="-66" y="-20" width="132" height="84" rx="3" class="gold o"/>
+  <rect x="-9" y="-20" width="18" height="29" rx="0" class="goldp o"/>
+  <path d="M-52 44h23" class="a"/>
+  </g>
+  <rect x="313" y="219" width="45" height="49" rx="4" class="bluep o"/>
+  <path d="M319 259l13-25 18 25Z" class="green o"/>

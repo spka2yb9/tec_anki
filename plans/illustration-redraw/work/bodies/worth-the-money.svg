@@ -1,0 +1,11 @@
+<rect x="32" y="48" width="536" height="304" rx="7" class="coralp"/>
+<rect x="151" y="144" width="226" height="132" rx="7" class="blued o"/>
+<rect x="165" y="123" width="65" height="26" rx="7" class="blue o"/>
+<circle cx="263" cy="209" r="47" class="bluep o"/>
+<circle cx="263" cy="209" r="25" class="teald o"/>
+<circle cx="424" cy="241" r="23" class="gold o"/>
+<circle cx="454" cy="218" r="21" class="gold o"/>
+<g transform="translate(446 147)">
+<circle cx="0" cy="0" r="23" class="tealp o"/>
+<path d="M-12 0l8 9 16-18" class="teals"/>
+</g>

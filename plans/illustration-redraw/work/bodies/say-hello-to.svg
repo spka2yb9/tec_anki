@@ -1,0 +1,33 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="goldp"/>
+<g transform="translate(162 202) scale(1)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="teal o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<g transform="translate(300 202) scale(1)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="blue o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<g transform="translate(440 202) scale(1)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="violet o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<g transform="translate(136 115) scale(1)">
+<path d="M0 44C-71 3 -27 -30 0 -1C27 -30 71 3 0 44Z" fill="#e86652" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+<path d="M170 115Q239 103 276 151 M316 115Q385 103 422 151" class="muted"/>
+<path d="M202 242 L257 242" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M257 242 L242 249 L242 235 Z" fill="#237f77"/>
+<path d="M340 242 L393 242" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M393 242 L378 249 L378 235 Z" fill="#237f77"/>

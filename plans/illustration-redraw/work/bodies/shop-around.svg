@@ -1,0 +1,48 @@
+<rect x="46" y="47" width="508" height="306" rx="28" class="goldp"/>
+<g transform="translate(140 176) scale(0.58) ">
+<rect x="-104" y="-44" width="208" height="137" rx="8" class="paper"/>
+<rect x="-86" y="-13" width="118" height="75" rx="8" class="bluep o"/>
+<rect x="47" y="-13" width="42" height="106" rx="8" class="teal o"/>
+<path d="M-114-40l22-44H92l22 44z" class="coral o"/>
+<path d="M-57-82l-9 40m65-40v40m57-40 10 40" class="a"/>
+</g>
+<g transform="translate(108 265) scale(0.46) ">
+<circle cx="0" cy="0" r="23" class="gold o"/>
+<circle cx="0" cy="0" r="14" class="goldp o"/>
+</g>
+<g transform="translate(140 265) scale(0.46) ">
+<circle cx="0" cy="0" r="23" class="gold o"/>
+<circle cx="0" cy="0" r="14" class="goldp o"/>
+</g>
+<g transform="translate(301 176) scale(0.58) ">
+<rect x="-104" y="-44" width="208" height="137" rx="8" class="paper"/>
+<rect x="-86" y="-13" width="118" height="75" rx="8" class="bluep o"/>
+<rect x="47" y="-13" width="42" height="106" rx="8" class="teal o"/>
+<path d="M-114-40l22-44H92l22 44z" class="coral o"/>
+<path d="M-57-82l-9 40m65-40v40m57-40 10 40" class="a"/>
+</g>
+<g transform="translate(269 265) scale(0.46) ">
+<circle cx="0" cy="0" r="23" class="gold o"/>
+<circle cx="0" cy="0" r="14" class="goldp o"/>
+</g>
+<g transform="translate(460 176) scale(0.58) ">
+<rect x="-104" y="-44" width="208" height="137" rx="8" class="paper"/>
+<rect x="-86" y="-13" width="118" height="75" rx="8" class="bluep o"/>
+<rect x="47" y="-13" width="42" height="106" rx="8" class="teal o"/>
+<path d="M-114-40l22-44H92l22 44z" class="coral o"/>
+<path d="M-57-82l-9 40m65-40v40m57-40 10 40" class="a"/>
+</g>
+<g transform="translate(428 265) scale(0.46) ">
+<circle cx="0" cy="0" r="23" class="gold o"/>
+<circle cx="0" cy="0" r="14" class="goldp o"/>
+</g>
+<g transform="translate(460 265) scale(0.46) ">
+<circle cx="0" cy="0" r="23" class="gold o"/>
+<circle cx="0" cy="0" r="14" class="goldp o"/>
+</g>
+<g transform="translate(492 265) scale(0.46) ">
+<circle cx="0" cy="0" r="23" class="gold o"/>
+<circle cx="0" cy="0" r="14" class="goldp o"/>
+</g>
+<circle cx="301" cy="302" r="19" class="tealp o"/>
+<path d="M291 302l7 7 13-15" class="teals"/>

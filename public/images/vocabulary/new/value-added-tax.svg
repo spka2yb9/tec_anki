@@ -1,6 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「value added tax」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#4e86c6" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="工場、流通のトラック、店が順につながり、商品に加わる価値を硬貨の増加で示したイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="54" y="56" width="492" height="288" rx="24" class="goldp"/>
+<path d="M55 291C139 270 203 294 296 288S486 267 545 293V320Q545 344 521 344H79Q55 344 55 320Z" class="ground"/>
+<g transform="translate(151 187) rotate(0) scale(1 1)">
+<path d="M-53-5l33-19v20L11-24v19l26-17v64h-90Z" class="violet o"/>
+<rect x="27" y="-52" width="10" height="32" rx="2" class="violetd o"/>
+<rect x="-39" y="9" width="15" height="12" rx="2" class="paper"/>
+<rect x="-13" y="9" width="15" height="12" rx="2" class="paper"/>
+
+</g>
+<g transform="translate(299 196) rotate(0) scale(0.67 0.67)">
+<rect x="-84" y="-32" width="104" height="63" rx="5" class="teal o"/>
+<path d="M20-23h42l14 19v35H20Z" class="bluep o"/>
+<path d="M32-15h23l9 15H32Z" class="blue o"/>
+<rect x="65" y="11" width="12" height="9" rx="2" class="gold o"/>
+<circle cx="-53" cy="31" r="16" class="ink"/>
+<circle cx="50" cy="31" r="16" class="ink"/>
+<circle cx="-53" cy="31" r="7" class="bluep"/>
+<circle cx="50" cy="31" r="7" class="bluep"/>
+
+</g>
+<g transform="translate(450 186) rotate(0) scale(1 1)">
+<rect x="-47" y="-16" width="95" height="62" rx="3" class="bluep o"/>
+<path d="M-52-15l13-30h79l13 30q-9 13-22 5-10 8-21 0-10 8-21 0-10 8-21 0-14 8-23-5Z" class="coral o"/>
+<rect x="-32" y="4" width="35" height="22" rx="2" class="paper"/>
+<rect x="15" y="4" width="23" height="42" rx="2" class="goldp o"/>
+
+</g>
+<path d="M213 191L240 191" class="teals"/>
+<path d="M240 191L226.0 185.0L226.0 197.0Z" class="teal"/>
+<path d="M361 191L390 191" class="teals"/>
+<path d="M390 191L376.0 185.0L376.0 197.0Z" class="teal"/>
+<g transform="translate(153 247) rotate(0) scale(0.45 0.45)">
+<path d="M-55-21L0-50 53-26 0 2Z" class="goldp o"/>
+<path d="M-55-21V32L0 58V2Z" class="gold o"/>
+<path d="M0 2l53-28v57L0 58Z" class="goldd o"/>
+<path d="M-17-40L34-17v15l-12 6v-16l-51-22Z" class="paper"/>
+
+</g>
+<g transform="translate(301 247) rotate(0) scale(0.45 0.45)">
+<path d="M-55-21L0-50 53-26 0 2Z" class="goldp o"/>
+<path d="M-55-21V32L0 58V2Z" class="gold o"/>
+<path d="M0 2l53-28v57L0 58Z" class="goldd o"/>
+<path d="M-17-40L34-17v15l-12 6v-16l-51-22Z" class="paper"/>
+
+</g>
+<g transform="translate(449 247) rotate(0) scale(0.45 0.45)">
+<path d="M-55-21L0-50 53-26 0 2Z" class="goldp o"/>
+<path d="M-55-21V32L0 58V2Z" class="gold o"/>
+<path d="M0 2l53-28v57L0 58Z" class="goldd o"/>
+<path d="M-17-40L34-17v15l-12 6v-16l-51-22Z" class="paper"/>
+
+</g>
+<g transform="translate(154 290) rotate(0) scale(0.67 0.67)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp o"/>
+<path d="M-3 0h6" class="golds"/>
+
+</g>
+<g transform="translate(288 289) rotate(0) scale(0.67 0.67)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp o"/>
+<path d="M-3 0h6" class="golds"/>
+
+</g>
+<g transform="translate(311 289) rotate(0) scale(0.67 0.67)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp o"/>
+<path d="M-3 0h6" class="golds"/>
+
+</g>
+<g transform="translate(422 289) rotate(0) scale(0.67 0.67)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp o"/>
+<path d="M-3 0h6" class="golds"/>
+
+</g>
+<g transform="translate(447 289) rotate(0) scale(0.67 0.67)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp o"/>
+<path d="M-3 0h6" class="golds"/>
+
+</g>
+<g transform="translate(472 289) rotate(0) scale(0.67 0.67)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp o"/>
+<path d="M-3 0h6" class="golds"/>
+
+</g>
+<path d="M132 121q18-12 39 0m102 0q27-21 55 0m90 0q28-21 56 0" class="golds"/>
+<path d="M147 113h10m-5 -5v10" class="golds"/>
+<path d="M294 107h12m-6 -6v12" class="golds"/>
+<path d="M440 107h16m-8 -8v16" class="golds"/>
 </svg>

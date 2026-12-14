@@ -1,0 +1,43 @@
+<rect x="32" y="38" width="536" height="324" rx="28" class="coralp"/>
+<g transform="translate(138 217) scale(1)">
+<path d="M-18 39l-6 49m42-49 6 49" class="a"/>
+<path d="M-26 43V-5q0-20 26-20t26 20v48z" class="blue o"/>
+<path d="M-25-5l-10 32m60-32 82 25" class="a"/>
+<circle cx="0" cy="-48" r="23" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M-23 -50q-1-26 23-25 22 1 24 23-10-11-22-9-10 8-25 11z" class="ink"/>
+<circle cx="-8" cy="-46" r="2" class="ink"/>
+<circle cx="8" cy="-46" r="2" class="ink"/>
+<path d="M-7 -37q7 7 14 0" class="a"/>
+</g>
+<g transform="translate(448 208) scale(1)">
+<path d="M-18 39l-6 49m42-49 6 49" class="a"/>
+<path d="M-26 43V-5q0-20 26-20t26 20v48z" class="teal o"/>
+<path d="M-25-5l-36 27m86-27-48 26" class="a"/>
+<circle cx="0" cy="-48" r="23" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M-23 -50q-1-26 23-25 22 1 24 23-10-11-22-9-10 8-25 11z" class="ink"/>
+<circle cx="-8" cy="-46" r="2" class="ink"/>
+<circle cx="8" cy="-46" r="2" class="ink"/>
+<path d="M-7 -37q7 7 14 0" class="a"/>
+</g>
+<rect x="239" y="185" width="108" height="75" rx="8" class="paper"/>
+<g transform="translate(292 221) scale(1)">
+<path d="M-18-25h36l-5 48h-26z" class="bluep o"/>
+<path d="M-15-4h30l-3 24h-24z" class="gold"/>
+<path d="M0-9l8-29 12-4" class="corals"/>
+</g>
+<g transform="translate(367 219) scale(.34)">
+<rect x="0" y="0" width="135" height="150" rx="8" class="paper"/>
+<path d="M22 26h85" class="blues"/>
+<rect x="19" y="51" width="15" height="15" rx="2" class="paper"/>
+<path d="M47 61h68" class="a"/>
+<rect x="19" y="82" width="15" height="15" rx="2" class="paper"/>
+<path d="M47 92h68" class="a"/>
+<rect x="19" y="113" width="15" height="15" rx="2" class="paper"/>
+<path d="M47 123h68" class="a"/>
+</g>
+<g transform="translate(391 242) scale(0.35)">
+<path d="M0 0l12-18 54-44 10 12-54 44z" class="gold o"/>
+<path d="M0 0l7-12 7 8z" class="ink"/>
+</g>
+<rect x="103" y="274" width="390" height="14" rx="8" class="gold o"/>
+<path d="M115 288v56m366-56v56" class="a"/>

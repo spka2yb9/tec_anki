@@ -1,0 +1,26 @@
+  <rect x="35" y="57" width="530" height="292" rx="27" class="coralp"/>
+  <rect x="76" y="144" width="131" height="99" rx="4" class="goldp o"/>
+  <path d="M67 159l15-37h119l14 37Z" class="coral o"/>
+  <rect x="224" y="144" width="131" height="99" rx="4" class="goldp o"/>
+  <path d="M214 159l17-37h118l15 37Z" class="teal o"/>
+  <rect x="373" y="144" width="143" height="99" rx="4" class="goldp o"/>
+  <path d="M364 159l16-37h131l16 37Z" class="violet o"/>
+  <path d="M84 210h112m40 0h106m43 0h118" class="a"/>
+  <circle cx="112" cy="198" r="12" class="coral o"/>
+  <circle cx="141" cy="198" r="12" class="coral o"/>
+  <circle cx="172" cy="198" r="12" class="green o"/>
+  <rect x="245" y="180" width="37" height="25" rx="8" class="bluep o"/>
+  <rect x="292" y="180" width="37" height="25" rx="8" class="gold o"/>
+  <path d="M412 204q-14-18 8-34q29 15 11 34Zm39 0q-12-21 11-32q26 15 11 32Z" class="paper"/>
+  <g transform="translate(304 255) scale(0.65)">
+  <path d="M-38 68V52Q-38 23 0 23Q38 23 38 52V68Z" class="blue o"/>
+  <circle r="27" fill="#f3c7a5" class="o"/>
+  <path d="M-27 0Q-33-30-7-32Q32-35 27 3Q9-3 2-16Q-8-3-27 0Z" class="ink"/>
+  <circle cx="-8" cy="5" r="2" class="ink"/>
+  <circle cx="8" cy="5" r="2" class="ink"/>
+  <path d="M-8 12q8 9 16 0" class="a"/>
+  </g>
+  <g transform="translate(304 255) scale(0.65)">
+  <path d="M-17 68l-22 33h-20m74-33l14 22h22M-37 42l-26 14m99-14l21-22" class="a"/>
+  </g>
+  <path d="M117 293q72 34 124 4m102 1q64 24 144-5" class="muted"/>

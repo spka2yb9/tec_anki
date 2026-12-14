@@ -1,0 +1,29 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="tealp"/>
+<g transform="translate(145 197) scale(1)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="violet o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<g transform="translate(270 179) scale(0.93)">
+<circle cx="0" cy="0" r="55" class="paper o"/>
+<circle cx="0" cy="0" r="43" class="goldp o"/>
+<circle cx="-11" cy="0" r="18" class="coral o"/>
+<circle cx="14" cy="-13" r="11" class="green o"/>
+<circle cx="18" cy="12" r="8" class="gold o"/>
+</g>
+<g transform="translate(438 179) scale(0.84)">
+<circle cx="0" cy="0" r="55" class="paper o"/>
+<circle cx="0" cy="0" r="43" class="goldp o"/>
+<circle cx="-11" cy="0" r="18" class="coral o"/>
+<circle cx="14" cy="-13" r="11" class="green o"/>
+<circle cx="18" cy="12" r="8" class="gold o"/>
+</g>
+<path d="M329 180 L379 180" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M379 180 L364 187 L364 173 Z" fill="#237f77"/>
+<path d="M265 243l16 16m0 -16l-16 16" class="a corals"/>
+<circle cx="439" cy="251" r="17" class="tealp o"/>
+<path d="M431 251l5 6 12 -13" class="a teals"/>
+<path d="M415 176q27 -48 51 -10" class="a greens"/>

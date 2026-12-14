@@ -1,0 +1,46 @@
+<rect x="54" y="56" width="492" height="288" rx="24" class="tealp"/>
+<path d="M55 291C139 270 203 294 296 288S486 267 545 293V320Q545 344 521 344H79Q55 344 55 320Z" class="ground"/>
+<g transform="translate(211 178) rotate(0) scale(1.38 1.38)">
+<rect x="-84" y="-32" width="104" height="63" rx="5" class="teal o"/>
+<path d="M20-23h42l14 19v35H20Z" class="bluep o"/>
+<path d="M32-15h23l9 15H32Z" class="blue o"/>
+<rect x="65" y="11" width="12" height="9" rx="2" class="gold o"/>
+<circle cx="-53" cy="31" r="16" class="ink"/>
+<circle cx="50" cy="31" r="16" class="ink"/>
+<circle cx="-53" cy="31" r="7" class="bluep"/>
+<circle cx="50" cy="31" r="7" class="bluep"/>
+
+</g>
+<g transform="translate(195 139) rotate(0) scale(0.49 0.49)">
+<path d="M-55-21L0-50 53-26 0 2Z" class="goldp o"/>
+<path d="M-55-21V32L0 58V2Z" class="gold o"/>
+<path d="M0 2l53-28v57L0 58Z" class="goldd o"/>
+<path d="M-17-40L34-17v15l-12 6v-16l-51-22Z" class="paper"/>
+
+</g>
+<g transform="translate(395 182) rotate(-6) scale(1.16 1.16)">
+<path d="M-62-90l8 6 9-6 9 6 9-6 9 6 9-6 9 6 9-6 9 6 9-6 9 6 9-6 9 6 8-6V91l-8-6-9 6-9-6-9 6-9-6-9 6-9-6-9 6-9-6-9 6-9-6-9 6-8-6Z" class="paper"/>
+<path d="M-40-61H31m-71 15H20" class="blues"/>
+<rect x="-47" y="-24" width="94" height="79" rx="5" class="bluep"/>
+<path d="M-32-7h35m-35 18h32m-32 18H7m-39 18h24m38-54h12m-12 18h12m-12 18h12m-12 18h12" class="blues"/>
+<path d="M-36 69H39" class="a"/>
+
+</g>
+<rect x="357" y="191" width="84" height="29" rx="4" class="coralp"/>
+<path d="M364 206h32m12 0h20" class="corals"/>
+<path d="M305 199l34 7" class="muted"/>
+<path d="M459 202h17m-8-8v16" class="corals"/>
+<g transform="translate(483 235) rotate(0) scale(0.92 0.92)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp o"/>
+<path d="M-3 0h6" class="golds"/>
+
+</g>
+<g transform="translate(504 253) rotate(0) scale(0.72 0.72)">
+<circle cx="0" cy="0" r="13" class="gold o"/>
+<circle cx="0" cy="0" r="8" class="goldp o"/>
+<path d="M-3 0h6" class="golds"/>
+
+</g>
+<path d="M95 106h14m-7 -7v14" class="golds"/>
+<path d="M111 267h92m-79 12h64m165 28h126" class="muted"/>

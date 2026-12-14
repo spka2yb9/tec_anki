@@ -1,0 +1,40 @@
+<rect x="49" y="55" width="502" height="290" rx="22" class="violetp"/>
+<rect x="86" y="87" width="428" height="232" rx="13" fill="#c29a76" class="o"/>
+<rect x="103" y="101" width="394" height="193" rx="5" class="goldp o"/>
+<rect x="103" y="194" width="394" height="13" rx="1" fill="#b28c67" class="o"/>
+<path d="M235 101v190m144-190v190" class="a"/>
+<path d="M123 170l9-36h66l15 37q4 13-7 14h-75q-11-1-8-15Z" class="teal o"/>
+<path d="M151 134v-7q0-11 13-11t13 11v7m-28 22 7 3m36 7-11 4" class="a"/>
+<path d="M182 143l18 3 12 13-15 9-13-15Z" class="paper"/>
+<g transform="translate(247 145) rotate(-6)">
+<rect x="0" y="0" width="20" height="40" rx="2" class="coral o"/>
+<path d="M4 30h12m-11 5h9" class="muted"/>
+</g>
+<g transform="translate(271 145) rotate(8)">
+<rect x="0" y="0" width="20" height="40" rx="2" class="blue o"/>
+<path d="M4 30h12m-11 5h9" class="muted"/>
+</g>
+<g transform="translate(295 145) rotate(-6)">
+<rect x="0" y="0" width="20" height="40" rx="2" class="violet o"/>
+<path d="M4 30h12m-11 5h9" class="muted"/>
+</g>
+<g transform="translate(319 145) rotate(8)">
+<rect x="0" y="0" width="20" height="40" rx="2" class="green o"/>
+<path d="M4 30h12m-11 5h9" class="muted"/>
+</g>
+<rect x="397" y="127" width="83" height="54" rx="8" class="blued o"/>
+<ellipse cx="442" cy="154" rx="22" ry="22" class="bluep o"/>
+<ellipse cx="442" cy="154" rx="11" ry="11" class="ink"/>
+<rect x="401" y="117" width="19" height="12" rx="3" class="paper"/>
+<path d="M461 134l10 2m-7 28 8-3" class="blues"/>
+<path d="M123 255q13-13 31-7l16 14 35 5q13 6 3 13h-75q-14 0-10-25Z" class="coral o"/>
+<path d="M143 257l16 5m-18 5 14 3" class="a"/>
+<rect x="251" y="226" width="104" height="56" rx="5" class="tealp o"/>
+<rect x="265" y="237" width="30" height="24" rx="3" class="paper"/>
+<path d="M307 245h34" class="blues"/>
+<path d="M307 253h27" class="blues"/>
+<path d="M307 261h34" class="blues"/>
+<rect x="400" y="239" width="56" height="39" rx="6" class="bluep o"/>
+<path d="M406 242l20 18 21-18" class="a"/>
+<path d="M447 238l26-9 12 17-26 9Z" class="paper"/>
+<ellipse cx="469" cy="240" rx="3" ry="3" class="ink"/>

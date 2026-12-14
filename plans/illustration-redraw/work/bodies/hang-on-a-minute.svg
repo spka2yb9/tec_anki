@@ -1,0 +1,18 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="tealp"/>
+<g transform="translate(150 188) scale(1)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="violet o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<path d="M182 201l28 -42 -2 -28 9 -3 8 24 5 -37 10 2v35l8 -30 9 3 -3 36 11 -23 10 5 -8 43 -38 41Z" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<g transform="translate(411 192) scale(1.05)">
+<circle cx="0" cy="0" r="51" class="paper o"/>
+<path d="M0 -43v9 M43 0h-9 M0 43v-9 M-43 0h9" class="a"/>
+<path d="M0 0v-28" class="a" transform="rotate(60)"/>
+<path d="M0 0v-39" class="a" transform="rotate(0)"/>
+<circle cx="0" cy="0" r="3" class="ink o"/>
+</g>
+<path d="M215 105l-8 -15 M280 111l15 -8" class="a corals"/>

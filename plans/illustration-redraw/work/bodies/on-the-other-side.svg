@@ -1,0 +1,38 @@
+<rect x="49" y="55" width="502" height="290" rx="22" class="bluep"/>
+<path d="M53 177h494v96H53Z" class="blued"/>
+<path d="M60 207h480" class="muted"/>
+<path d="M60 171h480m-480 107h480" class="a"/>
+<rect x="287" y="184" width="66" height="6" rx="1" class="paper"/>
+<rect x="287" y="199" width="66" height="6" rx="1" class="paper"/>
+<rect x="287" y="214" width="66" height="6" rx="1" class="paper"/>
+<rect x="287" y="229" width="66" height="6" rx="1" class="paper"/>
+<rect x="287" y="244" width="66" height="6" rx="1" class="paper"/>
+<path d="M270 101l83-46 83 46Z" class="goldp o"/>
+<rect x="279" y="102" width="151" height="56" rx="2" class="paper"/>
+<rect x="293" y="106" width="11" height="48" rx="1" class="bluep o"/>
+<rect x="321" y="106" width="11" height="48" rx="1" class="bluep o"/>
+<rect x="371" y="106" width="11" height="48" rx="1" class="bluep o"/>
+<rect x="399" y="106" width="11" height="48" rx="1" class="bluep o"/>
+<rect x="337" y="121" width="31" height="37" rx="2" class="teal o"/>
+<rect x="269" y="157" width="167" height="10" rx="2" class="gold o"/>
+<g transform="translate(149 273.2) scale(0.66 0.66)">
+<path d="M-39 78l4-48q2-17 25-22L8 6q22 4 27 23l7 49Z" class="coral o"/>
+<path d="M-8-5v13q9 11 20-1V-5Z" fill="#c98e70" class="o"/>
+<path d="M-30 52v25" class="a"/>
+</g><g transform="translate(149 260) scale(0.66 0.66)">
+<path d="M-26-19Q-30 4-20 20Q-10 36 9 28Q19 24 23 14L33 7L25 0Q23-18 15-25Q-4-37-26-19Z" fill="#c98e70" class="o"/>
+<path d="M-26 2Q-31-3-30-15Q-34-33-15-39Q-3-45 7-37Q23-39 25-24L25-14Q17-18 10-27Q-3-14-17-12L-19-2Z" fill="#354253" class="o"/>
+<ellipse cx="-19" cy="4" rx="5" ry="7" fill="#c98e70" class="o"/>
+<ellipse cx="16" cy="-2" rx="2.4" ry="2.4" class="ink"/>
+<path d="M11 14q5 5 11 0" class="a"/>
+</g>
+<path d="M156 283l47-26 8 10-40 37-15-3Z" class="coral o"/>
+<ellipse cx="210" cy="259" rx="7" ry="7" fill="#c98e70" class="o"/>
+<path d="M233 265L300.4258284603101 162.03893762141846" class="golds"/><path d="M307 152L304.6087191359011 164.77817576295593L296.24293778471906 159.29969947988099Z" class="gold"/>
+<g transform="translate(461 131) scale(0.57)">
+<rect x="-6" y="4" width="12" height="48" rx="2" fill="#bb936c" class="o"/>
+<ellipse cx="-15" cy="-2" rx="16" ry="16" class="green o"/>
+<ellipse cx="15" cy="-5" rx="15" ry="15" class="green o"/>
+<ellipse cx="0" cy="-15" rx="21" ry="21" class="greenp o"/>
+</g>
+<path d="M442 99h16m-8-8v16" class="golds"/>

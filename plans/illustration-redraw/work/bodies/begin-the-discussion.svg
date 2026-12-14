@@ -1,0 +1,41 @@
+<rect x="81" y="84" width="438" height="252" rx="24" class="goldp"/>
+<g transform="translate(178 209) scale(0.94)">
+<path d="M-36 65v-21q0-22 36-22t36 22v21z" class="blue o"/>
+<circle cy="-2" r="25" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-24 -7q-2-25 24-23 26 0 24 25-13-1-23-12-10 10-25 10" class="ink"/>
+<circle cx="-8" cy="0" r="2" class="ink o"/>
+<circle cx="8" cy="0" r="2" class="ink o"/>
+<path d="M-9 9q9 10 18 0" class="a"/>
+</g>
+<g transform="translate(291 209) scale(0.94)">
+<path d="M-36 65v-21q0-22 36-22t36 22v21z" class="teal o"/>
+<circle cy="-2" r="25" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-24 -7q-2-25 24-23 26 0 24 25-13-1-23-12-10 10-25 10" class="ink"/>
+<circle cx="-8" cy="0" r="2" class="ink o"/>
+<circle cx="8" cy="0" r="2" class="ink o"/>
+<path d="M-9 9q9 10 18 0" class="a"/>
+</g>
+<g transform="translate(423 218) scale(0.94)">
+<path d="M-36 65v-21q0-22 36-22t36 22v21z" class="coral o"/>
+<circle cy="-2" r="25" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-24 -7q-2-25 24-23 26 0 24 25-13-1-23-12-10 10-25 10" class="ink"/>
+<circle cx="-8" cy="0" r="2" class="ink o"/>
+<circle cx="8" cy="0" r="2" class="ink o"/>
+<path d="M-9 9q9 10 18 0" class="a"/>
+</g>
+<g transform="translate(131 122) scale(0.94)">
+<path d="M10 0h73q10 0 10 10v24q0 10-10 10H28l-19 13 5-13h-4Q0 44 0 34V10Q0 0 10 0z" class="bluep o"/>
+<path d="M15 15h60m-60 12h42" class="blues"/>
+</g>
+<g transform="translate(238 109) scale(1)">
+<path d="M9 0h111q10 0 10 10v48q0 10-10 10H28L8 82l5-14H9Q0 68 0 58V10Q0 0 9 0Z" class="paper o"/>
+<g transform="translate(59 24) scale(0.46)">
+<path d="M-36 65v-21q0-22 36-22t36 22v21z" class="teal o"/>
+<circle cy="-2" r="25" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-24 -7q-2-25 24-23 26 0 24 25-13-1-23-12-10 10-25 10" class="ink"/>
+<circle cx="-8" cy="0" r="2" class="ink o"/>
+<circle cx="8" cy="0" r="2" class="ink o"/>
+<path d="M-9 9q9 10 18 0" class="a"/>
+</g>
+</g>
+<path d="M138 274h325l-52 45H190z" class="gold o"/>

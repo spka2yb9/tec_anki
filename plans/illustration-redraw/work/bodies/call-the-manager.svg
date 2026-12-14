@@ -1,0 +1,39 @@
+<rect x="55" y="57" width="490" height="286" rx="26" class="goldp"/>
+<g transform="translate(393 145) scale(0.97)">
+<rect x="-67" y="-29" width="134" height="96" rx="7" class="paper"/>
+<rect x="-46" y="-2" width="49" height="42" rx="7" class="bluep o"/>
+<rect x="24" y="-3" width="28" height="70" rx="7" class="teal o"/>
+<path d="M-75-28l13-29H62l13 29q-11 19-25 0-11 19-25 0-11 19-25 0-11 19-25 0-11 19-25 0-11 19-25 0Z" class="coral o"/>
+</g>
+<g transform="translate(142 213) scale(0.92)">
+<path d="M-38 64V44Q-38 23 0 21Q38 23 38 44v20Z" class="blue o"/>
+<circle cx="0" cy="0" r="28" fill="#f3c7a5" class="o"/>
+<path d="M-28 0Q-34-35 2-31Q31-29 28 2Q13-2 6-16Q-14 0-28 0Z" class="ink"/>
+<circle cx="-10" cy="3" r="2.5" class="ink"/>
+<circle cx="10" cy="3" r="2.5" class="ink"/>
+<path d="M-8 12q8 9 16 0" class="a"/>
+<path d="M25 43L60 22" class="a"/>
+<circle cx="60" cy="22" r="6" fill="#f3c7a5" class="o"/>
+</g>
+<g transform="translate(288 214) scale(0.86)">
+<path d="M-38 64V44Q-38 23 0 21Q38 23 38 44v20Z" class="teal o"/>
+<circle cx="0" cy="0" r="28" fill="#f3c7a5" class="o"/>
+<path d="M-28 0Q-34-35 2-31Q31-29 28 2Q13-2 6-16Q-14 0-28 0Z" class="ink"/>
+<circle cx="-10" cy="3" r="2.5" class="ink"/>
+<circle cx="10" cy="3" r="2.5" class="ink"/>
+<path d="M-8 12q8 9 16 0" class="a"/>
+</g>
+<g transform="translate(450 218) scale(0.97)">
+<path d="M-38 64V44Q-38 23 0 21Q38 23 38 44v20Z" class="violet o"/>
+<circle cx="0" cy="0" r="28" fill="#f3c7a5" class="o"/>
+<path d="M-28 0Q-34-35 2-31Q31-29 28 2Q13-2 6-16Q-14 0-28 0Z" class="ink"/>
+<circle cx="-10" cy="3" r="2.5" class="ink"/>
+<circle cx="10" cy="3" r="2.5" class="ink"/>
+<path d="M-8 12q8 9 16 0" class="a"/>
+</g>
+<rect x="465" y="252" width="15" height="9" rx="7" class="paper"/>
+<path d="M327 251L403 251M391.06465669116693 243.68237879497076L403 251L391.06465669116693 258.31762120502924" class="teals"/>
+<g transform="translate(214 154) scale(0.59)">
+<path d="M-52-28h104q12 0 12 12v24q0 15-12 15H-9l-23 17 2-17h-22q-12 0-12-15v-24q0-12 12-12Z" class="paper"/>
+<path d="M-28 0h54" class="blues"/>
+</g>

@@ -1,0 +1,11 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="bluep"/>
+<rect x="155" y="110" width="290" height="167" rx="7" class="blue o"/>
+<rect x="168" y="128" width="264" height="51" rx="7" class="bluep o"/>
+<rect x="168" y="206" width="264" height="52" rx="7" class="bluep o"/>
+<rect x="255" y="145" width="90" height="12" rx="7" class="ink o"/>
+<rect x="255" y="226" width="90" height="12" rx="7" class="ink o"/>
+<path d="M146 168h307l43 41v61H105v-61Z" fill="#e6a833" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M146 168h307l43 41H105Z" fill="#f9dba7" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="264" cy="186" r="13" class="teal o"/>
+<path d="M274 185h48l12 7 -15 8 -12 -8h-33" class="a"/>
+<path d="M271 237h56" class="a"/>

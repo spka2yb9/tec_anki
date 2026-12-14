@@ -1,0 +1,38 @@
+<rect x="55" y="57" width="490" height="286" rx="26" class="bluep"/>
+<g transform="translate(210 255) scale(1.15)">
+<rect x="-93" y="-49" width="15" height="105" rx="7" class="blued o"/>
+<rect x="-81" y="8" width="172" height="38" rx="7" class="bluep o"/>
+<rect x="-78" y="-12" width="47" height="33" rx="7" class="paper"/>
+<rect x="-28" y="-3" width="119" height="35" rx="7" class="teal o"/>
+<rect x="76" y="31" width="15" height="25" rx="7" class="blued o"/>
+</g>
+<g transform="translate(167 197) scale(0.91)">
+<path d="M-38 64V44Q-38 23 0 21Q38 23 38 44v20Z" class="blue o"/>
+<circle cx="0" cy="0" r="28" fill="#f3c7a5" class="o"/>
+<path d="M-28 0Q-34-35 2-31Q31-29 28 2Q13-2 6-16Q-14 0-28 0Z" class="ink"/>
+<circle cx="-10" cy="3" r="2.5" class="ink"/>
+<circle cx="10" cy="3" r="2.5" class="ink"/>
+<path d="M-8 12q8 9 16 0" class="a"/>
+<path d="M25 43L80 49" class="a"/>
+<circle cx="80" cy="49" r="6" fill="#f3c7a5" class="o"/>
+</g>
+<g transform="translate(127 133) scale(1)">
+<path d="M15-30a34 34 0 1 0 19 45Q-3 17 15-30Z" class="gold o"/>
+<path d="M39-21h12m-6-6v12M-40-20h10m-5-5v10" class="golds"/>
+</g>
+<g transform="translate(395 191) scale(1.15)">
+<rect x="-43" y="-73" width="86" height="146" rx="13" class="blued o"/>
+<rect x="-35" y="-57" width="70" height="109" rx="7" class="paper"/>
+<path d="M-11-65h22m-17 126h12" class="a"/>
+<rect x="-28" y="-44" width="55" height="21" rx="3" class="bluep"/>
+<circle cx="-16" cy="-34" r="5" class="gold"/>
+<path d="M-6 -36h25m-25 6h18" class="blues"/>
+<rect x="-28" y="-15" width="55" height="21" rx="3" class="bluep"/>
+<circle cx="-16" cy="-5" r="5" class="teal"/>
+<path d="M-6 -7h25m-25 6h18" class="blues"/>
+<rect x="-28" y="14" width="55" height="21" rx="3" class="bluep"/>
+<circle cx="-16" cy="24" r="5" class="violet"/>
+<path d="M-6 22h25m-25 6h18" class="blues"/>
+</g>
+<path d="M468 249L468 129M460.68237879497076 140.93534330883307L468 129L475.31762120502924 140.93534330883307" class="teals"/>
+<circle cx="424" cy="226" r="9" fill="#f3c7a5" class="o"/>

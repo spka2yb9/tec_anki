@@ -1,6 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「send it back」を表すシーン。フライパンと鍋を使って料理している人。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><g transform="translate(390 280)"><ellipse cx="0" cy="0" rx="52" ry="18" fill="#e1edfb" stroke="#2f4055" stroke-width="3"/><path d="M50 0L86 -14" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M-18 -14q-8 -10 0 -20M0 -14q-8 -10 0 -20M18 -14q-8 -10 0 -20" fill="none" stroke="#238b83" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(480 300)"><rect x="-42" y="-46" width="84" height="46" rx="8" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="-48" y="-54" width="96" height="10" rx="5" fill="#238b83" stroke="#2f4055" stroke-width="3"/><path d="M-42 -28L42 -28" fill="none" stroke="#2f4055" stroke-width="2.5" stroke-linecap="round"/><path d="M-16 -64q-8 -10 0 -20M16 -64q8 -10 0 -20" fill="none" stroke="#238b83" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M390 200q-10 -12 0 -24t0 -24" fill="none" stroke="#b8c4c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M404 204q-10 -12 0 -24t0 -24" fill="none" stroke="#cfd8db" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#238b83" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-30 -34" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L30 -34" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#4e86c6"/><path d="M-9 0a9 9 0 1 1 3 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M-9 -5v5h5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="客が注文した料理を店員の方へ戻している場面のイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="81" y="84" width="438" height="252" rx="24" class="violetp"/>
+<g transform="translate(166 218) scale(1)">
+<path d="M-36 65v-21q0-22 36-22t36 22v21z" class="coral o"/>
+<circle cy="-2" r="25" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-24 -7q-2-25 24-23 26 0 24 25-13-1-23-12-10 10-25 10" class="ink"/>
+<circle cx="-8" cy="0" r="2" class="ink o"/>
+<circle cx="8" cy="0" r="2" class="ink o"/>
+<path d="M-9 9q9 10 18 0" class="a"/>
+</g>
+<g transform="translate(424 203) scale(1)">
+<path d="M-36 65v-21q0-22 36-22t36 22v21z" class="blue o"/>
+<circle cy="-2" r="25" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-24 -7q-2-25 24-23 26 0 24 25-13-1-23-12-10 10-25 10" class="ink"/>
+<circle cx="-8" cy="0" r="2" class="ink o"/>
+<circle cx="8" cy="0" r="2" class="ink o"/>
+<path d="M-9 9q9 10 18 0" class="a"/>
+</g>
+<g transform="translate(210 252) scale(1.04)">
+<path d="M18 24v63m121-63v63" class="a"/>
+<rect x="0" y="9" width="157" height="17" rx="8" class="gold o"/>
+</g>
+<g transform="translate(278 231) scale(0.83)">
+<circle cx="0" cy="0" r="39" class="gold o"/>
+<circle cx="0" cy="0" r="31" class="paper o"/>
+<path d="M-16 0q4-26 30-17 17 12 0 33-20 5-30-16z" class="coral o"/>
+<path d="M6-16q14-14 25-4-9 13-25 4z" class="green o"/>
+</g>
+<path d="M191 242l57-3m148-9l-54 22" class="a"/>
+<path d="M312 177h66" class="a"/>
+<path d="M366 170l12 7-12 7z" class="ink"/>
+<circle cx="229" cy="155" r="18" class="coralp o"/>
+<path d="M220 146l18 18m0-18l-18 18" class="corals"/>
 </svg>

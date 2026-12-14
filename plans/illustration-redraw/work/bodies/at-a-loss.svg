@@ -1,0 +1,24 @@
+<rect x="49" y="53" width="502" height="294" rx="24" class="violetp"/>
+<ellipse cx="300" cy="316" rx="237" ry="14" class="ground"/>
+<g transform="translate(297 192) rotate(0) scale(1.09 1.09)"><path d="M-13 28h26v27h-26Z" class="o" fill="#bd8465"/>
+<path d="M-11 48q10 9 20 0 30 5 40 28l4 28h-106l4-28q10-21 38-28Z" class="violet o"/>
+<ellipse cx="0" cy="1" rx="34" ry="38" class="o" fill="#bd8465"/>
+<path d="M-35-5q-8-20 5-35 11-14 34-13 26 0 32 37-21-3-29-18-14 17-42 29Z" class="o" fill="#394357"/>
+<circle cx="-11" cy="-2" r="3" class="ink"/>
+<circle cx="12" cy="-2" r="3" class="ink"/>
+<path d="M-7 22q7-6 14 0m-26-32 10-5m18 0 10 5" class="a"/></g>
+<path d="M246 260L210 275L205 236" fill="none" stroke="#2f4055" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M246 260L210 275L205 236" fill="none" stroke="#816eb2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(205 236) rotate(-97.31) scale(0.79 0.79)"><path d="M-5-7l10-2 8-4q4-1 4 3l-5 5 11 0q5 0 5 4 0 4-6 5L7 8l-12-1Z" class="o" fill="#bd8465"/></g>
+<path d="M348 259L384 275L396 233" fill="none" stroke="#2f4055" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M348 259L384 275L396 233" fill="none" stroke="#816eb2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(396 233) rotate(-74.05) scale(0.79 0.79)"><path d="M-5-7l10-2 8-4q4-1 4 3l-5 5 11 0q5 0 5 4 0 4-6 5L7 8l-12-1Z" class="o" fill="#bd8465"/></g>
+<path d="M247 65H354q8 0 8 8v54q0 8-8 8H285l-19 15 3-15h-22q-8 0-8-8V73q0-8 8-8Z" class="paper"/>
+<circle cx="274" cy="100" r="4" class="blue"/>
+<circle cx="300" cy="100" r="4" class="blue"/>
+<circle cx="326" cy="100" r="4" class="blue"/>
+<path d="M223 153l-12-14m11 27-17-5m177-5 13-11m-15 26 16-4" class="corals"/>
+<rect x="236" y="280" width="126" height="47" rx="5" class="goldd o"/>
+<path d="M249 280h100" class="a"/>
+<path d="M300 280v-50q15-15 24-26" class="a"/>
+<ellipse cx="328" cy="201" rx="10" ry="7" class="ink"/>
+<ellipse cx="121" cy="311" rx="40" ry="28" class="blued"/>
+<ellipse cx="469" cy="310" rx="39" ry="28" class="teald"/>
+<circle cx="123" cy="279" r="22" class="ink"/>
+<circle cx="467" cy="278" r="22" class="ink"/>

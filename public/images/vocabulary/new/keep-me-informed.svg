@@ -1,6 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「keep me informed」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#238b83" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="状況を確認した担当者から、変化を知りたい人のもとへ新しい報告が何度も届くのイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="53" y="54" width="494" height="291" rx="22" class="violetp"/>
+<g transform="translate(410 174) rotate(0) scale(-1.12 1.12)">
+<path d="M-50 112l5-42q3-24 23-32l14-4H12q24 3 32 23 7 21 9 55Z" class="violet o"/><path d="M-12 19h24v21q-12 14-24 0z" class="o" fill="#bb815d"/><path d="M-28-22q10-18 33-15 19 2 24 24l1 10 10 10-11 5v9q-4 14-20 16-20 1-31-15l-6-11q-11 3-13-7 0-9 10-6Z" class="o" fill="#bb815d"/><path d="M-30 2q-21-11-10-30 1-13 15-16 11-11 24-4 9-5 20 2 11 6 12 24-14-2-20-11-8 12-28 9l-6 18Z" class="o" fill="#354457"/><path d="M9-4l11 2m-11 21h12" class="a"/><path d="M-30 65l-5 26m68-25 4 26" class="a"/>
+</g>
+<rect x="296" y="295" width="211" height="34" rx="6" class="goldp o"/><path d="M313 329v20m177-20v20" class="a"/>
+<rect x="363" y="257" width="90" height="41" rx="6" class="bluep o"/>
+<path d="M375 267h61m-61 11h43" class="blues"/>
+<rect x="106" y="113" width="85" height="68" rx="5" class="paper"/><rect x="116" y="124" width="65" height="15" rx="3" class="bluep"/><path d="M118 155h61m-61 16h52m-52 16h58" class="blues"/>
+<path d="M205 143q44 12 73 44" class="blues"/><g transform="translate(278 187) rotate(40) scale(1 1)">
+<path d="M0 0l-12-5v10z" class="blue"/>
+</g>
+<rect x="133" y="176" width="85" height="68" rx="5" class="paper"/><rect x="143" y="187" width="65" height="15" rx="3" class="coralp"/><path d="M145 218h61m-61 16h52m-52 16h58" class="blues"/>
+<path d="M232 206q44 0 73 0" class="corals"/><g transform="translate(305 206) rotate(0) scale(1 1)">
+<path d="M0 0l-12-5v10z" class="coral"/>
+</g>
+<rect x="109" y="242" width="85" height="68" rx="5" class="paper"/><rect x="119" y="253" width="65" height="15" rx="3" class="tealp"/><path d="M121 284h61m-61 16h52m-52 16h58" class="blues"/>
+<path d="M208 272q44 -9 73 -30" class="teals"/><g transform="translate(281 242) rotate(-28) scale(1 1)">
+<path d="M0 0l-12-5v10z" class="teal"/>
+</g>
+<circle cx="465" cy="134" r="19" class="paper"/>
+<g transform="translate(465 134) rotate(0) scale(0.95 0.95)">
+<circle cx="0" cy="0" r="13" class="tealp o"/><path d="M-6 0l4 4 8-9" class="teals"/>
+</g>
+<g transform="translate(461 140) rotate(0) scale(1 1)">
+<path d="M-7 0H7M0-7V7" class="golds"/>
+</g>
+<path d="M356 261l-17-8m11 16-18-2" class="teals"/>
 </svg>

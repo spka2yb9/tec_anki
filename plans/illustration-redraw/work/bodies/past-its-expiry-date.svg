@@ -1,0 +1,29 @@
+<rect x="45" y="55" width="510" height="285" rx="24" class="coralp"/>
+<path d="M70 316h460" class="muted"/>
+<path d="M125 163h131l-19 128h-94z" class="paper"/>
+<rect x="117" y="146" width="147" height="23" rx="7" class="violet o"/>
+<rect x="142" y="200" width="97" height="35" rx="5" class="violetp o"/>
+<circle cx="184" cy="218" r="8" class="coral o"/>
+<circle cx="199" cy="218" r="4" class="coral"/>
+<g transform="translate(336 117) scale(1.12)">
+<rect x="0" y="0" width="125" height="111" rx="5" class="paper"/>
+<rect x="0" y="0" width="125" height="25" rx="5" class="teal o"/>
+<path d="M25-7v17m74-17v17" class="a"/>
+<rect x="13" y="36" width="20" height="14" rx="2" class="bluep"/>
+<rect x="40" y="36" width="20" height="14" rx="2" class="bluep"/>
+<rect x="67" y="36" width="20" height="14" rx="2" class="bluep"/>
+<rect x="94" y="36" width="20" height="14" rx="2" class="bluep"/>
+<rect x="13" y="58" width="20" height="14" rx="2" class="bluep"/>
+<rect x="40" y="58" width="20" height="14" rx="2" class="bluep"/>
+<rect x="67" y="58" width="20" height="14" rx="2" class="bluep"/>
+<rect x="94" y="58" width="20" height="14" rx="2" class="bluep"/>
+<rect x="13" y="80" width="20" height="14" rx="2" class="bluep"/>
+<rect x="40" y="80" width="20" height="14" rx="2" class="bluep"/>
+<rect x="67" y="80" width="20" height="14" rx="2" class="bluep"/>
+<rect x="94" y="80" width="20" height="14" rx="2" class="bluep"/>
+</g>
+<rect x="379" y="182" width="26" height="16" rx="5" class="coralp o"/>
+<path d="M378 173l27 32m0-32-27 32" class="corals"/>
+<path d="M416 253h59m-9-6 9 6-9 6" class="teals"/>
+<circle cx="499" cy="253" r="15" class="coral o"/>
+<path d="M493 247l12 12m0-12-12 12" class="paper"/>

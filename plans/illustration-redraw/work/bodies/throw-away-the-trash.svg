@@ -1,0 +1,21 @@
+<rect x="32" y="38" width="536" height="324" rx="28" class="violetp"/>
+<g transform="translate(362 193) scale(1)">
+<path d="M0 15h87l-9 104H9z" class="teal o"/>
+<rect x="-6" y="4" width="99" height="15" rx="8" class="teald o"/>
+<path d="M30 37v60m27-60v60M30 4v-12h27V4" class="a"/>
+</g>
+<path d="M354 188l60-54 11 13-64 48z" class="teal o"/>
+<g transform="translate(174 219) scale(1.08)">
+<path d="M-18 39l-6 49m42-49 6 49" class="a"/>
+<path d="M-26 43V-5q0-20 26-20t26 20v48z" class="blue o"/>
+<path d="M-25-5l-10 31m60-31 116-53" class="a"/>
+<circle cx="0" cy="-48" r="23" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M-23 -50q-1-26 23-25 22 1 24 23-10-11-22-9-10 8-25 11z" class="ink"/>
+<circle cx="-8" cy="-46" r="2" class="ink"/>
+<circle cx="8" cy="-46" r="2" class="ink"/>
+<path d="M-7 -37q7 7 14 0" class="a"/>
+</g>
+<circle cx="326" cy="153" r="8" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M319 171l-10-17 23 1-4 18q39 31 21 57-19 20-53-1-14-18 23-58z" class="violetd o"/>
+<path d="M320 170l11 3m-18 21-10 14" class="violets"/>
+<path d="M350 232l15 16m0 0-9-4m9 4-1-10" class="teals"/>

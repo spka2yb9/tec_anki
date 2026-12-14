@@ -1,0 +1,37 @@
+<rect x="55" y="57" width="490" height="286" rx="26" class="coralp"/>
+<g transform="translate(149 176) scale(0.85)">
+<rect x="-66" y="-73" width="132" height="145" rx="7" class="violetp o"/>
+<rect x="-71" y="-82" width="142" height="14" rx="7" class="violet o"/>
+<rect x="-54" y="-51" width="22" height="25" rx="7" class="paper"/>
+<rect x="-54" y="-16" width="22" height="25" rx="7" class="paper"/>
+<rect x="-11" y="-51" width="22" height="25" rx="7" class="paper"/>
+<rect x="-11" y="-16" width="22" height="25" rx="7" class="paper"/>
+<rect x="32" y="-51" width="22" height="25" rx="7" class="paper"/>
+<rect x="32" y="-16" width="22" height="25" rx="7" class="paper"/>
+<rect x="-15" y="27" width="30" height="45" rx="7" class="violet o"/>
+</g>
+<g transform="translate(450 155) scale(1.05)">
+<rect x="-66" y="-73" width="132" height="145" rx="7" class="bluep o"/>
+<rect x="-71" y="-82" width="142" height="14" rx="7" class="blue o"/>
+<rect x="-54" y="-51" width="22" height="25" rx="7" class="paper"/>
+<rect x="-54" y="-16" width="22" height="25" rx="7" class="paper"/>
+<rect x="-11" y="-51" width="22" height="25" rx="7" class="paper"/>
+<rect x="-11" y="-16" width="22" height="25" rx="7" class="paper"/>
+<rect x="32" y="-51" width="22" height="25" rx="7" class="paper"/>
+<rect x="32" y="-16" width="22" height="25" rx="7" class="paper"/>
+<rect x="-15" y="27" width="30" height="45" rx="7" class="blue o"/>
+</g>
+<g transform="translate(292 220) scale(0.9)">
+<path d="M-38 64V44Q-38 23 0 21Q38 23 38 44v20Z" class="teal o"/>
+<circle cx="0" cy="0" r="28" fill="#f3c7a5" class="o"/>
+<path d="M-28 0Q-34-35 2-31Q31-29 28 2Q13-2 6-16Q-14 0-28 0Z" class="ink"/>
+<circle cx="-10" cy="3" r="2.5" class="ink"/>
+<circle cx="10" cy="3" r="2.5" class="ink"/>
+<path d="M-8 12q8 9 16 0" class="a"/>
+</g>
+<g transform="translate(310 265) scale(0.66)">
+<path d="M-46-25 0-41l46 16v56L0 47l-46-16Z" class="goldp o"/>
+<path d="M-46-25 0-9l46-16M0-9v56M-22-34l46 17" class="a"/>
+</g>
+<path d="M330 281L411 281M399.06465669116693 273.68237879497076L411 281L399.06465669116693 288.31762120502924" class="teals"/>
+<path d="M495 106v24m-12-12h24" class="golds"/>

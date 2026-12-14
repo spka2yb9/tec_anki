@@ -1,6 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「unpack the shopping」を表すシーン。買い物袋を下げて店の前を歩く人。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><g transform="translate(370 318)"><path d="M-28 0L-22 -48H22L28 0Z" fill="#fde9e3" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-10 -48q0 -22 10 -22t10 22" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(410 318)"><path d="M-28 0L-22 -48H22L28 0Z" fill="#dff4ef" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-10 -48q0 -22 10 -22t10 22" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(490 318)"><rect x="-52" y="-110" width="104" height="110" rx="4" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="-34" y="-92" width="16" height="16" rx="2" fill="#e1edfb" stroke="none" stroke-width="0"/><rect x="-10" y="-92" width="16" height="16" rx="2" fill="#e1edfb" stroke="none" stroke-width="0"/><rect x="14" y="-92" width="16" height="16" rx="2" fill="#e1edfb" stroke="none" stroke-width="0"/><rect x="-34" y="-66" width="16" height="16" rx="2" fill="#e1edfb" stroke="none" stroke-width="0"/><rect x="-10" y="-66" width="16" height="16" rx="2" fill="#e1edfb" stroke="none" stroke-width="0"/><rect x="14" y="-66" width="16" height="16" rx="2" fill="#e1edfb" stroke="none" stroke-width="0"/><rect x="-34" y="-40" width="16" height="16" rx="2" fill="#e1edfb" stroke="none" stroke-width="0"/><rect x="-10" y="-40" width="16" height="16" rx="2" fill="#e1edfb" stroke="none" stroke-width="0"/><rect x="14" y="-40" width="16" height="16" rx="2" fill="#e1edfb" stroke="none" stroke-width="0"/><rect x="-10" y="-22" width="20" height="22" rx="2" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/></g><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#d99a2b" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="買い物袋から野菜を取り出して台に並べるイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="52" y="55" width="496" height="290" rx="24" class="bluep"/>
+<rect x="108" y="255" width="390" height="52" rx="5" class="gold o"/>
+<path d="M165 148h112l16 127H151Z" class="goldp o"/>
+<path d="M184 154v-30q32-32 72 0v30" class="a"/>
+<path d="M223 157l32-62 28 19-27 57Z" class="coral o"/>
+<path d="M257 101q-6-26 4-38m10 43q17-26 25-28" class="greens"/>
+<path d="M291 180h44m-13 -8 13 8-13 8" class="teals"/>
+<circle cx="362" cy="225" r="27" class="coral o"/>
+<path d="M362 203l-13-13 18 4 12-7-5 17" class="green o"/>
+<circle cx="429" cy="222" r="30" class="green o"/>
 </svg>

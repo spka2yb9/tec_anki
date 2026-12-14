@@ -1,6 +1,6 @@
 import { advanceSession, startSession, type SessionState } from './session'
 import { isLearningState, isNew, type CardMap, type StoredCard } from './srs'
-import type { TodayPlan } from './studyPlan'
+import { sessionIds, type TodayPlan } from './studyPlan'
 
 export type StudyRun = {
   session: SessionState
@@ -40,7 +40,7 @@ export function resumeStudy(
   now: number,
 ): StudyRun {
   if (saved?.date !== date || !Array.isArray(saved.session?.queue) || !Array.isArray(saved.session?.learning)) {
-    return { session: startSession([...plan.reviewIds, ...plan.newIds]), revealed: false }
+    return { session: startSession(sessionIds(plan)), revealed: false }
   }
   const { session } = saved
   const resumableNew = plan.resumableNewIds ?? plan.newIds
@@ -55,9 +55,9 @@ export function resumeStudy(
     const lastSelected = resumableNew.findLastIndex((id) => selected.has(id))
     const orderedNew = resumableNew.slice(0, lastSelected + 1)
     const pendingNew = new Set(resumableNew)
-    queue = [...queue.filter((id) => !pendingNew.has(id)), ...orderedNew.filter((id) => id !== current)]
+    queue = [...orderedNew.filter((id) => id !== current), ...queue.filter((id) => !pendingNew.has(id))]
     if (current && pendingNew.has(current) && current !== orderedNew[0]) {
-      queue = [...queue.filter((id) => !pendingNew.has(id)), ...orderedNew]
+      queue = [...orderedNew, ...queue.filter((id) => !pendingNew.has(id))]
       return { session: advanceSession({ ...session, current: null, queue, learning }, now), revealed: false }
     }
   }

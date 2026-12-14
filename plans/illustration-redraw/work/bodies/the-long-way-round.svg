@@ -1,0 +1,40 @@
+<rect x="54" y="56" width="492" height="288" rx="24" class="greenp"/>
+<path d="M55 291C139 270 203 294 296 288S486 267 545 293V320Q545 344 521 344H79Q55 344 55 320Z" class="ground"/>
+<path d="M219 156q37-38 89-39 73 1 112 58 30 63-24 101-44 28-112 15-117-30-65-135Z" class="bluep o"/>
+<path d="M154 222l281-45" class="blues" style="stroke:#d7bda2;stroke-width:11"/>
+<path d="M154 222l281-45" class="muted"/>
+<path d="M126 245q-26 69 100 54 77 29 158 9 75-14 81-76l8-50" class="teals"/>
+<path d="M472 181l-9 13 13 2Z" class="teal"/>
+<path d="M335 314l-15-7 2 13Z" class="teal"/>
+<g transform="translate(111 194) rotate(0) scale(0.63 0.63)">
+<rect x="-47" y="-3" width="94" height="77" rx="3" class="goldp o"/>
+<path d="M-55 0L0-55 56 0Z" class="coral o"/>
+<rect x="-12" y="33" width="25" height="40" rx="3" class="paper"/>
+<rect x="-34" y="15" width="21" height="21" rx="2" class="bluep o"/>
+<path d="M-24 16v19m-10-10h20" class="a"/>
+<rect x="22" y="14" width="14" height="10" rx="2" class="gold o"/>
+
+</g>
+<g transform="translate(475 131) rotate(0) scale(0.62 0.62)">
+<rect x="-47" y="-3" width="94" height="77" rx="3" class="goldp o"/>
+<path d="M-55 0L0-55 56 0Z" class="violet o"/>
+<rect x="-12" y="33" width="25" height="40" rx="3" class="paper"/>
+<rect x="-34" y="15" width="21" height="21" rx="2" class="bluep o"/>
+<path d="M-24 16v19m-10-10h20" class="a"/>
+<rect x="22" y="14" width="14" height="10" rx="2" class="gold o"/>
+
+</g>
+<g transform="translate(473 75) rotate(0) scale(0.62 0.62)">
+<path d="M0 23q-5-8-15-21a17 17 0 1 1 30 0Z" class="coral o"/>
+<circle cx="0" cy="-6" r="6" class="paper"/>
+
+</g>
+<g transform="translate(398 287) rotate(-21) scale(0.68 0.68)">
+<rect x="-23" y="-12" width="46" height="26" rx="6" class="coral o"/>
+<rect x="-13" y="-19" width="24" height="12" rx="4" class="blued o"/>
+<circle cx="-13" cy="13" r="6" class="ink"/>
+<circle cx="13" cy="13" r="6" class="ink"/>
+
+</g>
+<path d="M464 274h16m-8 -8v16" class="golds"/>
+<path d="M272 210q19-14 38 1m22 24q15-14 39 0" class="blues"/>

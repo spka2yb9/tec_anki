@@ -1,0 +1,17 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="tealp"/>
+<rect x="105" y="140" width="77" height="113" rx="7" class="blue o"/>
+<rect x="201" y="106" width="78" height="147" rx="7" class="teal o"/>
+<rect x="378" y="119" width="104" height="134" rx="7" class="violet o"/>
+<path d="M126 160h33m-33 24h33 M219 132h40m-40 25h40 M401 145h53m-53 23h53" class="a"/>
+<g transform="translate(287 246) scale(0.82)">
+<path d="M0 48L12 29 40 25 62 0H115L142 27 169 35V62H0Z" fill="#e86652" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M46 25L66 5H111L132 25Z" fill="#e0eff7" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M91 6v19 M87 31v24" class="a"/>
+<circle cx="32" cy="61" r="15" class="ink o"/>
+<circle cx="133" cy="61" r="15" class="ink o"/>
+<circle cx="32" cy="61" r="6" class="paper o"/>
+<circle cx="133" cy="61" r="6" class="paper o"/>
+</g>
+<path d="M125 269Q165 302 276 269" class="muted"/>
+<path d="M176 290 L275 273" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M275 273 L261.40105816510925 282.4376258122082 L259.0316964105675 268.63957794752406 Z" fill="#237f77"/>

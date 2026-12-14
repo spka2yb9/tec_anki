@@ -78,3 +78,11 @@ it('追加された前提カードを再開時の新規カードより先に出�
     revealed: false, session: { current: first, queue: [second] },
   })
 })
+
+it('新規と復習を1本のキューにまとめ、新規から出す', () => {
+  const [first] = grammarEntries.map(({ id }) => id)
+  const cards = { [first]: learned(first) }
+  const plan = buildGrammarPlan(cards, GRAMMAR_SETTINGS, EMPTY_DAY, now)
+  const { session } = resumeStudy(null, plan, date, cards, () => true, true, now)
+  expect([session.current, ...session.queue]).toEqual([...plan.newIds, first])
+})

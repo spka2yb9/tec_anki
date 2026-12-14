@@ -1,0 +1,9 @@
+  <rect x="35" y="57" width="530" height="292" rx="27" class="tealp"/>
+  <rect x="251" y="105" width="99" height="85" rx="8" class="bluep o"/>
+  <path d="M273 161l22-29 14 23 18-4" class="corals"/>
+  <path d="M300 190v23l-133 23m133-23 136 23" class="teals"/>
+  <path d="M136 281l77-56 13 13-79 57Z" class="blue o"/>
+  <path d="M205 231q-6-21 13-27l-5 16 13 5 14-10q4 26-17 27Z" class="blue o"/>
+  <rect x="387" y="235" width="104" height="76" rx="8" class="bluep o"/>
+  <circle cx="489" cy="225" r="16" class="tealp o"/>
+  <path d="M481 225l6 6 11-13" class="teals"/>

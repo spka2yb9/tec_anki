@@ -1,0 +1,18 @@
+<rect x="38" y="38" width="524" height="324" rx="30" class="goldp" opacity=".65"/>
+<rect x="77" y="107" width="216" height="192" rx="5" class="blue o"/>
+<rect x="89" y="122" width="190" height="94" rx="0" class="paper"/>
+<rect x="99" y="149" width="85" height="62" rx="4" class="gold o"/>
+<rect x="133" y="149" width="17" height="25" rx="0" class="goldp o"/>
+<rect x="207" y="155" width="46" height="61" rx="0" class="violet o"/>
+<rect x="89" y="225" width="190" height="61" rx="0" class="paper"/>
+<rect x="345" y="107" width="182" height="192" rx="5" class="blue o"/>
+<rect x="357" y="122" width="158" height="94" rx="0" class="paper"/>
+<rect x="366" y="150" width="85" height="62" rx="4" class="gold o"/>
+<rect x="400" y="150" width="17" height="25" rx="0" class="goldp o"/>
+<rect x="357" y="225" width="158" height="61" rx="0" class="paper"/>
+<path d="M299 169L338 169" class="teals"/>
+<path d="M338 169l-11.7058123305848 5.654551943445993l0 -11.309103886891986z" class="teal"/>
+<path d="M472 219L501 181" class="teals"/>
+<path d="M501 181l-2.606510909017267 12.736015895136672l-8.990186226538013 -6.860931593936906z" class="teal"/>
+<circle cx="477" cy="196" r="19" class="greenp o"/>
+<path d="M469 196l5 6 11-13" class="greens"/>

@@ -1,0 +1,36 @@
+<rect x="49" y="55" width="502" height="290" rx="22" class="violetp"/>
+<rect x="82" y="82" width="332" height="240" rx="10" class="paper"/>
+<rect x="90" y="91" width="316" height="222" rx="8" class="tealp"/>
+<rect x="423" y="99" width="99" height="222" rx="5" fill="#b79475" class="o"/>
+<rect x="436" y="111" width="73" height="210" rx="4" class="blue o"/>
+<ellipse cx="493" cy="222" rx="5" ry="5" class="goldp o"/>
+<rect x="453" y="169" width="40" height="33" rx="5" class="goldp o"/>
+<path d="M461 169v-9a12 12 0 0 1 24 0v9" class="a"/>
+<ellipse cx="473" cy="184" rx="4" ry="4" class="ink"/>
+<g transform="translate(155 226) scale(0.9 0.9)">
+<path d="M-39 78l4-48q2-17 25-22L8 6q22 4 27 23l7 49Z" class="coral o"/>
+<path d="M-8-5v13q9 11 20-1V-5Z" fill="#c98e70" class="o"/>
+<path d="M-30 52v25" class="a"/>
+</g><g transform="translate(155 208) scale(0.9 0.9)">
+<path d="M-26-19Q-30 4-20 20Q-10 36 9 28Q19 24 23 14L33 7L25 0Q23-18 15-25Q-4-37-26-19Z" fill="#c98e70" class="o"/>
+<path d="M-26 2Q-31-3-30-15Q-34-33-15-39Q-3-45 7-37Q23-39 25-24L25-14Q17-18 10-27Q-3-14-17-12L-19-2Z" fill="#354253" class="o"/>
+<ellipse cx="-19" cy="4" rx="5" ry="7" fill="#c98e70" class="o"/>
+<ellipse cx="16" cy="-2" rx="2.4" ry="2.4" class="ink"/>
+<ellipse cx="19" cy="15" rx="5" ry="4" class="ink"/>
+</g>
+<g transform="translate(342 223.8) scale(-0.84 0.84)">
+<path d="M-39 78l4-48q2-17 25-22L8 6q22 4 27 23l7 49Z" class="teal o"/>
+<path d="M-8-5v13q9 11 20-1V-5Z" fill="#f3c7a5" class="o"/>
+<path d="M-30 52v25" class="a"/>
+</g><g transform="translate(342 207) scale(-0.84 0.84)">
+<path d="M-26-19Q-30 4-20 20Q-10 36 9 28Q19 24 23 14L33 7L25 0Q23-18 15-25Q-4-37-26-19Z" fill="#f3c7a5" class="o"/>
+<path d="M-29 21L-33-12Q-33-36-9-40Q14-45 25-27L26-10Q15-13 9-24Q-4-9-20-8L-15 18Z" fill="#354253" class="o"/>
+<ellipse cx="-19" cy="4" rx="5" ry="7" fill="#f3c7a5" class="o"/>
+<ellipse cx="16" cy="-2" rx="2.4" ry="2.4" class="ink"/>
+<path d="M11 14q5 5 11 0" class="a"/>
+</g>
+<rect x="117" y="276" width="263" height="34" rx="9" fill="#b99271" class="o"/>
+<path d="M173 277l11 25m150-23-11 24" class="a"/>
+<path d="M205 197q9 13 0 26" class="teals"/>
+<path d="M238 167q20-11 44 0m-40 13q16-8 32 0" class="teals"/>
+<rect x="234" y="260" width="35" height="16" rx="3" class="paper"/>

@@ -1,0 +1,9 @@
+<rect x="38" y="38" width="524" height="324" rx="30" class="tealp" opacity=".65"/>
+<rect x="110" y="202" width="85" height="62" rx="4" class="gold o"/>
+<rect x="144" y="202" width="17" height="25" rx="0" class="goldp o"/>
+<path d="M115 170l29-37 34 32 25-22 16 44z" class="coral o"/>
+<path d="M229 224L350 224" class="teals"/>
+<path d="M350 224l-11.7058123305848 5.654551943445993l0 -11.309103886891986z" class="teal"/>
+<rect x="375" y="151" width="103" height="139" rx="8" class="teal o"/>
+<rect x="366" y="145" width="120" height="14" rx="5" class="teald o"/>
+<path d="M408 174v92m26-92v92m26-92v92" class="teals"/>

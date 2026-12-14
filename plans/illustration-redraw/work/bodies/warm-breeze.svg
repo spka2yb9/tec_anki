@@ -1,0 +1,12 @@
+<path d="M72 330H528" class="muted"/>
+<rect x="40" y="46" width="520" height="290" rx="24" class="bluep"/>
+<rect x="115" y="97" width="225" height="163" rx="5" class="blued o"/>
+<rect x="124" y="106" width="207" height="145" rx="3" class="bluep o"/>
+<path d="M227.5 106v145M124 178.5h207" class="a"/>
+<ellipse cx="191" cy="150" rx="19" ry="19" class="gold o"/>
+<path d="M154 150h10M218 150h10M191 113v10M191 177v10" class="golds"/>
+<path d="M225 113v129l91 23V126Z" class="goldp o"/>
+<path d="M118 99q-22 69 7 162h23q-10-46 12-72-34-40-21-90Z" class="coral o"/>
+<path d="M280 163q33-13 65 7t88 0m-151 37q37-6 65 11t82 2" class="golds"/>
+<path d="M398 168q16-23 34-10-11 17-34 10Z" class="green o"/>
+<rect x="102" y="260" width="253" height="13" rx="8" class="gold o"/>

@@ -1,0 +1,11 @@
+<rect x="81" y="84" width="438" height="252" rx="24" class="bluep"/>
+<path d="M153 213q147-69 294 0l-27 61q-120 61-240 0z" class="blue o"/>
+<path d="M153 213q147-69 294 0-146 70-294 0z" class="coralp o"/>
+<path d="M170 215q130-52 260 0-130 52-260 0z" class="coral o"/>
+<g transform="translate(289 128) scale(1)">
+<g transform="translate(0 0) scale(1.09)">
+<path d="M0 44q-28-16-20-43 6-20 29-19 32 10 21 37-6 17-24 26l13 86q1 10-9 11t-13-10l-4-88z" fill="#b08a62" class="o"/>
+<path d="M-9 5q9-13 22-5m-7 60l8 64" class="golds"/>
+</g>
+</g>
+<path d="M205 218q40 20 74 5m78-17q38-1 66 10" class="golds"/>

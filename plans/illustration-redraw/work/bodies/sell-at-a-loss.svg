@@ -1,0 +1,32 @@
+<rect x="49" y="53" width="502" height="294" rx="24" class="coralp"/>
+<rect x="85" y="77" width="178" height="215" rx="15" class="paper"/>
+<rect x="334" y="77" width="182" height="215" rx="15" class="paper"/>
+<path d="M278 186L322 186" fill="none" stroke="#e86452" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(322 186) rotate(0.0) scale(1 1)"><path d="M0 0l-14-6v12Z" class="coral"/></g>
+<g transform="translate(173 160) rotate(0) scale(0.77 0.77)"><circle cx="-40" cy="26" r="25" class="paper"/>
+<circle cx="41" cy="26" r="25" class="paper"/>
+<path d="M-39 26l23-43 25 43h-48Zm24-43 46 7-24 36m24-36 10 36m-23-50h16m-52 6h-17" class="teals"/></g>
+<g transform="translate(425 160) rotate(0) scale(0.77 0.77)"><circle cx="-40" cy="26" r="25" class="paper"/>
+<circle cx="41" cy="26" r="25" class="paper"/>
+<path d="M-39 26l23-43 25 43h-48Zm24-43 46 7-24 36m24-36 10 36m-23-50h16m-52 6h-17" class="teals"/></g>
+<g transform="translate(150 248) rotate(0) scale(0.88 0.88)"><ellipse cx="0" cy="0" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-5" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-10" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-15" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-20" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-25" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-25" rx="13" ry="3" class="goldp"/></g>
+<g transform="translate(194 247) rotate(0) scale(0.88 0.88)"><ellipse cx="0" cy="0" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-5" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-10" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-15" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-20" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-25" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-25" rx="13" ry="3" class="goldp"/></g>
+<g transform="translate(425 246) rotate(0) scale(0.93 0.93)"><ellipse cx="0" cy="0" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-5" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-10" rx="18" ry="6" class="gold o"/>
+<ellipse cx="0" cy="-10" rx="13" ry="3" class="goldp"/></g>
+<path d="M140 103h64m-10-7 10 7-10 7" class="teals"/>
+<path d="M453 104h-64m10-7-10 7 10 7" class="corals"/>
+<path d="M366 256l10 13m90-12-11 12" class="corals"/>
+<path d="M475 119h16m-8 -8v16" class="golds"/>

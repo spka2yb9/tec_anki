@@ -1,6 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「boiling」を表すシーン。太陽の下で汗をかき、水を欲しがっている人。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><g transform="translate(430 180)"><path d="M0 -18C-14 0-12 14 0 14S14 0 0-18z" fill="#e1edfb" stroke="#4e86c6" stroke-width="3"/></g><g transform="translate(470 150)"><path d="M0 -18C-14 0-12 14 0 14S14 0 0-18z" fill="#e1edfb" stroke="#4e86c6" stroke-width="3"/></g><circle cx="460" cy="90" r="28" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M496 90L505 90" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M485.5 115.5L491.8 121.8" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M460 126L460 135" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M434.5 115.5L428.2 121.8" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M424 90L415 90" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M434.5 64.5L428.2 58.2" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M460 54L460 45" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M485.5 64.5L491.8 58.2" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#e86452" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-34 -30" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L34 -30" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><path d="M-11 -84L-4 -87" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/><path d="M4 -87L11 -84" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/><path d="M-6 -72Q0 -78 6 -72" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M0 -9l9 9-9 9-9-9z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="鍋の水面が大きな泡で沸き立ち、上に湯気が立っているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="45" y="46" width="510" height="305" rx="25" class="coralp"/>
+<ellipse cx="300" cy="330" rx="216" ry="14" class="ground"/>
+<path d="M160 211h279l-27 96H190Z" class="blue o"/>
+<path d="M166 237h-53v30h69m248 -30h56v30h-64" class="a"/>
+<ellipse cx="300" cy="210" rx="141" ry="31" class="bluep o"/>
+<ellipse cx="225" cy="205" rx="13" ry="13" class="paper"/>
+<ellipse cx="264" cy="196" rx="9" ry="9" class="paper"/>
+<ellipse cx="306" cy="209" rx="17" ry="17" class="paper"/>
+<ellipse cx="358" cy="196" rx="13" ry="13" class="paper"/>
+<ellipse cx="394" cy="216" rx="7" ry="7" class="paper"/>
+<ellipse cx="265" cy="222" rx="9" ry="9" class="paper"/>
+<g transform="translate(299 137) scale(1)">
+<path d="M-31 30q-23 -17 0 -34t0 -34m32 68q-23 -17 0 -34t0 -34m32 68q-23 -17 0 -34t0 -34" class="muted"/>
+</g>
+<path d="M230 149q-21 -22 -13 -38m156 44q24 -18 19 -42" class="blues"/>
 </svg>

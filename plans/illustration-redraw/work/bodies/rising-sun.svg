@@ -1,0 +1,6 @@
+<rect x="32" y="48" width="536" height="304" rx="7" class="tealp"/>
+<rect x="48" y="62" width="504" height="235" rx="7" class="coral o"/>
+<circle cx="300" cy="226" r="37" class="gold o"/>
+<path d="M300 193v-55m-11 14 11-14 11 14" class="paper"/>
+<path d="M30 257Q126 149 245 257Q399 164 570 257V340H30Z" class="greenp o"/>
+<path d="M85 92h125m194 23h112" class="golds"/>

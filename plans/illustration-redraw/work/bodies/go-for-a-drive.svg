@@ -1,0 +1,21 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="coralp"/>
+<path d="M85 278Q179 120 324 207Q391 249 513 164L522 227Q391 312 303 262Q181 198 126 310Z" fill="#4d82b6" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M108 289Q180 160 312 234Q399 285 514 196" class="muted"/>
+<g transform="translate(262 218) scale(0.8)">
+<path d="M0 48L12 29 40 25 62 0H115L142 27 169 35V62H0Z" fill="#e86652" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M46 25L66 5H111L132 25Z" fill="#e0eff7" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M91 6v19 M87 31v24" class="a"/>
+<circle cx="32" cy="61" r="15" class="ink o"/>
+<circle cx="133" cy="61" r="15" class="ink o"/>
+<circle cx="32" cy="61" r="6" class="paper o"/>
+<circle cx="133" cy="61" r="6" class="paper o"/>
+</g>
+<circle cx="150" cy="134" r="35" class="gold o"/>
+<path d="M150 90v-11" class="a golds" transform="rotate(0 150 134)"/>
+<path d="M150 90v-11" class="a golds" transform="rotate(45 150 134)"/>
+<path d="M150 90v-11" class="a golds" transform="rotate(90 150 134)"/>
+<path d="M150 90v-11" class="a golds" transform="rotate(135 150 134)"/>
+<path d="M150 90v-11" class="a golds" transform="rotate(180 150 134)"/>
+<path d="M150 90v-11" class="a golds" transform="rotate(225 150 134)"/>
+<path d="M150 90v-11" class="a golds" transform="rotate(270 150 134)"/>
+<path d="M150 90v-11" class="a golds" transform="rotate(315 150 134)"/>

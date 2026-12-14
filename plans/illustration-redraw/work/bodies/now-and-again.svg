@@ -1,0 +1,32 @@
+<rect x="81" y="84" width="438" height="252" rx="24" class="bluep"/>
+<g transform="translate(126 120) scale(1.3)">
+<rect x="0" y="0" width="146" height="112" rx="8" class="paper o"/>
+<rect x="0" y="0" width="146" height="20" rx="8" class="blue o"/>
+<path d="M23-8v20m100-20v20" class="a"/>
+<rect x="10" y="32" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="29" y="32" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="48" y="32" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="67" y="32" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="86" y="32" width="13" height="16" rx="2" class="gold o"/>
+<rect x="105" y="32" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="124" y="32" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="10" y="55" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="29" y="55" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="48" y="55" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="67" y="55" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="86" y="55" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="105" y="55" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="124" y="55" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="10" y="78" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="29" y="78" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="48" y="78" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="67" y="78" width="13" height="16" rx="2" class="gold o"/>
+<rect x="86" y="78" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="105" y="78" width="13" height="16" rx="2" class="bluep o"/>
+<rect x="124" y="78" width="13" height="16" rx="2" class="bluep o"/>
+</g>
+<rect x="375" y="159" width="52" height="70" rx="8" class="paper o"/>
+<path d="M382 181q18 12 37 0" class="a"/>
+<path d="M427 177q32-5 17 30-6 10-17 9" class="a"/>
+<path d="M394 153q-10-10 0-21m14 21q-10-10 0-21" class="blues"/>
+<path d="M228 223q81 87 153 22" class="muted"/>

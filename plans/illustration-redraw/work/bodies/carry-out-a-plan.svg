@@ -1,0 +1,22 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="violetp"/>
+<g transform="translate(99 134) scale(1)">
+<rect x="0" y="0" width="87" height="111" rx="7" class="goldp o"/>
+<path d="M14 26h57 M14 43h48 M14 60h57 M14 77h40" class="a blues"/>
+</g>
+<circle cx="161" cy="162" r="17" class="tealp o"/>
+<path d="M153 162l5 6 12 -13" class="a teals"/>
+<path d="M202 209 L283 209" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M283 209 L268 216 L268 202 Z" fill="#237f77"/>
+<g transform="translate(331 180) scale(1)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="teal o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<path d="M378 275v-82l26 -20 26 20v82Z" fill="#e6a833" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M433 275v-121l27 -20 27 20v121Z" fill="#4d82b6" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M354 210l47 -18" class="a"/>
+<circle cx="495" cy="122" r="17" class="tealp o"/>
+<path d="M487 122l5 6 12 -13" class="a teals"/>

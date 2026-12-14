@@ -1,0 +1,26 @@
+  <rect x="35" y="57" width="530" height="292" rx="27" class="violetp"/>
+  <rect x="72" y="105" width="114" height="192" rx="8" class="blue o"/>
+  <path d="M73 176h111m-87-26v17m0 33v29" class="a"/>
+  <rect x="190" y="240" width="104" height="34" rx="11" class="bluep o"/>
+  <path d="M184 238h115" class="a"/>
+  <path d="M284 207H353" class="a" marker-end="url(#ar)"/>
+  <g transform="translate(445 217) scale(0.96)">
+  <rect x="-104" y="-83" width="208" height="166" rx="12" class="blued o"/>
+  <rect x="-87" y="-38" width="174" height="100" rx="6" class="bluep o"/>
+  <circle cx="-66" cy="-62" r="7" class="coral o"/>
+  <circle cx="-43" cy="-62" r="7" class="gold o"/>
+  <circle cx="58" cy="-62" r="7" class="coral o"/>
+  <circle cx="78" cy="-62" r="7" class="gold o"/>
+  <path d="M-73-25H73" class="a"/>
+  <g transform="translate(-12 14) scale(0.66)">
+  <circle cx="0" cy="0" r="45" class="paper"/>
+  <circle cx="0" cy="0" r="34" class="goldp o"/>
+  <path d="M-29 7q13-36 48-17q12 12-4 28q-25 14-44-11Z" class="green o"/>
+  <circle cx="4" cy="4" r="15" class="coral o"/>
+  <circle cx="23" cy="-14" r="7" class="gold o"/>
+  <circle cx="-21" cy="14" r="6" class="gold o"/>
+  </g>
+  </g>
+  <g transform="translate(449 118) scale(0.41)">
+  <path d="M-43 0q14-14 0-29t0-30M0 0q14-14 0-29t0-30M43 0q14-14 0-29t0-30" class="corals"/>
+  </g>

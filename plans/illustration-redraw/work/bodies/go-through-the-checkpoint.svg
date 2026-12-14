@@ -1,0 +1,18 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="violetp"/>
+<g transform="translate(106 222) scale(0.85)">
+<path d="M0 48L12 29 40 25 62 0H115L142 27 169 35V62H0Z" fill="#e86652" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M46 25L66 5H111L132 25Z" fill="#e0eff7" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M91 6v19 M87 31v24" class="a"/>
+<circle cx="32" cy="61" r="15" class="ink o"/>
+<circle cx="133" cy="61" r="15" class="ink o"/>
+<circle cx="32" cy="61" r="6" class="paper o"/>
+<circle cx="133" cy="61" r="6" class="paper o"/>
+</g>
+<rect x="373" y="165" width="107" height="112" rx="7" class="blue o"/>
+<rect x="389" y="181" width="74" height="39" rx="7" class="bluep o"/>
+<path d="M329 269V144l-83 37" class="a"/>
+<path d="M249 180l17 -7 M278 168l17 -7 M306 156l15 -7" class="a corals"/>
+<path d="M264 252 L354 252" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M354 252 L339 259 L339 245 Z" fill="#237f77"/>
+<circle cx="438" cy="142" r="17" class="tealp o"/>
+<path d="M430 142l5 6 12 -13" class="a teals"/>

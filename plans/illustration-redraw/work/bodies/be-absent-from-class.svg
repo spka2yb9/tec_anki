@@ -1,0 +1,26 @@
+<rect x="38" y="38" width="524" height="324" rx="30" class="coralp" opacity=".65"/>
+<rect x="100" y="94" width="400" height="83" rx="6" class="teal o"/>
+<path d="M122 118h154m-154 20h106" class="ground"/>
+<g transform="translate(427 107) scale(0.75)">
+<path d="M-39 108V80q6-25 40-25t40 25v28z" class="blue o"/>
+<circle cx="0" cy="30" r="25" class="goldp o"/>
+<path d="M-24 28Q-25 1 4 6q20 3 21 20Q9 26-2 16q-8 10-22 12z" class="ink"/>
+<circle cx="8" cy="31" r="2" class="ink"/>
+</g>
+<rect x="115" y="258" width="104" height="31" rx="5" class="gold o"/>
+<rect x="248" y="258" width="104" height="31" rx="5" class="gold o"/>
+<rect x="380" y="258" width="104" height="31" rx="5" class="gold o"/>
+<g transform="translate(168 189) scale(0.75)">
+<path d="M-39 108V80q6-25 40-25t40 25v28z" class="violet o"/>
+<circle cx="0" cy="30" r="25" class="goldp o"/>
+<path d="M-24 28Q-25 1 4 6q20 3 21 20Q9 26-2 16q-8 10-22 12z" class="ink"/>
+<circle cx="8" cy="31" r="2" class="ink"/>
+</g>
+<g transform="translate(430 189) scale(0.75)">
+<path d="M-39 108V80q6-25 40-25t40 25v28z" class="coral o"/>
+<circle cx="0" cy="30" r="25" class="goldp o"/>
+<path d="M-24 28Q-25 1 4 6q20 3 21 20Q9 26-2 16q-8 10-22 12z" class="ink"/>
+<circle cx="8" cy="31" r="2" class="ink"/>
+</g>
+<circle cx="301" cy="212" r="24" class="coralp o"/>
+<path d="M291 201l20 22m0-22-20 22" class="corals"/>

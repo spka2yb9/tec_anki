@@ -1,0 +1,9 @@
+<rect x="38" y="38" width="524" height="324" rx="30" class="coralp" opacity=".65"/>
+<circle cx="302" cy="157" r="29" class="gold o"/>
+<g transform="translate(302 157) scale(1)">
+<path d="M0-40v-12m0 92v12M-40 0h-12m92 0h12m-80-28-8-8m64 64 8 8m0-72-8 8m-56 56-8 8" class="golds"/>
+</g>
+<path d="M74 181Q60 141 103 129q8-52 55-49 30-20 59 17 31-4 48 47l-39 27z" class="blued o"/>
+<path d="M347 152q19-48 58-36 42-49 76-5 44-8 51 47l-27 27-110-5z" class="blued o"/>
+<path d="M273 201l-37 72m67-64v69m28-75 36 69" class="golds"/>
+<path d="M93 294q106-43 214 0t199-4" class="greens"/>

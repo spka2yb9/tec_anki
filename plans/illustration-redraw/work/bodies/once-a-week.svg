@@ -1,0 +1,36 @@
+<rect x="55" y="57" width="490" height="286" rx="26" class="goldp"/>
+<g transform="translate(238 158) scale(1.95)">
+<rect x="-54" y="-42" width="108" height="85" rx="7" class="paper"/>
+<rect x="-54" y="-42" width="108" height="22" rx="7" class="blue o"/>
+<path d="M-31-50v16m62-16v16" class="a"/>
+<rect x="-45" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-32" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-19" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-6" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="7" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="20" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="33" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-45" y="11" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-32" y="11" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-19" y="11" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-6" y="11" width="11" height="14" rx="2" class="coral"/>
+<rect x="7" y="11" width="11" height="14" rx="2" class="bluep"/>
+<rect x="20" y="11" width="11" height="14" rx="2" class="bluep"/>
+<rect x="33" y="11" width="11" height="14" rx="2" class="bluep"/>
+</g>
+<rect x="144" y="239" width="185" height="38" rx="7" class="paper"/>
+<circle cx="158" cy="258" r="7" class="bluep o"/>
+<circle cx="184" cy="258" r="7" class="bluep o"/>
+<circle cx="210" cy="258" r="7" class="bluep o"/>
+<circle cx="236" cy="258" r="7" class="coral o"/>
+<circle cx="262" cy="258" r="7" class="bluep o"/>
+<circle cx="288" cy="258" r="7" class="bluep o"/>
+<circle cx="314" cy="258" r="7" class="bluep o"/>
+<g transform="translate(438 205) scale(1.42)">
+<g transform="rotate(25)">
+<ellipse cx="0" cy="-16" rx="22" ry="31" class="tealp o"/>
+<path d="M0 15v42m-10-95v44m10-50v53m10-47v44m-28-28h36m-37 12h38m-36 12h34" class="a"/>
+</g>
+</g>
+<circle cx="468" cy="262" r="18" class="gold o"/>
+<path d="M457 251q16 12 4 24m18-24q-12 12-3 21" class="paper"/>

@@ -1,0 +1,30 @@
+<rect x="49" y="53" width="502" height="294" rx="24" class="bluep"/>
+<path d="M54 231q105-36 190-6 108 29 302-19v117H54Z" class="blue"/>
+<path d="M365 212q34-53 74-54 40-5 71 45z" class="greenp o"/>
+<g transform="translate(446 159) rotate(0) scale(0.9 0.9)"><rect x="-5" y="0" width="10" height="35" rx="1" class="goldd o"/>
+<circle cx="0" cy="-9" r="24" class="green o"/>
+<path d="M0 19V-11m0 14 10-10" class="greens"/></g>
+<g transform="translate(481 173) rotate(0) scale(0.55 0.55)"><rect x="-5" y="0" width="10" height="35" rx="1" class="goldd o"/>
+<circle cx="0" cy="-9" r="24" class="green o"/>
+<path d="M0 19V-11m0 14 10-10" class="greens"/></g>
+<g transform="translate(244 247) rotate(0) scale(1.21 1.21)"><path d="M-127 32l27-61h155l31 39h55l-32 52H-103Z" class="teal o"/>
+<path d="M-96-31v-38H53v38Z" class="paper"/>
+<path d="M-105-70h169l-8-13H-96Z" class="coral o"/>
+<rect x="-81" y="-60" width="28" height="25" rx="3" class="bluep o"/>
+<rect x="-44" y="-60" width="29" height="25" rx="3" class="bluep o"/>
+<rect x="-6" y="-60" width="28" height="25" rx="3" class="bluep o"/>
+<rect x="31" y="-60" width="17" height="25" rx="3" class="bluep o"/>
+<rect x="-34" y="-24" width="29" height="60" rx="3" class="goldp o"/>
+<path d="M-116 32h235m-205 16h176" class="teals"/>
+<circle cx="-65" cy="-10" r="6" class="paper"/>
+<circle cx="20" cy="-10" r="6" class="paper"/>
+<circle cx="51" cy="-10" r="6" class="paper"/></g>
+<g transform="translate(202 188) rotate(0) scale(1 1)"><circle cx="-1" cy="-1" r="8" class="o" fill="#bd8465"/>
+<path d="M-9 8q9-6 17 0v8H-9Z" class="coral o"/></g>
+<g transform="translate(249 188) rotate(0) scale(1 1)"><circle cx="-1" cy="-1" r="8" class="o" fill="#f3c7a5"/>
+<path d="M-9 8q9-6 17 0v8H-9Z" class="violet o"/>
+<path d="M7 11l13-8" class="violets"/></g>
+<path d="M65 278q38 12 58 1m221 33q42 8 65-2m17-58q47 5 91-9m-115 19q31 8 57 0" class="blues"/>
+<circle cx="113" cy="105" r="16" class="goldp o"/>
+<path d="M161 116q18-26 37-8 16-13 32 8Z" class="paper"/>
+<path d="M479 112h16m-8 -8v16" class="golds"/>

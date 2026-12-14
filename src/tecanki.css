@@ -1150,6 +1150,17 @@
 
 .settings-estimate-note { color: var(--ink-500); font-size: 0.8rem; }
 
+.settings-guide {
+  flex-basis: 100%;
+  color: var(--ink-500);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.settings-guide p { margin: 0; }
+.settings-guide ul { margin: 0.2rem 0; padding-left: 1.2rem; }
+.settings-guide li span { display: inline-block; min-width: 7.5rem; color: var(--ink-650); font-weight: 700; }
+
 .settings-info {
   display: grid;
   gap: 0.5rem;

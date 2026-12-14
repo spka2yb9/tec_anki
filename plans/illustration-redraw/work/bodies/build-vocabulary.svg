@@ -1,0 +1,11 @@
+<rect x="55" y="52" width="490" height="296" rx="30" class="violetp"/>
+<rect x="113" y="127" width="171" height="134" rx="8" class="paper"/>
+<path d="M128 145q35-15 67 0 37-15 72 0v84q-40-12-72 3-32-15-67-3Z" class="bluep o"/>
+<path d="M195 145v86m-52-65h36m-36 17h36m32-17h39m-39 17h39" class="blues"/>
+<path d="M299 198L347 198" class="teals"/>
+<path d="M347 198L337 204L337 192Z" class="teal"/>
+<rect x="359" y="224" width="91" height="26" rx="3" class="gold o"/>
+<rect x="359" y="187" width="91" height="26" rx="3" class="teal o"/>
+<rect x="359" y="150" width="91" height="26" rx="3" class="coral o"/>
+<rect x="359" y="113" width="91" height="26" rx="3" class="violet o"/>
+<path d="M377 126h48m-48 37h55m-55 36h42m-42 39h42" class="a"/>

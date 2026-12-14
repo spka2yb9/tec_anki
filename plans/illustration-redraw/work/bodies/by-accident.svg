@@ -1,0 +1,33 @@
+<rect x="49" y="55" width="502" height="290" rx="22" class="violetp"/>
+<path d="M89 285q179-2 236-89 30-42 154-43l35 47q-112 7-158 54-90 81-267 67Z" class="goldp"/>
+<path d="M190 309q78-11 112-47 37-38 24-78-20-49-98-49" class="muted"/>
+<g transform="translate(435 183) scale(0.95)">
+<path d="M-61-8L0-56 61-8Z" class="coral o"/>
+<rect x="-50" y="-8" width="100" height="70" rx="0" class="paper o"/>
+<rect x="10" y="18" width="22" height="44" rx="2" class="teald o"/>
+<rect x="-32" y="9" width="26" height="30" rx="2" class="bluep o"/>
+<path d="M-19 9v30m-13-15h26" class="a"/>
+</g>
+<g transform="translate(435 163) scale(0.45)">
+<path d="M-26 11q-7-7-2-16Q-21-20 0-20T28-6q4 8-1 17Z" class="gold o"/>
+<path d="M-14-14l7 11m6-15L6-5m6-11 6 11" class="golds"/>
+</g>
+<path d="M491 126h16m-8-8v16" class="golds"/>
+<path d="M397 108l-20-17m18-1-6-19" class="golds"/>
+<g transform="translate(151 241.6) scale(1.08 1.08)">
+<path d="M-39 78l4-48q2-17 25-22L8 6q22 4 27 23l7 49Z" class="teal o"/>
+<path d="M-8-5v13q9 11 20-1V-5Z" fill="#c98e70" class="o"/>
+<path d="M-30 52v25" class="a"/>
+</g><g transform="translate(151 220) scale(1.08 1.08)">
+<path d="M-26-19Q-30 4-20 20Q-10 36 9 28Q19 24 23 14L33 7L25 0Q23-18 15-25Q-4-37-26-19Z" fill="#c98e70" class="o"/>
+<path d="M-26 2Q-31-3-30-15Q-34-33-15-39Q-3-45 7-37Q23-39 25-24L25-14Q17-18 10-27Q-3-14-17-12L-19-2Z" fill="#354253" class="o"/>
+<ellipse cx="-19" cy="4" rx="5" ry="7" fill="#c98e70" class="o"/>
+<ellipse cx="16" cy="-2" rx="2.4" ry="2.4" class="ink"/>
+<ellipse cx="19" cy="15" rx="5" ry="4" class="ink"/>
+</g>
+<path d="M168 252l49-20 16 11-29 35-37 7Z" class="teal o"/>
+<ellipse cx="219" cy="243" rx="8" ry="8" fill="#c98e70" class="o"/>
+<path d="M195 229l29-18 28 9 36-15-4 61-32 14-30-10-29 10Z" class="paper"/>
+<path d="M225 213v55m27-46v54m-51-40 15-10 16 12 13-8 31 6" class="teals"/>
+<ellipse cx="267" cy="236" rx="5" ry="5" class="coral"/>
+<path d="M297 260L359.1435604119205 216.84474971394414" class="corals"/><path d="M369 210L361.9955394593972 220.95159954231062L356.29158136444374 212.73789988557766Z" class="coral"/>

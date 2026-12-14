@@ -1,0 +1,25 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="violetp"/>
+<g transform="translate(142 202) scale(1)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="teal o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<rect x="239" y="98" width="256" height="172" rx="7" class="blued o"/>
+<rect x="254" y="116" width="226" height="130" rx="7" class="paper o"/>
+<g transform="translate(306 176) scale(0.55)">
+<circle cx="0" cy="0" r="35" class="gold o"/>
+<path d="M0 -44v-11" class="a golds" transform="rotate(0 0 0)"/>
+<path d="M0 -44v-11" class="a golds" transform="rotate(45 0 0)"/>
+<path d="M0 -44v-11" class="a golds" transform="rotate(90 0 0)"/>
+<path d="M0 -44v-11" class="a golds" transform="rotate(135 0 0)"/>
+<path d="M0 -44v-11" class="a golds" transform="rotate(180 0 0)"/>
+<path d="M0 -44v-11" class="a golds" transform="rotate(225 0 0)"/>
+<path d="M0 -44v-11" class="a golds" transform="rotate(270 0 0)"/>
+<path d="M0 -44v-11" class="a golds" transform="rotate(315 0 0)"/>
+</g>
+<path d="M355 182q-10 -22 8 -29q1 -20 22 -14q20 -4 27 16q20 1 18 27Z" fill="#c2d7eb" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M371 190l-5 12 M390 190l-5 12 M408 190l-5 12" class="a blues"/>
+<path d="M170 212l81 -35" class="a"/>

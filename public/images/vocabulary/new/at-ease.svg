@@ -1,6 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「at ease」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#4e86c6" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="ソファにもたれてゆったり座った人が、笑顔で温かい飲み物を手にしているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="49" y="53" width="502" height="294" rx="24" class="goldp"/>
+<ellipse cx="300" cy="316" rx="237" ry="14" class="ground"/>
+<rect x="371" y="80" width="123" height="91" rx="5" class="blued o"/><rect x="377" y="86" width="111" height="79" rx="2" class="bluep"/><path d="M432.5 87v77m-54.5 -38.5h109" class="a"/>
+<circle cx="462" cy="105" r="13" class="goldp o"/>
+<path d="M385 151q29-27 46 0 15-16 47-1v14h-93Z" class="greenp"/>
+<rect x="103" y="171" width="382" height="136" rx="25" class="teal o"/>
+<rect x="122" y="216" width="345" height="76" rx="11" class="tealp o"/>
+<g transform="translate(426 203) rotate(9) scale(1.0 1.0)"><path d="M-33-25q40 9 66 0-5 32 0 48-37-6-66 0 5-28 0-48Z" class="violetp o"/>
+<path d="M-23-15q20 9 45 0" class="golds"/></g>
+<path d="M236 243l27-14 53 37 38-12 10 16-51 20-60-22-38 15h-36q-8-8 5-13Z" class="blued o"/>
+<path d="M349 254l19-11q8-4 13 3l-1 13-23 14Z" class="paper"/>
+<g transform="translate(225 177) rotate(0) scale(0.88 0.88)"><path d="M-15 31h27v29h-27Z" class="o" fill="#bd8465"/>
+<path d="M-13 49q12 14 24-1 24 5 39 17 9 9 11 43H-56q2-34 14-44 13-10 29-15Z" class="violet o"/>
+<path d="M-35 82l-5 26m82-27 4 27" class="a"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M-30 -8q-5-29 17-35 28-10 42 14L32-9l8 10-8 3v11Q29 32 10 34q-23 1-34-15-13 1-14-11-1-10 8-10Z" class="o" fill="#bd8465"/>
+<path d="M-32 0q-11-23 6-38 15-14 37-8 19 3 22 29-11-3-19-13-13 15-35 17l-3 16Z" class="o" fill="#394357"/>
+
+<path d="M12 18q7 5 13 0M14-3q5 5 10 0" class="a"/></g></g>
+<path d="M253 237L277 252L299 228" fill="none" stroke="#2f4055" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M253 237L277 252L299 228" fill="none" stroke="#816eb2" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(299 228) rotate(-47.49) scale(0.63 0.63)"><path d="M-5-7l10-2 8-4q4-1 4 3l-5 5 11 0q5 0 5 4 0 4-6 5L7 8l-12-1Z" class="o" fill="#bd8465"/></g>
+<g transform="translate(322 225) rotate(0) scale(0.62 0.62)"><path d="M23-15h11q21 4 12 22-6 12-25 9v-8q11 1 15-6 4-7-4-9h-9Z" class="coral o"/>
+<path d="M-30-20h57l-4 38q-3 9-10 9h-27q-9 0-12-9Z" class="coral o"/>
+<ellipse cx="-2" cy="-20" rx="28" ry="7" class="paper"/>
+<ellipse cx="-2" cy="-20" rx="21" ry="4" class="goldd"/></g>
+<path d="M310 206q-11-12 0-24m12 23q-10-12 0-21" class="muted"/>
+<rect x="92" y="237" width="38" height="70" rx="12" class="teal o"/>
+<rect x="459" y="237" width="38" height="70" rx="12" class="teal o"/>
+<path d="M163 114h16m-8 -8v16" class="golds"/>
 </svg>

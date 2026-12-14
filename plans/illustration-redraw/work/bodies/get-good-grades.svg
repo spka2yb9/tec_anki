@@ -1,0 +1,11 @@
+<rect x="38" y="38" width="524" height="324" rx="30" class="coralp" opacity=".65"/>
+<rect x="163" y="77" width="273" height="252" rx="12" class="paper"/>
+<path d="M211 125h115m-115 40h119m-119 40h110m-110 40h102" class="blues"/>
+<circle cx="383" cy="125" r="19" class="greenp o"/>
+<path d="M375 125l5 6 11-13" class="greens"/>
+<circle cx="383" cy="165" r="19" class="greenp o"/>
+<path d="M375 165l5 6 11-13" class="greens"/>
+<circle cx="383" cy="205" r="19" class="greenp o"/>
+<path d="M375 205l5 6 11-13" class="greens"/>
+<path d="M228 230v32l-27 39h55l-27-39v-32m-10 0h20" class="a"/>
+<path d="M214 282h27l11 17h-49z" class="teal o"/>

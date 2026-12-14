@@ -1,0 +1,12 @@
+<rect x="81" y="84" width="438" height="252" rx="24" class="coralp"/>
+<rect x="142" y="103" width="314" height="196" rx="8" class="bluep o"/>
+<rect x="188" y="148" width="224" height="141" rx="8" class="teal o"/>
+<rect x="184" y="131" width="232" height="34" rx="8" class="blued o"/>
+<rect x="205" y="156" width="88" height="39" rx="8" class="paper o"/>
+<rect x="306" y="156" width="88" height="39" rx="8" class="paper o"/>
+<rect x="193" y="203" width="214" height="74" rx="8" class="violetp o"/>
+<path d="M300 207v67" class="a"/>
+<g transform="translate(422 132) scale(1)">
+<path d="M30 45v76m-20 0h40" class="a"/>
+<path d="M10 0h40l12 45H-2z" class="gold o"/>
+</g>

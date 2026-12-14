@@ -1,0 +1,9 @@
+<rect x="48" y="50" width="504" height="290" rx="23" class="coralp"/>
+<ellipse cx="300" cy="318" rx="230" ry="22" class="ground"/>
+<ellipse cx="301" cy="266" rx="173" ry="51" class="paper"/>
+<path d="M261 245q-95 30-112-44-14-70 55-88 39-7 57 20 21-28 57-21 60 12 52 71-10 58-109 62Z" class="coral o"/>
+<path d="M261 134q-23 39-7 72" class="corals"/>
+<path d="M262 137q0-39 65-45-13 40-65 45Z" class="green o"/>
+<path d="M350 230q-12-57 19-67 45 22 69 59-43 32-88 8Z" class="goldp o"/>
+<path d="M378 181l-6 40 46-9" class="golds"/>
+<path d="M442 185q-15 22-2 30 16-1 2-30Z" class="blue o"/>

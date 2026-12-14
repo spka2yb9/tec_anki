@@ -1,0 +1,27 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="goldp"/>
+<g transform="translate(95 132) scale(0.92)">
+<rect x="0" y="0" width="87" height="111" rx="7" class="paper o"/>
+<path d="M14 26h57 M14 43h48 M14 60h57 M14 77h40" class="a blues"/>
+</g>
+<circle cx="201" cy="156" r="15" class="gold o"/>
+<circle cx="201" cy="156" r="8" class="goldp o"/>
+<circle cx="201" cy="195" r="15" class="gold o"/>
+<circle cx="201" cy="195" r="8" class="goldp o"/>
+<circle cx="201" cy="234" r="15" class="gold o"/>
+<circle cx="201" cy="234" r="8" class="goldp o"/>
+<g transform="translate(344 132) scale(0.92)">
+<rect x="0" y="0" width="87" height="111" rx="7" class="goldp o"/>
+<path d="M14 26h57 M14 43h48 M14 60h57 M14 77h40" class="a blues"/>
+</g>
+<circle cx="453" cy="156" r="15" class="gold o"/>
+<circle cx="453" cy="156" r="8" class="goldp o"/>
+<circle cx="453" cy="195" r="15" class="gold o"/>
+<circle cx="453" cy="195" r="8" class="goldp o"/>
+<circle cx="453" cy="234" r="15" class="gold o"/>
+<circle cx="453" cy="234" r="8" class="goldp o"/>
+<circle cx="453" cy="273" r="15" class="gold o"/>
+<circle cx="453" cy="273" r="8" class="goldp o"/>
+<path d="M242 267 L407 267" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M407 267 L392 274 L392 260 Z" fill="#237f77"/>
+<circle cx="280" cy="222" r="15" class="gold o"/>
+<circle cx="280" cy="222" r="8" class="goldp o"/>

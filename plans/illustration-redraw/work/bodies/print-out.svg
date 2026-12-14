@@ -1,0 +1,19 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="goldp"/>
+<g transform="translate(99 148) scale(1)">
+<rect x="10" y="0" width="127" height="80" rx="7" class="blued o"/>
+<rect x="20" y="9" width="107" height="60" rx="7" class="paper o"/>
+<path d="M10 78H137l11 12H0Z" fill="#4d82b6" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+<path d="M247 197 L313 197" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M313 197 L298 204 L298 190 Z" fill="#237f77"/>
+<rect x="325" y="148" width="163" height="99" rx="7" class="blue o"/>
+<rect x="343" y="169" width="126" height="51" rx="7" class="bluep o"/>
+<g transform="translate(377 118) scale(0.7)">
+<rect x="0" y="0" width="87" height="111" rx="7" class="paper o"/>
+<path d="M14 26h57 M14 43h48 M14 60h57 M14 77h40" class="a blues"/>
+</g>
+<rect x="354" y="214" width="103" height="17" rx="7" class="blued o"/>
+<g transform="translate(372 220) scale(0.76)">
+<rect x="0" y="0" width="87" height="111" rx="7" class="paper o"/>
+<path d="M14 26h57 M14 43h48 M14 60h57 M14 77h40" class="a blues"/>
+</g>

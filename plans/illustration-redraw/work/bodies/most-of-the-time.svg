@@ -1,0 +1,10 @@
+<rect x="81" y="84" width="438" height="252" rx="24" class="coralp"/>
+<circle cx="300" cy="207" r="90" class="teal o"/>
+<path d="M300 207v-90A90 90 0 0 1 364 143z" class="bluep o"/>
+<g transform="translate(300 207) scale(0.87)">
+<circle cx="0" cy="0" r="37" class="paper o"/>
+<path d="M0-31v6m31 25h-6M0 31v-6m-31-25h6M0-19V0l17 8" class="a"/>
+</g>
+<path d="M124 207h67m221 0h63" class="muted"/>
+<circle cx="155" cy="207" r="18" class="tealp o"/>
+<path d="M145 207l7 8 15-17" class="teals"/>

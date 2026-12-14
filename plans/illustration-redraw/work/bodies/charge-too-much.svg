@@ -1,0 +1,27 @@
+<rect x="45" y="55" width="510" height="285" rx="24" class="coralp"/>
+<path d="M70 316h460" class="muted"/>
+<g transform="translate(158 94) scale(1.42)">
+<rect x="0" y="0" width="103" height="130" rx="5" class="paper"/>
+<rect x="15" y="29" width="70" height="4" rx="1" class="blue"/>
+<rect x="15" y="51" width="63" height="4" rx="1" class="blue"/>
+<rect x="15" y="73" width="56" height="4" rx="1" class="blue"/>
+<rect x="15" y="96" width="49" height="4" rx="1" class="blue"/>
+</g>
+<rect x="177" y="220" width="106" height="32" rx="5" class="coralp o"/>
+<path d="M182 235h89" class="corals"/>
+<path d="M331 125v148" class="muted"/>
+<circle cx="377" cy="151" r="15" class="gold o"/>
+<circle cx="377" cy="151" r="9" class="goldp o"/>
+<circle cx="412" cy="151" r="15" class="gold o"/>
+<circle cx="412" cy="151" r="9" class="goldp o"/>
+<circle cx="371" cy="240" r="15" class="gold o"/>
+<circle cx="371" cy="240" r="9" class="goldp o"/>
+<circle cx="407" cy="240" r="15" class="gold o"/>
+<circle cx="407" cy="240" r="9" class="goldp o"/>
+<circle cx="443" cy="240" r="15" class="gold o"/>
+<circle cx="443" cy="240" r="9" class="goldp o"/>
+<circle cx="479" cy="240" r="15" class="gold o"/>
+<circle cx="479" cy="240" r="9" class="goldp o"/>
+<path d="M362 191h127m-14-14 14 14-14 14" class="corals"/>
+<circle cx="505" cy="242" r="20" class="paper"/>
+<path d="M495 232l20 20m0-20-20 20" class="corals"/>

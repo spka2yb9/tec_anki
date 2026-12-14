@@ -11,7 +11,7 @@ import {
 } from '../services/srs'
 import { completeCard, continueNow, remainingCount, startSession } from '../services/session'
 import { cardRevision, resumeStudy, snapshotStudy, type SavedStudy, type StudyRun } from '../services/studyResume'
-import type { TodayPlan } from '../services/studyPlan'
+import { sessionIds, type TodayPlan } from '../services/studyPlan'
 import { loadJson, saveJson, type DeckKeys } from '../services/storage'
 import { flushPush, PROGRESS_SYNCED_EVENT } from '../services/sync'
 import { NORMAL_RATE, speechService } from '../services/speech'
@@ -56,7 +56,7 @@ function readStudy(deck: StudyDeck, now = new Date()) {
   const resumed = resumeStudy(saved, plan, date, cards, deck.hasCard, canRepeat, now.getTime())
   // 一通り出題し終えたセッションは完了画面を挟まず、その時点の計画で次を始める。
   const run = resumed.session.finished && resumed.session.total > 0
-    ? { session: startSession([...plan.reviewIds, ...plan.newIds]), revealed: false }
+    ? { session: startSession(sessionIds(plan)), revealed: false }
     : resumed
   return { date, cards, run, plan, started: !deck.startNote || saved?.date === date }
 }
@@ -165,7 +165,7 @@ export function Study({ deck }: { deck: StudyDeck }) {
     setStarted(true)
     setPrepared(null)
     setError('')
-    saveRun({ session: startSession([...next.plan.reviewIds, ...next.plan.newIds]), revealed: false })
+    saveRun({ session: startSession(sessionIds(next.plan)), revealed: false })
   }, [deck, saveRun])
 
   const rate = useCallback(async (grade: ReviewGrade) => {

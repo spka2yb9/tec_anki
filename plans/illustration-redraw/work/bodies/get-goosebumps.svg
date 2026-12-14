@@ -1,0 +1,24 @@
+<rect x="55" y="57" width="490" height="286" rx="26" class="goldp"/>
+<rect x="105" y="113" width="178" height="113" rx="7" class="blued o"/>
+<rect x="116" y="124" width="157" height="91" rx="4" class="bluep"/>
+<path d="M149 199q0-55 45-55t42 55l-18-9-13 8-13-8-14 8-16-8Z" class="violet o"/>
+<circle cx="179" cy="172" r="4" class="ink"/>
+<circle cx="207" cy="172" r="4" class="ink"/>
+<g transform="translate(291 240) scale(0.78)">
+<path d="M-38 64V44Q-38 23 0 21Q38 23 38 44v20Z" class="teal o"/>
+<circle cx="0" cy="0" r="28" fill="#f3c7a5" class="o"/>
+<path d="M-28 0Q-34-35 2-31Q31-29 28 2Q13-2 6-16Q-14 0-28 0Z" class="ink"/>
+<circle cx="-10" cy="3" r="2.5" class="ink"/>
+<circle cx="10" cy="3" r="2.5" class="ink"/>
+<path d="M-8 16q8-9 16 0" class="a"/>
+</g>
+<path d="M335 229q18-30 45-52l76-60q17-13 29 5t-1 31l-65 73q-22 31-54 47Z" class="goldp o"/>
+<circle cx="417" cy="175" r="4" class="coralp o"/>
+<circle cx="438" cy="156" r="4" class="coralp o"/>
+<circle cx="444" cy="176" r="4" class="coralp o"/>
+<circle cx="449" cy="143" r="4" class="coralp o"/>
+<circle cx="401" cy="193" r="4" class="coralp o"/>
+<circle cx="418" cy="198" r="4" class="coralp o"/>
+<circle cx="390" cy="216" r="4" class="coralp o"/>
+<circle cx="406" cy="216" r="4" class="coralp o"/>
+<circle cx="375" cy="231" r="4" class="coralp o"/>

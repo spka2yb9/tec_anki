@@ -1,6 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「bird watching」を表すシーン。犬や猫、鳥や魚などの動物が集まる場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><g transform="translate(180 320)"><path d="M-30 0v-26q0-20 20-20h26q14 0 14 14v32" fill="#fff0c5" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="34" cy="-38" r="16" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><polygon points="-8,-48 -2,-62 4,-48" fill="#b08a62" stroke="#2f4055" stroke-width="3" stroke-linejoin="round"/><circle cx="30" cy="-42" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M44 -34q10 2 8 12" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(330 320)"><path d="M-28 0v-24q0-18 18-18h20q12 0 12 12v30" fill="#eee8fb" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="-36" r="14" fill="#eee8fb" stroke="#2f4055" stroke-width="3"/><polygon points="18,-44 22,-58 30,-46" fill="#eee8fb" stroke="#2f4055" stroke-width="3" stroke-linejoin="round"/><polygon points="34,-46 42,-58 44,-42" fill="#eee8fb" stroke="#2f4055" stroke-width="3" stroke-linejoin="round"/><path d="M44 -30q14 -6 6 -18" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(440 180)"><circle cx="0" cy="0" r="16" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><path d="M14 0l18 8-18 6z" fill="#fff0c5" stroke="#d99a2b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="-4" r="2.2" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-4 12v10M-14 6v14" fill="none" stroke="#2f4055" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(500 300)"><path d="M-34 0q24 -24 52 0q-28 24-52 0z" fill="#e1edfb" stroke="#2f4055" stroke-width="3"/><polygon points="18,0 40,-14 40,14" fill="#e1edfb" stroke="#2f4055" stroke-width="3" stroke-linejoin="round"/><circle cx="-20" cy="-4" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="森で人が双眼鏡をかまえ、枝の鳥を観察している様子のイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="58" y="75" width="484" height="250" rx="22" class="tealp"/>
+<path d="M102 280l31-142 28 142m293-61 23-108 37 169" class="green o"/>
+<g transform="translate(195 205) scale(1.28)">
+<path d="M-37 68v-15q0-23 23-23h28q23 0 23 23v15z" class="teal o"/>
+<circle r="28" fill="#f3c7a5" class="o"/>
+<path d="M-28 0q-2-33 24-32q32-3 32 31Q13-6 8-18Q-10 1-28 0Z" class="ink"/>
+<path d="M-12 5h2m20 0h2m-21 9q9 10 18 0" class="a"/>
+</g>
+<g transform="translate(221 162) scale(0.9)">
+<rect x="0" y="0" width="61" height="47" rx="5" class="blued o"/>
+<circle cx="15" cy="23" r="17" class="blue o"/>
+<circle cx="49" cy="23" r="17" class="blue o"/>
+</g>
+<path d="M219 263l22-66m-62 63 58-61m57-25 54-13" class="a"/>
+<path d="M337 237l150-55m-66 28 24-40" class="a"/>
+<path d="M364 194q8-41 40-35l18-11-6 16q-1 29-30 33l-30 13z" class="gold o"/>
+<circle cx="406" cy="170" r="2" class="ink o"/>
 </svg>

@@ -1,0 +1,38 @@
+<rect x="55" y="57" width="490" height="286" rx="26" class="goldp"/>
+<g transform="translate(152 149) scale(1.1)">
+<rect x="-54" y="-42" width="108" height="85" rx="7" class="paper"/>
+<rect x="-54" y="-42" width="108" height="22" rx="7" class="blue o"/>
+<path d="M-31-50v16m62-16v16" class="a"/>
+<rect x="-45" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-32" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-19" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-6" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="7" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="20" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="33" y="-9" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-45" y="11" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-32" y="11" width="11" height="14" rx="2" class="bluep"/>
+<rect x="-19" y="11" width="11" height="14" rx="2" class="coral"/>
+<rect x="-6" y="11" width="11" height="14" rx="2" class="bluep"/>
+<rect x="7" y="11" width="11" height="14" rx="2" class="bluep"/>
+<rect x="20" y="11" width="11" height="14" rx="2" class="bluep"/>
+<rect x="33" y="11" width="11" height="14" rx="2" class="bluep"/>
+</g>
+<path d="M160 173l8 9 16-19" class="teals"/>
+<g transform="translate(231 242) scale(0.8)">
+<circle cx="0" cy="0" r="36" class="paper"/>
+<path d="M0-24V0l18 5" class="a"/>
+<path d="M-27 0h3m51 0h-3M0 27v-3M0-27v3" class="a"/>
+</g>
+<g transform="translate(394 202) scale(1.2)">
+<path d="M-38 64V44Q-38 23 0 21Q38 23 38 44v20Z" class="teal o"/>
+<circle cx="0" cy="0" r="28" fill="#f3c7a5" class="o"/>
+<path d="M-28 0Q-34-35 2-31Q31-29 28 2Q13-2 6-16Q-14 0-28 0Z" class="ink"/>
+<circle cx="-10" cy="3" r="2.5" class="ink"/>
+<circle cx="10" cy="3" r="2.5" class="ink"/>
+<path d="M-8 12q8 9 16 0" class="a"/>
+</g>
+<g transform="translate(391 266) scale(1.05)">
+<path d="M0-31Q-27-47-54-30v65q28-14 54 1 27-15 54-1v-65Q27-47 0-31Zm0 0v67" class="paper"/>
+<path d="M-43-17q14-8 31 0m-31 12q14-8 31 0m-31 12q14-8 31 0m24-24q16-8 31 0m-31 12q16-8 31 0m-31 12q16-8 31 0" class="blues"/>
+</g>

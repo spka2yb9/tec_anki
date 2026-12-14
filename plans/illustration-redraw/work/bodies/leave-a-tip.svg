@@ -1,0 +1,42 @@
+<rect x="43" y="53" width="514" height="293" rx="25" class="goldp"/>
+<path d="M43 288Q156 271 292 284T557 280v41q0 25-25 25H68q-25 0-25-25Z" class="ground"/>
+<ellipse cx="288" cy="235" rx="194" ry="98" class="goldd o"/>
+<ellipse cx="288" cy="230" rx="198" ry="75" class="goldp o"/>
+<ellipse cx="185" cy="228" rx="50" ry="21" class="paper"/>
+<ellipse cx="185" cy="228" rx="33" ry="13" class="bluep"/>
+<g transform="translate(359 184) rotate(0) scale(0.95)">
+<path d="M17-13q24-5 22 9-2 11-23 12" class="a"/>
+<path d="M-23-17h47l-4 27q-3 13-19 13T-18 11Z" class="violet o"/>
+<ellipse cx="0" cy="-17" rx="23" ry="6" class="paper"/>
+<ellipse cx="0" cy="-16" rx="17" ry="3" class="goldd"/>
+</g>
+<g transform="translate(311 237) rotate(-11) scale(0.78)">
+<path d="M-40-55H40V55l-10-5-10 5-10-5-10 5-10-5-10 5-10-5-10 5Z" class="paper"/>
+<path d="M-26-32h40m-40 14h25m37 0h8m-55 14h37m-37 15h24m19 0h11M-26 28h55" class="blues"/>
+</g>
+<g transform="translate(324 245) rotate(0) scale(0.48)">
+<circle cx="0" cy="0" r="16" class="tealp o"/>
+<path d="M-8 0l6 6 10-12" class="teals"/>
+</g>
+<g transform="translate(265 274) rotate(-15) scale(0.62)">
+<rect x="-42" y="-22" width="84" height="44" rx="3" class="teal o"/>
+<rect x="-34" y="-15" width="68" height="30" rx="2" class="tealp"/>
+<ellipse cx="0" cy="0" rx="13" ry="9" class="teal"/>
+<path d="M-28 0h6m44 0h6" class="teals"/>
+</g>
+<circle cx="266" cy="299" r="9" class="goldp o"/>
+<circle cx="266" cy="299" r="5.8500000000000005" class="gold"/>
+<circle cx="291" cy="291" r="9" class="goldp o"/>
+<circle cx="291" cy="291" r="5.8500000000000005" class="gold"/>
+<path d="M531 112l-74 29-40 66 22 12 49-57 56-15Z" class="teal o"/>
+<path d="M421 202l-18 21-19 9-2 8 12 3 17-10 15-1 15-20Z" class="o" fill="#c98969"/>
+<g transform="translate(379 243) rotate(-28) scale(0.68)">
+<rect x="-42" y="-22" width="84" height="44" rx="3" class="teal o"/>
+<rect x="-34" y="-15" width="68" height="30" rx="2" class="tealp"/>
+<ellipse cx="0" cy="0" rx="13" ry="9" class="teal"/>
+<path d="M-28 0h6m44 0h6" class="teals"/>
+</g>
+<g transform="translate(375 272) rotate(0) scale(1)">
+<path d="M0-16Q3-3 15 0Q3 3 0 16Q-3 3-15 0Q-3-3 0-16Z" class="goldp o"/>
+</g>
+<path d="M370 248l-4 17m15-12-1 12" class="golds"/>

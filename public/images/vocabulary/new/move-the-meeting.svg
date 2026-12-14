@@ -1,6 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「move the meeting」を表すシーン。テーブルをはさんで二人が会議をしている場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><g transform="translate(300 318)"><rect x="-80" y="-16" width="160" height="14" rx="4" fill="#b08a62" stroke="#2f4055" stroke-width="3"/><path d="M-64 -2L-64 26" fill="none" stroke="#2f4055" stroke-width="4" stroke-linecap="round"/><path d="M64 -2L64 26" fill="none" stroke="#2f4055" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(210 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#4e86c6" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(390 318) scale(-1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#d99a2b" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="180" y="120" width="92" height="56" rx="16" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><polygon points="198,176 214,176 200,194" fill="#ffffff" stroke="#2f4055" stroke-width="3" stroke-linejoin="round"/><circle cx="208" cy="148" r="3.2" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="226" cy="148" r="3.2" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="244" cy="148" r="3.2" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><rect x="400" y="130" width="92" height="56" rx="16" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><polygon points="418,186 434,186 420,204" fill="#fff0c5" stroke="#2f4055" stroke-width="3" stroke-linejoin="round"/><circle cx="428" cy="158" r="3.2" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="446" cy="158" r="3.2" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="464" cy="158" r="3.2" fill="#2f4055" stroke="#2f4055" stroke-width="0"/>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="カレンダーの別の日に会議の予定を移すイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="45" y="62" width="510" height="276" rx="24" class="bluep"/>
+<g transform="translate(98 147) scale(0.8)">
+<g transform="translate(0 0) scale(1)">
+<rect x="0" y="0" width="159" height="111" rx="7" class="paper o"/>
+<rect x="0" y="0" width="159" height="24" rx="7" class="blue o"/>
+<path d="M25 -10v25 M134 -10v25" class="a"/>
+<rect x="13" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="33" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="53" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="73" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="93" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="113" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="133" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="13" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="33" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="53" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="73" y="57" width="12" height="14" rx="2" class="coral o"/>
+<rect x="93" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="113" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="133" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="13" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="33" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="53" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="73" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="93" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="113" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="133" y="80" width="12" height="14" rx="2" class="bluep o"/>
+</g>
+</g>
+<g transform="translate(370 147) scale(0.8)">
+<g transform="translate(0 0) scale(1)">
+<rect x="0" y="0" width="159" height="111" rx="7" class="paper o"/>
+<rect x="0" y="0" width="159" height="24" rx="7" class="blue o"/>
+<path d="M25 -10v25 M134 -10v25" class="a"/>
+<rect x="13" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="33" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="53" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="73" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="93" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="113" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="133" y="34" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="13" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="33" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="53" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="73" y="57" width="12" height="14" rx="2" class="coral o"/>
+<rect x="93" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="113" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="133" y="57" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="13" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="33" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="53" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="73" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="93" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="113" y="80" width="12" height="14" rx="2" class="bluep o"/>
+<rect x="133" y="80" width="12" height="14" rx="2" class="bluep o"/>
+</g>
+</g>
+<g transform="translate(267 183) scale(0.6)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="blue o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<g transform="translate(314 183) scale(0.6)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="teal o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<rect x="250" y="224" width="84" height="13" rx="7" class="gold o"/>
+<path d="M267 237v51 M317 237v51" class="a"/>
+<path d="M225 131 L371 131" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M371 131 L356 138 L356 124 Z" fill="#237f77"/>
+<path d="M145 246l16 16m0 -16l-16 16" class="a corals"/>
+<circle cx="428" cy="254" r="17" class="tealp o"/>
+<path d="M420 254l5 6 12 -13" class="a teals"/>
 </svg>

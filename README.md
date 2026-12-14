@@ -5,7 +5,7 @@ Words Anki（`/study`）と Grammar Anki（`/grammar`）で、期日が来た復
 
 ## 特徴
 
-- **12,440件**の見出し（8,800語の既存語彙 + 3,213件の追加単語・頻出表現 + 例文に出てくる語440件）
+- **12,440件**の見出し。既存語彙8,800語と追加の単語・頻出表現3,213件を重複整理し、例文由来の440件を収録
 - **Anki準拠の4段階評価**（もう一度 / 難しい / 普通 / 簡単）。各ボタンに次回予定を併記
 - **1日セッション方式**。既定は英単語が新規15・復習200、英文法が新規4・復習12
 - 学習ステップ `1分 → 10分`、再学習 `10分`、目標保持率90% の **FSRS-6**（アルゴリズム値は固定）
@@ -55,11 +55,11 @@ word|level|pos|meaningsJa(;)|example|exampleJa|collocations(;)|ipa(省略可)
 
 ### イラスト
 
-追加した3,213件のイラストは `public/images/vocabulary/new/` にあり、対応表は
-`src/content/vocabulary/new/illustrations.ts` です。語の意味に合わせて描き直した図と説明文は、
-`node plans/illustration-redraw/tools/assemble.mjs <バッチ番号>` で反映します。
-制作・確認の手順は [イラスト描き直し計画](plans/illustration-redraw/README.md) を参照してください。
-既存8,800語の対応表は `src/content/vocabulary/baseIllustrations.ts` です。
+追加の単語・頻出表現3,213件は、語ごとの意味に合わせたSVGイラストと日本語の説明文を収録しています。
+SVGは `public/images/vocabulary/new/`、対応表は `src/content/vocabulary/new/illustrations.ts` にあります。
+既存8,800語の対応表は `src/content/vocabulary/baseIllustrations.ts`、例文由来の440件の対応表は
+`src/content/vocabulary/exampleIllustrations.ts` です。
+制作・確認・反映の手順は [イラスト描き直し計画](plans/illustration-redraw/README.md) を参照してください。
 
 ### PWAアイコン
 

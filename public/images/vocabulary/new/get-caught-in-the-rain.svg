@@ -1,6 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「get caught in the rain」を表すシーン。太陽と雲、雨や雪が空に広がる場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="120" cy="110" r="30" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M158 110L167 110" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M146.9 136.9L153.2 143.2" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M120 148L120 157" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M93.1 136.9L86.8 143.2" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M82 110L73 110" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M93.1 83.1L86.8 76.8" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M120 72L120 63" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M146.9 83.1L153.2 76.8" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><g transform="translate(320 100) scale(1.2)"><circle cx="-24" cy="0" r="17" fill="#ffffff" stroke="#2f4055" stroke-width="2.5"/><circle cx="0" cy="-9" r="23" fill="#ffffff" stroke="#2f4055" stroke-width="2.5"/><circle cx="24" cy="0" r="17" fill="#ffffff" stroke="#2f4055" stroke-width="2.5"/><rect x="-38" y="-3" width="76" height="20" rx="10" fill="#ffffff" stroke="none" stroke-width="0"/></g><g transform="translate(430 120) scale(1)"><circle cx="-24" cy="0" r="17" fill="#eef2f4" stroke="#2f4055" stroke-width="2.5"/><circle cx="0" cy="-9" r="23" fill="#eef2f4" stroke="#2f4055" stroke-width="2.5"/><circle cx="24" cy="0" r="17" fill="#eef2f4" stroke="#2f4055" stroke-width="2.5"/><rect x="-38" y="-3" width="76" height="20" rx="10" fill="#eef2f4" stroke="none" stroke-width="0"/></g><path d="M406 142L400 164" fill="none" stroke="#4e86c6" stroke-width="3" stroke-linecap="round"/><path d="M430 142L424 164" fill="none" stroke="#4e86c6" stroke-width="3" stroke-linecap="round"/><path d="M454 142L448 164" fill="none" stroke="#4e86c6" stroke-width="3" stroke-linecap="round"/><g transform="translate(500 170) scale(1)"><path d="M-8 0L8 0" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M0 -8L0 8" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 -6L6 6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 6L6 -6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/></g><g transform="translate(360 210) scale(0.8)"><path d="M-8 0L8 0" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M0 -8L0 8" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 -6L6 6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 6L6 -6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="傘を持たず歩いていた人が急な雨で濡れるイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="38" y="38" width="524" height="324" rx="30" class="violetp" opacity=".65"/>
+<g transform="translate(215 119) scale(1)">
+<path d="M-67 10Q-82-18-52-23q5-28 36-23 30-17 45 10 35-3 38 23 0 15-14 23z" class="bluep o"/>
+<path d="M-55 27l-12 20m40-19-12 23m42-23-12 21m40-24-13 24m40-22-12 21" class="blues"/>
+</g>
+<g transform="translate(409 107) scale(1)">
+<path d="M-67 10Q-82-18-52-23q5-28 36-23 30-17 45 10 35-3 38 23 0 15-14 23z" class="bluep o"/>
+<path d="M-55 27l-12 20m40-19-12 23m42-23-12 21m40-24-13 24m40-22-12 21" class="blues"/>
+</g>
+<g transform="translate(297 162) scale(1)">
+<path d="M-24 115l3 48h17l10-45 9 45h19l-8-52z" class="blued o"/>
+<path d="M-32 62Q0 43 30 62l4 54h-66z" class="blue o"/>
+<circle cx="0" cy="31" r="25" class="goldp o"/>
+<path d="M-24 28Q-25 1 4 6q20 3 21 20Q9 26-2 16q-8 10-22 12z" class="ink"/>
+<circle cx="8" cy="31" r="2" class="ink"/>
+<path d="M8 44q6 1 9-4" class="a"/>
+<path d="M-29 64l-40-18m98 18 45-17" class="blues"/>
+</g>
+<path d="M150 229l-15 27m55-9-12 24m236-53-11 25m58-33-8 25m-32 37-13 19m-210 45q40-9 77 0m71 0q36-10 68 0" class="blues"/>
+<rect x="349" y="242" width="52" height="62" rx="6" class="violet o"/>
 </svg>

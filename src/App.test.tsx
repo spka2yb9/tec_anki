@@ -138,7 +138,7 @@ describe('Anki Card の画面', () => {
   it('従来の学習URLで最初の単語カードを表示する', async () => {
     const user = userEvent.setup()
     visit('/study')
-    expect(await screen.findByText(/^新規 \d+枚 ／ 復習 \d+枚$/, {}, { timeout: 5000 })).toBeInTheDocument()
+    expect(await screen.findByText(/^今日の出題 \d+枚（新規 \d+・復習 \d+）$/, {}, { timeout: 5000 })).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: '学習を始める' }))
     expect(await screen.findByRole('button', { name: /答えを表示/ })).toBeInTheDocument()
     await user.click(screen.getByRole('link', { name: '単語の進捗を見る' }))

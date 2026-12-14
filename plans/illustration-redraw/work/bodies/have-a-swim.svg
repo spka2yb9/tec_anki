@@ -1,0 +1,8 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="tealp"/>
+<rect x="98" y="123" width="404" height="166" rx="20" class="blue o"/>
+<rect x="129" y="153" width="342" height="106" rx="30" class="bluep o"/>
+<path d="M153 190h288 M151 230h285" class="muted"/>
+<circle cx="264" cy="204" r="20" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M232 217l-43 8 13 20 66 -4 33 -15 50 -11 -5 -14 -77 9Z" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M365 206 L429 206" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M429 206 L414 213 L414 199 Z" fill="#237f77"/>

@@ -1,0 +1,22 @@
+<rect x="53" y="54" width="494" height="291" rx="22" class="goldp"/>
+<g transform="translate(102 98) rotate(0) scale(1 1)">
+<path d="M12 0h133q12 0 12 12v70q0 12-12 12H35l-16 13 4-13H12Q0 94 0 82V12Q0 0 12 0Z" class="paper"/>
+</g>
+<path d="M124 129h111m-111 15h101m-101 15h61" class="corals"/>
+<path d="M247 181q37-39 77-34" class="teals"/><g transform="translate(324 147) rotate(5) scale(1 1)">
+<path d="M0 0l-12-5v10z" class="teal"/>
+</g>
+<g transform="translate(348 89) rotate(9) scale(1 1)">
+<rect x="0" y="0" width="150" height="225" rx="5" class="paper"/><rect x="10" y="11" width="130" height="15" rx="3" class="tealp"/><path d="M12 42h126m-126 16h117m-117 16h123" class="blues"/><path d="M12 124h119m-119 18h109m-109 19h117m-117 19h82" class="blues"/>
+</g>
+<g transform="translate(469 248) rotate(162) scale(1.22 1.22)">
+<path d="M-5-14h-54v36h54Z" class="teal o"/><path d="M-4-14 10-18 22-13 35-8q7 6-1 11L21-1 9 11l-13 6Z" class="o" fill="#e5ac83"/><path d="M9 11l-2-7m5-10 9 5" class="a"/>
+</g>
+<path d="M452 233l-84 29-10 1 6-10 85-28Z" class="teal o"/>
+<path d="M184 254q21-32 32-24 12 10-20 40 28-23 39-15m-64 35h95" class="muted"/>
+<g transform="translate(306 223) rotate(0) scale(1 1)">
+<path d="M-7 0H7M0-7V7" class="golds"/>
+</g>
+<g transform="translate(487 115) rotate(0) scale(0.83 0.83)">
+<circle cx="0" cy="0" r="13" class="tealp o"/><path d="M-6 0l4 4 8-9" class="teals"/>
+</g>

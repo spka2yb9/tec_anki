@@ -1,0 +1,12 @@
+<rect x="55" y="52" width="490" height="296" rx="30" class="bluep"/>
+<g transform="translate(175 105) scale(1.18)">
+<rect x="0" y="0" width="170" height="170" rx="12" class="paper"/>
+<rect x="0" y="0" width="170" height="36" rx="9" class="bluep o"/>
+<circle cx="125" cy="18" r="8" class="coral o"/>
+<circle cx="83" cy="99" r="52" class="blued o"/>
+<circle cx="83" cy="99" r="39" class="bluep o"/>
+</g>
+<path d="M472 107q-54 0-83 16l-62-5q-17 8 0 17l67 4 78 17Z" class="goldp o"/>
+<circle cx="322" cy="126" r="8" class="coral o"/>
+<path d="M320 110l-7-13m-1 18-12-3" class="corals"/>
+<path d="M254 178q51-7 59 40-9 32-49 41" class="teals"/>

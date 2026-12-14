@@ -1,0 +1,6 @@
+<path d="M72 330H528" class="muted"/>
+<rect x="40" y="46" width="520" height="290" rx="24" class="bluep"/>
+<ellipse cx="295" cy="252" rx="171" ry="45" class="bluep o"/>
+<path d="M206 242l14-72q-15-24 9-42 20-18 64-18 48 0 76 18 23 17 6 43l16 71-92 19Z" class="gold o"/>
+<path d="M228 228l11-67q-15-17 8-28 15-8 46-7 42-3 64 16 9 10-3 22l14 65-70 13Z" class="goldp o"/>
+<path d="M271 178q16-19 38-7 27-9 34 11 1 17-35 22-30 4-47-9-3-9 10-17Z" class="coral o"/>

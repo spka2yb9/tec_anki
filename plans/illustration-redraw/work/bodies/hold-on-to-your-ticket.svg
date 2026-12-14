@@ -1,0 +1,5 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="violetp"/>
+<path d="M165 136h272v36q-24 0 -24 23t24 23v38H165v-38q23 0 23 -23t-23 -23Z" fill="#ead7a0" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M349 148v96" class="muted"/>
+<path d="M216 176h96 M216 194h81 M217 212h74" class="a blues"/>
+<path d="M110 282l72 -51 81 -12q17 3 13 17l-49 18 15 7 61 -17 10 14 -74 38 -70 -4 -39 16Z" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>

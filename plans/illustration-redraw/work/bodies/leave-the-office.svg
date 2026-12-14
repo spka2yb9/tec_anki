@@ -1,0 +1,41 @@
+<rect x="81" y="84" width="438" height="252" rx="24" class="tealp"/>
+<g transform="translate(124 127) scale(1.07)">
+<rect x="0" y="29" width="49" height="111" rx="8" class="blue o"/>
+<rect x="51" y="0" width="55" height="140" rx="8" class="violet o"/>
+<rect x="108" y="45" width="46" height="95" rx="8" class="teal o"/>
+<rect x="13" y="46" width="9" height="10" rx="1" class="paper o"/>
+<rect x="29" y="46" width="9" height="10" rx="1" class="paper o"/>
+<rect x="13" y="69" width="9" height="10" rx="1" class="paper o"/>
+<rect x="29" y="69" width="9" height="10" rx="1" class="paper o"/>
+<rect x="63" y="17" width="9" height="10" rx="1" class="paper o"/>
+<rect x="83" y="17" width="9" height="10" rx="1" class="paper o"/>
+<rect x="63" y="41" width="9" height="10" rx="1" class="paper o"/>
+<rect x="83" y="41" width="9" height="10" rx="1" class="paper o"/>
+<rect x="63" y="65" width="9" height="10" rx="1" class="paper o"/>
+<rect x="83" y="65" width="9" height="10" rx="1" class="paper o"/>
+<rect x="117" y="59" width="9" height="10" rx="1" class="paper o"/>
+<rect x="133" y="59" width="9" height="10" rx="1" class="paper o"/>
+<rect x="117" y="81" width="9" height="10" rx="1" class="paper o"/>
+<rect x="133" y="81" width="9" height="10" rx="1" class="paper o"/>
+</g>
+<g transform="translate(358 212) scale(0.92)">
+<path d="M-36 65v-21q0-22 36-22t36 22v21z" class="blue o"/>
+<circle cy="-2" r="25" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-24 -7q-2-25 24-23 26 0 24 25-13-1-23-12-10 10-25 10" class="ink"/>
+<circle cx="-8" cy="0" r="2" class="ink o"/>
+<circle cx="8" cy="0" r="2" class="ink o"/>
+<path d="M-9 9q9 10 18 0" class="a"/>
+<path d="M-16 65l-22 31h-13m65-31l23 27h14M-34 40l-17 15m85-15l20-16" class="a"/>
+</g>
+<g transform="translate(390 234) scale(0.77)">
+<path d="M16 16V7q0-7 10-7h18q10 0 10 7v9" class="a"/>
+<rect x="0" y="15" width="70" height="57" rx="8" class="gold o"/>
+<path d="M0 37h70" class="a"/>
+<rect x="28" y="31" width="14" height="16" rx="3" class="goldp o"/>
+</g>
+<g transform="translate(425 154) scale(0.84)">
+<circle cx="0" cy="0" r="37" class="paper o"/>
+<path d="M0-31v6m31 25h-6M0 31v-6m-31-25h6M0-19V0l17 8" class="a"/>
+</g>
+<path d="M293 282h124" class="a"/>
+<path d="M405 275l12 7-12 7z" class="ink"/>

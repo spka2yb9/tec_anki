@@ -1,0 +1,33 @@
+<rect x="49" y="55" width="502" height="290" rx="22" class="goldp"/>
+<ellipse cx="300" cy="322" rx="207" ry="15" class="ground"/>
+<rect x="123" y="148" width="168" height="144" rx="5" class="bluep o"/>
+<path d="M111 151l96-66 91 66Z" class="blued o"/>
+<rect x="309" y="135" width="171" height="157" rx="4" class="paper"/>
+<path d="M300 133v-26h191v26Z" class="coral o"/>
+<rect x="319" y="130" width="153" height="30" rx="4" class="coralp o"/>
+<g transform="translate(400 145) scale(0.52)">
+<path d="M-26 11q-7-7-2-16Q-21-20 0-20T28-6q4 8-1 17Z" class="gold o"/>
+<path d="M-14-14l7 11m6-15L6-5m6-11 6 11" class="golds"/>
+</g>
+<path d="M300 174h191l-8 20q-10 7-21 0-10 7-21 0-10 7-21 0-10 7-21 0-10 7-21 0-10 7-21 0-10 7-21 0-10 7-23 0Z" class="coral o"/>
+<rect x="144" y="181" width="59" height="53" rx="4" class="bluep o"/><rect x="149" y="186" width="49" height="43" rx="2" class="bluep"/><g transform="translate(173.5 213.86) scale(0.2565217391304348)">
+<path d="M-100 40Q-46-40 0-31Q42-37 100 40Z" class="green"/>
+</g><path d="M173.5 185v45M148 211.21h51" class="a"/>
+<rect x="222" y="190" width="42" height="102" rx="4" class="violet o"/>
+<ellipse cx="250" cy="241" rx="4" ry="4" class="goldp"/>
+<rect x="339" y="204" width="64" height="45" rx="4" class="bluep o"/>
+<g transform="translate(370 228) scale(0.48)">
+<path d="M-26 11q-7-7-2-16Q-21-20 0-20T28-6q4 8-1 17Z" class="gold o"/>
+<path d="M-14-14l7 11m6-15L6-5m6-11 6 11" class="golds"/>
+</g>
+<rect x="419" y="207" width="41" height="85" rx="3" class="teald o"/>
+<ellipse cx="448" cy="249" rx="4" ry="4" class="goldp"/>
+<path d="M102 294h402" class="a"/>
+<path d="M291 268v34m18-37v37m-18-5h18" class="golds"/>
+<path d="M291 248h16m-8-8v16" class="golds"/>
+<g transform="translate(511 255) scale(0.45)">
+<rect x="-6" y="4" width="12" height="48" rx="2" fill="#bb936c" class="o"/>
+<ellipse cx="-15" cy="-2" rx="16" ry="16" class="green o"/>
+<ellipse cx="15" cy="-5" rx="15" ry="15" class="green o"/>
+<ellipse cx="0" cy="-15" rx="21" ry="21" class="greenp o"/>
+</g>

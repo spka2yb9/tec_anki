@@ -1,0 +1,13 @@
+<rect x="48" y="50" width="504" height="290" rx="23" class="bluep"/>
+<ellipse cx="300" cy="318" rx="230" ry="22" class="ground"/>
+<rect x="86" y="137" width="120" height="146" rx="16" class="coral o"/>
+<rect x="107" y="167" width="79" height="13" rx="3" class="ink"/>
+<rect x="100" y="274" width="92" height="32" rx="4" class="coral o"/>
+<g transform="translate(258 133) scale(0.89)">
+<rect x="0" y="0" width="124" height="82" rx="8" class="paper"/>
+<path d="M4 8l58 40 58-40M5 74l39-36m75 36-39-36" class="a"/>
+</g>
+<path d="M248 176L196 176" class="teals"/>
+<path d="M196 176L209.4 169.3L209.4 182.7Z" class="teal"/>
+<path d="M384 183l-69-5 9 25 68 20Z" class="goldp o"/>
+<path d="M498 193l-116-17-12 50 121 29Z" class="blue o"/>

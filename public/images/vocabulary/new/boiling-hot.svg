@@ -1,6 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「boiling hot」を表すシーン。太陽の下で汗をかき、水を欲しがっている人。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><g transform="translate(430 180)"><path d="M0 -18C-14 0-12 14 0 14S14 0 0-18z" fill="#e1edfb" stroke="#4e86c6" stroke-width="3"/></g><g transform="translate(470 150)"><path d="M0 -18C-14 0-12 14 0 14S14 0 0-18z" fill="#e1edfb" stroke="#4e86c6" stroke-width="3"/></g><circle cx="460" cy="90" r="28" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M496 90L505 90" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M485.5 115.5L491.8 121.8" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M460 126L460 135" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M434.5 115.5L428.2 121.8" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M424 90L415 90" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M434.5 64.5L428.2 58.2" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M460 54L460 45" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M485.5 64.5L491.8 58.2" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#e86452" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-34 -30" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L34 -30" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><path d="M-11 -84L-4 -87" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/><path d="M4 -87L11 -84" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/><path d="M-6 -72Q0 -78 6 -72" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="強い日差しが教室に差し込み、席にいる生徒が汗をぬぐうイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="46" y="47" width="508" height="306" rx="28" class="coralp"/>
+<g transform="translate(144 139) scale(0.7) ">
+<rect x="-96" y="-81" width="192" height="162" rx="8" class="blued o"/>
+<rect x="-85" y="-70" width="170" height="140" rx="8" class="bluep o"/>
+<path d="M0-70v140m-85-70H85M-70-16l37-38M28 58l38-38" class="blues"/>
+</g>
+<g transform="translate(143 135) scale(0.61) ">
+<circle cx="0" cy="0" r="28" class="gold o"/>
+<path d="M0-48v10M0 38v10M-48 0h10m76 0h10M-35-35l8 8m54 54 8 8m0-70-8 8m-54 54-8 8" class="golds"/>
+</g>
+<g transform="translate(326 206) scale(1.05) ">
+<path d="M-47 101v-37q0-29 47-29t47 29v37z" class="teal o"/>
+<circle cx="0" cy="5" r="39" class="paper"/>
+<path d="M-37 6q2-48 40-42 36 4 36 40-16-4-25-20-18 20-51 20z" class="ink"/>
+<circle cx="-10" cy="9" r="2" class="ink"/>
+<circle cx="15" cy="9" r="2" class="ink"/>
+<path d="M-2 26q8-8 16-4" class="a"/>
+</g>
+<g transform="translate(374 200) scale(0.56) rotate(-64)">
+<path d="M-102 17l78-25 12-27q7-9 14 0l-4 18 36-10q10 1 9 12 8 2 5 11 7 6 2 14-5 14-25 19l-39 7-70 29z" class="paper"/>
+<path d="M-104 12l34-9 19 51-32 13z" class="teal o"/>
+</g>
+<rect x="239" y="308" width="224" height="22" rx="8" class="gold o"/>
+<path d="M461 286v-143a13 13 0 0 1 26 0v143" class="paper"/>
+<circle cx="474" cy="286" r="18" class="coral o"/>
+<path d="M474 269V150" class="corals"/>
+<g transform="translate(279 196) scale(0.46) ">
+<path d="M0-22Q18 2 13 11Q0 25-13 11Q-18 2 0-22Z" class="blue o"/>
+</g>
 </svg>

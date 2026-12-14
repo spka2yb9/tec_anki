@@ -1,0 +1,32 @@
+<rect x="54" y="56" width="492" height="288" rx="24" class="bluep"/>
+<circle cx="485" cy="106" r="28" class="goldp o"/>
+<path d="M56 260q127-52 217-7 134 25 273-18v85q0 24-24 24H78q-24 0-24-24Z" class="green"/>
+<path d="M58 319q83 9 192-30 147-45 296-23v53q0 25-24 25H54Z" class="goldp"/>
+<path d="M88 110q4-28 33-21 12-29 37-6 22-4 26 21 21 22-12 29H99Q80 130 88 110Z" class="blue o"/>
+<path d="M105 149l-11 17m42-20-11 19m40-15-11 17m-45 7-10 16m41-16-10 17" class="blues"/>
+<path d="M210 282l42-24 63 34-9 23-47-19-20 38h-23l13-41-32 10Z" class="blued o"/>
+<path d="M215 329h24v10h-35v-5Zm89-25 12-13 13 6v11h-25Z" class="paper"/>
+<g transform="translate(246 206) rotate(0) scale(0.86 0.86)">
+<path d="M-55 103l5-37q5-22 30-27l18 5 18-6q29 6 35 29l5 36Z" class="coral o"/>
+<path d="M-29 65l-7 38m64-37 7 37m-45-62q10 10 22 1" class="a"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M-29-23Q-18-39 7-34 26-28 28-9l2 9 8 7-10 6v6q-2 12-15 15h-13l-4 10h-18l1-20q-10-9-10-21Z" class="o" fill="#b97958"/>
+<path d="M-32 3Q-46-18-35-29-40-41-26-43-21-54-8-47 0-57 10-46 25-49 27-36 41-30 30-16 25-20 18-26 1-16-24-16l-1 19Z" class="ink"/>
+<path d="M-26 1q-9-4-9 4 0 8 10 9" class="o" fill="#b97958"/>
+<circle cx="15" cy="0" r="2.8" class="ink"/>
+<path d="M11 19q7 7 14-2" class="a"/>
+
+</g>
+
+</g>
+<path d="M275 261L303 247L320 218" fill="none" stroke="#2f4055" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M275 261L303 247L320 218" fill="none" stroke="#e86452" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(320 218) rotate(-59.62087398863166) scale(0.7894736842105263 0.7894736842105263)">
+<path d="M-7-7H2l7-4q4-1 4 3L9-4h7q6 .4 6 5 0 6-7 6H-7Z" class="o" fill="#b97958"/>
+
+</g>
+<path d="M339 183l-25 52q-5 8-11 3" class="a"/>
+<path d="M276 188q14-61 71-50 44 11 51 54l-32-15-30 13-28-10Z" class="gold o"/>
+<path d="M306 178q20-42 29-41 18 3 31 40" class="golds"/>
+<path d="M413 287q12 19 33 2m-39 12q24 14 55 2" class="teals"/>
+<path d="M418 129h18m-9 -9v18" class="golds"/>

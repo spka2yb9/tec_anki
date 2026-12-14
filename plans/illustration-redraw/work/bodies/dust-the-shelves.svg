@@ -1,0 +1,26 @@
+<rect x="32" y="38" width="536" height="324" rx="28" class="coralp"/>
+<rect x="260" y="101" width="224" height="194" rx="3" class="goldp o"/>
+<rect x="251" y="180" width="242" height="15" rx="8" class="gold o"/>
+<rect x="251" y="272" width="242" height="15" rx="8" class="gold o"/>
+<rect x="293" y="142" width="31" height="38" rx="8" class="blue o"/>
+<rect x="345" y="127" width="40" height="53" rx="8" class="teal o"/>
+<rect x="354" y="116" width="22" height="11" rx="8" class="teald o"/>
+<rect x="409" y="145" width="48" height="35" rx="8" class="violet o"/>
+<g transform="translate(151 232) scale(1)">
+<path d="M-18 39l-6 49m42-49 6 49" class="a"/>
+<path d="M-26 43V-5q0-20 26-20t26 20v48z" class="teal o"/>
+<path d="M-25-5l-10 28m60-28 52-12" class="a"/>
+<circle cx="0" cy="-48" r="23" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M-23 -50q-1-26 23-25 22 1 24 23-10-11-22-9-10 8-25 11z" class="ink"/>
+<circle cx="-8" cy="-46" r="2" class="ink"/>
+<circle cx="8" cy="-46" r="2" class="ink"/>
+<path d="M-7 -37q7 7 14 0" class="a"/>
+</g>
+<path d="M201 218l95 35" class="a"/>
+<path d="M286 241q42-7 62 22-34 13-62-9z" class="violet o"/>
+<circle cx="353" cy="241" r="3" class="goldd"/>
+<circle cx="369" cy="248" r="4" class="goldd"/>
+<circle cx="382" cy="230" r="3" class="goldd"/>
+<circle cx="410" cy="218" r="3" class="goldd"/>
+<circle cx="426" cy="225" r="4" class="goldd"/>
+<circle cx="439" cy="207" r="3" class="goldd"/>

@@ -1,6 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「get dressed」を表すシーン。服と帽子、靴が並ぶ場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><g transform="translate(240 260)"><path d="M-34 -34l20-14 14 10 14-10 20 14-10 18-10-6v42h-48v-42l-10 6z" fill="#dff4ef" stroke="#2f4055" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(360 250)"><path d="M-36 0q36 12 72 0z" fill="#ffffff" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="-24" y="-34" width="48" height="34" rx="10" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M-36 0L36 0" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(460 300)"><path d="M-34 0v-18q0-8 10-8h10l8 8h20q10 0 10 10v8z" fill="#e1edfb" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-34 0L24 0" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(520 300)"><path d="M-34 0v-18q0-8 10-8h10l8 8h20q10 0 10 10v8z" fill="#e1edfb" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-34 0L24 0" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#4e86c6"/><path d="M-9 0a9 9 0 1 1 3 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M-9 -5v5h5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="朝食を終え、出かけるためにシャツを着る人のイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="35" y="43" width="530" height="312" rx="24" class="violetp"/><path d="M65 314h470" class="muted"/>
+<g transform="translate(301 202) scale(1)">
+<g transform="translate(0 0) scale(1)">
+<path d="M-32 57V32q32-24 64 0v25z" class="teal o"/>
+<path d="M-19 -13q13-24 34-8l4 20 7 8-9 4q-3 17-18 17-20-3-20-25z" class="goldp o"/>
+<path d="M-22 0q-9-30 19-32 23-2 23 18-17 4-28-4l-8 20z" class="ink"/>
+<circle cx="12" cy="-2" r="2" class="ink"/>
+<path d="M8 15q5 2 9-2" class="a"/>
+</g>
+</g>
+<path d="M255 213l-47 10-27 71 24 9 30-63v58h128v-58l28 63 25-9-29-71-48-10-39 24z" class="blue o"/>
+<path d="M300 237v61" class="a"/>
+<rect x="70" y="214" width="89" height="14" rx="8" class="gold o"/>
+<path d="M89 229v54m55-54v54" class="a"/>
+<circle cx="112" cy="207" r="22" class="paper"/>
+<circle cx="454" cy="144" r="31" class="paper"/>
+<path d="M454 119v5m25 20h-5m-20 25v-5m-25-20h5M443 134L454 144l0 -21" class="a"/>
 </svg>

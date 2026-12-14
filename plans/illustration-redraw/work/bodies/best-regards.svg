@@ -1,0 +1,13 @@
+  <rect x="35" y="57" width="530" height="292" rx="27" class="coralp"/>
+  <g transform="translate(277 194) scale(2.05)">
+  <rect x="-41" y="-54" width="82" height="108" rx="8" class="paper"/>
+  <path d="M-26-32h50m-50 20h54m-54 20h42m-42 20h50" class="blues"/>
+  </g>
+  <rect x="203" y="250" width="149" height="32" rx="3" class="goldp o"/>
+  <path d="M220 265h92" class="blues"/>
+  <path d="M225 290q10 12 23 0t17-2t20-1" class="violets"/>
+  <path d="M309 270l126-63 9 16-127 62-21 2Z" class="gold o"/>
+  <g transform="translate(464 140) scale(0.73)">
+  <rect x="-45" y="-28" width="90" height="56" rx="5" class="goldp o"/>
+  <path d="M-44-26L0 8 44-26M-44 26l28-29m60 29L16-3" class="a"/>
+  </g>

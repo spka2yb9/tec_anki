@@ -13,7 +13,7 @@ const deck: StudyDeck = {
   listUrl: '/words',
   listLabel: '単語一覧を見る',
   progressLink: { to: '/study/progress', label: '単語の進捗を見る' },
-  startNote: (plan) => <p>新規 {plan.newIds.length}枚 ／ 復習 {plan.reviewIds.length}枚</p>,
+  startNote: (plan) => <p>今日の出題 {plan.newIds.length + plan.reviewIds.length}枚（新規 {plan.newIds.length}・復習 {plan.reviewIds.length}）</p>,
   hasCard: (id) => Boolean(findWord(id)),
   plan: buildTodayPlan,
   presentation(id) {

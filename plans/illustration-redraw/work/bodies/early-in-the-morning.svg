@@ -1,0 +1,22 @@
+  <rect x="35" y="57" width="530" height="292" rx="27" class="coralp"/>
+  <path d="M65 269q107-58 182 0t286-3v56H65Z" class="greenp o"/>
+  <path d="M134 184A34 34 0 0 1 202 184Z" class="gold o"/>
+  <path d="M168 138v-15m-33 23-12-12m78 12 12-12m-89 43h-15m103 0h15" class="golds"/>
+  <path d="M74 184L281 184" class="golds"/>
+  <g transform="translate(353 193) scale(1)">
+  <path d="M-38 68V52Q-38 23 0 23Q38 23 38 52V68Z" class="coral o"/>
+  <circle r="27" fill="#f3c7a5" class="o"/>
+  <path d="M-27 0Q-33-30-7-32Q32-35 27 3Q9-3 2-16Q-8-3-27 0Z" class="ink"/>
+  <circle cx="-8" cy="5" r="2" class="ink"/>
+  <circle cx="8" cy="5" r="2" class="ink"/>
+  <path d="M-8 12q8 9 16 0" class="a"/>
+  </g>
+  <g transform="translate(353 193) scale(1)">
+  <path d="M-17 68l-22 33h-20m74-33l14 22h22M-37 42l-26 14m99-14l21-22" class="a"/>
+  </g>
+  <path d="M273 226h37m-49 24h44" class="blues"/>
+  <g transform="translate(464 146) scale(0.9)">
+  <circle cx="0" cy="0" r="39" class="paper"/>
+  <path d="M0-32v5m0 54v5m-32-32h5m54 0h5" class="a"/>
+  <path d="M0-23V0l-18 0" class="a"/>
+  </g>

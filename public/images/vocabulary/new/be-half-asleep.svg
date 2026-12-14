@@ -1,6 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「be half asleep」を表すシーン。ベッドで眠り、月と星が輝いている場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><g transform="translate(320 318)"><rect x="-90" y="-40" width="180" height="40" rx="6" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="-90" y="-66" width="180" height="28" rx="10" fill="#e1edfb" stroke="#2f4055" stroke-width="3"/><rect x="-80" y="-62" width="52" height="20" rx="8" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="-20" y="-60" width="96" height="24" rx="10" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><path d="M-90 0L-90 16" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><path d="M90 0L90 16" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/></g><g transform="translate(330 286) scale(1 1)"><path d="M-8 -10L24 -6" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M-8 -10L8 6" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#816eb2" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><circle cx="480" cy="100" r="26" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M530 133l2.1 4.55 5.04 0.7000000000000001 -3.64 3.5 0.91 5.04 -4.41 -2.3800000000000003 -4.41 2.3800000000000003 0.91 -5.04 -3.64 -3.5 5.04 -0.7000000000000001z" fill="#d99a2b" stroke="#d99a2b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><path d="M450 145l1.5 3.25 3.5999999999999996 0.5 -2.6 2.5 0.65 3.5999999999999996 -3.15 -1.7000000000000002 -3.15 1.7000000000000002 0.65 -3.5999999999999996 -2.6 -2.5 3.5999999999999996 -0.5z" fill="#d99a2b" stroke="#d99a2b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#d99a2b"/><path d="M0 -11l3.2 6.8 7.4 1-5.4 5.2 1.3 7.4L0 5.9l-6.5 3.5 1.3-7.4L-10.6 -3.2l7.4-1z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="朝ごはんの前でまぶたを閉じかけている人イラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<path d="M72 330H528" class="muted"/>
+<rect x="40" y="46" width="520" height="290" rx="24" class="tealp"/>
+<rect x="111" y="95" width="150" height="95" rx="5" class="blued o"/>
+<rect x="120" y="104" width="132" height="77" rx="3" class="bluep o"/>
+<path d="M186 104v77M120 142.5h132" class="a"/>
+<ellipse cx="188" cy="141" rx="20" ry="20" class="gold o"/>
+<path d="M150 141h10M216 141h10M188 103v10M188 169v10" class="golds"/>
+<g transform="translate(341 153) scale(1)">
+<path d="M-61 105V81Q-56 49 -23 49H23Q56 49 61 81V105Z" class="teal o"/>
+<ellipse cx="0" cy="20" rx="35" ry="42" fill="#f3c7a5" class="o"/>
+<path d="M-34 17Q-43-23 -9-28Q30-32 35 1L32 14Q12 8 2-7Q-10 14-34 17Z" class="ink"/>
+<ellipse cx="-12" cy="22" rx="2.6" ry="3" class="ink"/>
+<ellipse cx="13" cy="22" rx="2.6" ry="3" class="ink"/>
+<path d="M-9 41Q0 32 10 41" class="a"/>
+</g>
+<path d="M324 175l15 4m12 0 14-3" class="a"/>
+<path d="M348 124l10-10-6-13m36 34 7-12-6-9" class="blues"/>
+<rect x="151" y="269" width="306" height="28" rx="8" class="gold o"/>
+<ellipse cx="277" cy="266" rx="55" ry="10" class="paper"/>
+<path d="M251 257l11-34q12-12 24-4 14-4 20 11l4 28Z" class="goldp o"/>
+<rect x="379" y="227" width="39" height="39" rx="8" class="paper"/>
+<ellipse cx="418" cy="247" rx="9" ry="10" class="paper"/>
 </svg>

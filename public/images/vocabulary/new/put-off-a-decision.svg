@@ -1,6 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「put off a decision」を表すシーン。二つの道の前で、どちらにするか考えている人。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><polygon points="320,324 402,236 484,324" fill="#e1edfb" stroke="#2f4055" stroke-width="3" stroke-linejoin="round"/><polygon points="320,324 402,274 484,324" fill="#fff0c5" stroke="#2f4055" stroke-width="3" stroke-linejoin="round"/><path d="M402 324L402 248" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round"/><path d="M452 258l7 8 15-18" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 300L386 262" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M386 262L378.7 271.5" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M386 262L374 261" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#4e86c6" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#4e86c6"/><path d="M-9 0a9 9 0 1 1 3 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M-9 -5v5h5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="結論を出す日をカレンダーの先の日付へ移す場面のイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="35" y="57" width="530" height="292" rx="27" class="coralp"/>
+  <g transform="translate(169 213) scale(0.96)">
+  <rect x="-78" y="-58" width="156" height="112" rx="8" class="paper"/>
+  <rect x="-78" y="-58" width="156" height="24" rx="4" class="blue o"/>
+  <path d="M-49-70v23m98-23v23" class="a"/>
+  <rect x="-67" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-47" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-27" y="-22" width="15" height="16" rx="2" class="gold o"/>
+  <rect x="-7" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="13" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="33" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="53" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-67" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-47" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-27" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-7" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="13" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="33" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="53" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-67" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-47" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-27" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-7" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="13" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="33" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="53" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  </g>
+  <g transform="translate(435 212) scale(0.96)">
+  <rect x="-78" y="-58" width="156" height="112" rx="8" class="paper"/>
+  <rect x="-78" y="-58" width="156" height="24" rx="4" class="blue o"/>
+  <path d="M-49-70v23m98-23v23" class="a"/>
+  <rect x="-67" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-47" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-27" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-7" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="13" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="33" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="53" y="-22" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-67" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-47" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-27" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-7" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="13" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="33" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="53" y="1" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-67" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-47" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-27" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="-7" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="13" y="24" width="15" height="16" rx="2" class="gold o"/>
+  <rect x="33" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  <rect x="53" y="24" width="15" height="16" rx="2" class="bluep o"/>
+  </g>
+  <path d="M255 211H344" class="a" marker-end="url(#ar)"/>
+  <g transform="translate(297 133) scale(0.76)">
+  <path d="M-65-33H65Q73-33 73-25V25Q73 35 62 35H-33L-54 50V35H-65Q-73 35-73 26V-25Q-73-33-65-33Z" class="paper"/>
+  <path d="M-25-15l26 14-26 14m26-14h28m-28 0l12 14" class="teals"/>
+  </g>
+  <path d="M117 183l18 18m0-18-18 18" class="corals"/>
+  <g transform="translate(322 278) scale(0.65)">
+  <circle cx="0" cy="0" r="39" class="paper"/>
+  <path d="M0-32v5m0 54v5m-32-32h5m54 0h5" class="a"/>
+  <path d="M0-23V0l18 9" class="a"/>
+  </g>
+  <circle cx="493" cy="278" r="16" class="tealp o"/>
+  <path d="M485 278l6 6 11-13" class="teals"/>
 </svg>

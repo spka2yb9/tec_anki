@@ -1,6 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「put it on the bill」を表すシーン。カードと矢印で、ことばの意味を表した場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="70" r="22" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M108 70L117 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 91.2L105.6 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 100L78 109" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 91.2L50.4 97.6" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M48 70L39 70" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M56.8 48.8L50.4 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M78 40L78 31" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M99.2 48.8L105.6 42.4" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><rect x="360" y="210" width="110" height="90" rx="12" fill="#ffffff" stroke="#2f4055" stroke-width="3"/><rect x="376" y="230" width="78" height="14" rx="7" fill="#dff4ef" stroke="#2f4055" stroke-width="3"/><rect x="376" y="256" width="60" height="12" rx="6" fill="#fff0c5" stroke="#2f4055" stroke-width="3"/><path d="M300 300L360 270" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L353.2 279.9" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><path d="M360 270L348 269.6" fill="none" stroke="#4e986a" stroke-width="4" stroke-linecap="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#4e86c6" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-26 -18" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L8 -66" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><circle cx="6" cy="-68" r="6" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="カウンターで客が飲み物を指し、その代金を係の人が既存の伝票に書き足しているイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="43" y="53" width="514" height="293" rx="25" class="bluep"/>
+<path d="M43 288Q156 271 292 284T557 280v41q0 25-25 25H68q-25 0-25-25Z" class="ground"/>
+<rect x="111" y="86" width="378" height="90" rx="5" class="blued o"/>
+<path d="M127 148h347m-313 0v-37m139 0v37m143 0v-37" class="a"/>
+<rect x="169" y="97" width="105" height="48" rx="4" class="bluep o"/>
+<g transform="translate(246.7 110.92) rotate(0) scale(0.42)">
+<circle cx="0" cy="0" r="15" class="goldp o"/>
+<path d="M0-22v-6m0 50v6m22-28h6m-50 0h-6m44-16 5-5m-37 37-5 5m37-5 5 5m-37-37-5-5" class="golds"/>
+</g>
+<path d="M221.5 97v48M169 121h105" class="a"/>
+<rect x="326" y="97" width="91" height="48" rx="4" class="bluep o"/>
+<g transform="translate(393.34000000000003 110.92) rotate(0) scale(0.42)">
+<circle cx="0" cy="0" r="15" class="goldp o"/>
+<path d="M0-22v-6m0 50v6m22-28h6m-50 0h-6m44-16 5-5m-37 37-5 5m37-5 5 5m-37-37-5-5" class="golds"/>
+</g>
+<path d="M371.5 97v48M326 121h91" class="a"/>
+<g transform="translate(191 224) rotate(0) scale(0.98 0.98)">
+<path d="M-38 80l3-35q3-22 23-25l9-5q8 7 20 2l10 5q14 4 18 22l4 36Z" class="teal o"/>
+<path d="M-10 19q11 14 23 3M-25 56v23" class="a"/>
+<path d="M-24-21q6-15 26-14 20 5 22 27l9 10-8 5Q22 33 2 34q-20-1-25-19Z" class="o" fill="#f3c7a5"/>
+<path d="M-25 2q-8-14-3-25 10-19 34-15 21 3 22 23 5 12-5 13L15-19q-11 12-34 10l-1 13Z" class="o" fill="#394455"/>
+<ellipse cx="-21" cy="4" rx="5" ry="7" class="o" fill="#f3c7a5"/>
+<circle cx="16" cy="-1" r="2.4" class="ink"/>
+<ellipse cx="20" cy="16" rx="4.4" ry="3.4" class="ink"/>
+</g>
+<g transform="translate(450 220) rotate(0) scale(-1.05 1.05)">
+<path d="M-38 80l3-35q3-22 23-25l9-5q8 7 20 2l10 5q14 4 18 22l4 36Z" class="violet o"/>
+<path d="M-10 19q11 14 23 3M-25 56v23" class="a"/>
+<circle cx="-22" cy="-27" r="12" class="ink"/>
+<path d="M-24-21q6-15 26-14 20 5 22 27l9 10-8 5Q22 33 2 34q-20-1-25-19Z" class="o" fill="#c98969"/>
+<path d="M-25 2q-8-14-3-25 10-19 34-15 21 3 22 23 5 12-5 13L15-19q-11 12-34 10l-1 13Z" class="o" fill="#394455"/>
+<ellipse cx="-21" cy="4" rx="5" ry="7" class="o" fill="#c98969"/>
+<circle cx="16" cy="-1" r="2.4" class="ink"/>
+<path d="M13 15q5 6 11 0" class="a"/>
+</g>
+<rect x="74" y="289" width="450" height="35" rx="3" class="goldp o"/>
+<rect x="254" y="289" width="130" height="33" rx="3" class="paper"/>
+<path d="M275 306h79" class="muted"/>
+<g transform="translate(232 272) rotate(0) scale(0.66)">
+<path d="M17-13q24-5 22 9-2 11-23 12" class="a"/>
+<path d="M-23-17h47l-4 27q-3 13-19 13T-18 11Z" class="coral o"/>
+<ellipse cx="0" cy="-17" rx="23" ry="6" class="paper"/>
+<ellipse cx="0" cy="-16" rx="17" ry="3" class="goldd"/>
+</g>
+<rect x="206" y="156" width="121" height="63" rx="12" class="paper"/>
+<path d="M222 218l-2 16 19-15" class="paper"/>
+<path d="M222 219l-2 15 19-15" class="a"/>
+<path d="M224 219h13" class="a" style="stroke:#fffefd;stroke-width:5"/>
+<g transform="translate(242 188) rotate(0) scale(0.58)">
+<path d="M17-13q24-5 22 9-2 11-23 12" class="a"/>
+<path d="M-23-17h47l-4 27q-3 13-19 13T-18 11Z" class="coral o"/>
+<ellipse cx="0" cy="-17" rx="23" ry="6" class="paper"/>
+<ellipse cx="0" cy="-16" rx="17" ry="3" class="goldd"/>
+</g>
+<path d="M270 190L299.0 190.0" class="teals"/>
+<path d="M304 190L293.0 195.0 293.0 185.0Z" class="teal"/>
+<g transform="translate(370 248) rotate(9) scale(0.9)">
+<path d="M-40-55H40V55l-10-5-10 5-10-5-10 5-10-5-10 5-10-5-10 5Z" class="paper"/>
+<path d="M-26-32h40m-40 14h25m37 0h8m-55 14h37m-37 15h24m19 0h11M-26 28h55" class="blues"/>
+</g>
+<path d="M348 261l45 9" class="corals"/>
+<path d="M406 266h16m-8 -8v16" class="teals"/>
+<path d="M432 250l-18 20-17-14-11 13 23 24 37-20Z" class="violet o"/>
+<path d="M399 254l-16-12-13 3-5 8 16 8 9 8Z" class="o" fill="#c98969"/>
 </svg>

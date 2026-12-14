@@ -19,7 +19,7 @@ const deck: StudyDeck = {
     const next = grammarById.get(plan.newIds[0] ?? '')
     return (
       <>
-        <p>新規 {plan.newIds.length}枚 ／ 復習 {plan.reviewIds.length}枚</p>
+        <p>今日の出題 {plan.newIds.length + plan.reviewIds.length}枚（新規 {plan.newIds.length}・復習 {plan.reviewIds.length}）</p>
         {plan.dueTotal > plan.reviewIds.length && (
           <p>今回の上限を超えた復習 {plan.dueTotal - plan.reviewIds.length}枚は、次回の学習に残ります。</p>
         )}

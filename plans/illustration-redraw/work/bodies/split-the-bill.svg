@@ -1,0 +1,36 @@
+<rect x="43" y="53" width="514" height="293" rx="25" class="tealp"/>
+<path d="M43 288Q156 271 292 284T557 280v41q0 25-25 25H68q-25 0-25-25Z" class="ground"/>
+<ellipse cx="300" cy="231" rx="200" ry="99" class="goldp o"/>
+<ellipse cx="212" cy="195" rx="47" ry="22" class="paper"/>
+<ellipse cx="387" cy="195" rx="47" ry="22" class="paper"/>
+<ellipse cx="212" cy="195" rx="33" ry="14" class="bluep"/>
+<ellipse cx="387" cy="195" rx="33" ry="14" class="bluep"/>
+<path d="M54 166l50-16 54 24-14 22-51-13-33 11Z" class="violet o"/>
+<path d="M142 176l16-10 24 1 8 9-10 8-20-2-13 8Z" class="o" fill="#f3c7a5"/>
+<path d="M548 167l-48-14-55 24 14 22 52-13 30 11Z" class="coral o"/>
+<path d="M460 180l-16-11-24 2-7 8 10 8 20-2 13 8Z" class="o" fill="#995f49"/>
+<g transform="translate(301 175) rotate(0) scale(0.95)">
+<path d="M-40-55H40V55l-10-5-10 5-10-5-10 5-10-5-10 5-10-5-10 5Z" class="paper"/>
+<path d="M-26-32h40m-40 14h25m37 0h8m-55 14h37m-37 15h24m19 0h11M-26 28h55" class="blues"/>
+</g>
+<path d="M301 128v96" class="muted"/>
+<path d="M280 212L229.1 246.2" class="teals"/>
+<path d="M225 249L231.3 238.7 236.9 247.0Z" class="teal"/>
+<path d="M322 212L370.9 246.1" class="teals"/>
+<path d="M375 249L363.1 246.8 368.8 238.6Z" class="teal"/>
+<circle cx="212" cy="264" r="10" class="goldp o"/>
+<circle cx="212" cy="264" r="6.5" class="gold"/>
+<circle cx="232" cy="264" r="10" class="goldp o"/>
+<circle cx="232" cy="264" r="6.5" class="gold"/>
+<circle cx="252" cy="264" r="10" class="goldp o"/>
+<circle cx="252" cy="264" r="6.5" class="gold"/>
+<circle cx="352" cy="264" r="10" class="goldp o"/>
+<circle cx="352" cy="264" r="6.5" class="gold"/>
+<circle cx="372" cy="264" r="10" class="goldp o"/>
+<circle cx="372" cy="264" r="6.5" class="gold"/>
+<circle cx="392" cy="264" r="10" class="goldp o"/>
+<circle cx="392" cy="264" r="6.5" class="gold"/>
+<path d="M287 260h24m-24 8h24" class="a"/>
+<g transform="translate(300 293) rotate(0) scale(0.66)">
+<path d="M0-16Q3-3 15 0Q3 3 0 16Q-3 3-15 0Q-3-3 0-16Z" class="goldp o"/>
+</g>

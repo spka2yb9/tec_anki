@@ -1,0 +1,44 @@
+<rect x="55" y="57" width="490" height="286" rx="26" class="bluep"/>
+<g transform="translate(139 203) scale(0.89)">
+<path d="M-38 64V44Q-38 23 0 21Q38 23 38 44v20Z" class="teal o"/>
+<circle cx="0" cy="0" r="28" fill="#f3c7a5" class="o"/>
+<path d="M-28 0Q-34-35 2-31Q31-29 28 2Q13-2 6-16Q-14 0-28 0Z" class="ink"/>
+<circle cx="-10" cy="3" r="2.5" class="ink"/>
+<circle cx="10" cy="3" r="2.5" class="ink"/>
+<path d="M-8 12q8 9 16 0" class="a"/>
+<path d="M25 43L66 36" class="a"/>
+<circle cx="66" cy="36" r="6" fill="#f3c7a5" class="o"/>
+</g>
+<g transform="translate(461 203) scale(0.89)">
+<path d="M-38 64V44Q-38 23 0 21Q38 23 38 44v20Z" class="blue o"/>
+<circle cx="0" cy="0" r="28" fill="#f3c7a5" class="o"/>
+<path d="M-28 0Q-34-35 2-31Q31-29 28 2Q13-2 6-16Q-14 0-28 0Z" class="ink"/>
+<circle cx="-10" cy="3" r="2.5" class="ink"/>
+<circle cx="10" cy="3" r="2.5" class="ink"/>
+<path d="M-8 12q8 9 16 0" class="a"/>
+<path d="M-25 43L-66 36" class="a"/>
+<circle cx="-66" cy="36" r="6" fill="#f3c7a5" class="o"/>
+</g>
+<g transform="translate(300 198) scale(0.87)">
+<path d="M-37-49h74V50l-9-7-9 7-9-7-10 7-9-7-9 7-9-7-10 7Z" class="paper"/>
+<path d="M-23-29h46m-46 14h46m-46 15h46m-46 16h32m-15 15h29" class="blues"/>
+</g>
+<g transform="translate(235 269) scale(0.67)">
+<circle cx="0" cy="0" r="22" class="gold o"/>
+<circle cx="0" cy="0" r="14" class="goldp o"/>
+</g>
+<g transform="translate(235 242) scale(0.67)">
+<circle cx="0" cy="0" r="22" class="gold o"/>
+<circle cx="0" cy="0" r="14" class="goldp o"/>
+</g>
+<g transform="translate(365 269) scale(0.67)">
+<circle cx="0" cy="0" r="22" class="gold o"/>
+<circle cx="0" cy="0" r="14" class="goldp o"/>
+</g>
+<g transform="translate(365 242) scale(0.67)">
+<circle cx="0" cy="0" r="22" class="gold o"/>
+<circle cx="0" cy="0" r="14" class="goldp o"/>
+</g>
+<path d="M224 198L256 198M244.06465669116693 190.68237879497076L256 198L244.06465669116693 205.31762120502924" class="teals"/>
+<path d="M376 198L344 198M355.93534330883307 205.3176212050292L344 198L355.93534330883307 190.68237879497076" class="teals"/>
+<path d="M111 298h378" class="blues"/>

@@ -1,0 +1,44 @@
+  <rect x="35" y="57" width="530" height="292" rx="27" class="goldp"/>
+  <g transform="translate(115 150) scale(0.62)">
+  <path d="M0 0v76m0-26l18-19" class="a"/>
+  <circle cx="0" cy="-5" r="31" class="green o"/>
+  <path d="M0 23L0 75" class="a"/>
+  </g>
+  <g transform="translate(427 182) scale(0.81)">
+  <rect x="-70" y="-5" width="140" height="104" rx="1" class="goldp o"/>
+  <path d="M-88-4L0-69 88-4Z" class="violet o"/>
+  <rect x="-18" y="39" width="36" height="60" rx="3" class="teal o"/>
+  <rect x="-53" y="15" width="26" height="30" rx="3" class="bluep o"/>
+  <rect x="28" y="15" width="26" height="30" rx="3" class="bluep o"/>
+  </g>
+  <path d="M64 302q162-105 300-33q89 37 176 29" class="bluep o"/>
+  <g transform="translate(166 218) scale(0.73)">
+  <path d="M-38 68V52Q-38 23 0 23Q38 23 38 52V68Z" class="coral o"/>
+  <circle r="27" fill="#f3c7a5" class="o"/>
+  <path d="M-27 0Q-33-30-7-32Q32-35 27 3Q9-3 2-16Q-8-3-27 0Z" class="ink"/>
+  <circle cx="-8" cy="5" r="2" class="ink"/>
+  <circle cx="8" cy="5" r="2" class="ink"/>
+  <path d="M-8 12q8 9 16 0" class="a"/>
+  </g>
+  <g transform="translate(166 218) scale(0.73)">
+  <path d="M-17 68l-22 33h-20m74-33l14 22h22M-37 42l-26 14m99-14l21-22" class="a"/>
+  </g>
+  <g transform="translate(264 213) scale(0.96)">
+  <path d="M-38 68V52Q-38 23 0 23Q38 23 38 52V68Z" class="teal o"/>
+  <circle r="27" fill="#f3c7a5" class="o"/>
+  <path d="M-27 0Q-33-30-7-32Q32-35 27 3Q9-3 2-16Q-8-3-27 0Z" class="ink"/>
+  <circle cx="-8" cy="5" r="2" class="ink"/>
+  <circle cx="8" cy="5" r="2" class="ink"/>
+  <path d="M-8 12q8 9 16 0" class="a"/>
+  </g>
+  <g transform="translate(264 213) scale(0.96)">
+  <path d="M-17 68l-22 33h-20m74-33l14 22h22M-37 42l-26 14m99-14l21-22" class="a"/>
+  </g>
+  <path d="M298 254l68-53" class="a"/>
+  <path d="M363 198l8 1-4 8" class="teals"/>
+  <g transform="translate(124 274) scale(0.45)">
+  <path d="M-20-19v-11q0-13 20-13t20 13v11" class="a"/>
+  <rect x="-40" y="-21" width="80" height="62" rx="8" class="gold o"/>
+  <rect x="-23" y="-5" width="46" height="26" rx="5" class="goldp o"/>
+  <path d="M-10 8h20" class="a"/>
+  </g>

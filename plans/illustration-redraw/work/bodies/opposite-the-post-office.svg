@@ -1,0 +1,36 @@
+<rect x="55" y="57" width="490" height="286" rx="26" class="goldp"/>
+<g transform="translate(155 172) scale(0.99)">
+<rect x="-66" y="-73" width="132" height="145" rx="7" class="coralp o"/>
+<rect x="-71" y="-82" width="142" height="14" rx="7" class="coral o"/>
+<rect x="-54" y="-51" width="22" height="25" rx="7" class="paper"/>
+<rect x="-54" y="-16" width="22" height="25" rx="7" class="paper"/>
+<rect x="-11" y="-51" width="22" height="25" rx="7" class="paper"/>
+<rect x="-11" y="-16" width="22" height="25" rx="7" class="paper"/>
+<rect x="32" y="-51" width="22" height="25" rx="7" class="paper"/>
+<rect x="32" y="-16" width="22" height="25" rx="7" class="paper"/>
+<rect x="-15" y="27" width="30" height="45" rx="7" class="coral o"/>
+</g>
+<g transform="translate(155 181) scale(0.58)">
+<rect x="-48" y="-28" width="96" height="56" rx="7" class="goldp o"/>
+<path d="M-46-27 0 8l46-35M-46 25l30-28m62 28L16-3" class="a"/>
+</g>
+<g transform="translate(446 170) scale(0.96)">
+<path d="M-67-27 0-62 67-27Z" class="blue o"/>
+<rect x="-61" y="-26" width="122" height="70" rx="7" class="paper"/>
+<rect x="-46" y="-19" width="10" height="59" rx="2" class="bluep o"/>
+<rect x="-19" y="-19" width="10" height="59" rx="2" class="bluep o"/>
+<rect x="9" y="-19" width="10" height="59" rx="2" class="bluep o"/>
+<rect x="36" y="-19" width="10" height="59" rx="2" class="bluep o"/>
+<rect x="-69" y="44" width="138" height="12" rx="7" class="blue o"/>
+</g>
+<g transform="translate(446 139) scale(0.45)">
+<circle cx="0" cy="0" r="22" class="gold o"/>
+<circle cx="0" cy="0" r="14" class="goldp o"/>
+</g>
+<path d="M256 103h88v213h-88Z" class="blued o"/>
+<path d="M300 111v191" class="muted"/>
+<rect x="262" y="174" width="76" height="7" rx="2" class="paper"/>
+<rect x="262" y="188" width="76" height="7" rx="2" class="paper"/>
+<rect x="262" y="202" width="76" height="7" rx="2" class="paper"/>
+<rect x="262" y="216" width="76" height="7" rx="2" class="paper"/>
+<path d="M221 253L377 253M365.06465669116693 245.68237879497076L377 253L365.06465669116693 260.31762120502924" class="teals"/>

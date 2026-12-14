@@ -1,0 +1,39 @@
+<rect x="32" y="38" width="536" height="324" rx="28" class="coralp"/>
+<rect x="366" y="98" width="128" height="217" rx="8" class="bluep o"/>
+<path d="M377 111l89 25v160l-89 19z" class="blue o"/>
+<circle cx="449" cy="223" r="5" class="ink"/>
+<g transform="translate(392 223) scale(1.09)">
+<path d="M-18 39l-6 49m42-49 6 49" class="a"/>
+<path d="M-26 43V-5q0-20 26-20t26 20v48z" class="violet o"/>
+<path d="M-25-5l-48 24m98-24 28-46" class="a"/>
+<circle cx="0" cy="-48" r="23" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M-23 -50q-1-26 23-25 22 1 24 23-10-11-22-9-10 8-25 11z" class="ink"/>
+<circle cx="-8" cy="-46" r="2" class="ink"/>
+<circle cx="8" cy="-46" r="2" class="ink"/>
+<path d="M-7 -37q7 7 14 0" class="a"/>
+</g>
+<path d="M370 163q13-15 28-13" fill="none" stroke="#b6bec8" stroke-width="3" stroke-linecap="round"/><path d="M380 176h8m8 0h8m-16 0h8" class="a"/>
+<g transform="translate(132 231) scale(0.9)">
+<path d="M-18 39l-6 49m42-49 6 49" class="a"/>
+<path d="M-26 43V-5q0-20 26-20t26 20v48z" class="coral o"/>
+<path d="M-25-5l-4 30m54-30 42-31" class="a"/>
+<circle cx="0" cy="-48" r="23" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M-23 -50q-1-26 23-25 22 1 24 23-10-11-22-9-10 8-25 11z" class="ink"/>
+<circle cx="-8" cy="-46" r="2" class="ink"/>
+<circle cx="8" cy="-46" r="2" class="ink"/>
+<path d="M-7 -37q7 7 14 0" class="a"/>
+</g>
+<g transform="translate(234 220) scale(0.91)">
+<path d="M-18 39l-6 49m42-49 6 49" class="a"/>
+<path d="M-26 43V-5q0-20 26-20t26 20v48z" class="teal o"/>
+<path d="M-25-5l-7 30m57-30 73 22" class="a"/>
+<circle cx="0" cy="-48" r="23" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M-23 -50q-1-26 23-25 22 1 24 23-10-11-22-9-10 8-25 11z" class="ink"/>
+<circle cx="-8" cy="-46" r="2" class="ink"/>
+<circle cx="8" cy="-46" r="2" class="ink"/>
+<path d="M-7 -37q7 7 14 0" class="a"/>
+</g>
+<path d="M337 240l-40-46 24-10 37 58z" class="goldp o"/>
+<circle cx="292" cy="187" r="11" class="coral o"/>
+<circle cx="313" cy="178" r="12" class="violet o"/>
+<circle cx="330" cy="191" r="10" class="coral o"/>

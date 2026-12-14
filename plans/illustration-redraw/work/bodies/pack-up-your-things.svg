@@ -1,0 +1,16 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="bluep"/>
+<g transform="translate(120 184) scale(1)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="teal o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<rect x="284" y="205" width="208" height="67" rx="7" class="blue o"/>
+<path d="M288 202l54 -72h146l-5 72Z" fill="#b5d3eb" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M364 273v9q0 8 10 8h29q10 0 10 -9v-8" class="a"/>
+<path d="M342 220v-35l-19 -10 12 -20 25 7 13 -10 19 8 16 -6 12 20 -17 10v36Z" fill="#e86652" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M209 173 L278 173" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M278 173 L263 180 L263 166 Z" fill="#237f77"/>
+<path d="M144 214l54 14" class="a"/>

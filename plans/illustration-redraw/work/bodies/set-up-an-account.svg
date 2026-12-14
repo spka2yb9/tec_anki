@@ -1,0 +1,18 @@
+<rect x="32" y="38" width="536" height="324" rx="28" class="greenp"/>
+<g transform="translate(116 78) scale(2.18)">
+<rect x="0" y="0" width="166" height="114" rx="8" class="blued o"/>
+<rect x="9" y="10" width="148" height="85" rx="8" class="paper"/>
+<circle cx="50" cy="46" r="25" class="tealp o"/>
+<circle cx="50" cy="42" r="9" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M36 63q1-18 14-18t14 18" class="teal o"/>
+<rect x="83" y="24" width="52" height="18" rx="8" class="paper"/>
+<rect x="83" y="51" width="52" height="18" rx="8" class="paper"/>
+<path d="M87 60h31" class="muted"/>
+<circle cx="139" cy="80" r="11" class="tealp o"/>
+<g transform="translate(139 80) scale(0.55)">
+<g transform="translate(0 0) scale(1)">
+<path d="M-10 0l7 8 15-17" class="teals"/>
+</g>
+</g>
+<path d="M70 114l-8 15h42l-8-15" class="blue o"/>
+</g>

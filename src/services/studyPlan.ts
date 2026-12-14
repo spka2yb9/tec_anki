@@ -27,6 +27,11 @@ export type TodayPlan = {
   newDone: number
 }
 
+/** セッションの出題順。新規と復習を1本のキューにまとめ、新規から出す。 */
+export function sessionIds(plan: TodayPlan): string[] {
+  return [...plan.newIds, ...plan.reviewIds]
+}
+
 export function limitTodayPlan(
   due: string[],
   unseen: string[],

@@ -1,0 +1,51 @@
+<rect x="81" y="84" width="438" height="252" rx="24" class="goldp"/>
+<rect x="109" y="120" width="190" height="174" rx="8" class="bluep o"/>
+<rect x="301" y="120" width="190" height="174" rx="8" class="blued o"/>
+<g transform="translate(164 169) scale(0.87)">
+<circle cx="0" cy="0" r="21" class="gold o"/>
+<path d="M0-34v8M0 26v8m-34-34h8m52 0h8m-57-23l5 5m36 36l5 5m0-46l-5 5m-36 36l-5 5" class="golds"/>
+</g>
+<g transform="translate(367 171) scale(0.92)">
+<path d="M5-27q-22 25 19 44Q6 38-17 20-36-3 5-27Z" class="goldp o"/>
+<circle cx="33" cy="-17" r="4" class="gold o"/>
+<circle cx="48" cy="5" r="3" class="gold o"/>
+</g>
+<g transform="translate(181 185) scale(0.69)">
+<rect x="0" y="29" width="49" height="111" rx="8" class="blue o"/>
+<rect x="51" y="0" width="55" height="140" rx="8" class="violet o"/>
+<rect x="108" y="45" width="46" height="95" rx="8" class="teal o"/>
+<rect x="13" y="46" width="9" height="10" rx="1" class="paper o"/>
+<rect x="29" y="46" width="9" height="10" rx="1" class="paper o"/>
+<rect x="13" y="69" width="9" height="10" rx="1" class="paper o"/>
+<rect x="29" y="69" width="9" height="10" rx="1" class="paper o"/>
+<rect x="63" y="17" width="9" height="10" rx="1" class="paper o"/>
+<rect x="83" y="17" width="9" height="10" rx="1" class="paper o"/>
+<rect x="63" y="41" width="9" height="10" rx="1" class="paper o"/>
+<rect x="83" y="41" width="9" height="10" rx="1" class="paper o"/>
+<rect x="63" y="65" width="9" height="10" rx="1" class="paper o"/>
+<rect x="83" y="65" width="9" height="10" rx="1" class="paper o"/>
+<rect x="117" y="59" width="9" height="10" rx="1" class="paper o"/>
+<rect x="133" y="59" width="9" height="10" rx="1" class="paper o"/>
+<rect x="117" y="81" width="9" height="10" rx="1" class="paper o"/>
+<rect x="133" y="81" width="9" height="10" rx="1" class="paper o"/>
+</g>
+<g transform="translate(372 186) scale(0.68)">
+<rect x="0" y="29" width="49" height="111" rx="8" class="blue o"/>
+<rect x="51" y="0" width="55" height="140" rx="8" class="violet o"/>
+<rect x="108" y="45" width="46" height="95" rx="8" class="teal o"/>
+<rect x="13" y="46" width="9" height="10" rx="1" class="paper o"/>
+<rect x="29" y="46" width="9" height="10" rx="1" class="paper o"/>
+<rect x="13" y="69" width="9" height="10" rx="1" class="paper o"/>
+<rect x="29" y="69" width="9" height="10" rx="1" class="paper o"/>
+<rect x="63" y="17" width="9" height="10" rx="1" class="paper o"/>
+<rect x="83" y="17" width="9" height="10" rx="1" class="paper o"/>
+<rect x="63" y="41" width="9" height="10" rx="1" class="paper o"/>
+<rect x="83" y="41" width="9" height="10" rx="1" class="paper o"/>
+<rect x="63" y="65" width="9" height="10" rx="1" class="paper o"/>
+<rect x="83" y="65" width="9" height="10" rx="1" class="paper o"/>
+<rect x="117" y="59" width="9" height="10" rx="1" class="paper o"/>
+<rect x="133" y="59" width="9" height="10" rx="1" class="paper o"/>
+<rect x="117" y="81" width="9" height="10" rx="1" class="paper o"/>
+<rect x="133" y="81" width="9" height="10" rx="1" class="paper o"/>
+</g>
+<path d="M204 276h188" class="muted"/>

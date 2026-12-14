@@ -1,0 +1,9 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="bluep"/>
+<rect x="110" y="114" width="210" height="174" rx="7" class="blued o"/>
+<rect x="131" y="140" width="168" height="122" rx="7" class="bluep o"/>
+<path d="M139 223h155" class="a"/>
+<rect x="190" y="179" width="69" height="41" rx="7" class="goldp o"/>
+<rect x="183" y="169" width="83" height="12" rx="7" class="blue o"/>
+<path d="M444 209 L331 209" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M331 209 L346 202 L346 216 Z" fill="#237f77"/>
+<path d="M426 117v59 M401 131l50 31 M451 131l-50 31" class="a blues"/>

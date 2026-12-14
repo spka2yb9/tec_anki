@@ -1,6 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「make someone laugh」を表すシーン。笑顔で両手を上げ、ハートと太陽に包まれている人。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><g transform="translate(420 200) scale(1.2)"><path d="M0 22C-26 6-30-14-16-20c7-3 13 0 16 6 3-6 9-9 16-6 14 6 10 26-16 42z" fill="#fde9e3" stroke="#e86452" stroke-width="3" stroke-linejoin="round"/></g><circle cx="500" cy="110" r="24" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M532 110L541 110" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M522.6 132.6L529 139" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M500 142L500 151" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M477.4 132.6L471 139" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M468 110L459 110" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M477.4 87.4L471 81" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M500 78L500 69" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M522.6 87.4L529 81" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M330 132l2.4 5.2 5.76 0.8 -4.16 4 1.04 5.76 -5.04 -2.72 -5.04 2.72 1.04 -5.76 -4.16 -4 5.76 -0.8z" fill="#d99a2b" stroke="#d99a2b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><path d="M352 123l1.5 3.25 3.5999999999999996 0.5 -2.6 2.5 0.65 3.5999999999999996 -3.15 -1.7000000000000002 -3.15 1.7000000000000002 0.65 -3.5999999999999996 -2.6 -2.5 3.5999999999999996 -0.5z" fill="#d99a2b" stroke="#d99a2b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><path d="M312 127l1.5 3.25 3.5999999999999996 0.5 -2.6 2.5 0.65 3.5999999999999996 -3.15 -1.7000000000000002 -3.15 1.7000000000000002 0.65 -3.5999999999999996 -2.6 -2.5 3.5999999999999996 -0.5z" fill="#d99a2b" stroke="#d99a2b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(190 318) scale(1 1)"><path d="M-8 -6L-9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><path d="M8 -6L9 8" fill="none" stroke="#4e86c6" stroke-width="9" stroke-linecap="round"/><rect x="-17" y="-58" width="34" height="46" rx="14" fill="#e86452" stroke="#2f4055" stroke-width="3"/><path d="M-15 -48L-30 -78" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M15 -48L30 -78" fill="none" stroke="#2f4055" stroke-width="6" stroke-linecap="round"/><path d="M0 -58L0 -64" fill="none" stroke="#2f4055" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="-82" r="21" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/><path d="M-20 -84Q-17 -110 0 -107Q17 -110 20 -84" fill="#3a2f2a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><circle cx="7" cy="-84" r="2.4" fill="#2f4055" stroke="#2f4055" stroke-width="0"/><path d="M-7 -74Q0 -68 7 -74" fill="none" stroke="#2f4055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="一人が面白い話をして、聞き手が口を大きく開けて笑うイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="70" y="78" width="460" height="250" rx="24" class="tealp"/>
+<g transform="translate(174 218) scale(1)">
+<path d="M-38 64V49q0-27 38-28 38 1 38 28v15Z" class="blue o"/>
+<circle r="28" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M-28 3q-8-37 23-33Q30-37 28 3 14-2 3-17-7 1-28 3Z" class="ink"/>
+<path d="M-10 5h2m16 0h2" class="a"/>
+<path d="M-8 11q8 10 16 0" class="a"/>
+</g>
+<g transform="translate(424 212) scale(1.17)">
+<path d="M-38 64V49q0-27 38-28 38 1 38 28v15Z" class="coral o"/>
+<circle r="28" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5"/>
+<path d="M-28 3q-8-37 23-33Q30-37 28 3 14-2 3-17-7 1-28 3Z" class="ink"/>
+<path d="M-10 5h2m16 0h2" class="a"/>
+<path d="M-12 9H12Q0 37-12 9Z" class="ink"/>
+</g>
+<rect x="179" y="133" width="93" height="51" rx="12" class="paper o"/>
+<path d="M196 183l-9 15 26-15" class="a"/>
+<g transform="translate(225 159) scale(0.55)">
+<path d="M-20 12q14-29 34-19m-21-4 21 4-2 19" class="violets"/>
+</g>
+<path d="M371 173l-11-15m106 16 12-15m5 45h19" class="corals"/>
+<ellipse cx="463" cy="224" rx="4" ry="7" class="blue o"/>
 </svg>

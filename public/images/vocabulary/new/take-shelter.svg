@@ -1,6 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="「take shelter」を表すシーン。太陽と雲、雨や雪が空に広がる場面。">
-  <rect width="600" height="400" fill="#fffaf1"/>
-  <ellipse cx="300" cy="330" rx="245" ry="16" fill="#edf3ed"/><path d="M70 330L530 330" fill="none" stroke="#dfe8e2" stroke-width="3" stroke-linecap="round"/><circle cx="120" cy="110" r="30" fill="#fff0c5" stroke="#d99a2b" stroke-width="3"/><path d="M158 110L167 110" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M146.9 136.9L153.2 143.2" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M120 148L120 157" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M93.1 136.9L86.8 143.2" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M82 110L73 110" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M93.1 83.1L86.8 76.8" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M120 72L120 63" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><path d="M146.9 83.1L153.2 76.8" fill="none" stroke="#d99a2b" stroke-width="3" stroke-linecap="round"/><g transform="translate(320 100) scale(1.2)"><circle cx="-24" cy="0" r="17" fill="#ffffff" stroke="#2f4055" stroke-width="2.5"/><circle cx="0" cy="-9" r="23" fill="#ffffff" stroke="#2f4055" stroke-width="2.5"/><circle cx="24" cy="0" r="17" fill="#ffffff" stroke="#2f4055" stroke-width="2.5"/><rect x="-38" y="-3" width="76" height="20" rx="10" fill="#ffffff" stroke="none" stroke-width="0"/></g><g transform="translate(430 120) scale(1)"><circle cx="-24" cy="0" r="17" fill="#eef2f4" stroke="#2f4055" stroke-width="2.5"/><circle cx="0" cy="-9" r="23" fill="#eef2f4" stroke="#2f4055" stroke-width="2.5"/><circle cx="24" cy="0" r="17" fill="#eef2f4" stroke="#2f4055" stroke-width="2.5"/><rect x="-38" y="-3" width="76" height="20" rx="10" fill="#eef2f4" stroke="none" stroke-width="0"/></g><path d="M406 142L400 164" fill="none" stroke="#4e86c6" stroke-width="3" stroke-linecap="round"/><path d="M430 142L424 164" fill="none" stroke="#4e86c6" stroke-width="3" stroke-linecap="round"/><path d="M454 142L448 164" fill="none" stroke="#4e86c6" stroke-width="3" stroke-linecap="round"/><g transform="translate(500 170) scale(1)"><path d="M-8 0L8 0" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M0 -8L0 8" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 -6L6 6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 6L6 -6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/></g><g transform="translate(360 210) scale(0.8)"><path d="M-8 0L8 0" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M0 -8L0 8" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 -6L6 6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/><path d="M-6 6L6 -6" fill="none" stroke="#4e86c6" stroke-width="2.5" stroke-linecap="round"/></g>
-  <rect x="7" y="7" width="586" height="386" rx="20" fill="none" stroke="#2f4055" stroke-width="3" opacity="0.10"/>
-  <g transform="translate(548 52)"><circle r="22" fill="#238b83"/><path d="M-11 -7h22a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9l-8 6v-6h-5a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img"
+     aria-label="雨が降るなか、枝葉の広い木の下に身を寄せた二人のイラスト。">
+  <style>
+    .a { fill: none; stroke: #2f4055; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .o { stroke: #2f4055; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ground { fill: #edf3ed; stroke: none; }
+    .paper { fill: #fffefd; stroke: #2f4055; stroke-width: 2.5; stroke-linejoin: round; }
+    .muted { fill: none; stroke: #80909d; stroke-width: 2.5; stroke-dasharray: 7 8; stroke-linecap: round; }
+    .ink { fill: #2f4055; stroke: none; }
+    text { display: none; }
+    .teal { fill: #238b83; } .tealp { fill: #dff4ef; } .teald { fill: #176a66; } .teals { fill: none; stroke: #238b83; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .coral { fill: #e86452; } .coralp { fill: #fde9e3; } .corald { fill: #b74338; } .corals { fill: none; stroke: #e86452; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .gold { fill: #d99a2b; } .goldp { fill: #fff0c5; } .goldd { fill: #a66b15; } .golds { fill: none; stroke: #d99a2b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { fill: #4e86c6; } .bluep { fill: #e1edfb; } .blued { fill: #315f98; } .blues { fill: none; stroke: #4e86c6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .violet { fill: #816eb2; } .violetp { fill: #eee8fb; } .violetd { fill: #5f4d91; } .violets { fill: none; stroke: #816eb2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .green { fill: #4e986a; } .greenp { fill: #e1f3e5; } .greend { fill: #34734d; } .greens { fill: none; stroke: #4e986a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1l8 4-8 4z" fill="#2f4055"/></marker></defs>
+  <rect width="600" height="400" rx="20" fill="#fffaf1"/>
+<rect x="38" y="38" width="524" height="324" rx="30" class="tealp" opacity=".65"/>
+<rect x="288" y="159" width="24" height="140" rx="5" class="gold o"/>
+<circle cx="300" cy="152" r="62" class="green o"/>
+<circle cx="245" cy="173" r="40" class="green o"/>
+<circle cx="354" cy="171" r="41" class="green o"/>
+<g transform="translate(261 159) scale(0.85)">
+<path d="M-24 115l3 48h17l10-45 9 45h19l-8-52z" class="blued o"/>
+<path d="M-32 62Q0 43 30 62l4 54h-66z" class="violet o"/>
+<circle cx="0" cy="31" r="25" class="goldp o"/>
+<path d="M-24 28Q-25 1 4 6q20 3 21 20Q9 26-2 16q-8 10-22 12z" class="ink"/>
+<circle cx="8" cy="31" r="2" class="ink"/>
+<path d="M8 44q6 1 9-4" class="a"/>
+<path d="M-28 65l-12 44m65-44 18 28" class="violets"/>
+</g>
+<g transform="translate(337 164) scale(0.82)">
+<path d="M-24 115l3 48h17l10-45 9 45h19l-8-52z" class="blued o"/>
+<path d="M-32 62Q0 43 30 62l4 54h-66z" class="coral o"/>
+<circle cx="0" cy="31" r="25" class="goldp o"/>
+<path d="M-24 28Q-25 1 4 6q20 3 21 20Q9 26-2 16q-8 10-22 12z" class="ink"/>
+<circle cx="8" cy="31" r="2" class="ink"/>
+<path d="M8 44q6 1 9-4" class="a"/>
+<path d="M-28 65l-12 44m65-44 18 28" class="corals"/>
+</g>
+<path d="M72 122l-12 24m57-2-15 25m-24 21-12 23m55 8-14 24m-38 21-14 25m425-141-12 24m53-2-12 25m-23 27-15 25m59 10-13 22m-31 16-11 22" class="blues"/>
+<path d="M81 301q34-17 70 0m299 10q38-16 70 0" class="blues"/>
 </svg>

@@ -1,0 +1,36 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="coralp"/>
+<g transform="translate(135 191) scale(1)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="blue o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<g transform="translate(458 191) scale(1)">
+<rect x="-38" y="16" width="76" height="57" rx="19" class="teal o"/>
+<circle cy="-3" r="29" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-29 -4 Q-34 -39 -5 -36 Q29 -40 29 -3 Q18 -6 8 -19 Q-1 -4 -29 -4Z" fill="#2f4055" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="-10" cy="0" r="1.6" class="ink o"/>
+<circle cx="10" cy="0" r="1.6" class="ink o"/>
+<path d="M-8 9 Q0 19 8 9" class="a"/>
+</g>
+<rect x="90" y="267" width="414" height="13" rx="7" class="gold o"/>
+<path d="M107 280v51 M487 280v51" class="a"/>
+<g transform="translate(222 160) scale(1.05)">
+<path d="M23 25V17a15 15 0 0 1 30 0v8" class="a"/>
+<rect x="0" y="25" width="76" height="66" rx="7" class="gold o"/>
+<path d="M16 26v64 M60 26v64" class="a"/>
+</g>
+<path d="M332 254v-54l21 -32 19 32v54Z" fill="#e6a833" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="411" cy="248" r="15" class="gold o"/>
+<circle cx="411" cy="248" r="8" class="goldp o"/>
+<circle cx="183" cy="128" r="35" class="gold o"/>
+<path d="M183 84v-11" class="a golds" transform="rotate(0 183 128)"/>
+<path d="M183 84v-11" class="a golds" transform="rotate(45 183 128)"/>
+<path d="M183 84v-11" class="a golds" transform="rotate(90 183 128)"/>
+<path d="M183 84v-11" class="a golds" transform="rotate(135 183 128)"/>
+<path d="M183 84v-11" class="a golds" transform="rotate(180 183 128)"/>
+<path d="M183 84v-11" class="a golds" transform="rotate(225 183 128)"/>
+<path d="M183 84v-11" class="a golds" transform="rotate(270 183 128)"/>
+<path d="M183 84v-11" class="a golds" transform="rotate(315 183 128)"/>

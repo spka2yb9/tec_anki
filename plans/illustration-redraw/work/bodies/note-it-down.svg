@@ -1,0 +1,23 @@
+<rect x="81" y="84" width="438" height="252" rx="24" class="violetp"/>
+<g transform="translate(171 204) scale(1)">
+<path d="M-36 65v-21q0-22 36-22t36 22v21z" class="violet o"/>
+<circle cy="-2" r="25" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M-24 -7q-2-25 24-23 26 0 24 25-13-1-23-12-10 10-25 10" class="ink"/>
+<circle cx="-8" cy="0" r="2" class="ink o"/>
+<circle cx="8" cy="0" r="2" class="ink o"/>
+<path d="M-9 9q9 10 18 0" class="a"/>
+</g>
+<g transform="translate(133 113) scale(1)">
+<path d="M9 0h111q10 0 10 10v48q0 10-10 10H28L8 82l5-14H9Q0 68 0 58V10Q0 0 9 0Z" class="paper o"/>
+<g transform="translate(62 35) scale(0.65)">
+<circle cx="0" cy="0" r="37" class="paper o"/>
+<path d="M0-31v6m31 25h-6M0 31v-6m-31-25h6M0-19V0l17 8" class="a"/>
+</g>
+</g>
+<path d="M202 231l106 16" class="a"/>
+<rect x="288" y="177" width="143" height="105" rx="8" class="goldp o"/>
+<path d="M310 205h92m-92 16h70m-70 16h62" class="blues"/>
+<g transform="translate(373 191) scale(0.78)">
+<path d="M0 50l72-50 12 17-71 51-20 2z" class="gold o"/>
+<path d="M-7 70l6-15 14 13z" class="ink"/>
+</g>

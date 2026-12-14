@@ -1,0 +1,13 @@
+<rect x="55" y="52" width="490" height="296" rx="30" class="bluep"/>
+<rect x="100" y="102" width="400" height="198" rx="18" class="coralp"/>
+<path d="M105 237h390m-390 39h390" class="corals"/>
+<g transform="translate(258 197) scale(1.35)">
+<path d="M-36 50Q-37 7 -19 9H19Q36 7 36 50Z" class="teal o"/>
+<circle cy="-13" r="24" fill="#f3c7a5" class="o"/>
+<path d="M-24 -13Q-27 -42 -1 -38Q24 -38 24 -14Q8 -14 2 -27Q-5 -16 -24 -13Z" class="ink"/>
+<circle cx="8" cy="-11" r="2" class="ink"/>
+<path d="M6 -2q5 4 9 0" class="a"/>
+</g>
+<path d="M218 260l-67 31m131 -30 55 27" class="a"/>
+<path d="M119 184h67m-75 26h52" class="corals"/>
+<path d="M351 133v113m0-113 57 19-57 16Z" class="gold o"/>

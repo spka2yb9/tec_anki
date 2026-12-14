@@ -1,0 +1,15 @@
+<rect x="32" y="38" width="536" height="324" rx="28" class="bluep"/>
+<path d="M206 125a85 85 0 0 0 0 170l-14-45 24-22-20-26 19-24z" class="bluep o"/>
+<path d="M261 125a85 85 0 0 1 0 170l-14-45 24-22-20-26 19-24z" class="bluep o"/>
+<path d="M255 152l-14 24 12 17m-12 35-9 19 11 22" class="golds"/>
+<path d="M339 127l48-39 36 43-48 39z" class="paper"/>
+<path d="M339 127l36 43-36-7-10 2-11-13 9-8z" class="teal o"/>
+<path d="M319 162l-20 18m6-4q-9 18-16 10" class="golds"/>
+<g transform="translate(174 318) scale(1)">
+<path d="M0 0h46l-12-9m12 9-12 9" class="teals"/>
+</g>
+<g transform="translate(297 318) scale(-1)">
+<g transform="translate(0 0) scale(1)">
+<path d="M0 0h46l-12-9m12 9-12 9" class="teals"/>
+</g>
+</g>

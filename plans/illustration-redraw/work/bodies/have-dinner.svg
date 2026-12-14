@@ -1,0 +1,45 @@
+  <rect x="35" y="57" width="530" height="292" rx="27" class="violetp"/>
+  <rect x="205" y="100" width="189" height="96" rx="8" class="blued o"/>
+  <g transform="translate(299 142) scale(0.72)">
+  <path d="M5-32A33 33 0 1 0 33 15Q-8 18 5-32Z" class="goldp o"/>
+  </g>
+  <g transform="translate(460 143) scale(0.73)">
+  <circle cx="0" cy="0" r="39" class="paper"/>
+  <path d="M0-32v5m0 54v5m-32-32h5m54 0h5" class="a"/>
+  <path d="M0-24V0l-11 17" class="a"/>
+  </g>
+  <g transform="translate(166 208) scale(0.92)">
+  <path d="M-38 68V52Q-38 23 0 23Q38 23 38 52V68Z" class="coral o"/>
+  <circle r="27" fill="#f3c7a5" class="o"/>
+  <path d="M-27 0Q-33-30-7-32Q32-35 27 3Q9-3 2-16Q-8-3-27 0Z" class="ink"/>
+  <circle cx="-8" cy="5" r="2" class="ink"/>
+  <circle cx="8" cy="5" r="2" class="ink"/>
+  <path d="M-8 12q8 9 16 0" class="a"/>
+  </g>
+  <g transform="translate(432 208) scale(0.92)">
+  <path d="M-38 68V52Q-38 23 0 23Q38 23 38 52V68Z" class="teal o"/>
+  <circle r="27" fill="#f3c7a5" class="o"/>
+  <path d="M-27 0Q-33-30-7-32Q32-35 27 3Q9-3 2-16Q-8-3-27 0Z" class="ink"/>
+  <circle cx="-8" cy="5" r="2" class="ink"/>
+  <circle cx="8" cy="5" r="2" class="ink"/>
+  <path d="M-8 12q8 9 16 0" class="a"/>
+  </g>
+  <rect x="123" y="271" width="354" height="12" rx="5" class="gold o"/>
+  <path d="M137 284v57m326 0v-57" class="a"/>
+  <g transform="translate(222 249) scale(0.76)">
+  <circle cx="0" cy="0" r="45" class="paper"/>
+  <circle cx="0" cy="0" r="34" class="goldp o"/>
+  <path d="M-29 7q13-36 48-17q12 12-4 28q-25 14-44-11Z" class="green o"/>
+  <circle cx="4" cy="4" r="15" class="coral o"/>
+  <circle cx="23" cy="-14" r="7" class="gold o"/>
+  <circle cx="-21" cy="14" r="6" class="gold o"/>
+  </g>
+  <g transform="translate(384 249) scale(0.76)">
+  <circle cx="0" cy="0" r="45" class="paper"/>
+  <circle cx="0" cy="0" r="34" class="goldp o"/>
+  <path d="M-29 7q13-36 48-17q12 12-4 28q-25 14-44-11Z" class="green o"/>
+  <circle cx="4" cy="4" r="15" class="coral o"/>
+  <circle cx="23" cy="-14" r="7" class="gold o"/>
+  <circle cx="-21" cy="14" r="6" class="gold o"/>
+  </g>
+  <rect x="293" y="219" width="24" height="44" rx="5" class="bluep o"/>

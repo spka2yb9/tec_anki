@@ -1,0 +1,41 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="tealp"/>
+<g transform="translate(86 132) scale(0.59)">
+<rect x="19" y="56" width="124" height="92" rx="7" class="goldp o"/>
+<path d="M0 57l81 -57 81 57Z" fill="#4d82b6" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="67" y="89" width="30" height="59" rx="3" class="teal o"/>
+<rect x="29" y="76" width="22" height="24" rx="3" class="bluep o"/>
+<rect x="112" y="76" width="22" height="24" rx="3" class="bluep o"/>
+</g>
+<g transform="translate(141 164) scale(0.54)">
+<rect x="19" y="56" width="124" height="92" rx="7" class="goldp o"/>
+<path d="M0 57l81 -57 81 57Z" fill="#4d82b6" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="67" y="89" width="30" height="59" rx="3" class="teal o"/>
+<rect x="29" y="76" width="22" height="24" rx="3" class="bluep o"/>
+<rect x="112" y="76" width="22" height="24" rx="3" class="bluep o"/>
+</g>
+<g transform="translate(359 111) scale(0.72)">
+<rect x="19" y="56" width="124" height="92" rx="7" class="goldp o"/>
+<path d="M0 57l81 -57 81 57Z" fill="#4d82b6" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="67" y="89" width="30" height="59" rx="3" class="teal o"/>
+<rect x="29" y="76" width="22" height="24" rx="3" class="bluep o"/>
+<rect x="112" y="76" width="22" height="24" rx="3" class="bluep o"/>
+</g>
+<g transform="translate(427 146) scale(0.64)">
+<rect x="19" y="56" width="124" height="92" rx="7" class="goldp o"/>
+<path d="M0 57l81 -57 81 57Z" fill="#4d82b6" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="67" y="89" width="30" height="59" rx="3" class="teal o"/>
+<rect x="29" y="76" width="22" height="24" rx="3" class="bluep o"/>
+<rect x="112" y="76" width="22" height="24" rx="3" class="bluep o"/>
+</g>
+<path d="M86 270q100 -43 195 3t232 -19" class="a blues"/>
+<g transform="translate(213 218) scale(0.73)">
+<path d="M0 48L12 29 40 25 62 0H115L142 27 169 35V62H0Z" fill="#e86652" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M46 25L66 5H111L132 25Z" fill="#e0eff7" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M91 6v19 M87 31v24" class="a"/>
+<circle cx="32" cy="61" r="15" class="ink o"/>
+<circle cx="133" cy="61" r="15" class="ink o"/>
+<circle cx="32" cy="61" r="6" class="paper o"/>
+<circle cx="133" cy="61" r="6" class="paper o"/>
+</g>
+<path d="M200 187 L341 162" fill="none" stroke="#237f77" stroke-width="4"/>
+<path d="M341 162 L327.45243468755876 171.5112288430644 L325.00828630644827 157.72623197360102 Z" fill="#237f77"/>

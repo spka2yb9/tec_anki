@@ -111,6 +111,18 @@ function StudyLimitForm({ deck, initial, remaining, doneToday }: {
           />
         </label>
       ))}
+      <div className="settings-guide">
+        <p>目安</p>
+        <ul>
+          {deck.guides.map((guide) => (
+            <li key={guide.label}>
+              <span>{guide.label}</span>新規{guide.newPerDay}・復習{guide.reviewsPerDay}
+              {guide.note && `（${guide.note}）`}
+            </li>
+          ))}
+        </ul>
+        <p>{deck.guideNote}</p>
+      </div>
       <EstimateNote deck={deck} remaining={remaining} newPerDay={previewNewPerDay} newDoneToday={doneToday} />
       <div className="settings-actions">
         <button className="btn-secondary" type="submit">保存</button>

@@ -1,0 +1,26 @@
+<rect x="70" y="78" width="460" height="250" rx="24" class="coralp"/>
+<rect x="112" y="134" width="375" height="139" rx="14" class="paper o"/>
+<g transform="translate(186 194) scale(0.56)">
+<path d="M-83 0l69-7-15-34h12L17-9l42-5q23 0 28 9-3 8-24 10l-46 2-29 40h-13L-9 9l-54 3-14 16h-10l5-21-5-20h10Z" class="paper o"/>
+</g>
+<g transform="translate(302 195) scale(0.57)">
+<rect x="-65" y="-8" width="130" height="95" rx="5" class="goldp o"/>
+<path d="M-80-7L0-66 80-7Z" class="coral o"/>
+<rect x="-16" y="32" width="32" height="54" rx="5" class="teal o"/>
+<rect x="-52" y="12" width="26" height="24" rx="5" class="bluep o"/>
+<rect x="26" y="12" width="26" height="24" rx="5" class="bluep o"/>
+</g>
+<g transform="translate(403 196) scale(0.7)">
+<ellipse cx="0" cy="0" rx="43" ry="33" class="paper o"/>
+<ellipse cx="0" cy="0" rx="33" ry="23" class="goldp o"/>
+<ellipse cx="-6" cy="1" rx="17" ry="12" class="coral o"/>
+<ellipse cx="15" cy="-4" rx="10" ry="9" class="green o"/>
+</g>
+<path d="M245 151v99m115-99v99" class="muted"/>
+<ellipse cx="454" cy="269" rx="17" ry="17" class="tealp o"/>
+<path d="M446 269l6 6 11-13" class="teals"/>
+<g transform="translate(142 277) scale(0.53)">
+<path d="M-14-21v-11q14-16 28 0v11" class="a"/>
+<rect x="-36" y="-22" width="72" height="62" rx="9" class="violet o"/>
+<path d="M-24-20v59m48-59v59" class="a"/>
+</g>

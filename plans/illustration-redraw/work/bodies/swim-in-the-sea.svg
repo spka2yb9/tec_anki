@@ -1,0 +1,14 @@
+<rect x="45" y="62" width="510" height="276" rx="24" class="coralp"/>
+<path d="M79 199q56 -22 111 0t111 0 111 0 111 0v101H79Z" fill="#4d82b6" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="299" cy="216" r="24" fill="#f3c7a5" stroke="#2f4055" stroke-width="3"/>
+<path d="M271 239l-52 19 -55 -5 43 -25 61 -11 47 -14 53 43 -14 10 -49 -31Z" fill="#f3c7a5" stroke="#2f4055" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M95 272q54 12 110 0t113 0 111 0 74 2" class="a blues"/>
+<circle cx="426" cy="135" r="35" class="gold o"/>
+<path d="M426 91v-11" class="a golds" transform="rotate(0 426 135)"/>
+<path d="M426 91v-11" class="a golds" transform="rotate(45 426 135)"/>
+<path d="M426 91v-11" class="a golds" transform="rotate(90 426 135)"/>
+<path d="M426 91v-11" class="a golds" transform="rotate(135 426 135)"/>
+<path d="M426 91v-11" class="a golds" transform="rotate(180 426 135)"/>
+<path d="M426 91v-11" class="a golds" transform="rotate(225 426 135)"/>
+<path d="M426 91v-11" class="a golds" transform="rotate(270 426 135)"/>
+<path d="M426 91v-11" class="a golds" transform="rotate(315 426 135)"/>

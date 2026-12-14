@@ -19,10 +19,26 @@ export type StudyDeckSetting = {
   unit: string
   /** 推定が実際とずれやすい場合の補足。 */
   note?: string
+  /** 設定画面に注釈として出す、新規・復習の目安。 */
+  guides: readonly (Settings & { label: string; note?: string })[]
+  guideNote: string
 }
 
 export const STUDY_SETTINGS: readonly StudyDeckSetting[] = [
-  { key: KEYS.settings, keys: KEYS, deck: 'words', title: 'Words Anki', subject: '単語', unit: '語' },
+  {
+    key: KEYS.settings,
+    keys: KEYS,
+    deck: 'words',
+    title: 'Words Anki',
+    subject: '単語',
+    unit: '語',
+    guides: [
+      { label: '継続優先', newPerDay: 10, reviewsPerDay: 100, note: '短い時間で毎日続けたい場合' },
+      { label: '標準（既定）', ...DEFAULT_SETTINGS },
+      { label: '集中', newPerDay: 25, reviewsPerDay: 300, note: '早く一通り覚えたい場合' },
+    ],
+    guideNote: '1日の復習は新規のおよそ10倍まで増えます。復習の上限を新規の10倍以上にしておくと、復習が積み残りにくくなります。',
+  },
   {
     key: GRAMMAR_KEYS.settings,
     keys: GRAMMAR_KEYS,
@@ -31,6 +47,12 @@ export const STUDY_SETTINGS: readonly StudyDeckSetting[] = [
     subject: '文法カード',
     unit: '枚',
     note: '復習の多い日は新規が減るため、実際にはこれより日数がかかることがあります。',
+    guides: [
+      { label: '継続優先（既定）', ...GRAMMAR_SETTINGS, note: '1日約12回・約6分' },
+      { label: '標準', newPerDay: 6, reviewsPerDay: 18, note: '1日約18回・約9分' },
+      { label: '集中', newPerDay: 8, reviewsPerDay: 24, note: '1日約24回・約12分' },
+    ],
+    guideNote: '回数と時間は、毎日学習し1回30秒で答えた場合の試算です。復習の上限は新規の3倍を目安にしてください。',
   },
 ]
 

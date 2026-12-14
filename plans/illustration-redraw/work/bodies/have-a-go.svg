@@ -1,0 +1,14 @@
+<rect x="32" y="48" width="536" height="304" rx="7" class="violetp"/>
+<g transform="translate(140 181)">
+<circle cx="0" cy="0" r="27" class="goldp o"/>
+<path d="M-25-5Q-22-32 0-27Q22-27 26-5Q7-6-1-16Q-14-7-25-5" class="ink"/>
+<circle cx="10" cy="0" r="1.8" class="ink o"/>
+<path d="M2 10q8 5 14-1" class="a"/>
+<path d="M-38 81V57Q-35 32 0 30Q35 33 38 57V81Z" class="teal o"/>
+</g>
+<circle cx="432" cy="195" r="83" class="coral o"/>
+<circle cx="432" cy="195" r="57" class="paper o"/>
+<circle cx="432" cy="195" r="32" class="teal o"/>
+<circle cx="432" cy="195" r="10" class="gold o"/>
+<path d="M165 215l85-30 5 14-78 39" class="goldp o"/>
+<path d="M263 188h90m-12-8l12 8-12 8" class="teals"/>

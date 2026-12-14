@@ -1,0 +1,17 @@
+<rect x="45" y="46" width="510" height="305" rx="25" class="bluep"/>
+<ellipse cx="300" cy="330" rx="216" ry="14" class="ground"/>
+<ellipse cx="300" cy="263" rx="178" ry="45" class="paper"/>
+<g transform="translate(297 194) scale(0.9)">
+<ellipse cx="90" cy="19" rx="37" ry="34" class="paper"/>
+<ellipse cx="90" cy="19" rx="22" ry="20" class="bluep"/>
+<path d="M-97 -16h178q0 100 -86 103q-88 -2 -92 -103Z" class="paper"/>
+<ellipse cx="-8" cy="-16" rx="90" ry="22" class="goldd o"/>
+</g>
+<ellipse cx="288" cy="179" rx="53" ry="10" class="goldd"/>
+<path d="M253 180q26 -6 51 0t36 -2" class="golds"/>
+<g transform="translate(282 117) scale(1)">
+<path d="M-31 30q-23 -17 0 -34t0 -34m32 68q-23 -17 0 -34t0 -34m32 68q-23 -17 0 -34t0 -34" class="muted"/>
+</g>
+<ellipse cx="412" cy="261" rx="13" ry="8" class="goldd o"/>
+<ellipse cx="440" cy="259" rx="12" ry="8" class="goldd o"/>
+<path d="M401 261l20 -2m11 3l17 -6" class="a"/>

@@ -3158,6 +3158,10 @@
     width: 100%;
   }
 
+  .study-example .example-audio {
+    justify-content: flex-end;
+  }
+
   .structure-row {
     justify-content: flex-start;
   }

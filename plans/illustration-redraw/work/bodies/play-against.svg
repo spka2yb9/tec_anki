@@ -1,0 +1,35 @@
+<path d="M72 330H528" class="muted"/>
+<rect x="40" y="46" width="520" height="290" rx="24" class="coralp"/>
+<g transform="translate(300 218) scale(1)">
+<rect x="-146" y="-68" width="292" height="136" rx="8" class="green o"/>
+<rect x="-131" y="-52" width="262" height="104" rx="0" class="greenp o"/>
+<ellipse cx="0" cy="0" rx="33" ry="33" class="ground"/>
+<path d="M0-51v102M-131-27h29v55h-29m262-55h-29v55h29" class="a"/>
+</g>
+<g transform="translate(153 99) scale(0.47)">
+<g transform="translate(0 0) scale(1)">
+<path d="M-61 105V81Q-56 49 -23 49H23Q56 49 61 81V105Z" class="teal o"/>
+<ellipse cx="0" cy="20" rx="35" ry="42" fill="#f3c7a5" class="o"/>
+<path d="M-34 17Q-43-23 -9-28Q30-32 35 1L32 14Q12 8 2-7Q-10 14-34 17Z" class="ink"/>
+<ellipse cx="-12" cy="22" rx="2.6" ry="3" class="ink"/>
+<ellipse cx="13" cy="22" rx="2.6" ry="3" class="ink"/>
+<path d="M-9 37Q0 46 10 37" class="a"/>
+</g>
+</g>
+<g transform="translate(447 99) scale(0.47)">
+<g transform="translate(0 0) scale(1)">
+<path d="M-61 105V81Q-56 49 -23 49H23Q56 49 61 81V105Z" class="coral o"/>
+<ellipse cx="0" cy="20" rx="35" ry="42" fill="#f3c7a5" class="o"/>
+<path d="M-34 17Q-43-23 -9-28Q30-32 35 1L32 14Q12 8 2-7Q-10 14-34 17Z" class="ink"/>
+<ellipse cx="-12" cy="22" rx="2.6" ry="3" class="ink"/>
+<ellipse cx="13" cy="22" rx="2.6" ry="3" class="ink"/>
+<path d="M-9 37Q0 46 10 37" class="a"/>
+</g>
+</g>
+<path d="M188 118L267 153" class="teals"/>
+<path d="M267 153L252 153.9L257.6 141.3Z" class="teal"/>
+<path d="M412 118L333 153" class="corals"/>
+<path d="M333 153L342.4 141.3L348 153.9Z" class="coral"/>
+<ellipse cx="300" cy="221" rx="24" ry="24" class="paper"/>
+<path d="M300 211l10 7-4 12h-12l-4-12Z" class="ink"/>
+<path d="M300 211v-13m10 20 13-4m-17 16 8 10m-20-10-8 10m4-22-13-4" class="a"/>

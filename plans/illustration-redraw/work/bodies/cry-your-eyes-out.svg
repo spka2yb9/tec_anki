@@ -1,0 +1,25 @@
+<rect x="56" y="58" width="488" height="284" rx="27" class="violetp"/>
+<g transform="translate(300 172) scale(2.25)">
+<path d="M-39 66v-22Q-39 22 0 20Q39 22 39 44v22Z" class="blue o"/>
+<circle cx="0" cy="0" r="29" fill="#f3c7a5" class="o"/>
+<path d="M-28 -3Q-32 -38 4 -31Q31 -31 29 4Q15 -4 8 -17Q-12 -2 -28 -3Z" class="ink"/>
+<circle cx="-10" cy="3" r="2.4" class="ink"/>
+<circle cx="10" cy="3" r="2.4" class="ink"/>
+<path d="M-8 17q8 -9 16 0" class="a"/>
+</g>
+<path d="M250 177l30 11-30 9m100-20-30 11 30 9" class="a"/>
+<g transform="translate(257 200) scale(1.16)">
+<path d="M0 0q-13 15 0 20q13-5 0-20Z" class="blue o"/>
+<path d="M17 8q-13 15 0 20q13-5 0-20Z" class="blue o"/>
+<path d="M34 16q-13 15 0 20q13-5 0-20Z" class="blue o"/>
+</g>
+<g transform="translate(342 200) scale(-1.16 1.16)">
+<g transform="translate(0 0) scale(1)">
+<path d="M0 0q-13 15 0 20q13-5 0-20Z" class="blue o"/>
+<path d="M17 8q-13 15 0 20q13-5 0-20Z" class="blue o"/>
+<path d="M34 16q-13 15 0 20q13-5 0-20Z" class="blue o"/>
+</g>
+</g>
+<ellipse cx="300" cy="217" rx="12" ry="7" class="coralp o"/>
+<ellipse cx="241" cy="297" rx="33" ry="5" class="bluep"/>
+<ellipse cx="355" cy="297" rx="33" ry="5" class="bluep"/>

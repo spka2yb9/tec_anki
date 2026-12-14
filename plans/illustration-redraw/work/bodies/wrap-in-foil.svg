@@ -1,0 +1,8 @@
+<rect x="45" y="55" width="510" height="285" rx="24" class="bluep"/>
+<path d="M70 316h460" class="muted"/>
+<path d="M80 201l172-90 206 91-177 91z" class="paper"/>
+<path d="M80 201l201 92-61-98-76-30z" class="bluep o"/>
+<path d="M458 202l-177 91 34-92 83-29z" class="blue o"/>
+<path d="M181 193q50-63 159-26l40-23v72l-42-18q-107 40-157-5z" class="teal o"/>
+<circle cx="203" cy="188" r="5" class="ink"/>
+<path d="M210 168q25 22 0 44m59-55q-12 28 2 52M91 132q31 12 45 41m-12-4 13 4 0-13m335-44q-25 11-38 42m-1-12-1 13 13-3" class="teals"/>

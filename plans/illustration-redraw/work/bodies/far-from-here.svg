@@ -1,0 +1,45 @@
+<rect x="43" y="53" width="514" height="293" rx="25" class="bluep"/>
+<path d="M43 288Q156 271 292 284T557 280v41q0 25-25 25H68q-25 0-25-25Z" class="ground"/>
+<path d="M65 102l153-16 162 29 152-32v220l-148 25-164-35-155 24Z" class="paper"/>
+<path d="M218 86v207m162-178v213" class="muted"/>
+<path d="M310 99q66 75 20 114-23 34 28 108h55q-69-75-37-113 49-77-15-110Z" class="bluep"/>
+<path d="M134 263l64-26 12-66 71-17 10 65 85 28 77-58 9-45" class="muted" style="stroke:#238b83;stroke-width:5"/>
+<g transform="translate(130 240) rotate(0) scale(0.6)">
+<rect x="-60" y="-7" width="120" height="88" rx="2" class="goldp o"/>
+<path d="M-70-5L0-60l70 55Z" class="coral o"/>
+<rect x="-14" y="25" width="28" height="56" rx="2" class="teal o"/>
+<rect x="-44" y="13" width="22" height="24" rx="2" class="bluep o"/>
+<rect x="23" y="13" width="22" height="24" rx="2" class="bluep o"/>
+<path d="M-33 13v24m67-24v24" class="a"/>
+</g>
+<g transform="translate(127 190) rotate(0) scale(0.82)">
+<path d="M0 27q-19-21-19-33a19 19 0 1 1 38 0Q19 6 0 27Z" class="teal o"/>
+<circle cx="0" cy="-5" r="6" class="paper"/>
+</g>
+<g transform="translate(345 231) rotate(0) scale(0.64)">
+<path d="M-40 8q40-42 80 0m-81 5h83M-33 7v24m66-24v24" class="a"/>
+</g>
+<path d="M407 150l91-49 18 31-91 49Z" class="blued o"/>
+<path d="M432 161l56-31" class="paper" style="stroke:#fffefd;stroke-width:3"/>
+<g transform="translate(483 119) rotate(-22) scale(0.63)">
+<path d="M-37 5l30-4 25-27 9 3L15 1l34 3v7l-37 3 14 25-9 2-25-24-30 2Z" class="bluep o"/>
+</g>
+<g transform="translate(461 87) rotate(0) scale(0.76)">
+<path d="M0 27q-19-21-19-33a19 19 0 1 1 38 0Q19 6 0 27Z" class="coral o"/>
+<circle cx="0" cy="-5" r="6" class="paper"/>
+</g>
+<g transform="translate(251 262) rotate(0) scale(0.49)">
+<rect x="-4" y="-2" width="8" height="27" rx="1" class="goldd o"/>
+<circle cx="0" cy="-23" r="23" class="green o"/>
+<circle cx="-12" cy="-16" r="13" class="green"/>
+<circle cx="8" cy="-29" r="9" class="greenp"/>
+</g>
+<g transform="translate(290 263) rotate(0) scale(0.43)">
+<rect x="-4" y="-2" width="8" height="27" rx="1" class="goldd o"/>
+<circle cx="0" cy="-23" r="23" class="green o"/>
+<circle cx="-12" cy="-16" r="13" class="green"/>
+<circle cx="8" cy="-29" r="9" class="greenp"/>
+</g>
+<g transform="translate(506 173) rotate(0) scale(0.59)">
+<path d="M0-16Q3-3 15 0Q3 3 0 16Q-3 3-15 0Q-3-3 0-16Z" class="goldp o"/>
+</g>

@@ -1,0 +1,10 @@
+<rect x="56" y="58" width="488" height="284" rx="27" class="bluep"/>
+<g transform="translate(176 200) scale(1)">
+<path d="M-20 -44l-40 20 15 29 18-8v56h54V-3l18 8 15-29-40-20q-20 19-40 0Z" class="blue o"/>
+</g>
+<g transform="translate(424 200) scale(1)">
+<path d="M-20 -44l-40 20 15 29 18-8v56h54V-3l18 8 15-29-40-20q-20 19-40 0Z" class="coral o"/>
+</g>
+<path d="M240 156L354 156M342.9171812132264 149.20506602390142L354 156L342.9171812132264 162.79493397609858" class="teals"/>
+<path d="M355 242L242 242M253.08281878677357 248.79493397609858L242 242L253.08281878677357 235.20506602390142" class="blues"/>
+<rect x="121" y="282" width="358" height="16" rx="8" class="gold o"/>

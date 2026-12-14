@@ -1,0 +1,15 @@
+<rect x="56" y="58" width="488" height="284" rx="27" class="coralp"/>
+<g transform="translate(233 200) scale(1.4)">
+<g transform="translate(0 0) scale(1)">
+<rect x="-78" y="-68" width="156" height="136" rx="8" class="paper"/>
+<path d="M-57 -42v87h116" class="a"/>
+<rect x="-45" y="14" width="22" height="30" rx="2" class="blue o"/>
+<rect x="-13" y="-6" width="22" height="50" rx="2" class="teal o"/>
+<rect x="19" y="-28" width="22" height="72" rx="2" class="gold o"/>
+<path d="M-56 -20H62" class="muted"/>
+</g>
+</g>
+<circle cx="430" cy="175" r="52" class="tealp o"/>
+<g transform="translate(430 175) scale(2.4)">
+<path d="M-10 0l7 8 16-17" class="teals"/>
+</g>

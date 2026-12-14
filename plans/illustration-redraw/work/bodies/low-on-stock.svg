@@ -1,0 +1,9 @@
+<rect x="45" y="46" width="510" height="305" rx="25" class="bluep"/>
+<ellipse cx="300" cy="330" rx="216" ry="14" class="ground"/>
+<rect x="100" y="89" width="400" height="228" rx="9" class="goldp o"/>
+<path d="M110 163h380m-380 75h380m-252 -140v214m130 -214v214" class="a"/>
+<rect x="126" y="178" width="75" height="52" rx="9" class="teal o"/>
+<rect x="386" y="252" width="68" height="55" rx="9" class="coral o"/>
+<rect x="147" y="191" width="34" height="16" rx="9" class="paper"/>
+<rect x="405" y="266" width="26" height="14" rx="9" class="paper"/>
+<path d="M269 123h64m-64 72h64m-64 77h64" class="muted"/>

@@ -1,0 +1,41 @@
+<rect x="43" y="53" width="514" height="293" rx="25" class="tealp"/>
+<path d="M43 288Q156 271 292 284T557 280v41q0 25-25 25H68q-25 0-25-25Z" class="ground"/>
+<g transform="translate(169 211) rotate(0) scale(1.18 1.18)">
+<path d="M-38 80l3-35q3-22 23-25l9-5q8 7 20 2l10 5q14 4 18 22l4 36Z" class="blue o"/>
+<path d="M-10 19q11 14 23 3M-25 56v23" class="a"/>
+<path d="M-24-21q6-15 26-14 20 5 22 27l9 10-8 5Q22 33 2 34q-20-1-25-19Z" class="o" fill="#c98969"/>
+<path d="M-25 3q-10-13-4-21-1-11 11-14 4-11 16-7 10-6 19 3 15 3 12 18 6 11-8 13l-8-13q-12 7-34 6l-1 16Z" class="o" fill="#394455"/>
+<ellipse cx="-21" cy="4" rx="5" ry="7" class="o" fill="#c98969"/>
+<path d="M10-4l8 4" class="a"/>
+<path d="M13 21q5-7 12-4" class="a"/>
+<ellipse cx="12" cy="8" rx="5" ry="3" class="coral"/>
+</g>
+<g transform="translate(450 223) rotate(0) scale(-1 1)">
+<path d="M-38 80l3-35q3-22 23-25l9-5q8 7 20 2l10 5q14 4 18 22l4 36Z" class="violet o"/>
+<path d="M-10 19q11 14 23 3M-25 56v23" class="a"/>
+<circle cx="-22" cy="-27" r="12" class="ink"/>
+<path d="M-24-21q6-15 26-14 20 5 22 27l9 10-8 5Q22 33 2 34q-20-1-25-19Z" class="o" fill="#f3c7a5"/>
+<path d="M-25 2q-8-14-3-25 10-19 34-15 21 3 22 23 5 12-5 13L15-19q-11 12-34 10l-1 13Z" class="o" fill="#394455"/>
+<ellipse cx="-21" cy="4" rx="5" ry="7" class="o" fill="#f3c7a5"/>
+<circle cx="16" cy="-1" r="2.4" class="ink"/>
+<path d="M13 15q5 6 11 0" class="a"/>
+</g>
+<rect x="190" y="79" width="223" height="107" rx="12" class="paper"/>
+<path d="M206 185l-2 16 19-15" class="paper"/>
+<path d="M206 186l-2 15 19-15" class="a"/>
+<path d="M208 186h13" class="a" style="stroke:#fffefd;stroke-width:5"/>
+<path d="M212 142l6-22h16l8 13 22 7q6 3 5 16h-57Z" class="goldd o"/>
+<g transform="translate(279 128) rotate(0) scale(0.9)">
+<path d="M-9-9L9 9M9-9L-9 9" class="corals"/>
+</g>
+<path d="M298 139L323.0 139.0" class="golds"/>
+<path d="M328 139L317.0 144.0 317.0 134.0Z" class="gold"/>
+<path d="M340 122h47v38h-47Z" class="tealp o"/>
+<path d="M348 143l7 7 19-19" class="teals"/>
+<path d="M145 249l32 13 12-35 15 5-6 48-46 3Z" class="blue o"/>
+<path d="M188 228l9-13 14-2 4 7-9 9-4 9Z" class="o" fill="#c98969"/>
+<path d="M339 306l27-12 16 5-7 14-44 10-25-5Z" class="goldd o"/>
+<path d="M310 321l29 3 30-10m-36-14 13 1m-18 5 13 1m-15 3 11 1M222 130l12 1m-14 5 10 1" class="golds"/>
+<path d="M305 324l-21 7m39-9 10 6" class="golds"/>
+<rect x="89" y="298" width="157" height="17" rx="4" class="teal o"/>
+<path d="M96 305h144" class="muted"/>

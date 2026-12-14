@@ -1,0 +1,16 @@
+<rect x="81" y="84" width="438" height="252" rx="24" class="bluep"/>
+<path d="M129 166h141m64 0h137" class="a"/>
+<g transform="translate(155 158) scale(1.04)">
+<rect x="0" y="0" width="83" height="77" rx="8" class="violetp o"/>
+<path d="M7 48h69m-69 12h69m-60 11v5m14-5v5m15-5v5m15-5v5" class="a"/>
+</g>
+<g transform="translate(365 158) scale(1.08)">
+<rect x="0" y="0" width="83" height="77" rx="8" class="teal o"/>
+<path d="M7 48h69m-69 12h69m-60 11v5m14-5v5m15-5v5m15-5v5" class="a"/>
+</g>
+<path d="M267 208h70" class="a"/>
+<path d="M325 201l12 7-12 7z" class="ink"/>
+<g transform="translate(417 130) scale(0.5)">
+<path d="M0-25L5-6l20 6L5 6 0 25-5 6-25 0-5-6z" class="gold o"/>
+</g>
+<path d="M173 193q6-12 14 0m18 13q5-11 13-1" class="violets"/>

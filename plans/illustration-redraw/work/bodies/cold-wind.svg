@@ -1,0 +1,15 @@
+<path d="M72 330H528" class="muted"/>
+<rect x="40" y="46" width="520" height="290" rx="24" class="goldp"/>
+<g transform="translate(354 165) scale(1)">
+<path d="M-61 105V81Q-56 49 -23 49H23Q56 49 61 81V105Z" class="blue o"/>
+<ellipse cx="0" cy="20" rx="35" ry="42" fill="#f3c7a5" class="o"/>
+<path d="M-34 17Q-43-23 -9-28Q30-32 35 1L32 14Q12 8 2-7Q-10 14-34 17Z" class="ink"/>
+<ellipse cx="-12" cy="22" rx="2.6" ry="3" class="ink"/>
+<ellipse cx="13" cy="22" rx="2.6" ry="3" class="ink"/>
+<path d="M-9 41Q0 32 10 41" class="a"/>
+</g>
+<path d="M311 166v-23q5-44 44-43 44 2 44 43v19Z" class="violet o"/>
+<path d="M310 171q52-15 94 0v-17q-40-12-94 0Z" class="violetd o"/>
+<path d="M318 212q34 10 70-4l-4 27-15 4v40h-28v-44l-25-4Z" class="coral o"/>
+<path d="M98 132q58-28 125 0t73 4M82 170q72-30 148 1m-126 43q83-15 146 1" class="blues"/>
+<path d="M153 87v27m-12-20 24 13m-24 1 24-13M218 228v24m-10-18 20 12m-20 0 20-12" class="blues"/>
