@@ -5,12 +5,17 @@ import { NORMAL_RATE, speechService } from '../services/speech'
 export function ListeningModeToggle({ prepareAudio = false }: { prepareAudio?: boolean }) {
   const enabled = useSyncExternalStore(subscribeListeningMode, getListeningMode)
   return (
-    <button type="button" className="btn-secondary" aria-pressed={enabled} aria-label="リスニングモード" onClick={() => {
-      const next = !getListeningMode()
-      if (next && prepareAudio) speechService.prepare?.()
-      saveListeningMode(next)
-    }}>
-      リスニング {enabled ? 'ON' : 'OFF'}
+    <button type="button" className="listening-toggle" aria-pressed={enabled} aria-label="リスニングモード"
+      title={`リスニングモード ${enabled ? 'ON' : 'OFF'}`} onClick={() => {
+        const next = !getListeningMode()
+        if (next && prepareAudio) speechService.prepare?.()
+        saveListeningMode(next)
+      }}>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"
+        strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+        <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+      </svg>
     </button>
   )
 }

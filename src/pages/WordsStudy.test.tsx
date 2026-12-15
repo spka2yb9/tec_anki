@@ -16,6 +16,7 @@ import { unseenWordIds } from '../services/queue'
 import { newCard, Rating, reviewCard } from '../services/srs'
 import { speechService } from '../services/speech'
 import { KEYS } from '../services/storage'
+import { PROGRESS_SYNCED_EVENT } from '../services/sync'
 import { Settings } from './Settings'
 import { WordsStudy } from './WordsStudy'
 
@@ -141,6 +142,19 @@ it('再生の失敗時には回答を記録せず、再試行と離脱時の停�
   expect(speak).toHaveBeenCalledTimes(2)
   unmount()
   expect(speechService.stop).toHaveBeenCalled()
+})
+
+it('同期で進捗を読み直しても同じカードの音声を再生し直さない', async () => {
+  localStorage.setItem(KEYS.settings, JSON.stringify({ newPerDay: 1, reviewsPerDay: 0, listeningMode: true }))
+  const user = userEvent.setup()
+  render(<MemoryRouter><WordsStudy /></MemoryRouter>)
+  await user.click(await screen.findByRole('button', { name: '学習を始める' }))
+  await screen.findByRole('button', { name: '音声を聞く' })
+  expect(speak).toHaveBeenCalledTimes(1)
+  await act(async () => { window.dispatchEvent(new Event(PROGRESS_SYNCED_EVENT)) })
+  await screen.findByRole('button', { name: '音声を聞く' })
+  expect(speak).toHaveBeenCalledTimes(1)
+  expect(speechService.stop).not.toHaveBeenCalled()
 })
 
 it('出題形式を切り替えても通常の復習上限と残りの復習予定を共有する', async () => {

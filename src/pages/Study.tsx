@@ -127,7 +127,8 @@ export function Study({ deck, listening = false, modeControl }: {
     setPlan(next.plan)
     setOffer(next.offer)
     setStarted(next.started)
-    setPrepared(null)
+    // prepared は残す。同じカードなら再マウントせず、同期のたびにリスニング音声を再生し直さない。
+    // 別のカードや回答回数なら ready が外れ、カードの再読込は下の effect が run.session の変化で行う。
     setError('')
   }, [])
 

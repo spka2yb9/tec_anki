@@ -216,6 +216,32 @@
   gap: 0.5rem;
 }
 
+.listening-toggle {
+  display: inline-grid;
+  flex: none;
+  align-self: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  place-items: center;
+  color: var(--ink-500);
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.listening-toggle[aria-pressed='true'] {
+  color: #fff;
+  background: var(--teal);
+  border-color: var(--teal);
+}
+
+/* 進捗の文字行より高くしない。 */
+.study-head .listening-toggle {
+  margin-block: -6px;
+}
+
 .study-progress-text {
   margin: 0;
   color: var(--ink-500);
