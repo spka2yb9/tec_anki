@@ -1,0 +1,173 @@
+.workload-page {
+  --workload-new: var(--blue);
+  --workload-review: var(--teal);
+  --workload-needed: var(--ink-950);
+  --workload-limit: var(--ink-650);
+  --workload-backlog: var(--coral-deep);
+  min-width: 0;
+}
+
+.workload-back { display: inline-block; margin-bottom: .65rem; }
+
+.workload-filters,
+.workload-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1rem;
+}
+
+.workload-filters { justify-content: space-between; margin-bottom: 1rem; }
+.workload-filters .chip { min-height: 44px; }
+.workload-panel { min-width: 0; }
+
+.workload-select {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  color: var(--ink-950);
+  font-weight: 650;
+}
+
+.workload-select select {
+  min-height: 44px;
+  padding: .45rem .65rem;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  background: var(--paper);
+  color: var(--ink-950);
+  font: inherit;
+}
+
+.workload-note { color: var(--ink-650); font-size: .9rem; }
+
+.workload-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: .45rem 0 1rem;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.workload-table th,
+.workload-table td {
+  border-bottom: 1px solid var(--line);
+  padding: .6rem .4rem;
+  text-align: right;
+}
+
+.workload-table th:first-child { text-align: left; }
+.workload-table tbody th { font-weight: 550; }
+
+.workload-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem .9rem;
+  margin: .65rem 0;
+  padding: 0;
+  list-style: none;
+  font-size: .85rem;
+}
+
+.workload-legend li { display: flex; gap: .35rem; align-items: center; }
+.workload-swatch { display: inline-block; flex: none; width: .65rem; height: .65rem; }
+.workload-new { background: var(--workload-new); }
+.workload-review { background: var(--workload-review); }
+.workload-needed { background: var(--workload-needed); }
+.workload-limit { border-top: 2px dashed var(--workload-limit); height: 0; }
+.workload-backlog { background: var(--workload-backlog); border-radius: 50%; }
+.workload-legend .workload-needed { height: 2px; }
+
+.workload-chart {
+  --workload-plot: 10rem;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: .25rem;
+  margin-bottom: 1rem;
+}
+
+.workload-axis {
+  display: flex;
+  height: var(--workload-plot);
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: right;
+  font-size: .72rem;
+  color: var(--ink-650);
+}
+
+.workload-chart-scroll { overflow-x: auto; padding: .25rem .125rem .5rem; }
+.workload-columns { display: grid; }
+
+.workload-column {
+  display: grid;
+  grid-template-rows: var(--workload-plot) auto;
+  min-width: 0;
+  border: 0;
+  border-radius: .25rem;
+  padding: 0 .12rem .3rem;
+  color: var(--ink-950);
+  background: transparent;
+  cursor: pointer;
+}
+
+.workload-column:hover,
+.workload-column[aria-pressed='true'] { background: var(--blue-soft); }
+.workload-column:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+.workload-column-date { padding-top: .3rem; font-size: .7rem; white-space: nowrap; }
+.workload-bars { display: flex; justify-content: center; gap: .15rem; border-bottom: 1px solid var(--line); }
+
+.workload-bar {
+  position: relative;
+  display: flex;
+  width: 80%;
+  max-width: 2.6rem;
+  flex-direction: column-reverse;
+  justify-content: flex-start;
+  margin-inline: auto;
+}
+
+.workload-bar .workload-new,
+.workload-bar .workload-review { display: block; flex: none; }
+
+.workload-bar .workload-needed,
+.workload-bar .workload-limit {
+  position: absolute;
+  inset-inline: -1px;
+}
+
+.workload-bar .workload-needed { height: 2px; }
+
+.workload-bar .workload-backlog {
+  position: absolute;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  transform: translate(-50%, 50%);
+  box-shadow: 0 0 0 1px var(--paper);
+}
+
+.workload-pace-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: .8rem;
+  margin-block: 1rem;
+}
+
+.workload-pace fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0 .75rem .5rem;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+}
+
+.workload-pace legend { padding-inline: .3rem; font-weight: 650; }
+.workload-actions button { min-height: 44px; }
+
+@media (max-width: 420px) {
+  .workload-chart { --workload-plot: 8.5rem; }
+  .workload-table th, .workload-table td { padding-inline: .27rem; }
+  .workload-pace .settings-field { flex-wrap: wrap; }
+}

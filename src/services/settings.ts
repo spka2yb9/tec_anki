@@ -1,4 +1,5 @@
 import { GRAMMAR_KEYS, KEYS, loadJson, saveJson, type DeckKeys } from './storage'
+import { PROGRESS_SYNCED_EVENT } from './sync'
 
 export type Settings = {
   newPerDay: number
@@ -74,5 +75,37 @@ export function getSettings(key: string = KEYS.settings): Settings {
 }
 
 export function saveSettings(key: string, settings: Settings): void {
-  saveJson(key, normalize(settings, key))
+  const limits = normalize(settings, key)
+  const listeningMode = key === KEYS.settings ? storedListeningMode() : undefined
+  saveJson(key, listeningMode === undefined ? limits : { ...limits, listeningMode })
+}
+
+const LISTENING_MODE_CHANGED = 'anki-listening-mode-changed'
+
+function storedListeningMode(): boolean | undefined {
+  const settings = loadJson<{ listeningMode?: unknown } | null>(KEYS.settings, null)
+  return typeof settings?.listeningMode === 'boolean' ? settings.listeningMode : undefined
+}
+
+export function getListeningMode(): boolean {
+  return storedListeningMode() ?? false
+}
+
+export function saveListeningMode(listeningMode: boolean): void {
+  saveJson(KEYS.settings, { ...getSettings(KEYS.settings), listeningMode })
+  window.dispatchEvent(new Event(LISTENING_MODE_CHANGED))
+}
+
+export function subscribeListeningMode(onChange: () => void): () => void {
+  const onStorage = (event: StorageEvent) => {
+    if (event.key === KEYS.settings || event.key === null) onChange()
+  }
+  window.addEventListener(LISTENING_MODE_CHANGED, onChange)
+  window.addEventListener(PROGRESS_SYNCED_EVENT, onChange)
+  window.addEventListener('storage', onStorage)
+  return () => {
+    window.removeEventListener(LISTENING_MODE_CHANGED, onChange)
+    window.removeEventListener(PROGRESS_SYNCED_EVENT, onChange)
+    window.removeEventListener('storage', onStorage)
+  }
 }

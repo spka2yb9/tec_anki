@@ -16,7 +16,8 @@ export function Layout() {
   const { pathname, hash } = useLocation()
 
   useEffect(() => {
-    const title = pathname === '/grammar/list' ? '文法一覧'
+    const title = pathname === '/settings/workload' ? '復習負荷予測'
+      : pathname === '/grammar/list' ? '文法一覧'
       : pathname.startsWith('/grammar') ? 'Grammar Anki'
       : pathname.startsWith('/study') ? 'Words Anki' : ''
     document.title = title ? `${title} | Anki Card` : 'Anki Card'

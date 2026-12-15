@@ -46,6 +46,13 @@ describe('today queue', () => {
     expect(rest).not.toContain(first)
   })
 
+  it('keeps imported New cards in the original introduction order', () => {
+    const [first, second] = unseenWordIds({})
+    const cards = { [first]: card(first, State.New, NOW) }
+    expect(unseenWordIds(cards).slice(0, 2)).toEqual([first, second])
+    expect(dueReviewIds(cards, NOW)).toEqual([])
+  })
+
   it('applies daily limits to reviews and new cards', () => {
     const cards: Record<string, StoredCard> = {}
     for (let i = 0; i < 10; i += 1) cards[`due${i}`] = card(`due${i}`, State.Review, NOW - i * 1000)

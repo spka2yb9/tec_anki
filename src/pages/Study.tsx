@@ -15,6 +15,7 @@ import { sessionIds, type TodayPlan } from '../services/studyPlan'
 import { loadJson, saveJson, type DeckKeys } from '../services/storage'
 import { flushPush, PROGRESS_SYNCED_EVENT } from '../services/sync'
 import { NORMAL_RATE, speechService } from '../services/speech'
+import { ListeningPrompt } from '../components/ListeningMode'
 
 const STUDY_SAVED_EVENT = 'anki-study-saved'
 
@@ -50,21 +51,49 @@ function readStudy(deck: StudyDeck, now = new Date()) {
   const saved = loadJson<SavedStudy | null>(deck.keys.session, null)
   const settings = getSettings(deck.keys.settings)
   const daily = todayStat(now, deck.keys.daily)
-  const calculated = deck.plan(cards, settings, daily, now.getTime())
-  const plan = { ...calculated, reviewIds: calculated.reviewIds.filter(deck.hasCard) }
-  const canRepeat = !deck.limitRepeats || daily.reviews < settings.reviewsPerDay
+  const knownCards = Object.fromEntries(Object.entries(cards).filter(([id]) => deck.hasCard(id)))
+  const regularPlan = deck.plan(knownCards, settings, daily, now.getTime())
+  const additional = saved?.date === date ? saved.additional : undefined
+  const activeLimits = additional === 'completed' ? undefined : additional
+  const planAdditional = (limits: Settings): TodayPlan => {
+    const plan = deck.plan(knownCards, limits, daily, now.getTime())
+    // 文法の通常出題で復習量に応じて抑えた新規も、追加枠では前提順に出す。
+    return { ...plan, newIds: plan.resumableNewIds ?? plan.newIds }
+  }
+  const plan = activeLimits ? planAdditional(activeLimits) : regularPlan
+  const canRepeat = !deck.limitRepeats || daily.reviews < (activeLimits ?? settings).reviewsPerDay
   const resumed = resumeStudy(saved, plan, date, cards, deck.hasCard, canRepeat, now.getTime())
-  // 一通り出題し終えたセッションは完了画面を挟まず、その時点の計画で次を始める。
-  const run = resumed.session.finished && resumed.session.total > 0
-    ? { session: startSession(sessionIds(plan)), revealed: false }
-    : resumed
-  return { date, cards, run, plan, started: !deck.startNote || saved?.date === date }
+  let run: StudyRun = { ...resumed, additional }
+  if (run.session.finished) {
+    if (activeLimits) {
+      run = { ...run, additional: 'completed' }
+    } else if (sessionIds(regularPlan).length > 0) {
+      // 文法では、復習を終えると通常の新規枠が出題できる場合がある。
+      run = { ...run, session: startSession(sessionIds(regularPlan)) }
+    }
+  }
+
+  let offer: { limits: Settings; plan: TodayPlan } | null = null
+  if (run.session.finished && !run.additional && daily.newCards + daily.reviews > 0) {
+    const limits = {
+      newPerDay: daily.newCards + Math.floor(settings.newPerDay / 3),
+      reviewsPerDay: daily.reviews + Math.floor(settings.reviewsPerDay / 3),
+    }
+    const extraPlan = planAdditional(limits)
+    if (sessionIds(extraPlan).length > 0) offer = { limits, plan: extraPlan }
+  }
+  return { date, cards, run, plan: regularPlan, offer, started: !deck.startNote || saved?.date === date }
 }
 
-export function Study({ deck }: { deck: StudyDeck }) {
+export function Study({ deck, listening = false, modeControl }: {
+  deck: StudyDeck
+  listening?: boolean
+  modeControl?: ReactNode
+}) {
   const [initial] = useState(() => readStudy(deck))
   const [run, setRun] = useState(initial.run)
   const [plan, setPlan] = useState(initial.plan)
+  const [offer, setOffer] = useState(initial.offer)
   const [started, setStarted] = useState(initial.started)
   const [prepared, setPrepared] = useState<{
     id: string; answered: number; card: StoredCard; grades: Record<ReviewGrade, GradePreview>
@@ -77,33 +106,32 @@ export function Study({ deck }: { deck: StudyDeck }) {
   const dateRef = useRef(initial.date)
   const answering = useRef(false)
   const { session, revealed } = run
+  const isAdditional = Boolean(run.additional && run.additional !== 'completed')
   const currentId = started ? session.current : null
   const waitUntil = session.waitUntil
   const ready = prepared?.id === currentId && prepared.answered === session.answered ? prepared : null
   const content = currentId ? deck.presentation(currentId, ready?.card) : undefined
+  const listeningPrompt = listening && !revealed ? content?.audio : undefined
 
   const saveRun = useCallback((next: StudyRun) => {
     runRef.current = next
     setRun(next)
     saveJson(deck.keys.session, snapshotStudy(next, dateRef.current, cardsRef.current))
-    if (next.session.finished) {
-      const now = new Date()
-      setPlan(deck.plan(cardsRef.current, getSettings(deck.keys.settings), todayStat(now, deck.keys.daily), now.getTime()))
-      flushPush()
-    }
   }, [deck])
 
-  const refresh = useCallback(() => {
-    const next = readStudy(deck)
+  const applyStudy = useCallback((next: ReturnType<typeof readStudy>) => {
     dateRef.current = next.date
     cardsRef.current = next.cards
     runRef.current = next.run
     setRun(next.run)
     setPlan(next.plan)
+    setOffer(next.offer)
     setStarted(next.started)
     setPrepared(null)
     setError('')
-  }, [deck])
+  }, [])
+
+  const refresh = useCallback(() => applyStudy(readStudy(deck)), [applyStudy, deck])
 
   useEffect(() => {
     const onProgress = (event: Event) => {
@@ -139,7 +167,7 @@ export function Study({ deck }: { deck: StudyDeck }) {
 
   const advanceWaiting = useCallback(() => {
     if (dateRef.current !== dateString(new Date())) return refresh()
-    saveRun({ session: continueNow(runRef.current.session), revealed: false })
+    saveRun({ ...runRef.current, session: continueNow(runRef.current.session), revealed: false })
   }, [refresh, saveRun])
 
   useEffect(() => {
@@ -157,16 +185,18 @@ export function Study({ deck }: { deck: StudyDeck }) {
     saveRun({ ...runRef.current, revealed: true })
   }, [refresh, saveRun])
 
-  const restart = useCallback(() => {
+  const start = useCallback((mode: 'regular' | 'additional' = 'regular') => {
     const next = readStudy(deck)
-    dateRef.current = next.date
-    cardsRef.current = next.cards
-    setPlan(next.plan)
-    setStarted(true)
-    setPrepared(null)
-    setError('')
-    saveRun({ session: startSession(sessionIds(next.plan)), revealed: false })
-  }, [deck, saveRun])
+    if (mode === 'additional') {
+      if (!next.offer) return applyStudy(next)
+      const { plan, limits } = next.offer
+      next.run = { session: startSession(sessionIds(plan)), revealed: false, additional: limits }
+      next.offer = null
+    }
+    if (listening && !next.run.session.finished && !next.run.revealed) speechService.prepare?.()
+    applyStudy({ ...next, started: true })
+    saveRun(next.run)
+  }, [applyStudy, deck, listening, saveRun])
 
   const rate = useCallback(async (grade: ReviewGrade) => {
     if (!ready || !revealed || answering.current) return
@@ -175,15 +205,8 @@ export function Study({ deck }: { deck: StudyDeck }) {
     if (date !== dateRef.current) return refresh()
     const keys = deck.keys
     const id = ready.id
-    const current = getCards(keys.cards)[id]
-    const daily = todayStat(at, keys.daily)
-    const settings = getSettings(keys.settings)
     const wasNew = isNew(ready.card)
-    if (
-      cardRevision(current) !== cardRevision(ready.card) ||
-      (wasNew && daily.newCards >= settings.newPerDay) ||
-      (!wasNew && deck.limitRepeats && daily.reviews >= settings.reviewsPerDay)
-    ) return refresh()
+    if (listening) speechService.prepare?.()
 
     answering.current = true
     setBusy(true)
@@ -191,20 +214,34 @@ export function Study({ deck }: { deck: StudyDeck }) {
     try {
       const next = await reviewCard(ready.card, grade, at)
       const cards = getCards(keys.cards)
-      if (cardRevision(cards[id]) !== cardRevision(current)) return refresh()
+      const daily = todayStat(at, keys.daily)
+      const active = runRef.current
+      const additional = active.additional
+      const settings = additional && additional !== 'completed' ? additional : getSettings(keys.settings)
+      if (
+        cardRevision(cards[id]) !== cardRevision(ready.card) ||
+        (wasNew && daily.newCards >= settings.newPerDay) ||
+        (!wasNew && deck.limitRepeats && daily.reviews >= settings.reviewsPerDay)
+      ) return refresh()
       cardsRef.current = { ...cards, [id]: next }
       saveCards(cardsRef.current, keys.cards)
       const stat = recordReview(grade, wasNew, at, keys.daily)
       recordStudyDay(date, keys.studyDays)
       const limited = deck.limitRepeats && stat.reviews >= settings.reviewsPerDay
       const delta = limited ? null : requeueAfterMs(next, at.getTime())
-      const active = runRef.current.session
       const remaining = limited ? {
-        ...active, learning: [], queue: active.queue.filter((cardId) => !cardsRef.current[cardId]),
-      } : active
-      saveRun({ session: completeCard(remaining, delta === null ? null : at.getTime() + delta, at.getTime()), revealed: false })
-      // 一通り出題し終えたら「もう一度」と同じく次のセッションへ進む。計画が空なら「出題するカードがありません」で止まる。
-      if (runRef.current.session.finished) restart()
+        ...active.session,
+        learning: [],
+        queue: active.session.queue.filter((cardId) => {
+          const card = cardsRef.current[cardId]
+          return !card || isNew(card)
+        }),
+      } : active.session
+      saveRun({ ...active, session: completeCard(remaining, delta === null ? null : at.getTime() + delta, at.getTime()), revealed: false })
+      if (runRef.current.session.finished) {
+        start()
+        flushPush()
+      }
       setTick(Date.now())
       window.dispatchEvent(new CustomEvent(STUDY_SAVED_EVENT, { detail: keys.session }))
     } catch {
@@ -213,11 +250,12 @@ export function Study({ deck }: { deck: StudyDeck }) {
       answering.current = false
       setBusy(false)
     }
-  }, [deck, ready, refresh, restart, revealed, saveRun])
+  }, [deck, listening, ready, refresh, revealed, saveRun, start])
 
   const audio = content?.audio
   useEffect(() => {
     if (!ready) return
+    let playedFromKeyboard = false
     const onKey = (e: KeyboardEvent) => {
       if (
         e.repeat || e.metaKey || e.ctrlKey || e.altKey || e.defaultPrevented ||
@@ -231,7 +269,8 @@ export function Study({ deck }: { deck: StudyDeck }) {
       if (!revealed) return
       if (audio && e.key.toLowerCase() === 'r') {
         e.preventDefault()
-        void speechService.speak(audio, { rate: NORMAL_RATE })
+        playedFromKeyboard = true
+        void Promise.resolve(speechService.speak(audio, { rate: NORMAL_RATE })).catch(() => {})
       }
       const found = RATING_BUTTONS.find((button) => button.key === e.key)
       if (found) {
@@ -240,18 +279,32 @@ export function Study({ deck }: { deck: StudyDeck }) {
       }
     }
     window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      if (playedFromKeyboard) speechService.stop()
+    }
   }, [audio, ready, revealed, rate, reveal])
 
-  if (!started || session.total === 0) {
+  if (!started || session.finished) {
+    const additionalCompleted = run.additional === 'completed' && session.finished
+    let title = session.finished ? '出題するカードがありません' : '今日の学習'
+    if (offer) title = '今日の学習が完了しました'
+    if (additionalCompleted) title = '今日の追加学習が完了しました'
     return (
       <section className="page study-page" aria-label={deck.title}>
         <div className="study-complete">
-          <h2>{session.total ? '今日の学習' : '出題するカードがありません'}</h2>
-          {deck.startNote?.(plan)}
+          <h2>{title}</h2>
+          {offer ? (
+            <p>追加で新規 {offer.plan.newIds.length}枚・復習 {offer.plan.reviewIds.length}枚を学習できます。</p>
+          ) : !additionalCompleted && deck.startNote?.(plan)}
           <div className="home-actions">
-            {session.total > 0 && (
-              <button type="button" className="btn-primary btn-large" onClick={restart}>
+            {offer && (
+              <button type="button" className="btn-primary btn-large" onClick={() => start('additional')}>
+                追加学習を始める
+              </button>
+            )}
+            {!session.finished && (
+              <button type="button" className="btn-primary btn-large" onClick={() => start()}>
                 学習を始める
               </button>
             )}
@@ -259,6 +312,7 @@ export function Study({ deck }: { deck: StudyDeck }) {
             {deck.progressLink && (
               <Link className="btn-secondary btn-large" to={deck.progressLink.to}>{deck.progressLink.label}</Link>
             )}
+            {modeControl}
           </div>
         </div>
       </section>
@@ -274,11 +328,12 @@ export function Study({ deck }: { deck: StudyDeck }) {
     <section className="page study-page" aria-label={deck.title}>
       <div className="study-head">
         <div className="study-progress-text">
-          <span>残り {remaining}枚 ・ {session.answered}回回答</span>
+          <span>{isAdditional && '追加学習 ・ '}残り {remaining}枚 ・ {session.answered}回回答</span>
           {deck.progressLink && (
             <Link className="study-progress-link" to={deck.progressLink.to}>{deck.progressLink.label}</Link>
           )}
         </div>
+        {modeControl}
       </div>
       <div className="study-progress" role="progressbar" aria-label="セッションの進捗" aria-valuenow={Math.round(progress)} aria-valuemin={0} aria-valuemax={100}>
         <span style={{ width: `${progress}%` }} />
@@ -290,7 +345,10 @@ export function Study({ deck }: { deck: StudyDeck }) {
           <p className="study-wait-label">学習ステップの待ち時間です</p>
           <p className="study-wait-time">{Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}</p>
           <p className="study-wait-note">あと{seconds}秒で次のカードを出します。待たずに続けることもできます。</p>
-          <button type="button" className="btn-primary" onClick={advanceWaiting}>今すぐ続ける</button>
+          <button type="button" className="btn-primary" onClick={() => {
+            if (listening) speechService.prepare?.()
+            advanceWaiting()
+          }}>今すぐ続ける</button>
         </div>
       ) : !content || !ready ? (
         error ? <button type="button" className="btn-secondary" onClick={refresh}>もう一度読み込む</button> :
@@ -298,10 +356,10 @@ export function Study({ deck }: { deck: StudyDeck }) {
       ) : (
         <article key={`${currentId}:${session.answered}`} className={`study-card${revealed ? ' revealed' : ''}`}>
           <div className="study-front">
-            {content.front}
+            {listeningPrompt ? <ListeningPrompt text={listeningPrompt} /> : content.front}
             {!revealed && (
               <>
-                <p className="study-front-hint">{content.hint}</p>
+                {!listeningPrompt && <p className="study-front-hint">{content.hint}</p>}
                 <button type="button" className="btn-primary btn-large study-reveal" onClick={reveal}>
                   答えを表示 <span className="study-key">Space</span>
                 </button>

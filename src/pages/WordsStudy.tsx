@@ -1,10 +1,13 @@
+import { useSyncExternalStore } from 'react'
 import { findWord } from '../content/vocabulary'
 import { vocabularyIllustrations } from '../content/vocabulary/illustrations'
 import { AudioButton } from '../components/AudioButton'
 import { ExampleSentence } from '../components/ExampleSentence'
 import { VocabularyMemoryImage } from '../components/VocabularyMemoryImage'
+import { ListeningModeToggle } from '../components/ListeningMode'
 import { KEYS } from '../services/storage'
 import { buildTodayPlan } from '../services/queue'
+import { getListeningMode, subscribeListeningMode } from '../services/settings'
 import { Study, type StudyDeck } from './Study'
 
 const deck: StudyDeck = {
@@ -56,5 +59,6 @@ const deck: StudyDeck = {
 }
 
 export function WordsStudy() {
-  return <Study deck={deck} />
+  const listening = useSyncExternalStore(subscribeListeningMode, getListeningMode)
+  return <Study deck={deck} listening={listening} modeControl={<ListeningModeToggle prepareAudio />} />
 }

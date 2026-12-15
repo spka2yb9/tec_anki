@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { todayString } from './dates'
+import { getListeningMode, getSettings } from './settings'
 import type { StoredCard } from './srs'
 import { GRAMMAR_KEYS, KEYS, resetProgress } from './storage'
 import { noteProgressWrite, pull, push, signedIn, signIn } from './sync'
@@ -104,6 +105,31 @@ function daily(count: number) {
 describe('Gistでの進捗同期', () => {
   beforeEach(() => switchDevice())
   afterEach(() => vi.unstubAllGlobals())
+
+  it('旧形式のGistでは通常モードを使い、切り替え後は進捗とともに別端末で復元する', async () => {
+    const settings = { newPerDay: 7, reviewsPerDay: 90 }
+    const cards = { apple: card('apple') }
+    const legacy = { [KEYS.settings]: JSON.stringify(settings), [KEYS.cards]: JSON.stringify(cards) }
+    const gist = installGist({ [FILE]: wordFile(legacy) })
+    await pull()
+    expect(getListeningMode()).toBe(false)
+    write(KEYS.settings, { ...settings, listeningMode: true })
+    await push()
+
+    gist.legacyWrite(legacy)
+    switchDevice()
+    await pull()
+    expect(getListeningMode()).toBe(true)
+    expect(getSettings()).toEqual(settings)
+    expect(read(KEYS.cards)).toEqual(cards)
+
+    write(KEYS.settings, { ...settings, listeningMode: false })
+    await push()
+    switchDevice()
+    await pull()
+    expect(getListeningMode()).toBe(false)
+    expect(read(KEYS.cards)).toEqual(cards)
+  })
 
   it('既存の認証と単語だけの旧形式から移行し、別端末で両方の進捗とセッションを復元する', async () => {
     const words = { apple: card('apple') }

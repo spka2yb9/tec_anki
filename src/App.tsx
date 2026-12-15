@@ -12,6 +12,7 @@ const WordsProgress = lazy(() => import('./pages/WordsProgress').then((module) =
 const Words = lazy(() => import('./pages/Words').then((module) => ({ default: module.Words })))
 const Stats = lazy(() => import('./pages/Stats').then((module) => ({ default: module.Stats })))
 const Settings = lazy(() => import('./pages/Settings').then((module) => ({ default: module.Settings })))
+const WorkloadForecast = lazy(() => import('./pages/WorkloadForecast').then((module) => ({ default: module.WorkloadForecast })))
 
 function NotFound() {
   return (
@@ -40,6 +41,7 @@ function App() {
           <Route path="words" element={<Words />} />
           <Route path="stats" element={<Stats />} />
           <Route path="settings" element={<Settings />} />
+          <Route path="settings/workload" element={<WorkloadForecast />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

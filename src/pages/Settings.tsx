@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import {
   getSettings,
   saveSettings,
@@ -10,6 +11,7 @@ import { getCards } from '../services/cards'
 import { todayStat } from '../services/daily'
 import { estimateIntroductionDays, unseenCards } from '../services/studyEstimate'
 import { SyncPanel } from '../components/SyncPanel'
+import { ListeningModeToggle } from '../components/ListeningMode'
 import { PROGRESS_SYNCED_EVENT } from '../services/sync'
 
 const number = (value: number) => value.toLocaleString()
@@ -49,6 +51,12 @@ export function Settings() {
             />
           )
         })}
+      </section>
+
+      <section className="panel" aria-labelledby="workload-link-title">
+        <h2 id="workload-link-title">復習負荷予測</h2>
+        <p>今の学習ペースで今後どのくらい復習が必要になるか、設定を変えた場合と比較できます。</p>
+        <Link className="btn-secondary" to="/settings/workload">復習負荷予測を見る</Link>
       </section>
 
       <SyncPanel />
@@ -127,6 +135,7 @@ function StudyLimitForm({ deck, initial, remaining, doneToday }: {
       <div className="settings-actions">
         <button className="btn-secondary" type="submit">保存</button>
         {saved && <span className="settings-saved" role="status">保存しました</span>}
+        {deck.deck === 'words' && <ListeningModeToggle />}
       </div>
     </form>
   )

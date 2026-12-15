@@ -12,7 +12,7 @@ import { DefaultScheduler, Rating, State, type Grade } from 'ts-fsrs'
 export { Rating, State }
 export type ReviewGrade = Grade
 
-type Scheduler = Awaited<ReturnType<typeof DefaultScheduler>>
+type Scheduler = Awaited<ReturnType<typeof DefaultScheduler<typeof VERSION>>>
 
 /** ts-fsrs のバージョン差(stabilityFast の有無など)を吸収する構造的カード型。 */
 type SerializableCard = {
@@ -32,13 +32,14 @@ type SerializableCard = {
 
 /** 実装した FSRS のバージョン。 */
 const VERSION = 'FSRS-6'
+export const TARGET_RETENTION = 0.9
 
 let schedulerPromise: Promise<Scheduler> | undefined
 
 function getScheduler(): Promise<Scheduler> {
   return (schedulerPromise ??= DefaultScheduler({
     version: VERSION,
-    desiredRetention: 0.9,
+    desiredRetention: TARGET_RETENTION,
     enableShortTerm: true,
     learningSteps: ['1m', '10m'],
     relearningSteps: ['10m'],
@@ -64,11 +65,13 @@ export type StoredCard = {
 
 export type CardMap = Record<string, StoredCard>
 
-function serialize(card: SerializableCard): StoredCard {
+export type SchedulerCard = Omit<StoredCard, 'dueAt' | 'lastReviewAt'> & { dueAt: Date; lastReviewAt: Date | null }
+
+function schedulerCard(card: SerializableCard): SchedulerCard {
   return {
     cardId: String(card.cardId),
-    dueAt: new Date(card.dueAt).toISOString(),
-    lastReviewAt: card.lastReviewAt ? new Date(card.lastReviewAt).toISOString() : null,
+    dueAt: card.dueAt,
+    lastReviewAt: card.lastReviewAt ?? null,
     state: card.state,
     scheduleStatus: (card as { scheduleStatus?: string }).scheduleStatus,
     stability: card.stability,
@@ -80,7 +83,11 @@ function serialize(card: SerializableCard): StoredCard {
   }
 }
 
-function deserialize(stored: StoredCard): SerializableCard {
+export function storeScheduledCard(card: SchedulerCard): StoredCard {
+  return { ...card, dueAt: card.dueAt.toISOString(), lastReviewAt: card.lastReviewAt?.toISOString() ?? null }
+}
+
+export function restoreScheduledCard(stored: StoredCard): SchedulerCard {
   // 古い保存データの state から、現在のスケジューラーが要求する保存状態を補う。
   const status = stored.state === State.New ? 'new' : stored.state === State.Review ? 'review' : 'learning'
   return {
@@ -93,8 +100,7 @@ function deserialize(stored: StoredCard): SerializableCard {
 
 /** 新規カードを作る(まだ学習していない語)。 */
 export async function newCard(id: string, now: Date = new Date()): Promise<StoredCard> {
-  const scheduler = await getScheduler()
-  return serialize(scheduler.newCard({ now, cardId: id } as never))
+  return storeScheduledCard((await getCardScheduler()).newCard(id, now))
 }
 
 export type GradePreview = {
@@ -113,7 +119,7 @@ export async function previewGrades(
 ): Promise<Record<ReviewGrade, GradePreview>> {
   const scheduler = await getScheduler()
   const out = {} as Record<ReviewGrade, GradePreview>
-  for (const item of scheduler.preview({ card: deserialize(card) as never, now })) {
+  for (const item of scheduler.preview({ card: restoreScheduledCard(card) as never, now })) {
     const grade = item.grade as ReviewGrade
     const dueAt = new Date(item.card.dueAt)
     out[grade] = { grade, dueAt, label: formatInterval(now, dueAt) }
@@ -123,16 +129,31 @@ export async function previewGrades(
 
 /** 回答を反映した新しいカードを返す。 */
 export async function reviewCard(card: StoredCard, grade: ReviewGrade, now: Date = new Date()): Promise<StoredCard> {
-  const scheduler = await getScheduler()
-  return serialize(scheduler.review({ card: deserialize(card) as never, grade, now }).card)
+  return storeScheduledCard((await getCardScheduler()).review(restoreScheduledCard(card), grade, now))
 }
 
-export function isNew(card: StoredCard): boolean {
+/** 予測からも同じスケジューラーを使い、カード1枚ごとの非同期処理を省く。 */
+export async function getCardScheduler() {
+  const scheduler = await getScheduler()
+  return {
+    newCard: (id: string, now: Date) => schedulerCard(scheduler.newCard({ now, cardId: id } as never)),
+    review: (card: SchedulerCard, grade: ReviewGrade, now: Date) =>
+      schedulerCard(scheduler.review({ card: card as never, grade, now }).card),
+    retrievability(card: SchedulerCard, now: Date) {
+      if (isNew(card)) return 0
+      const previous = card.lastReviewAt ?? card.dueAt
+      const elapsed = Math.max(0, scheduler.chrono.difference(previous, now))
+      return scheduler.model.forgettingCurve(card, elapsed)
+    },
+  }
+}
+
+export function isNew(card: Pick<StoredCard, 'state'>): boolean {
   return card.state === State.New
 }
 
 /** 学習ステップ中(Learning / Relearning)か。 */
-export function isLearningState(card: StoredCard): boolean {
+export function isLearningState(card: Pick<StoredCard, 'state'>): boolean {
   return card.state === State.Learning || card.state === State.Relearning
 }
 
@@ -145,9 +166,9 @@ export function isDue(card: StoredCard, now: number): boolean {
  * 学習ステップ中のカードを同じセッションに戻すか。
  * 10分・1分のような短い待ちだけを対象にし、日単位の復習カードはセッションから外す。
  */
-export function requeueAfterMs(card: StoredCard, now: number): number | null {
+export function requeueAfterMs(card: Pick<StoredCard | SchedulerCard, 'state' | 'dueAt'>, now: number): number | null {
   if (!isLearningState(card)) return null
-  const due = new Date(card.dueAt).getTime()
+  const due = typeof card.dueAt === 'string' ? Date.parse(card.dueAt) : card.dueAt.getTime()
   const delta = due - now
   if (delta <= 0) return 0
   return delta < 86_400_000 ? delta : null

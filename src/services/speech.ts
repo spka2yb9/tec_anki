@@ -5,10 +5,13 @@
 export type SpeechOptions = {
   locale?: string
   rate?: number
+  onPlaybackStart?: () => void
 }
 
 export interface SpeechService {
   isSupported(): boolean
+  /** ユーザー操作の同期区間で音声出力を開く。 */
+  prepare?(): void
   /** 再生開始。既存の再生は停止する。終了(またはキャンセル)時に resolve。 */
   speak(text: string, options?: SpeechOptions): Promise<void>
   stop(): void
@@ -27,6 +30,7 @@ const WAKE_AFTER_IDLE_MS = 10_000
 const WAKE_SECONDS = 0.2
 // 完全な無音(0)では出力が再開しないため、聞こえない程度(約 -80dB)の値を入れる。
 const WAKE_LEVEL = 1e-4
+const AUDIO_RESUME_TIMEOUT_MS = 1_200
 
 class WebSpeechService implements SpeechService {
   private current: { utterance: SpeechSynthesisUtterance; finish: () => void } | null = null
@@ -50,11 +54,11 @@ class WebSpeechService implements SpeechService {
   }
 
   speak(text: string, options: SpeechOptions = {}): Promise<void> {
-    if (!this.isSupported()) return Promise.resolve()
+    if (!this.isSupported()) return Promise.reject(new Error('Web Speech is unavailable'))
     const { locale = DEFAULT_LOCALE, rate = NORMAL_RATE } = options
     // ページ間で残った一時停止状態を毎回リセットする。
     this.stop()
-    return new Promise((resolve) => {
+    return new Promise((resolve, reject) => {
       const utterance = new SpeechSynthesisUtterance(text)
       utterance.lang = locale
       utterance.rate = rate
@@ -62,27 +66,33 @@ class WebSpeechService implements SpeechService {
       if (voice) utterance.voice = voice
 
       let settled = false
-      const finish = () => {
+      const finish = (error?: Error) => {
         if (settled) return
         settled = true
         if (this.current?.utterance === utterance) this.current = null
-        resolve()
+        if (error) reject(error)
+        else resolve()
       }
-      utterance.onend = finish
-      utterance.onerror = finish
+      utterance.onstart = () => options.onPlaybackStart?.()
+      utterance.onend = () => finish()
+      utterance.onerror = (event) => finish(new Error(`Web Speech: ${event.error}`))
       this.current = { utterance, finish }
-      window.speechSynthesis.resume()
-      window.speechSynthesis.speak(utterance)
+      try {
+        window.speechSynthesis.resume()
+        window.speechSynthesis.speak(utterance)
+      } catch (error) {
+        finish(new Error('Web Speech playback failed', { cause: error }))
+      }
     })
   }
 
   stop(): void {
     const current = this.current
     this.current = null
-    if (this.isSupported()) window.speechSynthesis.cancel()
     // ブラウザによって cancel() 後に end/error が発火しないため、
     // 待機中の UI を必ず idle に戻す。
     current?.finish()
+    if (this.isSupported()) window.speechSynthesis.cancel()
   }
 }
 
@@ -93,6 +103,8 @@ type WorkerMessage =
   | { op: 'done'; id: number }
   | { op: 'error'; id?: number; message: string }
 
+type Playback = { finish: (error?: Error) => void; source?: AudioBufferSourceNode }
+
 class HeartSpeechService implements SpeechService {
   private readonly fallback = new WebSpeechService()
   private worker: Worker | null = null
@@ -101,7 +113,7 @@ class HeartSpeechService implements SpeechService {
   private lastId = 0
   /** 合成中の発話。ワーカーから届く音声チャンクを集める。 */
   private job: { id: number; chunks: Float32Array<ArrayBuffer>[]; done: (error?: string) => void } | null = null
-  private current: { finish: () => void; source?: AudioBufferSourceNode } | null = null
+  private current: Playback | null = null
   /** 最後に再生が終わった時刻(performance.now())。 */
   private lastPlayedAt = -Infinity
 
@@ -117,14 +129,14 @@ class HeartSpeechService implements SpeechService {
     return this.heartSupported() || this.fallback.isSupported()
   }
 
-  /** 初回の再生時にワーカーを起動し、エンジン・重み・辞書を読み込む(読み込み失敗も記憶する)。 */
+  /** 初回の再生時にワーカーを起動し、エンジン・重み・辞書を読み込む。 */
   private load(): Promise<void> {
-    this.ready ??= new Promise((resolve, reject) => {
+    this.ready ??= new Promise<void>((resolve, reject) => {
       const worker = new Worker(`${HEART_URL}paradee-worker.mjs`, { type: 'module' })
-      // ワーカーが使えなくなったら、以降の発話はすべて fallback に回す。
       const fail = (message: string) => {
         worker.terminate()
         this.worker = null
+        this.ready = null
         reject(new Error(message))
         this.job?.done(message)
       }
@@ -139,8 +151,15 @@ class HeartSpeechService implements SpeechService {
         else if (data.op === 'error') job.done(data.message)
       }
       // 全辞書を最初に読む。PWA でプリキャッシュ済みなら追加の通信は発生しない。
-      worker.postMessage({ op: 'load', model: 'v2f_lite', lexicon: 'full' })
       this.worker = worker
+      try {
+        worker.postMessage({ op: 'load', model: 'v2f_lite', lexicon: 'full' })
+      } catch {
+        fail('mesm-tts worker failed to initialize')
+      }
+    }).catch((error: unknown) => {
+      if (!this.worker) this.ready = null
+      throw error
     })
     return this.ready
   }
@@ -163,35 +182,74 @@ class HeartSpeechService implements SpeechService {
     })
   }
 
+  private audioContext(): AudioContext {
+    // iOS で Web Audio がマナーモードに従って無音になるのを防ぐ(Safari 17+)。
+    const session = (navigator as Navigator & { audioSession?: { type: string } }).audioSession
+    if (session) session.type = 'playback'
+    if (!this.ctx || this.ctx.state === 'closed') this.ctx = new AudioContext()
+    return this.ctx
+  }
+
+  prepare(): void {
+    if (!this.heartSupported()) return
+    try {
+      void this.audioContext().resume().catch(() => {})
+    } catch {
+      // 再生時に端末の音声へフォールバックする。
+    }
+  }
+
+  private async resumeContext(ctx: AudioContext): Promise<void> {
+    if (ctx.state === 'running') return
+    let timer: ReturnType<typeof setTimeout> | undefined
+    try {
+      await Promise.race([
+        ctx.resume(),
+        new Promise<never>((_, reject) => {
+          timer = setTimeout(() => reject(new Error('Audio playback requires a user gesture')), AUDIO_RESUME_TIMEOUT_MS)
+        }),
+      ])
+    } finally {
+      clearTimeout(timer)
+    }
+  }
+
   speak(original: string, options: SpeechOptions = {}): Promise<void> {
     // 出だしが途切れることがあるため、先頭に半角スペースを入れて読み上げる。
     const text = ` ${original}`
     this.stop()
     if (!this.heartSupported()) return this.fallback.speak(text, options)
-    // 自動再生の制限を避けるため、ユーザー操作の同期区間で AudioContext を用意する。
-    // iOS で Web Audio がマナーモードに従って無音になるのを防ぐ(Safari 17+)。
-    const session = (navigator as Navigator & { audioSession?: { type: string } }).audioSession
-    if (session) session.type = 'playback'
-    const ctx = (this.ctx ??= new AudioContext())
-    void ctx.resume()
+    let ctx: AudioContext
+    try {
+      ctx = this.audioContext()
+    } catch {
+      return this.fallback.speak(text, options)
+    }
 
-    return new Promise((resolve) => {
-      const playback: { finish: () => void; source?: AudioBufferSourceNode } = { finish: resolve }
+    return new Promise((resolve, reject) => {
+      const playback: Playback = { finish: (error) => {
+        if (active()) this.current = null
+        if (error) reject(error)
+        else resolve()
+      } }
       this.current = playback
       const active = () => this.current === playback
 
       void (async () => {
+        await this.resumeContext(ctx)
+        if (!active()) return
         let chunks: Float32Array<ArrayBuffer>[]
         try {
           await this.load()
           if (!active()) return
           chunks = await this.synth(text, options.rate ?? NORMAL_RATE)
+          if (chunks.every((chunk) => chunk.length === 0)) throw new Error('mesm-tts returned no audio')
         } catch {
           if (!active()) return
           // 読み込み失敗や辞書外の語を含む文は端末の音声で読み上げる。stop() は fallback も止める。
-          this.current = null
           await this.fallback.speak(text, options)
-          return resolve()
+          if (active()) playback.finish()
+          return
         }
         if (!active()) return
 
@@ -210,12 +268,14 @@ class HeartSpeechService implements SpeechService {
         source.connect(ctx.destination)
         source.onended = () => {
           this.lastPlayedAt = performance.now()
-          if (active()) this.current = null
-          resolve()
+          playback.finish()
         }
-        playback.source = source
         source.start()
-      })()
+        playback.source = source
+        options.onPlaybackStart?.()
+      })().catch((error: unknown) => {
+        if (active()) playback.finish(new Error('Audio playback failed', { cause: error }))
+      })
     })
   }
 
@@ -224,7 +284,7 @@ class HeartSpeechService implements SpeechService {
     this.current = null
     if (this.job) {
       this.worker?.postMessage({ op: 'stop' })
-      this.job = null
+      this.job.done('mesm-tts playback cancelled')
     }
     current?.source?.stop()
     current?.finish()

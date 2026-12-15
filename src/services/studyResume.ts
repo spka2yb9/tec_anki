@@ -1,10 +1,13 @@
 import { advanceSession, startSession, type SessionState } from './session'
+import type { Settings } from './settings'
 import { isLearningState, isNew, type CardMap, type StoredCard } from './srs'
 import { sessionIds, type TodayPlan } from './studyPlan'
 
 export type StudyRun = {
   session: SessionState
   revealed: boolean
+  /** 追加学習中の当日上限、またはその日の追加学習を終えた印。 */
+  additional?: Settings | 'completed'
 }
 
 export type SavedStudy = StudyRun & {

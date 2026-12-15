@@ -36,7 +36,12 @@ class FakeAudioContext {
   }
 }
 
-const utterances: { text: string; onend: (() => void) | null }[] = []
+const utterances: {
+  text: string
+  onstart: (() => void) | null
+  onend: (() => void) | null
+  onerror: ((event: { error: string }) => void) | null
+}[] = []
 
 const flush = () => new Promise((resolve) => setTimeout(resolve, 0))
 
@@ -55,7 +60,9 @@ beforeEach(() => {
   vi.stubGlobal(
     'SpeechSynthesisUtterance',
     class {
+      onstart: (() => void) | null = null
       onend: (() => void) | null = null
+      onerror: ((event: { error: string }) => void) | null = null
       text: string
       constructor(text: string) {
         this.text = text
@@ -73,9 +80,11 @@ describe('speechService (mesm-tts Heart)', () => {
   it('ワーカーで合成した音声を再生し、再生終了で resolve する', async () => {
     const service = await loadedService()
     let finished = false
-    const playing = service.speak('Hello.', { rate: 0.5 }).then(() => (finished = true))
+    const onPlaybackStart = vi.fn()
+    const playing = service.speak('Hello.', { rate: 0.5, onPlaybackStart }).then(() => (finished = true))
     await flush()
     expect(FakeWorker.last.posted[0]).toMatchObject({ op: 'load', model: 'v2f_lite' })
+    expect(onPlaybackStart).not.toHaveBeenCalled()
 
     FakeWorker.last.reply({ op: 'loaded' })
     await flush()
@@ -88,6 +97,7 @@ describe('speechService (mesm-tts Heart)', () => {
     await flush()
     expect(sources).toHaveLength(1)
     expect(sources[0].start).toHaveBeenCalled()
+    expect(onPlaybackStart).toHaveBeenCalledTimes(1)
     expect(finished).toBe(false)
 
     sources[0].onended?.()
@@ -148,5 +158,57 @@ describe('speechService (mesm-tts Heart)', () => {
     await playing
     expect(FakeWorker.last.posted.at(-1)).toEqual({ op: 'stop' })
     expect(sources).toHaveLength(0)
+  })
+
+  it('モデルの初期化と代替音声が失敗したら通知し、次回はモデルを読み込み直す', async () => {
+    const service = await loadedService()
+    const first = service.speak('Hello.')
+    const failed = expect(first).rejects.toThrow('Audio playback failed')
+    await flush()
+    const worker = FakeWorker.last
+    worker.reply({ op: 'error', message: 'unavailable model' })
+    await flush()
+    utterances[0].onerror?.({ error: 'synthesis-failed' })
+    await failed
+
+    const second = service.speak('Hello.')
+    await flush()
+    expect(FakeWorker.last).not.toBe(worker)
+    expect(FakeWorker.last.posted[0]).toMatchObject({ op: 'load' })
+    service.stop()
+    await second
+  })
+
+  it('自動再生が許可されない場合は音声生成を待たずに失敗を返す', async () => {
+    vi.stubGlobal('AudioContext', class extends FakeAudioContext {
+      override resume = () => Promise.reject(new Error('gesture required'))
+    })
+    const service = await loadedService()
+    const started = vi.fn()
+    await expect(service.speak('Hello.', { onPlaybackStart: started })).rejects.toThrow('Audio playback failed')
+    expect(started).not.toHaveBeenCalled()
+    expect(sources).toHaveLength(0)
+  })
+
+  it('次の再生が始まると合成中の発話を中止し、以前の音声を鳴らさない', async () => {
+    const service = await loadedService()
+    const previous = service.speak('First.')
+    await flush()
+    FakeWorker.last.reply({ op: 'loaded' })
+    await flush()
+    const previousId = FakeWorker.last.posted.at(-1)!.id
+    const next = service.speak('Next.')
+    await previous
+    await flush()
+    const nextId = FakeWorker.last.posted.at(-1)!.id
+
+    FakeWorker.last.reply({ op: 'chunk', id: previousId, samples: new Float32Array(10) })
+    FakeWorker.last.reply({ op: 'done', id: previousId })
+    FakeWorker.last.reply({ op: 'chunk', id: nextId, samples: new Float32Array(5) })
+    FakeWorker.last.reply({ op: 'done', id: nextId })
+    await flush()
+    expect(sources).toHaveLength(1)
+    sources[0].onended?.()
+    await next
   })
 })

@@ -10,8 +10,9 @@ vi.mock('./services/speech', () => ({
 
 import App from './App'
 import { grammarEntries, grammarTopics } from './content/grammar'
+import { todayStat } from './services/daily'
 import { newCard, Rating, reviewCard, State } from './services/srs'
-import { GRAMMAR_KEYS } from './services/storage'
+import { GRAMMAR_KEYS, KEYS } from './services/storage'
 
 function visit(path: string) {
   window.history.pushState({}, '', path)
@@ -192,6 +193,77 @@ describe('Anki Card の画面', () => {
     expect(JSON.parse(window.localStorage.getItem('tecanki.grammar.settings.v1')!).newPerDay).toBe(3)
     expect(window.localStorage.getItem('tecanki.settings.v1')).toBeNull()
     expect(word).toHaveValue(15)
+  })
+
+  it('単語の通常出題を終えると新規設定の3分の1を追加でき、途中から再開できる', async () => {
+    localStorage.setItem(KEYS.settings, JSON.stringify({ newPerDay: 4, reviewsPerDay: 0 }))
+    const user = userEvent.setup()
+    visit('/study')
+    await user.click(await screen.findByRole('button', { name: '学習を始める' }))
+    for (let i = 0; i < 4; i += 1) {
+      await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
+      await user.click(screen.getByRole('button', { name: /簡単/ }))
+    }
+
+    expect(await screen.findByRole('heading', { name: '今日の学習が完了しました' })).toBeInTheDocument()
+    expect(screen.getByText('追加で新規 1枚・復習 0枚を学習できます。')).toBeInTheDocument()
+    expect(todayStat().newCards).toBe(4)
+    await user.click(screen.getByRole('button', { name: '追加学習を始める' }))
+    await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
+    const card = screen.getByRole('article').textContent
+    await user.click(screen.getByRole('link', { name: '単語の進捗を見る' }))
+    const navigation = screen.getByRole('navigation', { name: '学習ページ' })
+    await user.click(within(navigation).getByRole('link', { name: 'Words Anki' }))
+
+    const easy = await screen.findByRole('button', { name: /簡単/ })
+    expect(screen.getByRole('article').textContent).toBe(card)
+    await user.click(easy)
+    expect(await screen.findByRole('heading', { name: '今日の追加学習が完了しました' })).toBeInTheDocument()
+    expect(todayStat()).toMatchObject({ newCards: 5, reviews: 0 })
+    await user.click(screen.getByRole('link', { name: '単語の進捗を見る' }))
+    await user.click(within(navigation).getByRole('link', { name: 'Words Anki' }))
+    expect(await screen.findByRole('heading', { name: '今日の追加学習が完了しました' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: '追加学習を始める' })).not.toBeInTheDocument()
+
+    const tomorrow = new Date()
+    tomorrow.setDate(tomorrow.getDate() + 1)
+    vi.useFakeTimers({ toFake: ['Date'] })
+    try {
+      vi.setSystemTime(tomorrow)
+      await user.click(screen.getByRole('link', { name: '単語の進捗を見る' }))
+      await user.click(within(navigation).getByRole('link', { name: 'Words Anki' }))
+      expect(await screen.findByRole('button', { name: '学習を始める' })).toBeInTheDocument()
+      expect(todayStat().newCards).toBe(0)
+    } finally {
+      vi.useRealTimers()
+    }
+  })
+
+  it('文法の復習が積み残った日も新規と期日到来済みの復習を設定の3分の1ずつ追加する', async () => {
+    const reviewedAt = new Date(Date.now() - 30 * 86_400_000)
+    const cards = Object.fromEntries(await Promise.all(grammarEntries.slice(0, 5).map(async ({ id }) => (
+      [id, await reviewCard(await newCard(id, reviewedAt), Rating.Easy, reviewedAt)] as const
+    ))))
+    localStorage.setItem(GRAMMAR_KEYS.cards, JSON.stringify(cards))
+    localStorage.setItem(GRAMMAR_KEYS.settings, JSON.stringify({ newPerDay: 4, reviewsPerDay: 3 }))
+
+    const user = userEvent.setup()
+    visit('/grammar')
+    await user.click(await screen.findByRole('button', { name: '学習を始める' }))
+    for (let i = 0; i < 3; i += 1) {
+      await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
+      await user.click(screen.getByRole('button', { name: /簡単/ }))
+    }
+    expect(await screen.findByText('追加で新規 1枚・復習 1枚を学習できます。')).toBeInTheDocument()
+    expect(todayStat(new Date(), GRAMMAR_KEYS.daily)).toMatchObject({ newCards: 0, reviews: 3 })
+    await user.click(screen.getByRole('button', { name: '追加学習を始める' }))
+    for (let i = 0; i < 2; i += 1) {
+      await user.click(await screen.findByRole('button', { name: /答えを表示/ }))
+      await user.click(screen.getByRole('button', { name: /簡単/ }))
+    }
+    expect(await screen.findByRole('heading', { name: '今日の追加学習が完了しました' })).toBeInTheDocument()
+    expect(todayStat(new Date(), GRAMMAR_KEYS.daily)).toMatchObject({ newCards: 1, reviews: 4 })
+    expect(Object.values(JSON.parse(localStorage.getItem(GRAMMAR_KEYS.cards)!) as typeof cards).filter((card) => card.reps === 2)).toHaveLength(4)
   })
 
   it('文法の復習上限で学習ステップを止め、残りの復習予定を保持する', async () => {
