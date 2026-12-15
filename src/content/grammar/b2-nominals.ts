@@ -4,7 +4,7 @@ export const b2Nominals = [
   topic("b2-content-versus-relative", "that の後ろが内容か名詞の説明かを見分ける", 20, ["b2-noun-clauses", "b1-relative-object"], [
     card("what-happened", "comparison", "report の中身を伝える文と、どの報告書かを示す文はどちらですか？",
       ["We received a report that the bridge was closed.", "I read the report that you sent."], "報告の中身を伝えるのは1文目、どの報告書かを示すのは2文目です。",
-      "1文目の報告の中身は、橋が閉鎖されたことです。2文目の that は you sent の目的語に当たる報告書を指しています。",
+      "1文目の that 以下は節の中に欠けた要素がなく、報告の中身（橋が閉鎖されたこと）を表します。2文目の that は you sent の目的語に当たり、どの報告書かを示す形容詞節を導いています。",
       "I read the report that you sent.", "あなたが送った報告書を読みました。", undefined,
       [{ english: "We received a report that the bridge was closed.", japanese: "橋が閉鎖されたという報告を受けました。" }]),
     card("no-missing-object", "example", "that we missed the deadline は、事実の中身と、どの事実を見逃したかのどちらを表しますか？",
@@ -27,7 +27,7 @@ export const b2Nominals = [
       "I read the message which you sent.", "あなたが送ったメッセージを読みました。"),
     card("subject-and-object", "application", "「彼が言ったことは私を驚かせた」と、what で始めてください。",
       null, "What he said surprised me.",
-      "What he said 全体が「彼が言ったこと」を表す主語です。何に驚いたかを明確にできます。",
+      "What he said 全体が「彼が言ったこと」を表す名詞節で、文の主語です。what は節の中で said の目的語に当たります。何に驚いたかを明確にできます。",
       "What he said surprised me.", "彼が言ったことに驚きました。"),
   ]),
   topic("b2-free-choice-relative", "whoever・whatever で相手や物を限定しない", 21, ["b2-fused-what", "b1-relative-object"], [

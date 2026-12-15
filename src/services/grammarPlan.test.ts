@@ -86,3 +86,14 @@ it('新規と復習を1本のキューにまとめ、新規から出す', () => 
   const { session } = resumeStudy(null, plan, date, cards, () => true, true, now)
   expect([session.current, ...session.queue]).toEqual([...plan.newIds, first])
 })
+
+it('既存の学習記録を変えずに、追加した文型・文構造のカードを新規として出す', () => {
+  const existing = grammarEntries.filter(({ topic }) => topic.focus !== 'syntax')
+  const cards = Object.fromEntries(existing.map(({ id }) => [id, learned(id, now + 86_400_000)]))
+  const snapshot = JSON.stringify(cards)
+  const plan = buildGrammarPlan(cards, GRAMMAR_SETTINGS, EMPTY_DAY, now)
+  expect(plan.reviewIds).toEqual([])
+  expect(plan.newIds).toEqual(grammarEntries.filter(({ topic }) => topic.focus === 'syntax').slice(0, 4).map(({ id }) => id))
+  expect(plan.newIds[0]).toMatch(/^grammar:a1-syntax-/)
+  expect(JSON.stringify(cards)).toBe(snapshot)
+})

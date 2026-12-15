@@ -128,10 +128,10 @@ export const b1Practice: GrammarTopic[] = [
       "with a brush は使った道具を示します。行った人を表すなら by に人を続けます。",
       "The sign was painted with a brush.", "その看板は筆で描かれました。"),
   ]),
-  topic("b1-passive-two-objects", "渡した相手・渡した物を受け身の主語にする", 9, ["a2-double-objects", "b1-passive-agent"], [
+  topic("b1-passive-two-objects", "渡した相手・渡した物を受け身の主語にする", 9, ["a2-double-objects", "b1-passive-agent", "a2-syntax-svoo-rewrite"], [
     card("recipient", "example", "この文が最初に話題にしているのは、誘われた人ですか、招待状ですか？",
       "We were sent an invitation.", "誘われた私たちです。",
-      "Someone sent us an invitation. の us を主語 we にして受け身にすると、受け取った側から話を始められます。",
+      "Someone sent us an invitation. の間接目的語 us を主語 we にして受け身にすると、受け取った側から話を始められます。直接目的語の an invitation は were sent の後ろに残ります。",
       "We were sent an invitation.", "私たちに招待状が送られてきました。"),
     card("thing-sent", "comparison", "招待状から話を始めると、送り先の us はどう表しますか？",
       "The invitation was sent to us.", "to us と表します。",
@@ -142,10 +142,10 @@ export const b1Practice: GrammarTopic[] = [
       "もらった相手 Mai を主語にし、was given の後ろにもらった物を続けます。",
       "Mai was given a new phone.", "メイは新しい携帯電話をもらいました。"),
   ]),
-  topic("b1-make-let-help", "人にさせる・するのを許す・手伝う", 9, ["a2-double-objects", "a2-infinitive"], [
+  topic("b1-make-let-help", "人にさせる・するのを許す・手伝う", 9, ["a2-double-objects", "a2-infinitive", "a1-syntax-svoc"], [
     card("make-cause", "structure", "made の後ろで、誰が何をしたことを示していますか？",
       "The film made me cry.", "私が泣いたことです。",
-      "make ＋ 人 ＋ 動詞の原形で、その人が何かをするきっかけを表せます。この例では映画を見て泣きました。",
+      "make ＋ 人 ＋ 動詞の原形で、その人が何かをするきっかけを表せます。目的語 me と補語 cry の間に「私が泣く」という関係があります。この例では映画を見て泣きました。",
       "The film made me cry.", "その映画を見て泣きました。"),
     card("let-permit", "example", "先生から何をしてよいと言われたのでしょうか？",
       "The teacher let us leave early.", "私たちが早く帰ることです。",
@@ -172,7 +172,7 @@ export const b1Practice: GrammarTopic[] = [
       "I got my brother to fix the door.", "兄弟にドアを直してもらいました。"),
     card("passive-make", "correction", "私たちは閉店後まで残らされました。必要な語を補ってください。",
       "We were made stay after closing.", "We were made to stay after closing.",
-      "受け身の be made の後ろでは to ＋ 動詞の原形を使います。",
+      "受け身の be made の後ろでは to ＋ 動詞の原形を使います。They made us stay. の目的語 us が主語になり、補語の stay が to stay になって残る形です。",
       "We were made to stay after closing.", "閉店後まで残らされました。"),
     card("passive-permission", "translation", "allow の受け身を使って「私たちは早く帰ることを許されました」と言ってください。",
       null, "We were allowed to leave early.",
@@ -238,7 +238,7 @@ export const b1Practice: GrammarTopic[] = [
       [{ english: "Do you know who called?", japanese: "誰から電話があったか分かりますか。" }]),
     card("if-in-question", "comparison", "プールが開いているか知りたい場面です。この if 以下は条件と知りたい内容のどちらですか？",
       "Can you tell me if the pool is open?", "プールが開いているかどうかを尋ねています。",
-      "tell me に続く if 以下は知りたい内容です。プールが開いている場合にだけ教えてほしいという意味ではありません。",
+      "if 以下は tell me に続く2つ目の目的語で、知りたい内容を表します。条件を表す修飾語ではないので、プールが開いている場合にだけ教えてほしいという意味ではありません。",
       "Can you tell me if the pool is open?", "プールが開いているか教えてもらえますか。"),
     card("whether-choice", "cloze", "参加するかしないか、二つの選択肢を考えています。or not の前に if と whether のどちらを入れますか？",
       "I don't know ___ or not I can join.", "whether",
@@ -275,7 +275,7 @@ export const b1Practice: GrammarTopic[] = [
   topic("b1-verb-forms-of-perception", "見聞きした動作の途中と全体", 18, ["b1-verb-pattern-meaning", "b1-make-let-help"], [
     card("perception-contrast", "comparison", "犬が道を渡る全体を見たと言いやすいのはどちらですか？",
       "I saw the dog cross the street. / I saw the dog crossing the street.", "I saw the dog cross the street. です。",
-      "see ＋ 物や人 ＋ 動詞の原形は見た出来事を全体として捉えます。-ing 形はその動作が起きている最中に注目します。",
+      "どちらも the dog が目的語、後ろの cross・crossing が補語で、「犬が渡る」という関係を表します。原形は見た出来事を全体として捉え、-ing 形はその動作が起きている最中に注目します。",
       "I saw the dog cross the street.", "犬が道路を渡るのを見ました。", undefined,
       [{ english: "I saw the dog crossing the street.", japanese: "犬が道路を渡っているところを見ました。" }]),
     card("while-happening", "situation", "窓の外ではちょうど誰かが歌っていました。歌は途中から聞こえました。sing と singing のどちらが合いますか？",
@@ -323,7 +323,7 @@ export const b1Practice: GrammarTopic[] = [
   topic("b1-verb-object-to", "望むこと・思い出させること・勧めること", 18, ["b1-reported-requests", "a2-infinitive"], [
     card("whose-action", "comparison", "どちらの文が「リナに早く来てほしい」ですか？",
       "Rina wants to come early. / I want Rina to come early.", "I want Rina to come early. です。",
-      "want の後ろに Rina を置くと、来る人がリナで、望んでいる人が I だと分かります。",
+      "want の後ろに Rina を置くと、Rina が目的語、to come early が補語になり、「リナが来る」という関係ができます。来るのはリナで、望んでいるのは I です。",
       "Rina wants to come early.", "リナは早く来たいと思っています。", undefined,
       [{ english: "I want Rina to come early.", japanese: "リナに早く来てほしいです。" }]),
     card("remind-someone", "translation", "remind を使って「そのメールを送るのを忘れないよう、私に言ってください」と頼んでください。",

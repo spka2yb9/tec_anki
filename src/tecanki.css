@@ -1525,3 +1525,65 @@ html {
   margin: 0.25rem 0 0;
   padding-inline-start: 1.25rem;
 }
+
+/* 文構造の図。S 青・V 赤・O 緑・C 紫・M 灰。色に加えて記号と名称を下に書く。 */
+.syntax-diagram {
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--canvas-warm);
+}
+
+.syntax-line {
+  margin: 0;
+  color: var(--ink-950);
+  font-family: var(--english);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.syntax-caption {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--ink-650);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.syntax-line + .syntax-line {
+  margin-top: 0.6rem;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--line-strong);
+}
+
+.syntax-part {
+  --role: var(--ink-650);
+  display: inline-flex;
+  flex-direction: column;
+  max-width: 100%;
+  margin: 0 0.12rem 0.3rem;
+  vertical-align: top;
+}
+
+.syntax-text {
+  padding: 0 0.15rem 0.05rem;
+  border-bottom: 3px solid var(--role);
+}
+
+.syntax-label {
+  color: var(--role);
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.syntax-s { --role: var(--blue); }
+.syntax-v { --role: #b0362c; }
+.syntax-o { --role: var(--green); }
+.syntax-c { --role: #6f45a8; }
+.syntax-m { --role: var(--ink-650); }
+.syntax-x { --role: var(--ink-800); }
+.syntax-m > .syntax-text { border-bottom-style: dotted; }
+.syntax-x > .syntax-text { border-bottom-width: 2px; border-bottom-style: dashed; }

@@ -87,7 +87,7 @@ export const a2ErrorsSpokenParsing: GrammarTopic[] = [
         front: ['My hobby is watch films.'],
         answer: 'My hobby is watching films.',
         alternatives: ['I like watching films in my free time.'],
-        explanation: 'is の後ろで「見ること」と言うには、watch を -ing 形にします。日本語では「見る」に「こと」を足すだけなので、watch をそのまま置きやすい誤りです。to watch も文法的には成り立ちますが、-ing 形が普通です。会話では I like watching films. のほうが自然に聞こえることも多いです。',
+        explanation: 'is の後ろには、主語 My hobby が何かを説明する補語を置きます。「見ること」という補語にするには、watch を -ing 形にします。日本語では「見る」に「こと」を足すだけなので、watch をそのまま置きやすい誤りです。to watch も文法的には成り立ちますが、-ing 形が普通です。会話では I like watching films. のほうが自然に聞こえることも多いです。',
         examples: [
           ['My hobby is watching films.', '趣味は映画を見ることです。'],
           ['I like watching films in my free time.', '暇なときは映画を見るのが好きです。'],
@@ -108,7 +108,7 @@ export const a2ErrorsSpokenParsing: GrammarTopic[] = [
         front: ['A: How was the party?', 'B: I enjoyed.'],
         answer: '文法の誤りです。I enjoyed it. のように、楽しんだものを後ろに置きます。',
         alternatives: ['It was great.', 'I had a great time.'],
-        explanation: 'enjoy は「何を楽しんだか」を後ろに必要とする動詞です。日本語では「楽しみました」だけで言えますが、英語では it などを続けます。It was great. や I had a great time. も自然な答え方です。',
+        explanation: 'enjoy は「何を楽しんだか」を表す目的語を必ず後ろに置く動詞です。日本語では「楽しみました」だけで言えますが、英語では it などを続けます。It was great. や I had a great time. も自然な答え方です。',
         examples: [
           ['I enjoyed it.', '楽しかったです。'],
           ['I had a great time.', 'とても楽しく過ごしました。'],

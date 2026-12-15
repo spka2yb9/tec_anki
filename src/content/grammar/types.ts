@@ -26,6 +26,7 @@ export const PRACTICE_FOCUSES = {
   spoken: '口語・日常会話特有の文法',
   parsing: '長文の構文解析',
   nuance: '文法とニュアンス',
+  syntax: '文型・文構造',
 } as const
 
 export type PracticeFocus = keyof typeof PRACTICE_FOCUSES
@@ -40,6 +41,8 @@ export type GrammarFace = {
   explanation: string
   examples: GrammarExample[]
   alternatives?: string[]
+  /** 答えの後に示す文構造の図。1行に1文で、[S ...] [V ...] のように要素を角かっこで囲む（書式は diagram.ts）。 */
+  diagram?: string[]
 }
 
 export type GrammarCard = GrammarFace & {

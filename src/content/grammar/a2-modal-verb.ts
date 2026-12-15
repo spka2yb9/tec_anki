@@ -111,7 +111,7 @@ export const a2VerbTopics = [
     c('thing-to-drink', 'example', '次の文で、探しているのは飲み物と食べ物のどちらですか？', '飲み物です。', 'something のあとに to drink が続き、「飲める何か」という意味になります。', 'I’d like something to drink.', '何か飲むものが欲しいです。', ['I’d like something to drink.']),
     c('place-to-sit', 'cloze', '「座る場所が必要です」。sit を使って、place の後ろに2語を入れてください。', 'to sit', 'a place to sit は、場所を何に使うのかを後ろから説明します。', 'We need a place to sit.', '座る場所が必要です。', ['We need a place ___.']),
     w('time-to-finish', 'ordering', '「宿題を終える時間が必要です」になるように並べ替えてください。', 'I need time to finish my homework.', '宿題を終える時間が必要です。', '何をするための時間かを、time のあとに to finish my homework と続けます。', ['my homework / time / I need / to finish']),
-    w('contrast-adjective-and-infinitive', 'translation', '「私は何か読むものが欲しいです」。want と something を使ってください。', 'I want something to read.', '何か読むものが欲しいです。', 'want に続く something は、何かが欲しいという意味です。その後ろの to read で、読むものだと伝えます。'),
+    w('contrast-adjective-and-infinitive', 'translation', '「私は何か読むものが欲しいです」。want と something を使ってください。', 'I want something to read.', '何か読むものが欲しいです。', 'want の目的語は something to read 全体です。something の後ろの to read が「読むための」と説明し、読むものが欲しいと伝えます。'),
   ]),
   t('a2-verb-recipient-benefit', 'to と for で行き先と相手のためを分ける', 10, ['a2-double-objects'], [
     c('for-someone', 'example', '次の文で、誰のために昼食を作りましたか？', 'レオのためです。', 'make は相手を先に置けます。物を先に置くときは for Leo と言えます。', 'I made lunch for Leo.', 'レオのために昼食を作りました。', ['I made lunch for Leo.']),
@@ -122,7 +122,7 @@ export const a2VerbTopics = [
   ]),
   t('a2-verb-say-and-tell', 'say と tell で言葉や相手を続ける', 19, ['a2-double-objects', 'a2-content-that'], [
     c('say-hello-to', 'example', '次の文で、誰にあいさつしましたか？', 'ミアです。', 'say のあとに言った言葉を置き、相手は to Mia で示せます。', 'I said hello to Mia.', 'ミアにあいさつしました。', ['I said hello to Mia.']),
-    c('tell-a-story', 'comparison', 'said hello と told me a story のうち、言った相手が動詞のすぐ後ろにあるのはどちらですか？', 'told me a story です。', 'tell は「相手 ＋ 話した内容」の順で置けます。この例の me が相手です。', 'Leo told me a story.', 'レオが私に話を一つ聞かせてくれました。'),
+    c('tell-a-story', 'comparison', 'said hello と told me a story のうち、言った相手が動詞のすぐ後ろにあるのはどちらですか？', 'told me a story です。', 'tell は「相手 ＋ 話した内容」の二つの目的語を続けられます。この例の me が相手です。say は相手を目的語にできず、to Mia のように示します。', 'Leo told me a story.', 'レオが私に話を一つ聞かせてくれました。'),
     w('say-to-person', 'correction', '「レオはミアにお礼を言いました」。say を残し、相手を示す語を足してください。', 'Leo said thanks to Mia.', 'レオはミアにお礼を言いました。', 'この say で誰に言ったかを示すときは、相手の前に to を置きます。', ['Leo said thanks Mia.']),
     w('tell-me-your-name', 'ordering', '「お名前を教えてください」になるように並べ替えてください。', 'Please tell me your name.', 'お名前を教えてください。', 'tell に相手の me、伝える内容の your name を順に続けます。', ['me / Please / your name / tell']),
   ]),

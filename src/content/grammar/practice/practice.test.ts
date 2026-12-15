@@ -15,6 +15,8 @@ const PLANNED: Record<PracticeFocus, readonly [number, number, number, number]> 
   spoken: [10, 20, 25, 25],
   parsing: [0, 10, 25, 45],
   nuance: [5, 10, 20, 25],
+  // 文型・文構造（2026-12-15）。学習内容別の枚数は syntax/syntax.test.ts で確認する。
+  syntax: [46, 46, 62, 53],
 }
 
 describe('実践・応用の文法カード', () => {

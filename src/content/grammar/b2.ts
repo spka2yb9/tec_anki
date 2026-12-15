@@ -783,7 +783,7 @@ export const b2: GrammarTopic[] = [
         prompt: "作業する人を言う形と、作業を受ける物を言う形を比べてください。",
         front: ["I'll have Sam check the brakes.", "I'll have the brakes checked."],
         answer: "1文目は Sam が点検する人、2文目は the brakes が点検を受ける物です。",
-        explanation: "have に人を続けるこの形では動詞の原形 check を使います。作業を受ける物を続ける形では過去分詞 checked を使います。",
+        explanation: "どちらも have の後ろは目的語＋補語です。Sam check（サムが点検する）のように目的語が作業する人なら原形、the brakes checked（ブレーキが点検される）のように作業を受ける物なら過去分詞を使います。",
         examples: [
           { english: "I'll have Sam check the brakes.", japanese: "サムにブレーキを点検してもらいます。" },
           { english: "I'll have the brakes checked.", japanese: "ブレーキを点検してもらいます。" },
@@ -1021,7 +1021,7 @@ export const b2: GrammarTopic[] = [
         prompt: "出発する時刻と道の混み具合は、どのように関係していますか？",
         front: ["The earlier we leave, the less traffic we'll face."],
         answer: "出発が早ければ早いほど、交通量が少なくなります。",
-        explanation: "「〜すればするほど」を表すには、the と比較級のまとまりを二つ並べます。この例では the earlier と the less traffic が対応しています。",
+        explanation: "「〜すればするほど」を表すには、the と比較級のまとまりを二つ並べます。この例では the earlier と the less traffic が対応しています。後半が主節で、the less traffic は face の目的語が前に出た形です。",
         examples: [
           { english: "The earlier we leave, the less traffic we'll face.", japanese: "早く出発すればするほど、道はすいています。" },
         ],
@@ -1088,7 +1088,7 @@ export const b2: GrammarTopic[] = [
     title: "文の一部をひとまとまりの内容として使う",
     level: "B2",
     difficulty: 19,
-    prerequisites: ["b1-embedded-questions", "b1-reported-statements", "b2-noun-phrases", "a2-first-conditional"],
+    prerequisites: ["b1-embedded-questions", "b1-reported-statements", "b2-noun-phrases", "a2-first-conditional", "b1-syntax-noun-clauses"],
     cards: [
       {
         id: "fact",
@@ -1107,7 +1107,7 @@ export const b2: GrammarTopic[] = [
         prompt: "文の主語になる「〜かどうか」を表すには、whether と if のどちらを使いますか？",
         front: ["Whether we can leave today depends on the weather.", "If we can leave today, we'll call you."],
         answer: "主語になる部分では whether を使います。",
-        explanation: "1文目は「出発できるかどうか」が天候に左右されるという意味です。2文目は if で「出発できるなら」と、電話する条件を示しています。",
+        explanation: "1文目の Whether 以下は文の主語になる名詞節で、「出発できるかどうか」が天候に左右されるという意味です。2文目の If 以下は修飾語の副詞節で、「出発できるなら」と電話する条件を示しています。",
         examples: [
           { english: "Whether we can leave today depends on the weather.", japanese: "今日出発できるかどうかは天気次第です。" },
           { english: "If we can leave today, we'll call you.", japanese: "今日出発できそうなら、電話します。" },
@@ -1182,7 +1182,7 @@ export const b2: GrammarTopic[] = [
         prompt: "だれが川沿いを歩いていたのでしょうか？",
         front: ["Walking along the river, I saw an old friend."],
         answer: "友人を見かけた I です。",
-        explanation: "Walking along the river のように動詞の ing 形で状況を添える形を分詞構文と呼びます。この形では、基本的に後ろの文の主語がその動作をします。",
+        explanation: "Walking along the river のように動詞の ing 形で状況を添える形を分詞構文と呼びます。分詞構文は文全体の修飾語です。この形では主語を示さないので、基本的に後ろの主節の主語がその動作をします。",
         examples: [
           { english: "Walking along the river, I saw an old friend.", japanese: "川沿いを歩いているとき、昔からの友人を見かけました。" },
         ],
@@ -1398,7 +1398,7 @@ export const b2: GrammarTopic[] = [
     title: "強調構文で焦点を示す（発展）",
     level: "B2",
     difficulty: 31,
-    prerequisites: ["b1-relative-object", "b2-fused-what", "b2-emphasis-auxiliaries", "a2-one-ones"],
+    prerequisites: ["b1-relative-object", "b2-fused-what", "b2-emphasis-auxiliaries", "a2-one-ones", "b2-syntax-dummy-it"],
     cards: [
       {
         id: "it",
@@ -1406,7 +1406,7 @@ export const b2: GrammarTopic[] = [
         prompt: "会った日を訂正しています。次の文で強調しているのは、何曜日だったことですか？",
         front: ["It was on Tuesday that we met."],
         answer: "会った日が火曜日だったことです。",
-        explanation: "It was のあとに強調したい on Tuesday を置き、that we met を続けます。会ったことは前提にして、曜日を訂正できる形です。",
+        explanation: "It was と that を外して並べ直すと We met on Tuesday. になります。強調したい on Tuesday を It was のあとに置き、that we met を続けます。会ったことは前提にして、曜日を訂正できる形です。",
         examples: [
           { english: "It was on Tuesday that we met.", japanese: "私たちが会ったのは火曜日でした。" },
         ],

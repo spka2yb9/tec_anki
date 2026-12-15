@@ -9,6 +9,8 @@ export type FaceDraft = {
   examples: [english: string, japanese: string][]
   /** 別解。英作文では必須。 */
   alternatives?: string[]
+  /** 答えの後に示す文構造の図。 */
+  diagram?: string[]
 }
 
 function face({ examples, ...rest }: FaceDraft): GrammarFace {

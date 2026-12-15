@@ -435,7 +435,7 @@ export const b1: GrammarTopic[] = withB1Variants([
     title: "目的語になる関係代名詞",
     level: "B1",
     difficulty: 10,
-    prerequisites: ["a2-relative", "a1-objects"],
+    prerequisites: ["a2-relative", "a1-objects", "a2-syntax-phrase-and-clause"],
     cards: [
       {
         id: "meaning",
@@ -670,7 +670,7 @@ export const b1: GrammarTopic[] = withB1Variants([
     title: "文の中に入る疑問文",
     level: "B1",
     difficulty: 15,
-    prerequisites: ["a1-wh-questions", "a1-do-questions"],
+    prerequisites: ["a1-wh-questions", "a1-do-questions", "a2-syntax-phrase-and-clause"],
     cards: [
       {
         id: "meaning",
@@ -678,7 +678,7 @@ export const b1: GrammarTopic[] = withB1Variants([
         prompt: "「駅がどこにあるか」を Do you know の後ろに入れると、語順はどうなりますか？",
         front: ["Where is the station?"],
         answer: "Do you know where the station is?",
-        explanation: "where で始まる部分は疑問詞 → 主語 → 動詞の順です。文全体で直接尋ねるのは Do you know の部分です。",
+        explanation: "where で始まる部分は know の目的語で、疑問詞 → 主語 → 動詞の順です。文全体で直接尋ねるのは Do you know の部分です。",
         examples: [
           { english: "Where is the station?", japanese: "駅はどこですか。" },
           { english: "Do you know where the station is?", japanese: "駅がどこにあるか分かりますか。" },
@@ -824,7 +824,7 @@ export const b1: GrammarTopic[] = withB1Variants([
     title: "動名詞と不定詞で変わる意味",
     level: "B1",
     difficulty: 18,
-    prerequisites: ["a2-infinitive-purpose", "a2-gerund"],
+    prerequisites: ["a2-infinitive-purpose", "a2-gerund", "a2-syntax-pattern-meanings"],
     cards: [
       {
         id: "stop",
@@ -832,7 +832,7 @@ export const b1: GrammarTopic[] = withB1Variants([
         prompt: "stopped の後ろの calling と to call で、何をやめたかがどう変わりますか？",
         front: ["I stopped calling Mia.", "I stopped to call Mia."],
         answer: "stopped calling はミアへの電話をやめた、stopped to call は別の行動を中断してミアに電話した、という意味です。",
-        explanation: "to call は立ち止まったり手を止めたりした目的を表します。calling はやめた行動そのものです。",
+        explanation: "calling Mia は stopped の目的語で、やめた行動そのものです。to call Mia は目的語ではなく、立ち止まったり手を止めたりした目的を表す修飾語です。",
         examples: [
           { english: "I stopped calling Mia.", japanese: "ミアに電話するのをやめました。" },
           { english: "I stopped to call Mia.", japanese: "ミアに電話するために手を止めました。" },
@@ -922,7 +922,7 @@ export const b1: GrammarTopic[] = withB1Variants([
         prompt: "予想と違う結果を伝えるとき、although と despite の後ろにはどんな形を続けますか？",
         front: ["Although it rained, we went out.", "Despite the rain, we went out."],
         answer: "although には主語と動詞のある文、despite には名詞や ing 形を続けます。",
-        explanation: "雨なら外出をやめそうですが、どちらの文も外出したと伝えています。",
+        explanation: "雨なら外出をやめそうですが、どちらの文も外出したと伝えています。although の後ろは節、despite の後ろは句で、どちらも文全体の修飾語です。",
         examples: [
           { english: "Although it rained, we went out.", japanese: "雨が降りましたが、私たちは出かけました。" },
           { english: "Despite the rain, we went out.", japanese: "雨にもかかわらず、私たちは出かけました。" },
@@ -1211,7 +1211,7 @@ export const b1: GrammarTopic[] = withB1Variants([
         prompt: "どちらの文が「これから何時に着くか」という問いを文に組み込んでいますか？",
         front: ["When you arrive, send me a message.", "Tell me when you'll arrive."],
         answer: "Tell me when you'll arrive.",
-        explanation: "1文目の when は連絡するタイミングを示します。2文目の when は「何時に着くか教えて」と、知らせてほしい内容を示します。",
+        explanation: "1文目の When you arrive は連絡するタイミングを示す修飾語の従属節です。2文目の when you'll arrive は tell の目的語になる名詞節で、知らせてほしい内容を示します。時を表す修飾語ではないので will を使えます。",
         examples: [
           { english: "When you arrive, send me a message.", japanese: "着いたらメッセージを送ってください。" },
           { english: "Tell me when you'll arrive.", japanese: "何時に着くか教えてください。" },

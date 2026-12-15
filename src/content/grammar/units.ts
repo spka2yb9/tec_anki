@@ -9,13 +9,15 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
   A1: [
     {
       id: 'sentence',
-      title: '英文の基本構造・語順・品詞',
+      title: '英文の基本構造・語順・品詞・文型',
       topicIds: [
         'a1-word-order', 'a1-coordination', 'a1-noun-groups',
         'a1-objects-or-no-object', 'a1-place-time-order', 'a1-explicit-subjects',
         'a1-sentence-transfer', 'a1-introductions-and-references',
         // 実践・応用
         'a1-compose-self-and-daily-life', 'a1-error-or-unnatural', 'a1-spoken-missing-words',
+        // 文型・文構造
+        'a1-syntax-word-classes', 'a1-syntax-sentence-elements', 'a1-syntax-modifiers', 'a1-syntax-sv-svc', 'a1-syntax-svo', 'a1-syntax-verbs-and-objects', 'a1-syntax-svoo', 'a1-syntax-svoc', 'a1-syntax-adverb-prep-conj', 'a1-syntax-five-patterns-practice',
       ],
     },
     {
@@ -162,6 +164,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a2-verb-look-and-listen', 'a2-verb-be-ready',
         // 実践・応用
         'a2-error-verb-patterns',
+        // 文型・文構造
+        'a2-syntax-pattern-meanings', 'a2-syntax-o-or-c', 'a2-syntax-adjective-or-adverb-complement', 'a2-syntax-svoo-rewrite', 'a2-syntax-transitive-verbs', 'a2-syntax-build-by-pattern', 'a2-syntax-verbs-both-ways',
       ],
     },
     {
@@ -176,6 +180,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'a2-managing-shared-supplies',
         // 実践・応用
         'a2-error-uncountable-nouns', 'a2-error-check-mixed',
+        // 文型・文構造
+        'a2-syntax-word-class-by-role',
       ],
     },
     {
@@ -190,6 +196,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         // 実践・応用
         'a2-choose-when-or-if', 'a2-spoken-so-and-not-replies', 'a2-parse-subject-and-verb',
         'a2-parse-notices-and-messages',
+        // 文型・文構造
+        'a2-syntax-phrase-and-clause',
       ],
     },
   ],
@@ -233,6 +241,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-passive-in-context', 'b1-causative-in-context',
         // 実践・応用
         'b1-compose-travel-problems', 'b1-error-passive-and-subjects',
+        // 文型・文構造
+        'b1-syntax-passive-patterns',
       ],
     },
     {
@@ -248,6 +258,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-choose-articles-general-or-specific', 'b1-choose-countable-meaning', 'b1-compose-descriptions',
         'b1-error-meaning-check', 'b1-spoken-fronting-and-fragments', 'b1-parse-long-subjects',
         'b1-parse-modifier-targets',
+        // 文型・文構造
+        'b1-syntax-adjective-clauses', 'b1-syntax-prepositional-phrases', 'b1-syntax-find-the-skeleton',
       ],
     },
     {
@@ -261,6 +273,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-verb-patterns-in-context', 'b1-nonfinite-in-context',
         // 実践・応用
         'b1-nuance-softening-opinions',
+        // 文型・文構造
+        'b1-syntax-beyond-five-patterns', 'b1-syntax-one-verb-many-patterns', 'b1-syntax-verb-pairs', 'b1-syntax-required-or-optional', 'b1-syntax-infinitive-roles', 'b1-syntax-ing-ed-roles', 'b1-syntax-causative-perception',
       ],
     },
     {
@@ -276,6 +290,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b1-choose-say-tell-ask', 'b1-compose-reporting-messages', 'b1-error-reporting-and-questions',
         'b1-spoken-reply-questions', 'b1-spoken-right-and-statement-questions', 'b1-parse-who-said-what',
         'b1-nuance-polite-requests',
+        // 文型・文構造
+        'b1-syntax-noun-clauses',
       ],
     },
     {
@@ -308,6 +324,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         // 実践・応用
         'b1-choose-some-any-no', 'b1-choose-as-or-like', 'b1-compose-reasons-and-opinions',
         'b1-error-verbs-and-prepositions', 'b1-spoken-rephrasing',
+        // 文型・文構造
+        'b1-syntax-adverb-clauses',
       ],
     },
   ],
@@ -376,6 +394,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b2-participle-time-retain-connectors', 'b2-participle-which-actor-matters', 'b2-participle-cause-effect-writing',
         // 実践・応用
         'b2-parse-reduced-clauses',
+        // 文型・文構造
+        'b2-syntax-participle-clause-structure',
       ],
     },
     {
@@ -392,6 +412,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         // 実践・応用
         'b2-choose-articles-in-reports', 'b2-compose-describing-people', 'b2-parse-news-main-verb',
         'b2-parse-insertions-and-apposition', 'b2-parse-noun-clause-subjects', 'b2-parse-technical-attachment',
+        // 文型・文構造
+        'b2-syntax-nested-clauses', 'b2-syntax-structural-ambiguity',
       ],
     },
     {
@@ -409,6 +431,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         // 実践・応用
         'b2-compose-processes', 'b2-compose-reporting-others', 'b2-error-passive-and-reporting',
         'b2-error-causatives-and-patterns', 'b2-nuance-passive-responsibility',
+        // 文型・文構造
+        'b2-syntax-verb-complement-patterns',
       ],
     },
     {
@@ -425,6 +449,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         // 実践・応用
         'b2-error-or-unnatural', 'b2-spoken-modal-replies', 'b2-spoken-tags-advanced',
         'b2-spoken-discourse-markers', 'b2-parse-parallel-structures',
+        // 文型・文構造
+        'b2-syntax-dummy-it', 'b2-syntax-existential-there', 'b2-syntax-ellipsis-insertion', 'b2-syntax-cleft-or-dummy', 'b2-syntax-inversion-structure',
       ],
     },
     {
@@ -448,6 +474,8 @@ const definitions: Record<GrammarLevel, readonly UnitDefinition[]> = {
         'b2-spoken-speech-vs-writing', 'b2-parse-negation-scope', 'b2-parse-paragraph-logic',
         'b2-parse-business-sentences', 'b2-nuance-suggestions-in-meetings', 'b2-nuance-email-register',
         'b2-nuance-tentative-opinions',
+        // 文型・文構造
+        'b2-syntax-secondary-complements', 'b2-syntax-long-sentences',
       ],
     },
   ],

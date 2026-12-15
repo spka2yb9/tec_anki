@@ -20,9 +20,9 @@ export const a2NounTopics = [
     w('other-colours', 'correction', '「ほかの色はありますか？」。colours の前の others を直してください。', 'Do you have any other colours?', 'ほかの色はありますか？', '名詞 colours の前に置くときは other のままです。', ['Do you have any others colours?']),
     w('another-slice', 'translation', '「ケーキをもう一切れもらえますか？」。another と slice を使ってください。', 'Can I have another slice of cake?', 'ケーキをもう一切れもらえますか？', 'すでにあるものに一つ分加えるので another slice と言います。'),
   ]),
-  t('a2-noun-adjective-and-adverb', '形容詞と副詞が説明するものを見分ける', 7, ['a2-adverbs', 'a1-adjectives'], [
+  t('a2-noun-adjective-and-adverb', '形容詞と副詞が説明するものを見分ける', 7, ['a2-adverbs', 'a1-adjectives', 'a1-syntax-sv-svc'], [
     c('good-or-well', 'comparison', 'She’s a good cook. と She cooks well. のうち、cook という人を説明するのはどちらですか？', 'She’s a good cook. です。', 'good は名詞の cook を説明します。well は cooks という動作の仕方を説明します。', 'She cooks well.', '彼女は料理が上手です。', ['She’s a good cook.', 'She cooks well.']),
-    c('tastes-good', 'cloze', '「このスープはおいしいです」。good と well のどちらが自然ですか？', 'good', 'この tastes は「〜の味がする」という意味です。スープがどんな味かを、形容詞の good で伝えます。', 'This soup tastes good.', 'このスープはおいしいです。', ['This soup tastes ___.']),
+    c('tastes-good', 'cloze', '「このスープはおいしいです」。good と well のどちらが自然ですか？', 'good', 'この tastes は「〜の味がする」という意味です。後ろの good はスープがどんな味かを説明する補語なので、副詞の well ではなく形容詞を使います。', 'This soup tastes good.', 'このスープはおいしいです。', ['This soup tastes ___.']),
     w('hard-without-ly', 'correction', '「彼女はよく働きます」。努力して働くという意味になるように直してください。', 'She works hard.', '彼女はよく働きます。', 'hard には「一生懸命に」という副詞の使い方があります。hardly は「ほとんど〜ない」という別の意味です。', ['She works hardly.']),
     w('manner-position', 'ordering', '「レオはドアを静かに閉めました」。静かに、を目的語の後ろに置くように並べ替えてください。', 'Leo closed the door quietly.', 'レオはドアを静かに閉めました。', 'この文では、動作の仕方を示す quietly を目的語 the door の後ろに置けます。', ['the door / quietly / Leo / closed']),
     c('frequency-with-be', 'example', '次の文で、usually が be 動詞の前と後ろのどちらにありますか？', 'be 動詞 is の後ろです。', 'usually は一般動詞の前に来ることが多く、be 動詞の文では be 動詞の後ろに置くのがふつうです。', 'Lina is usually early.', 'リナはたいてい早めに来ます。', ['Lina is usually early.']),

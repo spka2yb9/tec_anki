@@ -56,7 +56,7 @@ describe('Anki Card の画面', () => {
     await user.click(within(navigation).getByRole('link', { name: '文法一覧' }))
 
     expect(await screen.findByRole('heading', { level: 1, name: '文法一覧' }, { timeout: 5000 })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞・文型' })).toBeInTheDocument()
     expect(screen.queryByRole('heading', { level: 2, name: '過去形・過去進行形・時制の使い分け' })).not.toBeInTheDocument()
     expect(screen.getAllByRole('heading', { level: 3 })).toHaveLength(grammarTopics.filter(({ level }) => level === 'A1').length)
     const a1 = screen.getByRole('link', { name: 'A1' })
@@ -85,13 +85,13 @@ describe('Anki Card の画面', () => {
       expect(window.location.pathname + window.location.search).toBe(`/grammar/list?level=${level}`)
       expect(screen.getByRole('link', { name: level })).toHaveAttribute('aria-current', 'page')
       expect(screen.getByRole('heading', { level: 2, name: unit })).toBeInTheDocument()
-      expect(screen.queryByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞' })).not.toBeInTheDocument()
+      expect(screen.queryByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞・文型' })).not.toBeInTheDocument()
       expect(screen.getAllByRole('heading', { level: 3 })).toHaveLength(grammarTopics.filter((topic) => topic.level === level).length)
       expect(screen.getByRole('status')).toHaveTextContent(`${grammarEntries.filter(({ topic }) => topic.level === level).length}枚`)
     }
 
     await user.click(screen.getByRole('link', { name: 'A1' }))
-    expect(screen.getByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞・文型' })).toBeInTheDocument()
   })
 
   it('A2の文法一覧をURLから直接開き、単元の絞り込みと文法事項の検索ができる', async () => {
@@ -99,7 +99,7 @@ describe('Anki Card の画面', () => {
     visit('/grammar/list?level=A2')
     expect(await screen.findByRole('heading', { level: 1, name: '文法一覧' }, { timeout: 5000 })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /数えられる名詞・数えられない名詞/ })).toBeInTheDocument()
-    expect(screen.queryByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞' })).not.toBeInTheDocument()
+    expect(screen.queryByRole('heading', { level: 2, name: '英文の基本構造・語順・品詞・文型' })).not.toBeInTheDocument()
 
     const unit = screen.getByRole('combobox', { name: '単元で絞り込む' })
     const past = '過去形・過去進行形・時制の使い分け'
@@ -327,6 +327,25 @@ describe('Anki Card の画面', () => {
     expect(Object.keys(cards)).toEqual([id])
     expect(cards[id].reps).toBe(saved.reps + 1)
     expect(localStorage.getItem('tecanki.cards.v1')).toBeNull()
+  })
+
+  it('文の構造の図は、答えを表示した後に役割の名前つきで出す', async () => {
+    const user = userEvent.setup()
+    const id = 'grammar:b1-syntax-find-the-skeleton:svoc-long'
+    const oldDate = new Date(Date.now() - 60 * 86_400_000)
+    const saved = await reviewCard(await newCard(id, oldDate), Rating.Easy, oldDate)
+    localStorage.setItem(GRAMMAR_KEYS.cards, JSON.stringify({ [id]: saved }))
+    localStorage.setItem(GRAMMAR_KEYS.settings, JSON.stringify({ newPerDay: 0, reviewsPerDay: 1 }))
+
+    visit('/grammar')
+    await user.click(await screen.findByRole('button', { name: '学習を始める' }))
+    const reveal = await screen.findByRole('button', { name: /答えを表示/ })
+    expect(screen.queryByRole('group', { name: '文の構造' })).not.toBeInTheDocument()
+    expect(screen.getByRole('article')).not.toHaveTextContent('S 主語')
+    await user.click(reveal)
+    const diagram = screen.getByRole('group', { name: '文の構造' })
+    for (const label of ['S 主語', 'V 動詞', 'O 目的語', 'C 補語']) expect(diagram).toHaveTextContent(label)
+    expect(diagram).toHaveTextContent('The long walk from the station to the hotel')
   })
 
 })
